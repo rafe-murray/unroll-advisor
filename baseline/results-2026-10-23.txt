@@ -1,0 +1,10 @@
+# PolyBench/C 4.2.1-beta gemm, LARGE_DATASET, -march=cascadelake, 10 runs pinned with taskset -c 3
+# Wall-clock from POLYBENCH_TIME (seconds), sorted. Run 2026-10-23 on the UBC SSH server.
+# clang version 23.1.4 (https://github.com/llvm/llvm-project 7a941dfb2877a0b8cf30323fefa85ad019e0b0f5)
+#   from the LLVM-23.1.4-Linux-X64.tar.xz release; sha256 25d814fd...f6f9f3 matches GitHub's digest
+# host=ssh-linux2 cpu=Intel Xeon Processor (Cascadelake) load=2.33 2.12 1.54
+#   KVM guest, 8 vCPUs, 1 thread/core, Ubuntu 24.04.4 LTS, ~218 logged-in users
+#   kernel.perf_event_paranoid=4 (no hardware counters), no sudo
+# correctness: O3 output == O0 output (MEDIUM)
+O3 compile_s=.284204273 text_bytes=2910 runs_s=[0.350920 0.350977 0.354917 0.359965 0.361477 0.362390 0.363052 0.366505 0.372330 0.588757 ]
+O3-nounroll compile_s=.159736791 text_bytes=1909 runs_s=[0.405098 0.407565 0.408511 0.411809 0.416746 0.421060 0.432171 0.456808 0.917422 0.934808 ]
