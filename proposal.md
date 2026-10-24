@@ -55,12 +55,11 @@ Legality stays with LLVM's own unroller, and the advisor only chooses the factor
 ## 4. Evaluation plan
 
 - **Infrastructure.** LLVM 23 (stable branch from apt.llvm.org, `llvm-toolchain-noble-23`; the exact 23.1.x patch release is recorded), plus an out-of-tree plugin built against `llvm-23-dev` and a Python driver.
-  - *Measurement:* an Intel Xeon (Cascade Lake) x86-64 host running Ubuntu 24.04. Clang targets it with `-march=cascadelake`, which keeps LLVM's default preference for 256-bit vectors on this core.
+  - *Measurement:* the UBC SSH server, which has an Intel Xeon (Cascade Lake) x86-64 CPU and runs Ubuntu 24.04. Clang targets it with `-march=cascadelake`, which keeps LLVM's default preference for 256-bit vectors on this core.
   - *Cost models:*
     - **Ithemal:** the BHive-trained `skl` model from `ithemal/Ithemal-models`, run in the project's Docker image (Debian stretch, Python 2.7, PyTorch 1.1). No Cascade Lake model exists, but Cascade Lake shares the Skylake core, so the Skylake model is a *proxy*. How much that costs is part of the evaluation.
     - **uiCA:** `-arch CLX`, at commit `6ebeeab`.
-    - **`llvm-mca`:** from the same LLVM, `-mcpu=cascadelake`, which uses the `SkylakeServerModel`. Development happens on an M2, but every reported number comes from the x86 host.
-  - **Baseline status:** *TODO: fill in before submitting. LLVM version and commit, built on \<CPU model\>; PolyBench `gemm` (LARGE) at `-O3`: N s, median of 10.*
+    - **`llvm-mca`:** from the same LLVM, `-mcpu=cascadelake`, which uses the `SkylakeServerModel`. Development happens on an M2, but every reported number comes from the UBC SSH server.
 - **Benchmarks.**
   - *PolyBench/C 4.2.1* (30 kernels): loop-dominated and small enough for an exhaustive per-loop oracle sweep.
   - *TSVC* [11] (`llvm-test-suite` `MultiSource/Benchmarks/TSVC`): 151 small loops with varied dependence patterns. Most have single-block bodies, which is the model's best case.
@@ -71,12 +70,12 @@ Legality stays with LLVM's own unroller, and the advisor only chooses the factor
   - the same advisor driven by `llvm-mca` and by uiCA. This separates *learned on a proxy microarchitecture* from *analytical on the exact one*.
   - a per-loop measured **oracle**, on PolyBench.
 - **Metrics.**
-  - *Speedup:* median of at least 10 runs, pinned to one core, with turbo and SMT disabled where the host allows, and `perf stat` cycles alongside. Ratios over `-O3` are summarized with a geometric mean and 95% bootstrap CIs.
+  - *Speedup:* median of at least 10 runs, pinned to one core, with turbo and SMT disabled where the server allows, and `perf stat` cycles alongside. Ratios over `-O3` are summarized with a geometric mean and 95% bootstrap CIs.
   - *Oracle headroom captured:* $(t_{O3}-t_{adv})/(t_{O3}-t_{oracle})$.
   - *Kendall $\tau$ for each loop:* explains *why* a model wins or loses decisions.
   - *Side effects:* `.text` bytes and compile time (end to end, and the advisor alone) show that nothing else regressed.
   - *Decision agreement:* a confusion matrix of $U^\star$ against `-O3`'s choice.
-- **Special hardware.** The x86 host may not be available to the grader. The repository will include the raw per-run CSVs, the extracted blocks, the model predictions, and one script that regenerates every table and figure.
+- **Special hardware.** If the grader cannot use the UBC SSH server or reproduce its conditions, the repository will include the raw per-run CSVs, the extracted blocks, the model predictions, and one script that regenerates every table and figure.
 - **Correctness.**
   - PolyBench variants are built with `-DPOLYBENCH_DUMP_ARRAYS`, and their output is compared with an `-O0` reference.
   - `llvm-test-suite` programs are checked against their `lit` reference outputs.
@@ -108,7 +107,7 @@ Legality stays with LLVM's own unroller, and the advisor only chooses the factor
 
 | Wk | Dates | Work | Working at end of week |
 |:--|:--------------|:--------------------------------------------------------|:---------------------------|
-| 7 | Oct 19–23 | Install LLVM 23, build PolyBench on the x86 host; `-O3` baseline | Baseline timings |
+| 7 | Oct 19–23 | Install LLVM 23, build PolyBench on the UBC SSH server; `-O3` baseline | Baseline timings |
 | 8 | Oct 26–30 | Ithemal setup and sanity check on BHive blocks; oracle-sweep harness | **Oracle headroom known** |
 | 9 | Nov 2–6 | Plugin, variant generation, block extraction; `llvm-mca` advisor | First advisor end to end |
 | 10 | Nov 9–13 | Ithemal advisor on PolyBench; **check-in Nov 13** | First speedup and $\tau$ numbers |
@@ -119,10 +118,10 @@ Legality stays with LLVM's own unroller, and the advisor only chooses the factor
 **Risks and fallbacks.**
 
 1. **The Ithemal artifact will not run.** Its Docker image is built on Debian stretch with Python 2.7 and PyTorch 1.1. *Fallback:* re-implement the Ithemal LSTM in current PyTorch and train it on BHive's public `skl.csv` throughputs. If that also slips, compare `llvm-mca` with uiCA, which keeps the question about decision quality.
-2. **The Skylake-to-Cascade Lake mismatch.** The Skylake model was trained on a different core configuration, and EVEX/AVX-512 opcodes in the compiled blocks are outside its vocabulary. *Mitigation:* report the coverage of out-of-vocabulary blocks, and use the uiCA `SKL`-vs-`CLX` gap as a measure of how far apart the two targets are. *Stretch:* fine-tune on blocks measured on the host with the BHive harness.
+2. **The Skylake-to-Cascade Lake mismatch.** The Skylake model was trained on a different core configuration, and EVEX/AVX-512 opcodes in the compiled blocks are outside its vocabulary. *Mitigation:* report the coverage of out-of-vocabulary blocks, and use the uiCA `SKL`-vs-`CLX` gap as a measure of how far apart the two targets are. *Stretch:* fine-tune on blocks measured on the UBC SSH server with the BHive harness.
 3. **There is little headroom over `-O3`.** The week-8 oracle sweep detects this early. *Fallback:* emphasize the size objective (same speed, less code) and report a well-explained negative result.
 4. **Mapping IR loops to machine blocks is fragile.** *Fallback:* restrict to loops with a single-block body and report coverage.
-5. **The host is noisy or virtualized**, so frequency, SMT and perf-counter access may be out of my control. *Mitigation:* check `perf stat -e cycles` in week 7, pin to a core, increase the number of runs, and report variance. If counters are unavailable, use wall-clock medians with bootstrap CIs.
+5. **The UBC SSH server is shared, noisy or virtualized**, so frequency, SMT and perf-counter access may be out of my control. *Mitigation:* check `perf stat -e cycles` in week 7, pin to a core, increase the number of runs, and report variance. If counters are unavailable, use wall-clock medians with bootstrap CIs.
 6. **The metadata is overridden, or interacts with the vectorizer.** *Mitigation:* check the remarks, and evaluate both with and without `-fno-vectorize`.
 
 ## References
