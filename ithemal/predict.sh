@@ -6,6 +6,10 @@ set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 UARCH=${1:-skl}
 PARALLEL=${PARALLEL:-4}
-docker run --rm -i --platform linux/amd64 -v "$ROOT/third_party/Ithemal-models/bhive:/models:ro" ithemal:skl \
+MODELS=$ROOT/third_party/Ithemal-models/bhive
+# docker run -v creates a missing source as an empty directory, and predict.py
+# then dies in its workers while still exiting 0, so check for the weights here.
+[ -f "$MODELS/$UARCH.dump" ] || { echo "missing $MODELS/$UARCH.dump; run ithemal/setup.sh" >&2; exit 1; }
+docker run --rm -i --platform linux/amd64 -v "$MODELS:/models:ro" ithemal:skl \
   python learning/pytorch/ithemal/predict.py --model /models/$UARCH.dump --model-data /models/$UARCH.mdl \
   --raw-stdin --parallel "$PARALLEL"

@@ -98,13 +98,18 @@ class Ithemal(ThroughputModel):
             return [None] * len(hexes)
         out = subprocess.run([str(self.script), "skl"], input="\n".join(todo) + "\n",
                              capture_output=True, text=True)
-        if out.returncode != 0:
-            raise RuntimeError(f"{self.script}: {out.stderr.strip()}")
-        cycles = {}
+        cycles: dict = {}
         for line in out.stdout.splitlines():
             h, _, pred = line.rpartition(",")
-            if h in todo and pred != "fail":
-                cycles[h] = float(pred) / 100  # BHive units: cycles per 100 iterations
+            # BHive units: cycles per 100 iterations
+            cycles[h] = None if pred == "fail" else float(pred) / 100
+        # predict.sh exits 0 even when its workers die (e.g. missing weights),
+        # so a block with no line at all means the predictor broke, not that
+        # the block is outside Ithemal's coverage.
+        missing = [h for h in todo if h not in cycles]
+        if out.returncode != 0 or missing:
+            raise RuntimeError(f"{self.script}: no prediction for {len(missing)} of "
+                               f"{len(todo)} blocks\n{out.stderr.strip()[-2000:]}")
         return [cycles.get(h) for h in hexes]
 
     def _bhive_hex(self, asm: str, workdir: Path) -> str:
