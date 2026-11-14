@@ -3,7 +3,7 @@ python3 -m unittest discover tests"""
 
 import unittest
 
-from unroll_advisor.asmblocks import find_loop_body, parse_asm
+from unroll_advisor.asmblocks import find_loop_body, parse_asm, to_top_label
 
 # Trimmed llc -O3 output (ELF): a two-block tagged loop with a .Ltmp label and
 # .loc lines inside it, next to a block from an unrelated loop.
@@ -66,6 +66,14 @@ class ParseTest(unittest.TestCase):
         body = find_loop_body(parse_asm(MACHO), 0, 1)
         self.assertIsNotNone(body)
         self.assertEqual(body.text.splitlines()[-1], "jne\tLBB0_4")
+
+    def test_top_label(self):
+        # String constants: ELF .L.str.5 and Mach-O L_.str.5 contain dots.
+        asm = ("leaq\t.L.str.5(%rip), %rsi\nleaq\tL_.str.5(%rip), %rsi\n"
+               "vaddpd\t.LCPI0_0(%rip), %ymm0, %ymm0\njne\t.LBB0_4\njne\tLBB0_4\n")
+        self.assertEqual(to_top_label(asm), ".Lua_top:\n" + (
+            "leaq\t.Lua_top(%rip), %rsi\nleaq\t.Lua_top(%rip), %rsi\n"
+            "vaddpd\t.Lua_top(%rip), %ymm0, %ymm0\njne\t.Lua_top\njne\t.Lua_top\n"))
 
 
 if __name__ == "__main__":

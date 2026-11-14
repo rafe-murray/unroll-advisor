@@ -3,6 +3,7 @@ PATH) and the built plugin; skipped otherwise. Run from advisor/:
 python3 -m unittest discover tests"""
 
 import csv
+import json
 import os
 import shutil
 import tempfile
@@ -31,9 +32,17 @@ class EndToEndTest(unittest.TestCase):
             with (out / "predictions.csv").open() as f:
                 rows = list(csv.DictReader(f))
             ok = [r for r in rows if r["status"] == "ok"]
-            # gemm, stencil and dot survive -O3; the trip-count-4 loop is fully unrolled.
-            self.assertEqual({r["loop"] for r in ok}, {"0", "2", "3"})
-            self.assertTrue(all(r["status"] == "absent" for r in rows if r["loop"] == "1"))
+            ids = {l["function"]: str(l["id"]) for l in json.loads((out / "loops.json").read_text())}
+            # gemm, stencil, dot and scale survive -O3; the trip-count-4 loop is
+            # fully unrolled.
+            surviving = {ids[f] for f in ("gemm", "stencil", "dot", "scale")}
+            self.assertEqual({r["loop"] for r in ok}, surviving)
+            self.assertTrue(all(r["status"] == "absent" for r in rows if r["loop"] == ids["small"]))
+            # Every surviving loop is found at every U. scale's constant trip
+            # count makes the unroller rebuild its loop ID at U=8 and U=16.
+            for loop in surviving:
+                self.assertEqual({r["variant"] for r in ok if r["loop"] == loop},
+                                 {"O3", "U1", "U2", "U4", "U8", "U16"})
             for r in ok:
                 self.assertEqual(r["names_ok"], "True")
                 self.assertEqual(r["loc_ok"], "True")
@@ -41,8 +50,8 @@ class EndToEndTest(unittest.TestCase):
                     self.assertEqual(r["applied_U"], r["U"])
             decisions = advisor.decide(out, "mca", 0.0).read_text().split("\n")
             # dot and stencil are latency-bound: unrolling buys nothing.
-            self.assertIn("2 1", decisions)
-            self.assertIn("3 1", decisions)
+            self.assertIn(f"{ids['dot']} 1", decisions)
+            self.assertIn(f"{ids['stencil']} 1", decisions)
 
 
 if __name__ == "__main__":

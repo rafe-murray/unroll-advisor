@@ -21,7 +21,11 @@ extraction and the `llvm-mca` advisor, end to end. The Ithemal model is a stub
    bit-identical to `default<O3>`. The splice point matters: `LoopVectorize`
    drops interleaving on loops that already carry unroll metadata, so setting
    the count at the start of the pipeline would change the vectorizer as well
-   as the unroller. One variant is compiled per U, with every loop set to that
+   as the unroller. `unroll-advisor-retag` runs right after `loop-unroll`:
+   when a constant trip count is not a multiple of U, the unroller moves the
+   exit into the unrolled body and rebuilds the loop ID from scratch, dropping
+   the tag, so retag restores it from the loop header that apply recorded.
+   One variant is compiled per U, with every loop set to that
    U. The models are block-local, so a loop's body does not depend on the
    other loops' factors.
 4. **Mark** (`unroll-advisor-mark`). This pass runs at the end of `opt`. It

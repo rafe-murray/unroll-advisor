@@ -24,7 +24,8 @@ _HEADER = re.compile(r"This (?:Inner )?Loop Header")
 _IN_LOOP = re.compile(r"in Loop: Header=(BB\d+_\d+)")
 _LOC = re.compile(r"^\s*\.loc\s.*#+\s*(\S+):(\d+):\d+")
 _INST = re.compile(r"^\s+[^\s.#]")
-_LOCAL_SYM = re.compile(r"(?<![\w$%.])\.?L\w+")  # ELF .LBB0_3, Mach-O LBB0_3
+# ELF .LBB0_3 / .L.str.5, Mach-O LBB0_3 / L_.str.5
+_LOCAL_SYM = re.compile(r"(?<![\w$%.])\.?L[\w.$]+")
 
 
 @dataclass
@@ -107,6 +108,11 @@ def find_loop_body(blocks: list, loop_id: int, instance: int) -> LoopBody | None
     return LoopBody(loop_id, instance, body, names_ok)
 
 
+def to_top_label(asm: str) -> str:
+    """The block with every local symbol replaced by a label at its top."""
+    return ".Lua_top:\n" + _LOCAL_SYM.sub(".Lua_top", asm)
+
+
 def encode(tc: Toolchain, asm: str, workdir: Path) -> bytes:
     """Machine code for a block, e.g. for its size or a byte-level model.
 
@@ -114,7 +120,7 @@ def encode(tc: Toolchain, asm: str, workdir: Path) -> bytes:
     the top of the block, so the backedge gets its real short encoding.
     """
     src, obj, raw = workdir / "enc.s", workdir / "enc.o", workdir / "enc.bin"
-    src.write_text(".Lua_top:\n" + _LOCAL_SYM.sub(".Lua_top", asm))
+    src.write_text(to_top_label(asm))
     tc.output([tc.tool("llvm-mc"), f"-triple={BLOCK_TRIPLE}", f"-mcpu={tc.mcpu}",
                "-filetype=obj", src, "-o", obj])
     tc.output([tc.tool("llvm-objcopy"), "-O", "binary", "--only-section=.text", obj, raw])

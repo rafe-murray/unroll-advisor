@@ -15,6 +15,12 @@
 //                         pipeline right before loop-unroll: earlier, the
 //                         metadata would also change the vectorizer's
 //                         interleave count, and the full unroller's choices.
+//   unroll-advisor-retag  (Function pass.) Run right after loop-unroll. When a
+//                         constant trip count is not a multiple of U, the
+//                         unroller moves the exit into the unrolled body and
+//                         rebuilds the loop ID from scratch, dropping the tag.
+//                         The header survives, so apply records each tagged
+//                         header and this pass puts the tag back.
 //   unroll-advisor-mark   Run after the -O3 pipeline. Rename the blocks of each
 //                         surviving tagged loop to ua<id>_<instance>_<n> (n = 0
 //                         is the header) so llc's verbose assembly shows them,
@@ -32,6 +38,7 @@
 #include "llvm/IR/DebugInfoMetadata.h"
 #include "llvm/IR/Module.h"
 #include "llvm/IR/PassManager.h"
+#include "llvm/IR/ValueHandle.h"
 #include "llvm/Passes/PassBuilder.h"
 #include "llvm/Plugins/PassPlugin.h"
 #include "llvm/Support/CommandLine.h"
@@ -83,6 +90,11 @@ static json::Value locationOf(const Loop *L) {
 
 namespace {
 
+// Headers of the tagged loops in the function being optimized, recorded by
+// apply and consumed by retag; the two run back to back in one function
+// pipeline. WeakVH goes null if the unroller deletes a header.
+static SmallVector<std::pair<WeakVH, int>> TaggedHeaders;
+
 struct TagPass : PassInfoMixin<TagPass> {
   PreservedAnalyses run(Module &M, ModuleAnalysisManager &MAM) {
     auto &FAM =
@@ -113,12 +125,12 @@ struct TagPass : PassInfoMixin<TagPass> {
 struct ApplyPass : PassInfoMixin<ApplyPass> {
   PreservedAnalyses run(Function &F, FunctionAnalysisManager &FAM) {
     static const DenseMap<int, unsigned> Decisions = readDecisions();
-    if (Decisions.empty() && AllCount == 0)
-      return PreservedAnalyses::all();
+    TaggedHeaders.clear();
     for (Loop *L : FAM.getResult<LoopAnalysis>(F).getLoopsInPreorder()) {
       std::optional<int> ID = getAdvisorID(L);
       if (!ID)
         continue;
+      TaggedHeaders.emplace_back(L->getHeader(), *ID);
       unsigned U = AllCount;
       if (auto It = Decisions.find(*ID); It != Decisions.end())
         U = It->second;
@@ -147,6 +159,21 @@ struct ApplyPass : PassInfoMixin<ApplyPass> {
       Decisions[ID] = U;
     }
     return Decisions;
+  }
+};
+
+struct RetagPass : PassInfoMixin<RetagPass> {
+  PreservedAnalyses run(Function &F, FunctionAnalysisManager &FAM) {
+    DenseMap<const Value *, int> IDOfHeader;
+    for (auto &[Header, ID] : TaggedHeaders)
+      if (Header)
+        IDOfHeader[Header] = ID;
+    TaggedHeaders.clear();
+    for (Loop *L : FAM.getResult<LoopAnalysis>(F).getLoopsInPreorder())
+      if (auto It = IDOfHeader.find(L->getHeader());
+          It != IDOfHeader.end() && !getAdvisorID(L))
+        addStringMetadataToLoop(L, IDKey, It->second);
+    return PreservedAnalyses::all();
   }
 };
 
@@ -234,9 +261,12 @@ extern "C" LLVM_ATTRIBUTE_WEAK PassPluginLibraryInfo llvmGetPassPluginInfo() {
             PB.registerPipelineParsingCallback(
                 [](StringRef Name, FunctionPassManager &FPM,
                    ArrayRef<PassBuilder::PipelineElement>) {
-                  if (Name != "unroll-advisor-apply")
+                  if (Name == "unroll-advisor-apply")
+                    FPM.addPass(ApplyPass());
+                  else if (Name == "unroll-advisor-retag")
+                    FPM.addPass(RetagPass());
+                  else
                     return false;
-                  FPM.addPass(ApplyPass());
                   return true;
                 });
           }};
