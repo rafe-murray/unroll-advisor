@@ -159,8 +159,11 @@ def decide(out: Path, model: str, lam: float) -> Path:
     return path
 
 
-def build(tc: Toolchain, cfg: Config, out: Path, decisions: Path | None, exe: Path) -> None:
-    bdir = out / f"build-{decisions.stem if decisions else 'O3'}"
+def build(tc: Toolchain, cfg: Config, out: Path, decisions: Path | None, exe: Path,
+          bdir: Path | None = None) -> dict:
+    """Compile <out>/tagged.bc with a decisions file into exe; returns its assembly
+    path, .text size and compile times."""
+    bdir = bdir or out / f"build-{decisions.stem if decisions else 'O3'}"
     bdir.mkdir(parents=True, exist_ok=True)
     bc, asm, report = bdir / "final.bc", bdir / "final.s", bdir / "report.json"
     tagged = out / "tagged.bc"
@@ -173,8 +176,10 @@ def build(tc: Toolchain, cfg: Config, out: Path, decisions: Path | None, exe: Pa
         if inst["unroll_count_left"] not in (None, 1):
             print(f"warning: loop {inst['id']} instance {inst['instance']} kept "
                   f"unroll.count={inst['unroll_count_left']} (not applied)", file=sys.stderr)
-    print(f"{exe}: .text={pipeline.text_size(tc, exe)} B  opt={opt_s:.2f}s llc={llc_s:.2f}s "
+    text = pipeline.text_size(tc, exe)
+    print(f"{exe}: .text={text} B  opt={opt_s:.2f}s llc={llc_s:.2f}s "
           f"link={link_s:.2f}s", file=sys.stderr)
+    return {"asm": asm, "text_bytes": text, "opt_s": opt_s, "llc_s": llc_s, "link_s": link_s}
 
 
 def make_models(tc: Toolchain, names: list) -> list:

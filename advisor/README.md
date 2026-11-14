@@ -101,6 +101,50 @@ For the `O3` variant, `applied_U` is inferred by matching the body's opcode
 sequence against the U variants. It is blank when nothing matches, and it
 feeds the decision-agreement metric.
 
+## Measured oracle
+
+`oracle` finds the best U for each loop by timing, after a sweep. Each
+(loop, U) config changes only that loop's factor and leaves every other loop
+at `-O3`'s choice, so a loop's effect is measured in place. By default only
+loops in `kernel_*` functions are swept, which is the part `POLYBENCH_TIME`
+measures. The timing runs must happen on the UBC SSH server: the binaries use
+AVX-512, which Rosetta cannot run.
+
+```sh
+python3 -m unroll_advisor sweep --polybench $PB --kernel gemm -o out/gemm
+python3 -m unroll_advisor oracle build  out/gemm   # + O3 and nounroll (every loop at U=1)
+python3 -m unroll_advisor oracle check  out/gemm   # MEDIUM + POLYBENCH_DUMP_ARRAYS vs -O0
+python3 -m unroll_advisor oracle time   out/gemm --rounds 30 --cpu 3   # resumable
+python3 -m unroll_advisor oracle report out/gemm [--max-load 8]
+# The combined oracle, plus any advisor's decisions, in a session of its own:
+python3 -m unroll_advisor oracle build  out/gemm --decisions out/gemm/decisions-oracle.txt out/gemm/decisions-mca.txt
+python3 -m unroll_advisor oracle time   out/gemm --only '^(O3|nounroll|decisions-.*)$' --runs runs-final.csv
+python3 -m unroll_advisor oracle report out/gemm --runs runs-final.csv
+```
+
+- **`time`.** Each round runs every config once, in a new random order, so
+  load drift on the shared server affects all configs alike. Each run records
+  the `POLYBENCH_TIME` kernel time, the wall time and the 1-minute load
+  average. Rows are appended as they finish, and a rerun skips the
+  (round, config) pairs that are already done.
+- **Shared executables.** Configs that compile to identical assembly share
+  one executable (the `same_as` column) and are timed once.
+- **`report`.** For each config it gives the median time, and the ratio to
+  `O3` with a 95% bootstrap CI. For each loop it shows the time at every U
+  and picks the best U. A loop goes into `decisions-oracle.txt` only if its
+  best config beats `O3` with the whole CI below 1; every other loop keeps
+  `-O3`'s choice. Only the main session (`runs.csv`) produces this per-loop
+  table and the decisions file; other sessions compare whole configs.
+
+Files written under `<out>/oracle/`:
+
+| File | Contents |
+| :-- | :-- |
+| `configs.csv` | config, loop, U, decisions file, executable, `.text` bytes, assembly hash, `same_as` |
+| `check.csv` | config, whether its output matches `-O0`, exit code |
+| `runs[-<session>].csv` | round, config, kernel seconds, wall seconds, load average, host, time |
+| `summary[-<session>].csv` | per config: runs, median, ratio to `O3`, CI, `.text` bytes |
+
 ## Adding a model
 
 Subclass `ThroughputModel` in `unroll_advisor/models.py` and register it in

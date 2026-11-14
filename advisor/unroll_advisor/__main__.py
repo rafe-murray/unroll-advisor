@@ -1,11 +1,11 @@
-"""Command line: python3 -m unroll_advisor {sweep,decide,build,run} ..."""
+"""Command line: python3 -m unroll_advisor {sweep,decide,build,run,oracle} ..."""
 
 from __future__ import annotations
 
 import argparse
 from pathlib import Path
 
-from . import advisor
+from . import advisor, oracle
 from .pipeline import Benchmark, Config
 from .toolchain import DEFAULT_PLUGIN, Toolchain, default_llvm_bin
 
@@ -48,6 +48,25 @@ def main() -> None:
     add_sweep_args(r)
     add_decide_args(r, out_positional=False)
     r.add_argument("-e", "--exe", type=Path, help="also build this executable")
+    o = sub.add_parser("oracle", help="time each loop at each U (after a sweep)")
+    osub = o.add_subparsers(dest="ocmd", required=True)
+    ob = osub.add_parser("build", help="one executable per (loop, U), plus O3 and nounroll")
+    ob.add_argument("--functions", help="regex for the loops' functions (default: ^kernel_ "
+                    "if there are any, else all)")
+    ob.add_argument("--decisions", nargs="*", default=[], type=Path,
+                    help="also build these decisions files (e.g. an advisor's) as configs")
+    osub.add_parser("check", help="compare every config's output with -O0 (PolyBench, MEDIUM)")
+    ot = osub.add_parser("time", help="interleaved, pinned timing runs; resumable")
+    ot.add_argument("--rounds", type=int, default=30)
+    ot.add_argument("--cpu", type=int, default=3, help="taskset core; -1 to not pin")
+    ot.add_argument("--only", help="regex: time only matching configs")
+    or_ = osub.add_parser("report", help="medians, CIs, best U per loop, decisions-oracle.txt")
+    or_.add_argument("--max-load", type=float, help="drop runs taken above this load average")
+    for sp in (ob, osub.choices["check"], ot, or_):
+        sp.add_argument("out", type=Path)
+    for sp in (ot, or_):
+        sp.add_argument("--runs", default="runs.csv", help="runs file in <out>/oracle/")
+        sp.add_argument("--seed", type=int, default=578)
     args = p.parse_args()
 
     def toolchain(target: str, mcpu: str) -> Toolchain:
@@ -74,6 +93,20 @@ def main() -> None:
             print(decisions)
             if args.exe:
                 advisor.build(tc, cfg, args.out, decisions, args.exe)
+    elif args.cmd == "oracle":
+        out = args.out.resolve()
+        if args.ocmd == "time":
+            print(oracle.time_configs(out, args.rounds, None if args.cpu < 0 else args.cpu,
+                                      args.seed, args.only, args.runs))
+        elif args.ocmd == "report":
+            print(oracle.report(out, args.runs, args.max_load, args.seed))
+        else:
+            cfg = Config.load(out)
+            tc = toolchain(cfg.target, cfg.mcpu)
+            if args.ocmd == "build":
+                print(oracle.build(tc, cfg, out, args.functions, args.decisions))
+            else:
+                print(oracle.check(tc, cfg, out))
     elif args.cmd == "decide":
         print(advisor.decide(args.out, args.model, args.lam))
     elif args.cmd == "build":
