@@ -1,0 +1,8 @@
+# Ithemal bhive/skl vs BHive skl.csv: 2000 blocks sampled (seed 578), 1992 predicted, 8 failed; 87 s (44 ms/block)
+all            n= 1992  MAPE= 10.0%  median APE=  3.3%  tau=0.862
+Ld             n=  750  MAPE=  9.0%  median APE=  3.4%  tau=0.824
+Ld/St          n=  374  MAPE= 16.0%  median APE=  6.3%  tau=0.753
+Scalar         n=  490  MAPE= 10.0%  median APE=  4.2%  tau=0.861
+Scalar/Vec     n=   34  MAPE= 14.0%  median APE=  4.0%  tau=0.839
+St             n=  338  MAPE=  5.1%  median APE=  1.1%  tau=0.886
+Vec            n=    6  MAPE= 28.9%  median APE= 12.5%  tau=0.600
