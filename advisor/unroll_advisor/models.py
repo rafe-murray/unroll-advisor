@@ -7,8 +7,16 @@ this block take when it runs repeatedly in steady state, with L1-resident data?
 from __future__ import annotations
 
 import re
+import subprocess
+import tempfile
+from pathlib import Path
 
-from .toolchain import BLOCK_TRIPLE, Toolchain
+from .asmblocks import encode
+from .toolchain import ADVISOR_DIR, BLOCK_TRIPLE, Toolchain
+
+
+class ModelUnavailable(Exception):
+    """The model cannot run on this machine."""
 
 
 class ThroughputModel:
@@ -18,15 +26,21 @@ class ThroughputModel:
         self.tc = tc
 
     def check(self) -> None:
-        """Raise if the model cannot run here; called once before a sweep."""
+        """Raise ModelUnavailable if the model cannot run here; called once
+        before a sweep."""
 
-    def predict(self, asm: str, encoding: bytes) -> float:
-        """Steady-state cycles per iteration of the block.
+    def predict(self, asm: str, encoding: bytes) -> float | None:
+        """Steady-state cycles per iteration of the block, or None if the model
+        cannot score it.
 
         `asm` is AT&T syntax, one instruction per line, ending with the loop's
         branch; `encoding` is the same block as x86-64 machine code.
         """
         raise NotImplementedError
+
+    def predict_all(self, blocks: list) -> list:
+        """predict() over (asm, encoding) pairs; override to batch."""
+        return [self.predict(asm, enc) for asm, enc in blocks]
 
 
 class LlvmMca(ThroughputModel):
@@ -50,20 +64,54 @@ class LlvmMca(ThroughputModel):
 
 
 class Ithemal(ThroughputModel):
-    """Ithemal's BHive-trained Skylake model (proposal §4).
+    """Ithemal's BHive-trained Skylake model (proposal §4), run through
+    ../ithemal/predict.sh in the ithemal:skl Docker image.
 
-    STUB: the Ithemal setup (Docker image, model weights from
-    ithemal/Ithemal-models) is being done separately; see ../ithemal/. Fill in
-    check() and predict() once it can score a block. Both forms of the block
-    are passed in, so use whichever input Ithemal's predictor takes.
+    BHive blocks contain no branches (the harness unrolls them), so the loop's
+    jumps are stripped and the rest re-encoded before scoring. The tokenizer
+    (DynamoRIO 7.0) cannot decode EVEX, so AVX-512-encoded blocks come back
+    unscored. Starting the container dominates the cost, so a sweep scores all
+    of its blocks in one predict.sh call.
     """
     name = "ithemal"
+    script = ADVISOR_DIR.parent / "ithemal" / "predict.sh"
+    image = "ithemal:skl"
+    weights = ADVISOR_DIR.parent / "third_party" / "Ithemal-models" / "bhive" / "skl.mdl"
 
     def check(self) -> None:
-        raise NotImplementedError("the Ithemal model is a stub until ithemal/ is set up")
+        if not self.weights.exists():
+            raise ModelUnavailable(f"missing {self.weights}; run ithemal/setup.sh")
+        try:
+            subprocess.run(["docker", "image", "inspect", self.image],
+                           capture_output=True, check=True)
+        except (OSError, subprocess.CalledProcessError):
+            raise ModelUnavailable(f"no Docker image {self.image}; run ithemal/setup.sh")
 
-    def predict(self, asm: str, encoding: bytes) -> float:
-        raise NotImplementedError("the Ithemal model is a stub until ithemal/ is set up")
+    def predict(self, asm: str, encoding: bytes) -> float | None:
+        return self.predict_all([(asm, encoding)])[0]
 
+    def predict_all(self, blocks: list) -> list:
+        with tempfile.TemporaryDirectory() as tmp:
+            hexes = [self._bhive_hex(asm, Path(tmp)) for asm, _ in blocks]
+        todo = sorted({h for h in hexes if h})
+        if not todo:
+            return [None] * len(hexes)
+        out = subprocess.run([str(self.script), "skl"], input="\n".join(todo) + "\n",
+                             capture_output=True, text=True)
+        if out.returncode != 0:
+            raise RuntimeError(f"{self.script}: {out.stderr.strip()}")
+        cycles = {}
+        for line in out.stdout.splitlines():
+            h, _, pred = line.rpartition(",")
+            if h in todo and pred != "fail":
+                cycles[h] = float(pred) / 100  # BHive units: cycles per 100 iterations
+        return [cycles.get(h) for h in hexes]
+
+    def _bhive_hex(self, asm: str, workdir: Path) -> str:
+        body = "".join(line + "\n" for line in asm.splitlines() if not _JUMP.match(line))
+        return encode(self.tc, body, workdir).hex() if body else ""
+
+
+_JUMP = re.compile(r"^\s*j[a-z]*\b")
 
 MODELS = {m.name: m for m in (LlvmMca, Ithemal)}

@@ -20,6 +20,7 @@ from pathlib import Path
 
 from . import pipeline
 from .asmblocks import encode, find_loop_body, parse_asm
+from .models import ModelUnavailable
 from .pipeline import Config
 from .toolchain import Toolchain
 
@@ -48,7 +49,7 @@ def sweep(tc: Toolchain, cfg: Config, out: Path, models: list) -> Path:
     for m in models:
         try:
             m.check()
-        except NotImplementedError as e:
+        except ModelUnavailable as e:
             sys.exit(f"model '{m.name}' unavailable: {e}")
     out.mkdir(parents=True, exist_ok=True)
     cfg.save(out)
@@ -59,7 +60,9 @@ def sweep(tc: Toolchain, cfg: Config, out: Path, models: list) -> Path:
     loops = json.loads(loops_json.read_text())
     print(f"{cfg.bench.name}: {len(loops)} innermost loops tagged", file=sys.stderr)
 
-    rows, opcodes, timings = [], {}, []
+    # A found body's row holds the index of its (asm, encoding) in `bodies`
+    # until every variant is built; then each model scores all bodies at once.
+    rows, bodies, opcodes, timings = [], [], {}, []
     for variant, u in [("O3", 0)] + [(f"U{u}", u) for u in cfg.factors]:
         vdir = out / variant
         (vdir / "blocks").mkdir(parents=True, exist_ok=True)
@@ -92,17 +95,32 @@ def sweep(tc: Toolchain, cfg: Config, out: Path, models: list) -> Path:
             row.update(insts=len(body.insts), bytes=len(enc), blocks=len(body.blocks),
                        names_ok=body.names_ok,
                        loc_ok=body.loc_ok(loc["file"], loc["line"]) if loc else None)
-            for m in models:
-                cyc = m.predict(body.text, enc)
-                per_orig = cyc / row["applied_U"] if row["applied_U"] else None
-                rows.append({**row, "model": m.name, "cycles_per_iter": f"{cyc:.3f}",
-                             "cycles_per_orig_iter": "" if per_orig is None else f"{per_orig:.3f}",
-                             "status": "ok"})
+            rows.append({**row, "body": len(bodies)})
+            bodies.append((body.text, enc))
 
+    scores = {m.name: m.predict_all(bodies) for m in models}
+    rows = [scored for row in rows for scored in _score(row, models, scores)]
     _infer_o3_factor(rows, opcodes, cfg.factors)
     _write_csv(out / "predictions.csv", FIELDS, rows)
     _write_csv(out / "timings.csv", ["variant", "opt_s", "llc_s"], timings)
     return out / "predictions.csv"
+
+
+def _score(row: dict, models: list, scores: dict) -> list:
+    """One row per model for a found body; other rows pass through."""
+    if "body" not in row:
+        return [row]
+    i, rows = row.pop("body"), []
+    for m in models:
+        cyc = scores[m.name][i]
+        if cyc is None:  # outside the model's coverage, e.g. EVEX for Ithemal
+            rows.append({**row, "model": m.name, "status": "unscored"})
+            continue
+        per_orig = cyc / row["applied_U"] if row["applied_U"] else None
+        rows.append({**row, "model": m.name, "cycles_per_iter": f"{cyc:.3f}",
+                     "cycles_per_orig_iter": "" if per_orig is None else f"{per_orig:.3f}",
+                     "status": "ok"})
+    return rows
 
 
 def _infer_o3_factor(rows: list, opcodes: dict, factors: list) -> None:
@@ -127,8 +145,11 @@ def _write_csv(path: Path, fields: list, rows: list) -> None:
 def decide(out: Path, model: str, lam: float) -> Path:
     best: dict = {}
     o3: dict = {}
+    partial: set = set()  # loops the model could not score at some U
     with (out / "predictions.csv").open() as f:
         for r in csv.DictReader(f):
+            if r["model"] == model and r["status"] == "unscored" and r["variant"] != "O3":
+                partial.add(int(r["loop"]))
             if r["model"] != model or r["status"] != "ok":
                 continue
             loop = int(r["loop"])
@@ -144,6 +165,12 @@ def decide(out: Path, model: str, lam: float) -> Path:
             score = round(float(r["cycles_per_orig_iter"]) + lam * int(r["bytes"]), 2)
             if loop not in best or (score, u) < best[loop][:2]:
                 best[loop] = (score, u, float(r["cycles_per_orig_iter"]))
+    # Choosing among only the scored U would bias U*; a missing line in the
+    # decisions file keeps -O3's choice.
+    for loop in sorted(partial & best.keys()):
+        print(f"loop {loop}: '{model}' could not score every U; left at -O3's choice",
+              file=sys.stderr)
+        del best[loop]
     if not best:
         sys.exit(f"no usable '{model}' predictions in {out / 'predictions.csv'}")
 

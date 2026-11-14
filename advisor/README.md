@@ -1,8 +1,7 @@
 # Unroll advisor
 
 The week-9 milestone of `../proposal.md`: plugin, variant generation, block
-extraction and the `llvm-mca` advisor, end to end. The Ithemal model is a stub
-(`unroll_advisor/models.py`, class `Ithemal`) until `../ithemal/` can score a block.
+extraction and the `llvm-mca` and Ithemal advisors, end to end.
 
 ## How it works
 
@@ -59,10 +58,12 @@ cmake -S plugin -B plugin/build -G Ninja -DLLVM_DIR=<llvm>/lib/cmake/llvm -DCMAK
 ninja -C plugin/build        # -> plugin/build/UnrollAdvisor.so
 ```
 
-Tested locally against Homebrew LLVM 23.1.1. On the UBC SSH server, use the
-LLVM 23.1.4 release archive. If `opt -load-pass-plugin` fails there with
-undefined LLVM symbols, `opt` was linked statically; reconfigure with
-`-DUA_LINK_LLVM_DYLIB=ON`.
+Tested locally against Homebrew LLVM 23.1.1, and on the UBC SSH server against
+the LLVM 23.1.4 release archive. There, build with the system `g++` (cmake's
+default): the release `clang++` picks GCC 14's install directory, which has no
+`libstdc++`. The plugin then loads into the release `opt` as is; if
+`opt -load-pass-plugin` ever fails with undefined LLVM symbols, reconfigure
+with `-DUA_LINK_LLVM_DYLIB=ON`.
 
 ## Run
 
@@ -93,13 +94,44 @@ Files written to the output directory:
 | `config.json` | benchmark, target, CPU, factors |
 | `loops.json` | tagged loops: ID, function, source line |
 | `<variant>/` (`O3`, `U1`…`U16`) | `variant.s`, `report.json`, `remarks.yaml` (loop-unroll remarks), `blocks/L<id>.s` |
-| `predictions.csv` | per loop, variant and model: cycles per iteration and per original iteration, instructions, bytes, block count, cross-checks, status (`ok`, `absent` = fully unrolled or deleted, `not-in-asm`) |
+| `predictions.csv` | per loop, variant and model: cycles per iteration and per original iteration, instructions, bytes, block count, cross-checks, status (`ok`, `absent` = fully unrolled or deleted, `not-in-asm`, `unscored` = outside the model's coverage) |
 | `timings.csv` | `opt`/`llc` time per variant |
 | `decisions-*.txt` | the advisor's U* per loop |
 
 For the `O3` variant, `applied_U` is inferred by matching the body's opcode
 sequence against the U variants. It is blank when nothing matches, and it
 feeds the decision-agreement metric.
+
+## Ithemal
+
+`--models mca,ithemal` also scores every body with Ithemal's BHive-trained
+Skylake model through `../ithemal/predict.sh`, which needs the `ithemal:skl`
+Docker image and the weights from `../ithemal/setup.sh`. The UBC servers have
+no Docker, so sweep on the Mac and copy the output directory to the server for
+`build` and the oracle runs. Sweeping, deciding and scoring are static; only
+the executables need the server.
+
+```sh
+# Mac: blocks are scored as ELF whatever --target says.
+python3 -m unroll_advisor sweep --target x86_64-apple-macos13 \
+    --polybench ../third_party/polybench-c-4.2.1-beta --kernel gemm --models mca,ithemal -o out/gemm
+python3 -m unroll_advisor decide out/gemm --model ithemal
+```
+
+- **Branches stripped.** BHive blocks contain no jumps, so a body's jumps are
+  dropped and the rest is re-encoded before scoring. Predictions are divided
+  by 100, since BHive reports cycles per 100 iterations.
+- **One container run per sweep.** Starting the container under emulation
+  dominates the cost, so all bodies go to `predict.sh` in a single batch.
+- **Coverage.** Ithemal's tokenizer (DynamoRIO 7.0) cannot decode EVEX, so a
+  body with AVX-512 instructions comes back `unscored`. `decide` leaves a loop
+  that is unscored at any U out of the decisions file, so it keeps `-O3`'s
+  choice, instead of picking U* among only the scored factors.
+- **Saturation.** Ithemal's prediction levels off at about 22 cycles, whatever
+  the block length: a dependent chain of 30, 60 or 100 `add`s gets 20.7, 21.7
+  and 21.8 cycles. BHive blocks are short (median 15 bytes, p99 147), while
+  U=8 and U=16 bodies run to 600–1900 bytes, so T(B_U)/U falls like 22/U and
+  Ithemal favours the largest U. On gemm it picks U=16 for both kernel loops.
 
 ## Measured oracle
 
@@ -150,9 +182,11 @@ Files written under `<out>/oracle/`:
 Subclass `ThroughputModel` in `unroll_advisor/models.py` and register it in
 `MODELS`. `predict(asm, encoding)` receives the body in two forms: AT&T text,
 one instruction per line ending with the back-edge branch, and the same block
-as x86-64 machine code. It returns steady-state cycles per iteration.
-`check()` should raise `NotImplementedError` when the model cannot run, which
-is what the Ithemal stub does now.
+as x86-64 machine code. It returns steady-state cycles per iteration, or
+`None` for a block the model cannot score. A sweep calls `predict_all` once
+with every body; override it when the model has a per-call startup cost, as
+`Ithemal` does. `check()` should raise `ModelUnavailable` when the model
+cannot run on this machine.
 
 ## Known limitations
 
