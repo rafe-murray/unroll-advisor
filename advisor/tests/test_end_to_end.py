@@ -1,0 +1,49 @@
+"""Sweep and decide on tests/loops.c with llvm-mca. Needs LLVM (LLVM_BIN or
+PATH) and the built plugin; skipped otherwise. Run from advisor/:
+python3 -m unittest discover tests"""
+
+import csv
+import os
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+from unroll_advisor import advisor
+from unroll_advisor.pipeline import Benchmark, Config
+from unroll_advisor.toolchain import DEFAULT_PLUGIN, Toolchain
+
+HERE = Path(__file__).resolve().parent
+OPT = shutil.which("opt")
+LLVM_BIN = os.environ.get("LLVM_BIN") or (str(Path(OPT).parent) if OPT else "")
+
+
+@unittest.skipUnless(LLVM_BIN and DEFAULT_PLUGIN.exists(), "needs LLVM and the built plugin")
+class EndToEndTest(unittest.TestCase):
+    def test_sweep_and_decide(self):
+        tc = Toolchain(Path(LLVM_BIN), DEFAULT_PLUGIN, "x86_64-unknown-linux-gnu", "cascadelake")
+        tc.check()
+        cfg = Config(Benchmark.from_args([str(HERE / "loops.c")], [], "", ""),
+                     tc.target, tc.mcpu, [1, 2, 4, 8, 16])
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            advisor.sweep(tc, cfg, out, advisor.make_models(tc, ["mca"]))
+            with (out / "predictions.csv").open() as f:
+                rows = list(csv.DictReader(f))
+            ok = [r for r in rows if r["status"] == "ok"]
+            # gemm, stencil and dot survive -O3; the trip-count-4 loop is fully unrolled.
+            self.assertEqual({r["loop"] for r in ok}, {"0", "2", "3"})
+            self.assertTrue(all(r["status"] == "absent" for r in rows if r["loop"] == "1"))
+            for r in ok:
+                self.assertEqual(r["names_ok"], "True")
+                self.assertEqual(r["loc_ok"], "True")
+                if r["variant"] != "O3":
+                    self.assertEqual(r["applied_U"], r["U"])
+            decisions = advisor.decide(out, "mca", 0.0).read_text().split("\n")
+            # dot and stencil are latency-bound: unrolling buys nothing.
+            self.assertIn("2 1", decisions)
+            self.assertIn("3 1", decisions)
+
+
+if __name__ == "__main__":
+    unittest.main()
