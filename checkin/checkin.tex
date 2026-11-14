@@ -1,0 +1,108 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,booktabs,enumitem}
+\setlist{nosep,leftmargin=1.2em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{empty}
+\newcommand{\sect}[1]{\par\smallskip{\large\bfseries #1}\par}
+\newcommand{\U}{$U$}
+
+\begin{document}
+
+{\Large\bfseries Learned Throughput Models as Loop-Unrolling Advisors in LLVM}\\[2pt]
+Rafe Murray \quad·\quad EECE 578A Project Check-in \quad·\quad 13 November 2026
+
+\sect{1. What I have done so far}
+The week 8 and 9 milestones work end to end on the UBC SSH server (LLVM 23.1.4,
+Cascade Lake KVM guest). Week 10's milestone works on one benchmark, \texttt{gemm}.
+\begin{itemize}
+  \item \textbf{Plugin and driver.} A new-PM plugin tags each innermost loop and
+    sets its unroll count right before \texttt{loop-unroll}, so the vectorizer's
+    decisions are unchanged. With no decisions, the output is bit-identical to
+    \texttt{-O3}. The driver compiles one variant per
+    $U\in\{1,2,4,8,16\}$, extracts each loop's machine body from \texttt{llc}'s
+    verbose assembly, scores $T(B_U)/U$ with a model, and builds with the
+    per-loop $U^\star$. All 36 \texttt{gemm} bodies pass both cross-checks:
+    their IR block names and their source lines both belong to the loop.
+  \item \textbf{Models.} \texttt{llvm-mca} (\texttt{-mcpu=cascadelake}) and
+    Ithemal's BHive Skylake model. Ithemal runs in a rebuilt Docker image
+    (Debian stretch, PyTorch~1.1) on my M2. On 2000 BHive blocks it reaches
+    10.0\% MAPE and Kendall $\tau=0.862$.
+  \item \textbf{Measured oracle.} One executable per (loop, \U), with every other
+    loop at \texttt{-O3}'s choice. Each output is checked against \texttt{-O0}
+    on the MEDIUM dataset. Configs are timed in 30 interleaved, pinned rounds,
+    and ratios to \texttt{-O3} get 95\% bootstrap CIs.
+\end{itemize}
+
+\textbf{Preliminary result} (\texttt{gemm}, LARGE, 30 rounds; all 14 executables match \texttt{-O0};
+loops 3 and 4 are the kernel's; ``?'' means \texttt{-O3}'s body matches no swept \U):
+
+\begin{center}\small
+\begin{tabular}{@{}lccr@{}}
+\toprule
+Config & $U^\star$ (loops 3, 4) & Time / \texttt{-O3} [95\% CI] & \texttt{.text} \\
+\midrule
+\texttt{-O3} (median 0.355\,s) & 2, ? & 1.000 & 2904\,B \\
+\texttt{-O3}, no unrolling & 1, 1 & 1.133 [1.120, 1.148] & 2520\,B \\
+Per-loop oracle & --- (no loop significant) & 1.000 [0.988, 1.012] & 2904\,B \\
+\texttt{llvm-mca} advisor & 1, 1 & 1.116 [1.102, 1.159] & 2760\,B \\
+Ithemal advisor & 16, 16 & \textbf{0.975 [0.961, 0.985]} & 6008\,B \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+  \item \textbf{\texttt{llvm-mca} loses 12\%.} It predicts exactly 4.000
+    cycles per original iteration at every \U\ for both kernel loops, so ties
+    go to $U=1$, and its per-loop $\tau$ against measured time is undefined.
+  \item \textbf{Ithemal wins 2.5\%, but for the wrong reason.} Its predictions
+    level off near 22 cycles whatever the block length: 30, 60 and 100
+    dependent \texttt{add}s get 20.7, 21.7 and 21.8. BHive blocks are short
+    (median 15\,B, p99 147\,B), while $U\ge8$ bodies are 600--1900\,B, so
+    $T(B_U)/U$ falls like $22/U$ and Ithemal always picks the largest \U.
+    Its per-loop $\tau$ is $-0.20$ and $+0.40$, and it doubles \texttt{.text}.
+  \item \textbf{The per-loop oracle misses an interaction.} No single-loop
+    change beats \texttt{-O3} (best: 1.001 and 1.008), yet setting both loops
+    to $U=16$ gives 0.975. With the oracle equal to \texttt{-O3}, ``headroom
+    captured'' is undefined for \texttt{gemm}.
+  \item \textbf{Coverage.} Ithemal's tokenizer cannot decode EVEX, so 4 of 6
+    \texttt{gemm} loops (in \texttt{init\_array} and \texttt{print\_array}) are
+    unscored and keep \texttt{-O3}'s choice. Both kernel loops are scored.
+\end{itemize}
+
+\sect{2. How my goals and plan have changed}
+\begin{itemize}
+  \item \textbf{Oracle over loop combinations.} Loops interact, so the oracle
+    will also time the cross product of \U\ over each kernel's loops where it
+    is small ($5^2=25$ configs for \texttt{gemm}). Otherwise headroom captured
+    has no meaningful denominator.
+  \item \textbf{Ithemal is reported in and out of its training range.} I will
+    add a variant that only scores bodies within BHive's size range (at most
+    147\,B), and report saturation and EVEX coverage as results rather than
+    treat them as noise. uiCA, which models long blocks analytically, becomes
+    the key comparison, not an optional one.
+  \item \textbf{Risk~3 (little headroom) is real for \texttt{gemm}.} The 100\%
+    goal stays, but I will run the oracle on all 30 PolyBench kernels before
+    TSVC. If time is short, the \texttt{llvm-test-suite} subset is cut first.
+  \item \textbf{Unchanged.} As planned, models run on the M2 and only timing
+    runs on the server, since the server has no Docker. Scoring is static, so
+    this costs nothing.
+\end{itemize}
+
+\sect{3. What I will do before the demo (Dec 4)}
+\begin{itemize}
+  \item \textbf{Week 11:} script the sweep, oracle and both advisors over all
+    30 PolyBench kernels; add the combined-loop oracle and the uiCA advisor
+    (\texttt{-arch CLX}); run the $\lambda$ sweep, which should stop Ithemal
+    from buying 2.5\% of speed with twice the code; start TSVC.
+  \item \textbf{Week 12:} geometric-mean speedup, headroom captured, $\tau$ and
+    \texttt{.text} for every advisor; per-loop failure analysis
+    (memory-bound, multi-block, model error, out of coverage); report draft.
+  \item \textbf{Demo:} a live run on \texttt{gemm}, from sweep to decisions to
+    timed binaries, using the raw CSVs committed under
+    \texttt{results/2026-11-13-gemm/}.
+\end{itemize}
+
+\end{document}
