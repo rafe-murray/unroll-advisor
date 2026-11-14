@@ -86,9 +86,9 @@ Ithemal advisor & 16, 16 & \textbf{0.975 [0.961, 0.985]} & 6008\,B \\
   \item \textbf{Risk~3 (little headroom) is real for \texttt{gemm}.} The 100\%
     goal stays, but I will run the oracle on all 30 PolyBench kernels before
     TSVC. If time is short, the \texttt{llvm-test-suite} subset is cut first.
-  \item \textbf{Unchanged.} As planned, models run on the M2 and only timing
-    runs on the server, since the server has no Docker. Scoring is static, so
-    this costs nothing.
+  \item \textbf{Models still run on the M2, timing on the server.} This split
+    is as planned, and it is now required, since the server has no Docker.
+    Scoring is static, so it costs nothing.
 \end{itemize}
 
 \sect{3. What I will do before the demo (Dec 4)}
