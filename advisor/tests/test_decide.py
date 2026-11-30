@@ -33,5 +33,26 @@ class DecideTest(unittest.TestCase):
         self.assertEqual([l for l in lines if not l.startswith("#")], ["0 2"])
 
 
+class SplitTripTest(unittest.TestCase):
+    def test_gemm_j_loop(self):
+        # gemm's j loop under -O3: 1100 iterations; the main vector body covers
+        # 16 per trip (VF 4 x IC 4) unrolled x2, the vector epilogue 4 per trip
+        # (fully unrolled), and the scalar remainder gets what is left.
+        part = lambda role, pre, factor: {"role": role, "trip": 1100, "orig_step": 1,
+                                          "pre_step": pre, "factor": factor}
+        main, epi, rem = (part("main", 16, 2), part("vector-epilogue", 4, None),
+                          part("scalar-remainder", 1, 5))
+        self.assertTrue(advisor.split_trip([main, rem, epi]))
+        self.assertEqual([p["elements"] for p in (main, epi, rem)], [1088, 12, 0])
+        self.assertEqual(main["iterations"], 34)
+        self.assertEqual(epi["iterations"], 3)
+
+    def test_needs_constant_trip_and_unit_step(self):
+        self.assertFalse(advisor.split_trip([{"role": "main", "trip": 0, "orig_step": 1,
+                                               "pre_step": 16, "factor": 2}]))
+        self.assertFalse(advisor.split_trip([{"role": "main", "trip": 100, "orig_step": 2,
+                                               "pre_step": 16, "factor": 2}]))
+
+
 if __name__ == "__main__":
     unittest.main()

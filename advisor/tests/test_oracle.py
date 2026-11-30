@@ -29,10 +29,12 @@ class OracleTest(unittest.TestCase):
             {"id": 0, "function": "kernel_k"}, {"id": 1, "function": "kernel_k"},
             {"id": 2, "function": "init_array"}]))
         write_csv(out / "predictions.csv", [
-            {"loop": l, "variant": v, "U": u, "applied_U": a, "status": "ok"}
-            for l, v, u, a in [(0, "O3", 0, 2), (0, "U1", 1, 1), (0, "U4", 4, 4),
-                               (0, "U8", 8, 1),  # rejected U: not a candidate
-                               (1, "U2", 2, 2), (2, "U4", 4, 4)]])
+            {"loop": l, "variant": v, "U": u, "role": role, "applied_U": a, "status": "ok"}
+            for l, v, u, role, a in [
+                (0, "O3", 0, "main", 2), (0, "U1", 1, "main", 1), (0, "U4", 4, "main", 4),
+                (0, "U8", 8, "main", 1),  # rejected U: not a candidate
+                (0, "U2", 2, "scalar-remainder", 2),  # -O3's choice for the remainder
+                (1, "U2", 2, "main", 2), (2, "U4", 4, "main", 4)]])
         configs = []
         for name, t in TIMES.items():
             exe = out / "oracle" / "bin" / name

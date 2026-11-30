@@ -25,6 +25,7 @@ _IN_LOOP = re.compile(r"in Loop: Header=(BB\d+_\d+)")
 _LOC = re.compile(r"^\s*\.loc\s.*#+\s*(\S+):(\d+):\d+")
 _INST = re.compile(r"^\s+[^\s.#]")
 # ELF .LBB0_3 / .L.str.5, Mach-O LBB0_3 / L_.str.5
+_JMP = re.compile(r"^jmp\s+\.?L(BB\d+_\d+)$")
 _LOCAL_SYM = re.compile(r"(?<![\w$%.])\.?L[\w.$]+")
 
 
@@ -75,11 +76,16 @@ class LoopBody:
 
     @property
     def insts(self) -> list:
-        return [i for b in self.blocks for i in b.insts]
+        """The body's instructions in layout order, without unconditional jumps
+        out of the loop (e.g. to the exit after the backedge's jne): they run
+        once, on exit, not every iteration."""
+        inside = {b.label for b in self.blocks}
+        return [i for b in self.blocks for i in b.insts
+                if not ((m := _JMP.match(i)) and m.group(1) not in inside)]
 
     @property
     def text(self) -> str:
-        """AT&T assembly of the body in layout order, branch included."""
+        """AT&T assembly of the body in layout order, backedge branch included."""
         return "".join(i + "\n" for i in self.insts)
 
     @property

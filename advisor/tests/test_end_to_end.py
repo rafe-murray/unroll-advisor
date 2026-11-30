@@ -46,8 +46,14 @@ class EndToEndTest(unittest.TestCase):
             for r in ok:
                 self.assertEqual(r["names_ok"], "True")
                 self.assertEqual(r["loc_ok"], "True")
-                if r["variant"] != "O3":
+                if r["variant"] != "O3" and r["role"] == "main":
                     self.assertEqual(r["applied_U"], r["U"])
+            mains = [r for r in ok if r["role"] == "main"]
+            # retag measures -O3's own factor; no more guessing from opcodes.
+            self.assertTrue(all(r["applied_U"] for r in mains if r["variant"] == "O3"))
+            # scale's constant trip count is split between its instances.
+            self.assertTrue(all(r["weighted_cycles_per_orig_iter"] and float(r["coverage"]) > 0
+                                for r in mains if r["loop"] == ids["scale"]))
             decisions = advisor.decide(out, "mca", 0.0).read_text().split("\n")
             # dot and stencil are latency-bound: unrolling buys nothing.
             self.assertIn(f"{ids['dot']} 1", decisions)

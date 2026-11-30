@@ -75,8 +75,8 @@ def candidates(out: Path, functions: str | None) -> list:
     wanted = {l["id"] for l in loops if re.search(functions, l["function"])}
     pairs = set()
     for r in _read_csv(out / "predictions.csv"):
-        if (r["variant"] != "O3" and r["status"] == "ok" and r["applied_U"] == r["U"]
-                and int(r["loop"]) in wanted):
+        if (r["variant"] != "O3" and r["status"] == "ok" and (r.get("role") or "main") == "main"
+                and r["applied_U"] == r["U"] and int(r["loop"]) in wanted):
             pairs.add((int(r["loop"]), int(r["U"])))
     return sorted(pairs)
 
@@ -268,7 +268,7 @@ def report(out: Path, runs_name: str, max_load: float | None, seed: int) -> Path
 
     o3_u = {}
     for r in _read_csv(out / "predictions.csv"):
-        if r["variant"] == "O3" and r["status"] == "ok":
+        if r["variant"] == "O3" and r["status"] == "ok" and (r.get("role") or "main") == "main":
             o3_u[int(r["loop"])] = r["applied_U"] or "?"
     per_loop = defaultdict(list)
     for row in rows:

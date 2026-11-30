@@ -96,8 +96,9 @@ def tag(tc: Toolchain, pre_bc: Path, tagged_bc: Path, loops_json: Path) -> float
 
 
 def advised_pipeline(tc: Toolchain, bc: Path) -> str:
-    """opt's -O3 pipeline with unroll-advisor-apply right before loop-unroll
-    and unroll-advisor-retag right after it.
+    """opt's -O3 pipeline with unroll-advisor-trip right before loop-vectorize,
+    unroll-advisor-apply right before loop-unroll and unroll-advisor-retag
+    right after it.
 
     Applying counts any earlier would also change the vectorizer's interleave
     count (it backs off when a loop carries unroll metadata) and the full
@@ -105,10 +106,16 @@ def advised_pipeline(tc: Toolchain, bc: Path) -> str:
     """
     o3 = tc.output([tc.tool("opt"), "-passes=default<O3>", "-print-pipeline-passes",
                     "-disable-output", bc]).strip()
-    unroll = re.findall(r"(?<![\w-])loop-unroll<[^>]*>", o3)
-    if len(unroll) != 1:
-        raise SystemExit(f"expected one loop-unroll in the -O3 pipeline, found {unroll}")
-    return (o3.replace(unroll[0], f"unroll-advisor-apply,{unroll[0]},unroll-advisor-retag")
+
+    def one(name: str) -> str:
+        found = re.findall(rf"(?<![\w-]){name}<[^>]*>", o3)
+        if len(found) != 1:
+            raise SystemExit(f"expected one {name} in the -O3 pipeline, found {found}")
+        return found[0]
+
+    vectorize, unroll = one("loop-vectorize"), one("loop-unroll")
+    return (o3.replace(vectorize, f"unroll-advisor-trip,{vectorize}")
+            .replace(unroll, f"unroll-advisor-apply,{unroll},unroll-advisor-retag")
             + ",unroll-advisor-mark")
 
 

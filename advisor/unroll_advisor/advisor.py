@@ -1,11 +1,14 @@
 """sweep -> decide -> build.
 
-sweep   Compile one variant per unroll factor U, with every tagged loop set to
-        U (the models are block-local, so a loop's body does not depend on the
-        other loops' factors), plus the untouched -O3 variant. Extract each
-        loop's body from every variant and score it with each model.
-        Output: <out>/predictions.csv.
-decide  U* = argmin_U  T(B_U) / U + lambda * bytes(B_U)   per loop and model.
+sweep   Compile one variant per unroll factor U, with every tagged loop's main
+        instance set to U (the models are block-local, so a loop's body does
+        not depend on the other loops' factors), plus the untouched -O3
+        variant. Epilogues and remainders keep -O3's choices. Extract the body
+        of every instance of every loop and score it with each model; with a
+        constant trip count, also combine the instances, weighted by the
+        iterations each one runs. Output: <out>/predictions.csv.
+decide  U* = argmin_U  cycles per source iteration + lambda * bytes(main body),
+        per loop and model, using the combined cost when there is one.
         Output: <out>/decisions-<model>[-l<lambda>].txt.
 build   Compile with a decisions file (or none, for the driver's own -O3).
 """
@@ -24,21 +27,62 @@ from .models import ModelUnavailable
 from .pipeline import Config
 from .toolchain import Toolchain
 
-FIELDS = ["loop", "variant", "U", "applied_U", "model", "cycles_per_iter",
-          "cycles_per_orig_iter", "insts", "bytes", "blocks", "instance",
+FIELDS = ["loop", "variant", "U", "role", "applied_U", "model", "cycles_per_iter",
+          "cycles_per_orig_iter", "weighted_cycles_per_orig_iter", "coverage",
+          "pre_step", "elements", "iterations", "insts", "bytes", "blocks", "instance",
           "vectorized", "loc_ok", "names_ok", "status"]
+
+# decide: scores within this fraction of the best count as ties.
+TIE = 0.0025
+
+# Order in which a loop's instances run through its iterations.
+PART_ORDER = {"main": 0, "vector-epilogue": 1, "scalar-remainder": 2}
 
 
 def choose_instance(instances: list) -> dict:
-    """The instance that stands for the loop: the main vector body if there is
-    one. It is the largest vector instance, since it covers VF x IC elements
-    per iteration; static block frequency ranks the vector epilogue above it."""
+    """The instance that stands for the loop, among its main instances (inlined
+    copies): the one with vector ops and the most IR."""
     return max(instances, key=lambda i: (i["vector_ops"], i["ir_insts"], -i["instance"]))
 
 
+def loop_parts(instances: list) -> list:
+    """The chosen main instance, then the epilogues and remainders in its
+    function, fully unrolled ones included; [] if no main instance survives."""
+    live = [i for i in instances if not i["fully_unrolled"]]
+    mains = [i for i in live if i["role"] == "main"]
+    if not mains:
+        return []
+    main = choose_instance(mains)
+    return [main] + [i for i in instances if i["role"] in PART_ORDER and i["role"] != "main"
+                     and i["function"] == main["function"]]
+
+
+def split_trip(parts: list) -> bool:
+    """Give each part the source iterations it runs (`elements`) and its own
+    trip count (`iterations`): the main body takes whole multiples of its
+    pre-unroll step, then the vector epilogue, and the last part the rest.
+    Needs a constant trip count and a source step of 1, so that every step
+    counts source iterations."""
+    main = parts[0]
+    if not main["trip"] or main["orig_step"] != 1 or not all(p["pre_step"] for p in parts):
+        return False
+    left = main["trip"]
+    ordered = sorted(parts, key=lambda p: PART_ORDER[p["role"]])
+    for k, p in enumerate(ordered):
+        take = left if k == len(ordered) - 1 else left // p["pre_step"] * p["pre_step"]
+        p["elements"] = take
+        p["iterations"] = take / (p["pre_step"] * (p.get("factor") or 1))
+        left -= take
+    return True
+
+
 def applied_factor(u: int, inst: dict) -> int | None:
-    if u == 0:
-        return None  # -O3's own choice; inferred later by matching bodies
+    """The factor this instance was unrolled by: its induction step after
+    unrolling over its step before, as the retag pass measured it."""
+    if inst["factor"]:
+        return inst["factor"]
+    if u == 0 or inst["role"] != "main":
+        return None  # -O3's own choice, unmeasured
     if u == 1:
         return 1
     # The unroller replaces llvm.loop.unroll.count with .disable when it acts.
@@ -62,7 +106,7 @@ def sweep(tc: Toolchain, cfg: Config, out: Path, models: list) -> Path:
 
     # A found body's row holds the index of its (asm, encoding) in `bodies`
     # until every variant is built; then each model scores all bodies at once.
-    rows, bodies, opcodes, timings = [], [], {}, []
+    rows, bodies, timings = [], [], []
     for variant, u in [("O3", 0)] + [(f"U{u}", u) for u in cfg.factors]:
         vdir = out / variant
         (vdir / "blocks").mkdir(parents=True, exist_ok=True)
@@ -77,30 +121,37 @@ def sweep(tc: Toolchain, cfg: Config, out: Path, models: list) -> Path:
             instances[inst["id"]].append(inst)
         blocks = parse_asm(asm.read_text())
         for loop in loops:
-            row = {"loop": loop["id"], "variant": variant, "U": u}
-            if not instances[loop["id"]]:
-                rows.append({**row, "status": "absent"})  # fully unrolled or deleted
+            base = {"loop": loop["id"], "variant": variant, "U": u}
+            parts = loop_parts(instances[loop["id"]])
+            if not parts:
+                rows.append({**base, "role": "main", "status": "absent"})  # fully unrolled or deleted
                 continue
-            inst = choose_instance(instances[loop["id"]])
-            body = find_loop_body(blocks, loop["id"], inst["instance"])
-            row.update(instance=inst["instance"], vectorized=inst["vectorized"],
-                       applied_U=applied_factor(u, inst))
-            if body is None or not body.insts:
-                rows.append({**row, "status": "not-in-asm"})
-                continue
-            (vdir / "blocks" / f"L{loop['id']}.s").write_text(body.text)
-            opcodes[loop["id"], variant] = body.opcodes()
-            enc = encode(tc, body.text, vdir)
-            loc = loop["loc"]
-            row.update(insts=len(body.insts), bytes=len(enc), blocks=len(body.blocks),
-                       names_ok=body.names_ok,
-                       loc_ok=body.loc_ok(loc["file"], loc["line"]) if loc else None)
-            rows.append({**row, "body": len(bodies)})
-            bodies.append((body.text, enc))
+            split_trip(parts)
+            for inst in parts:
+                row = {**base, "role": inst["role"], "instance": inst["instance"],
+                       "pre_step": inst["pre_step"], "elements": inst.get("elements"),
+                       "iterations": _fmt(inst.get("iterations"))}
+                if inst["fully_unrolled"]:
+                    rows.append({**row, "status": "fully-unrolled"})
+                    continue
+                row.update(vectorized=inst["vectorized"], applied_U=applied_factor(u, inst))
+                body = find_loop_body(blocks, loop["id"], inst["instance"])
+                if body is None or not body.insts:
+                    rows.append({**row, "status": "not-in-asm"})
+                    continue
+                name = f"L{loop['id']}" + ("" if inst is parts[0] else f"-{inst['role']}")
+                (vdir / "blocks" / f"{name}.s").write_text(body.text)
+                enc = encode(tc, body.text, vdir)
+                loc = loop["loc"]
+                row.update(insts=len(body.insts), bytes=len(enc), blocks=len(body.blocks),
+                           names_ok=body.names_ok,
+                           loc_ok=body.loc_ok(loc["file"], loc["line"]) if loc else None)
+                rows.append({**row, "body": len(bodies)})
+                bodies.append((body.text, enc))
 
     scores = {m.name: m.predict_all(bodies) for m in models}
     rows = [scored for row in rows for scored in _score(row, models, scores)]
-    _infer_o3_factor(rows, opcodes, cfg.factors)
+    _combine_parts(rows)
     _write_csv(out / "predictions.csv", FIELDS, rows)
     _write_csv(out / "timings.csv", ["variant", "opt_s", "llc_s"], timings)
     return out / "predictions.csv"
@@ -116,23 +167,49 @@ def _score(row: dict, models: list, scores: dict) -> list:
         if cyc is None:  # outside the model's coverage, e.g. EVEX for Ithemal
             rows.append({**row, "model": m.name, "status": "unscored"})
             continue
-        per_orig = cyc / row["applied_U"] if row["applied_U"] else None
+        # Per source iteration: a trip covers pre_step x applied_U of them
+        # (pre_step is VF x IC for a vector body). Without a pre_step, per
+        # pre-unroll iteration as before.
+        per_trip = (row["applied_U"] or 0) * (row["pre_step"] or 1)
+        per_orig = cyc / per_trip if per_trip else None
         rows.append({**row, "model": m.name, "cycles_per_iter": f"{cyc:.3f}",
-                     "cycles_per_orig_iter": "" if per_orig is None else f"{per_orig:.3f}",
-                     "status": "ok"})
+                     "cycles_per_orig_iter": _fmt(per_orig), "status": "ok"})
     return rows
 
 
-def _infer_o3_factor(rows: list, opcodes: dict, factors: list) -> None:
-    """-O3 chose U if its body has the same opcode sequence as variant U's."""
-    for row in rows:
-        if row["variant"] != "O3" or row.get("status") != "ok":
-            continue
-        ops = opcodes[row["loop"], "O3"]
-        match = [u for u in factors if opcodes.get((row["loop"], f"U{u}")) == ops]
-        if match:
-            row["applied_U"] = match[0]
-            row["cycles_per_orig_iter"] = f"{float(row['cycles_per_iter']) / match[0]:.3f}"
+def _combine_parts(rows: list) -> None:
+    """On each main row: the cost of all of the loop's parts per source
+    iteration, sum(cycles x iterations) / sum(elements) over the parts that
+    are still loops, and the share of the trip count those parts cover. Fully
+    unrolled parts run once and are not steady-state loops, so they are left
+    out (the coverage says how much). Blank unless every surviving part was
+    scored and the trip count was split."""
+    by_variant = defaultdict(list)
+    for r in rows:
+        by_variant[r["loop"], r["variant"]].append(r)
+    for vrows in by_variant.values():
+        # Rows without a model (fully unrolled, not in the asm) belong to every model.
+        shared = [r for r in vrows if "model" not in r]
+        for model in {r["model"] for r in vrows if "model" in r}:
+            group = shared + [r for r in vrows if r.get("model") == model]
+            main = next((r for r in group if r["role"] == "main" and r["status"] == "ok"), None)
+            live = [r for r in group if r["status"] != "fully-unrolled"]
+            if (main is None or main["elements"] is None
+                    or any(r["status"] != "ok" for r in live)):
+                continue
+            cycles = sum(float(r["cycles_per_iter"]) * float(r["iterations"]) for r in live)
+            elements = sum(r["elements"] for r in live)
+            if elements:
+                main["weighted_cycles_per_orig_iter"] = f"{cycles / elements:.4f}"
+                main["coverage"] = f"{elements / main_trip(group):.4f}"
+
+
+def main_trip(group: list) -> int:
+    return sum(r["elements"] for r in group if r["elements"] is not None)
+
+
+def _fmt(x: float | None) -> str:
+    return "" if x is None else f"{x:.4f}"
 
 
 def _write_csv(path: Path, fields: list, rows: list) -> None:
@@ -144,13 +221,14 @@ def _write_csv(path: Path, fields: list, rows: list) -> None:
 
 def decide(out: Path, model: str, lam: float) -> Path:
     best: dict = {}
+    cands: dict = defaultdict(list)
     o3: dict = {}
     partial: set = set()  # loops the model could not score at some U
     with (out / "predictions.csv").open() as f:
         for r in csv.DictReader(f):
             if r["model"] == model and r["status"] == "unscored" and r["variant"] != "O3":
                 partial.add(int(r["loop"]))
-            if r["model"] != model or r["status"] != "ok":
+            if r["model"] != model or r["status"] != "ok" or (r.get("role") or "main") != "main":
                 continue
             loop = int(r["loop"])
             if r["variant"] == "O3":
@@ -159,12 +237,18 @@ def decide(out: Path, model: str, lam: float) -> Path:
             # A variant whose U was rejected duplicates U=1; skip it.
             if r["applied_U"] != r["U"]:
                 continue
-            u = int(r["U"])
-            # Round so that ties (e.g. a latency-bound loop at every U) go to
-            # the smaller U instead of to noise in the third decimal.
-            score = round(float(r["cycles_per_orig_iter"]) + lam * int(r["bytes"]), 2)
-            if loop not in best or (score, u) < best[loop][:2]:
-                best[loop] = (score, u, float(r["cycles_per_orig_iter"]))
+            cands[loop].append(r)
+    for loop, rs in cands.items():
+        # The cost over all of the loop's parts if every U has one, else the
+        # main body's alone: never a mix of the two.
+        key = ("weighted_cycles_per_orig_iter"
+               if all(r.get("weighted_cycles_per_orig_iter") for r in rs) else "cycles_per_orig_iter")
+        scored = sorted((float(r[key]) + lam * int(r["bytes"]), int(r["U"]), float(r[key]))
+                        for r in rs)
+        # Ties (e.g. a latency-bound loop at every U) go to the smallest U
+        # within TIE of the best, not to noise in the last digits.
+        cutoff = scored[0][0] * (1 + TIE)
+        best[loop] = min((x for x in scored if x[0] <= cutoff), key=lambda x: x[1])
     # Choosing among only the scored U would bias U*; a missing line in the
     # decisions file keeps -O3's choice.
     for loop in sorted(partial & best.keys()):
@@ -179,7 +263,7 @@ def decide(out: Path, model: str, lam: float) -> Path:
     lines = [f"# model={model} lambda={lam:g}; '<loop id> <U>', read by unroll-advisor-apply"]
     print(f"{'loop':>4} {'O3 U':>5} {'U*':>4} {'pred cyc/orig iter':>19}", file=sys.stderr)
     for loop in sorted(best):
-        score, u, cyc = best[loop]
+        _, u, cyc = best[loop]
         lines.append(f"{loop} {u}")
         print(f"{loop:>4} {o3.get(loop, '-'):>5} {u:>4} {cyc:>19.3f}", file=sys.stderr)
     path.write_text("\n".join(lines) + "\n")
@@ -200,7 +284,7 @@ def build(tc: Toolchain, cfg: Config, out: Path, decisions: Path | None, exe: Pa
     objs = pipeline.compile_extra(tc, cfg.bench, bdir)
     link_s = pipeline.link(tc, asm, objs, cfg.bench, exe)
     for inst in json.loads(report.read_text()):
-        if inst["unroll_count_left"] not in (None, 1):
+        if inst.get("unroll_count_left") not in (None, 1):  # fully unrolled: no field
             print(f"warning: loop {inst['id']} instance {inst['instance']} kept "
                   f"unroll.count={inst['unroll_count_left']} (not applied)", file=sys.stderr)
     text = pipeline.text_size(tc, exe)

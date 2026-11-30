@@ -5,8 +5,9 @@ import unittest
 
 from unroll_advisor.asmblocks import find_loop_body, parse_asm, to_top_label
 
-# Trimmed llc -O3 output (ELF): a two-block tagged loop with a .Ltmp label and
-# .loc lines inside it, next to a block from an unrelated loop.
+# Trimmed llc -O3 output (ELF): a two-block tagged loop with a .Ltmp label,
+# .loc lines and a jump to the exit after its backedge (dropped from the
+# body), next to a block from an unrelated loop.
 ELF = """\
 main:                                   # @main
 # %bb.0:
@@ -27,6 +28,7 @@ main:                                   # @main
 \taddq\t$16, %r13
 \tcmpq\t%r13, %rcx
 \tjne\t.LBB0_4
+\tjmp\t.LBB0_9
 # %bb.6:                                # %ua7_0_0.exit
                                         #   in Loop: Header=BB0_2 Depth=1
 \tincl\t%eax

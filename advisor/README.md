@@ -15,23 +15,36 @@ extraction and the `llvm-mca` and Ithemal advisors, end to end.
    survives vectorization: the vector body, the vector epilogue and the scalar
    remainder all carry it, as *instances* of one loop.
 3. **Variants.** `opt` runs the `-O3` pipeline (from `-print-pipeline-passes`)
-   with `unroll-advisor-apply` spliced in right before `loop-unroll`. That pass
-   sets `llvm.loop.unroll.count = U`. With no decisions, the output is
-   bit-identical to `default<O3>`. The splice point matters: `LoopVectorize`
-   drops interleaving on loops that already carry unroll metadata, so setting
-   the count at the start of the pipeline would change the vectorizer as well
-   as the unroller. `unroll-advisor-retag` runs right after `loop-unroll`:
-   when a constant trip count is not a multiple of U, the unroller moves the
-   exit into the unrolled body and rebuilds the loop ID from scratch, dropping
-   the tag, so retag restores it from the loop header that apply recorded.
-   One variant is compiled per U, with every loop set to that
+   with three passes spliced in. With no decisions, the output is
+   bit-identical to `default<O3>`.
+   - `unroll-advisor-trip`, right before `loop-vectorize`, records each loop's
+     constant trip count and induction step. The vectorizer copies them to
+     every instance.
+   - `unroll-advisor-apply`, right before `loop-unroll`, gives each instance a
+     role. The *main* instance has the largest induction step: the vector body
+     covers VF × IC source iterations per trip. The others are a
+     `vector-epilogue` (vector ops) or a `scalar-remainder`. Apply sets
+     `llvm.loop.unroll.count = U` on the main instance only, so epilogues and
+     remainders keep `-O3`'s own choices in every variant. The splice point
+     matters: `LoopVectorize` drops interleaving on loops that already carry
+     unroll metadata, so setting the count at the start of the pipeline would
+     change the vectorizer as well as the unroller.
+   - `unroll-advisor-retag`, right after `loop-unroll`, labels each instance
+     with its role and the factor it was actually unrolled by: its induction
+     step after unrolling divided by its step before. This works for `-O3`'s
+     own choices as well as forced ones. It also notes instances that were
+     fully unrolled. When a constant trip count is not a multiple of U, the
+     unroller moves the exit into the unrolled body and rebuilds the loop ID
+     from scratch, dropping every attribute; retag restores them from the
+     loop header, which survives.
+
+   One variant is compiled per U, with every loop's main instance set to that
    U. The models are block-local, so a loop's body does not depend on the
    other loops' factors.
 4. **Mark** (`unroll-advisor-mark`). This pass runs at the end of `opt`. It
    renames each instance's blocks `ua<id>_<instance>_<n>` and writes
-   `report.json`, which records which instance is vectorized, its IR size, and
-   whether U was applied. The unroller replaces `unroll.count` with
-   `unroll.disable` when it acts.
+   `report.json`: each instance's role, unroll factor, trip count and steps,
+   and whether it is vectorized, plus the fully unrolled instances.
 5. **Extract** (`asmblocks.py`). `llc`'s verbose assembly prints each machine
    block's IR name and the MachineLoopInfo nesting. The loop body is the
    innermost machine loop whose header is `ua<id>_<k>_0`. Two cross-checks are
@@ -39,14 +52,28 @@ extraction and the `llvm-mca` and Ithemal advisors, end to end.
    - `names_ok`: no block in the body comes from another IR loop.
    - `loc_ok`: the body's `.loc` lines span the loop's source line.
 
-   The instance used for scoring is the main vector body (the largest vector
-   instance), otherwise the scalar loop.
+   An unconditional `jmp` out of the loop, such as the jump to the exit after
+   the backedge's `jne`, is dropped from the body: it runs once, not every
+   iteration. Every instance in the main instance's function is extracted.
 6. **Score.** Each body is scored as a BHive-style block, steady-state cycles
-   per iteration, and normalized per original iteration as `T(B_U)/U`.
-   `llvm-mca -mcpu=cascadelake` uses the slope between 100 and 600 iterations,
-   so pipeline fill does not favour large U.
-7. **Decide.** `U* = argmin T(B_U)/U + λ·bytes(B_U)`. Scores are rounded to
-   0.01 cycles, so ties go to the smaller U. The result is written as
+   per iteration, and divided by the source iterations one trip covers
+   (`pre_step` × factor) to give `cycles_per_orig_iter`. `llvm-mca
+   -mcpu=cascadelake` uses the slope between 100 and 600 iterations, so
+   pipeline fill does not favour large U.
+
+   With a constant trip count N and a source step of 1, the trip count is
+   split between the instances. The main body takes the whole multiples of
+   its pre-unroll step, then the vector epilogue does the same with what is
+   left, and the scalar remainder takes the rest. The main row's
+   `weighted_cycles_per_orig_iter` is Σ cycles × trips ÷ Σ source iterations
+   over the instances that are still loops. `coverage` is the share of N those
+   instances cover. Fully unrolled instances run once and are not steady-state
+   loops, so they are left out. On gemm, the fully unrolled 12-iteration vector
+   epilogue gives a coverage of 1088/1100.
+7. **Decide.** `U* = argmin cost(U) + λ·bytes(main body)`. The cost is the
+   weighted one if every candidate U has one, otherwise the main body's
+   `cycles_per_orig_iter`; the two are never mixed. Scores within 0.25% of the
+   best count as ties, and ties go to the smaller U. The result is written as
    `decisions-<model>.txt`, one `<loop id> <U>` line per loop.
 8. **Build.** The same pipeline runs with the decisions file. `llc` and the
    link step follow, and `.text` size and compile times are reported.
@@ -93,14 +120,15 @@ Files written to the output directory:
 | :-- | :-- |
 | `config.json` | benchmark, target, CPU, factors |
 | `loops.json` | tagged loops: ID, function, source line |
-| `<variant>/` (`O3`, `U1`…`U16`) | `variant.s`, `report.json`, `remarks.yaml` (loop-unroll remarks), `blocks/L<id>.s` |
-| `predictions.csv` | per loop, variant and model: cycles per iteration and per original iteration, instructions, bytes, block count, cross-checks, status (`ok`, `absent` = fully unrolled or deleted, `not-in-asm`, `unscored` = outside the model's coverage) |
+| `<variant>/` (`O3`, `U1`…`U16`) | `variant.s`, `report.json`, `remarks.yaml` (loop-unroll remarks), `blocks/L<id>.s` (main body) and `blocks/L<id>-<role>.s` |
+| `predictions.csv` | per loop, variant, instance and model: role, applied factor, pre-unroll step, source iterations and trips, cycles per iteration and per source iteration, the weighted cost and coverage (main rows), instructions, bytes, block count, cross-checks, status (`ok`, `absent` = no main instance left, `fully-unrolled`, `not-in-asm`, `unscored` = outside the model's coverage) |
 | `timings.csv` | `opt`/`llc` time per variant |
 | `decisions-*.txt` | the advisor's U* per loop |
 
-For the `O3` variant, `applied_U` is inferred by matching the body's opcode
-sequence against the U variants. It is blank when nothing matches, and it
-feeds the decision-agreement metric.
+`applied_U` is the factor retag measured, so the `O3` variant's main rows give
+`-O3`'s own choice for the decision-agreement metric. `-O3` can choose factors
+outside {1, 2, 4, 8, 16}, such as ×5 for gemm's scalar remainder, which
+divides that remainder's trip count.
 
 ## Ithemal
 
@@ -196,4 +224,12 @@ cannot run on this machine.
 - Loops that `-O3` fully unrolls early, at a small constant trip count, are
   `absent` in every variant. The advisor does not touch `loop-full-unroll`.
 - When a function is inlined into several callers, every copy shares the tag
-  and gets the same U.
+  and gets the same U. Only the chosen main instance's function is used for
+  its loop's parts.
+- The trip count is split only for loops with a constant trip count and a
+  source step of 1 (PolyBench's `i++` loops at fixed problem sizes); other
+  loops are scored by their main body alone. The split assumes the vector
+  path runs (no failed runtime alias check) and gives a main body's runtime
+  unroll remainder, if the unroller makes one, no iterations of its own.
+- Epilogues and remainders always keep `-O3`'s factors: U is chosen for the
+  main body only.

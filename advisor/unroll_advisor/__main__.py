@@ -36,7 +36,7 @@ def main() -> None:
             sp.add_argument("out", type=Path)
         sp.add_argument("--model", default="mca")
         sp.add_argument("--lambda", dest="lam", type=float, default=0.0,
-                        help="size penalty, cycles per byte of loop body")
+                        help="size penalty: cycles per source iteration, per byte of main body")
 
     add_sweep_args(sub.add_parser("sweep", help="compile variants and score loop bodies"))
     add_decide_args(sub.add_parser("decide", help="pick U* per loop from predictions.csv"))
