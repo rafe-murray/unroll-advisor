@@ -19,7 +19,18 @@ cd .. && export LLVM_BIN=/tmp/rmurra04/LLVM-23.1.4-Linux-X64/bin && O=out/gemm-i
 taskset -c 7 nice -n 19 python3 -m unroll_advisor oracle build $O \
     --decisions $O/decisions-oracle.txt $O/decisions-mca.txt $O/decisions-ithemal.txt
 taskset -c 7 nice -n 19 python3 -m unroll_advisor oracle check $O
-# Not yet run (linux2 is busy timing the suite):
-# python3 -m unroll_advisor oracle time $O --rounds 30 --cpu 3 --only "^(O3|nounroll|decisions-.*)\$" --runs runs-ithemal.csv
-# python3 -m unroll_advisor oracle report $O --runs runs-ithemal.csv
+'
+
+# linux1 (linux2 was busy timing the suite): copy proj-9c0cc32 from linux2 to the same
+# path, rebuild (asm hashes match linux2's configs.csv), check, then time.
+rsync -a linux2:/tmp/rmurra04/proj-9c0cc32/ relay/proj-9c0cc32/
+rsync -a relay/proj-9c0cc32/ linux1:/tmp/rmurra04/proj-9c0cc32/
+ssh linux1 'set -euxo pipefail
+cd /tmp/rmurra04/proj-9c0cc32/advisor
+export LLVM_BIN=/tmp/rmurra04/LLVM-23.1.4-Linux-X64/bin && O=out/gemm-ithemal
+python3 -m unroll_advisor oracle build $O \
+    --decisions $O/decisions-oracle.txt $O/decisions-mca.txt $O/decisions-ithemal.txt
+python3 -m unroll_advisor oracle check $O
+python3 -m unroll_advisor oracle time $O --rounds 30 --cpu 3 --only "^(O3|nounroll|decisions-.*)\$" --runs runs-ithemal.csv
+python3 -m unroll_advisor oracle report $O --runs runs-ithemal.csv
 '
