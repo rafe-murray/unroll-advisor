@@ -1,0 +1,108 @@
+vpmullq	%ymm15, %ymm16, %ymm17
+vpmovqd	%ymm17, %xmm17
+vpmuludq	%xmm3, %xmm17, %xmm18
+vpsrlq	$32, %xmm17, %xmm19
+vpmuludq	%xmm3, %xmm19, %xmm19
+vpermt2d	%xmm19, %xmm4, %xmm18
+vpsrld	$7, %xmm18, %xmm18
+vpmulld	%xmm5, %xmm18, %xmm18
+vpsubd	%xmm18, %xmm17, %xmm17
+vcvtdq2pd	%xmm17, %ymm17
+vdivpd	%ymm6, %ymm17, %ymm17
+vmovupd	%ymm17, -224(%rbx,%rdx,8)
+vpaddq	%ymm7, %ymm16, %ymm17
+vpmullq	%ymm15, %ymm17, %ymm17
+vpmovqd	%ymm17, %xmm17
+vpmuludq	%xmm3, %xmm17, %xmm18
+vpsrlq	$32, %xmm17, %xmm19
+vpmuludq	%xmm3, %xmm19, %xmm19
+vpermt2d	%xmm19, %xmm4, %xmm18
+vpsrld	$7, %xmm18, %xmm18
+vpmulld	%xmm5, %xmm18, %xmm18
+vpsubd	%xmm18, %xmm17, %xmm17
+vcvtdq2pd	%xmm17, %ymm17
+vdivpd	%ymm6, %ymm17, %ymm17
+vmovupd	%ymm17, -192(%rbx,%rdx,8)
+vpaddq	%ymm8, %ymm16, %ymm17
+vpmullq	%ymm15, %ymm17, %ymm17
+vpmovqd	%ymm17, %xmm17
+vpmuludq	%xmm3, %xmm17, %xmm18
+vpsrlq	$32, %xmm17, %xmm19
+vpmuludq	%xmm3, %xmm19, %xmm19
+vpermt2d	%xmm19, %xmm4, %xmm18
+vpsrld	$7, %xmm18, %xmm18
+vpmulld	%xmm5, %xmm18, %xmm18
+vpsubd	%xmm18, %xmm17, %xmm17
+vcvtdq2pd	%xmm17, %ymm17
+vdivpd	%ymm6, %ymm17, %ymm17
+vmovupd	%ymm17, -160(%rbx,%rdx,8)
+vpaddq	%ymm9, %ymm16, %ymm17
+vpmullq	%ymm15, %ymm17, %ymm17
+vpmovqd	%ymm17, %xmm17
+vpmuludq	%xmm3, %xmm17, %xmm18
+vpsrlq	$32, %xmm17, %xmm19
+vpmuludq	%xmm3, %xmm19, %xmm19
+vpermt2d	%xmm19, %xmm4, %xmm18
+vpsrld	$7, %xmm18, %xmm18
+vpmulld	%xmm5, %xmm18, %xmm18
+vpsubd	%xmm18, %xmm17, %xmm17
+vcvtdq2pd	%xmm17, %ymm17
+vdivpd	%ymm6, %ymm17, %ymm17
+vmovupd	%ymm17, -128(%rbx,%rdx,8)
+cmpq	$1984, %rdx
+je	LBB0_4
+vpaddq	%ymm10, %ymm16, %ymm17
+vpmullq	%ymm15, %ymm17, %ymm17
+vpmovqd	%ymm17, %xmm17
+vpmuludq	%xmm3, %xmm17, %xmm18
+vpsrlq	$32, %xmm17, %xmm19
+vpmuludq	%xmm3, %xmm19, %xmm19
+vpermt2d	%xmm19, %xmm4, %xmm18
+vpsrld	$7, %xmm18, %xmm18
+vpmulld	%xmm5, %xmm18, %xmm18
+vpsubd	%xmm18, %xmm17, %xmm17
+vcvtdq2pd	%xmm17, %ymm17
+vdivpd	%ymm6, %ymm17, %ymm17
+vmovupd	%ymm17, -96(%rbx,%rdx,8)
+vpaddq	%ymm11, %ymm16, %ymm17
+vpmullq	%ymm15, %ymm17, %ymm17
+vpmovqd	%ymm17, %xmm17
+vpmuludq	%xmm3, %xmm17, %xmm18
+vpsrlq	$32, %xmm17, %xmm19
+vpmuludq	%xmm3, %xmm19, %xmm19
+vpermt2d	%xmm19, %xmm4, %xmm18
+vpsrld	$7, %xmm18, %xmm18
+vpmulld	%xmm5, %xmm18, %xmm18
+vpsubd	%xmm18, %xmm17, %xmm17
+vcvtdq2pd	%xmm17, %ymm17
+vdivpd	%ymm6, %ymm17, %ymm17
+vmovupd	%ymm17, -64(%rbx,%rdx,8)
+vpaddq	%ymm12, %ymm16, %ymm17
+vpmullq	%ymm15, %ymm17, %ymm17
+vpmovqd	%ymm17, %xmm17
+vpmuludq	%xmm3, %xmm17, %xmm18
+vpsrlq	$32, %xmm17, %xmm19
+vpmuludq	%xmm3, %xmm19, %xmm19
+vpermt2d	%xmm19, %xmm4, %xmm18
+vpsrld	$7, %xmm18, %xmm18
+vpmulld	%xmm5, %xmm18, %xmm18
+vpsubd	%xmm18, %xmm17, %xmm17
+vcvtdq2pd	%xmm17, %ymm17
+vdivpd	%ymm6, %ymm17, %ymm17
+vmovupd	%ymm17, -32(%rbx,%rdx,8)
+vpaddq	%ymm13, %ymm16, %ymm17
+vpmullq	%ymm15, %ymm17, %ymm17
+vpmovqd	%ymm17, %xmm17
+vpmuludq	%xmm3, %xmm17, %xmm18
+vpsrlq	$32, %xmm17, %xmm19
+vpmuludq	%xmm3, %xmm19, %xmm19
+vpermt2d	%xmm19, %xmm4, %xmm18
+vpsrld	$7, %xmm18, %xmm18
+vpmulld	%xmm5, %xmm18, %xmm18
+vpsubd	%xmm18, %xmm17, %xmm17
+vcvtdq2pd	%xmm17, %ymm17
+vdivpd	%ymm6, %ymm17, %ymm17
+vmovupd	%ymm17, (%rbx,%rdx,8)
+addq	$32, %rdx
+vpaddq	%ymm14, %ymm16, %ymm16
+jmp	LBB0_2

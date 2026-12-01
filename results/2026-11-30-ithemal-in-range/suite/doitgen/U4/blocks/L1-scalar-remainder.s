@@ -1,0 +1,19 @@
+vmovsd	(%r9,%rsi,8), %xmm0
+vmovsd	%xmm0, (%rcx,%rsi,8)
+vmovsd	8(%r9,%rsi,8), %xmm0
+vmovsd	%xmm0, 8(%rcx,%rsi,8)
+vmovsd	16(%r9,%rsi,8), %xmm0
+vmovsd	%xmm0, 16(%rcx,%rsi,8)
+vmovsd	24(%r9,%rsi,8), %xmm0
+vmovsd	%xmm0, 24(%rcx,%rsi,8)
+vmovsd	32(%r9,%rsi,8), %xmm0
+vmovsd	%xmm0, 32(%rcx,%rsi,8)
+vmovsd	40(%r9,%rsi,8), %xmm0
+vmovsd	%xmm0, 40(%rcx,%rsi,8)
+vmovsd	48(%r9,%rsi,8), %xmm0
+vmovsd	%xmm0, 48(%rcx,%rsi,8)
+vmovsd	56(%r9,%rsi,8), %xmm0
+vmovsd	%xmm0, 56(%rcx,%rsi,8)
+addq	$8, %rsi
+cmpq	%rsi, %rdi
+jne	LBB0_36

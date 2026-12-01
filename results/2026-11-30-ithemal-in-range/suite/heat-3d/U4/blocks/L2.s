@@ -1,0 +1,64 @@
+vmovupd	-115296(%r8,%r10,8), %ymm4
+vmovupd	-96(%r8,%r10,8), %ymm5
+vfmadd231pd	%ymm2, %ymm4, %ymm5
+vaddpd	-230496(%r8,%r10,8), %ymm5, %ymm5
+vmovupd	-114336(%r8,%r10,8), %ymm6
+vfmadd231pd	%ymm2, %ymm4, %ymm6
+vaddpd	-116256(%r8,%r10,8), %ymm6, %ymm6
+vmulpd	%ymm3, %ymm6, %ymm6
+vmovupd	-115288(%r8,%r10,8), %ymm7
+vfmadd231pd	%ymm2, %ymm4, %ymm7
+vaddpd	-115304(%r8,%r10,8), %ymm7, %ymm7
+vfmadd231pd	%ymm5, %ymm3, %ymm6
+vfmadd213pd	%ymm6, %ymm3, %ymm7
+vaddpd	%ymm7, %ymm4, %ymm4
+vmovupd	%ymm4, -96(%rdi,%r10,8)
+cmpq	$112, %r10
+je	LBB0_27
+vmovupd	-115264(%r8,%r10,8), %ymm4
+vmovupd	-64(%r8,%r10,8), %ymm5
+vfmadd231pd	%ymm2, %ymm4, %ymm5
+vaddpd	-230464(%r8,%r10,8), %ymm5, %ymm5
+vmovupd	-114304(%r8,%r10,8), %ymm6
+vfmadd231pd	%ymm2, %ymm4, %ymm6
+vaddpd	-116224(%r8,%r10,8), %ymm6, %ymm6
+vmulpd	%ymm3, %ymm6, %ymm6
+vfmadd231pd	%ymm5, %ymm3, %ymm6
+vmovupd	-115256(%r8,%r10,8), %ymm5
+vfmadd231pd	%ymm2, %ymm4, %ymm5
+vaddpd	-115272(%r8,%r10,8), %ymm5, %ymm5
+vfmadd213pd	%ymm6, %ymm3, %ymm5
+vaddpd	%ymm5, %ymm4, %ymm4
+vmovupd	%ymm4, -64(%rdi,%r10,8)
+vmovupd	-115232(%r8,%r10,8), %ymm4
+vmovupd	-32(%r8,%r10,8), %ymm5
+vfmadd231pd	%ymm2, %ymm4, %ymm5
+vaddpd	-230432(%r8,%r10,8), %ymm5, %ymm5
+vmovupd	-114272(%r8,%r10,8), %ymm6
+vfmadd231pd	%ymm2, %ymm4, %ymm6
+vaddpd	-116192(%r8,%r10,8), %ymm6, %ymm6
+vmulpd	%ymm3, %ymm6, %ymm6
+vfmadd231pd	%ymm5, %ymm3, %ymm6
+vmovupd	-115224(%r8,%r10,8), %ymm5
+vfmadd231pd	%ymm2, %ymm4, %ymm5
+vaddpd	-115240(%r8,%r10,8), %ymm5, %ymm5
+vfmadd213pd	%ymm6, %ymm3, %ymm5
+vaddpd	%ymm5, %ymm4, %ymm4
+vmovupd	%ymm4, -32(%rdi,%r10,8)
+vmovupd	-115200(%r8,%r10,8), %ymm4
+vmovupd	(%r8,%r10,8), %ymm5
+vfmadd231pd	%ymm2, %ymm4, %ymm5
+vaddpd	-230400(%r8,%r10,8), %ymm5, %ymm5
+vmovupd	-114240(%r8,%r10,8), %ymm6
+vfmadd231pd	%ymm2, %ymm4, %ymm6
+vaddpd	-116160(%r8,%r10,8), %ymm6, %ymm6
+vmulpd	%ymm3, %ymm6, %ymm6
+vmovupd	-115192(%r8,%r10,8), %ymm7
+vfmadd231pd	%ymm2, %ymm4, %ymm7
+vaddpd	-115208(%r8,%r10,8), %ymm7, %ymm7
+vfmadd231pd	%ymm5, %ymm3, %ymm6
+vfmadd213pd	%ymm6, %ymm3, %ymm7
+vaddpd	%ymm7, %ymm4, %ymm4
+vmovupd	%ymm4, (%rdi,%r10,8)
+addq	$16, %r10
+jmp	LBB0_26

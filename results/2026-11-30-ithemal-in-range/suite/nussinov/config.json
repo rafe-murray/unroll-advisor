@@ -1,0 +1,29 @@
+{
+  "bench": {
+    "name": "nussinov",
+    "srcs": [
+      "/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/polybench-c-4.2.1-beta/medley/nussinov/nussinov.c"
+    ],
+    "extra": [
+      "/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/polybench-c-4.2.1-beta/utilities/polybench.c"
+    ],
+    "cflags": [
+      "-I/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/polybench-c-4.2.1-beta/utilities",
+      "-I/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/polybench-c-4.2.1-beta/medley/nussinov",
+      "-DLARGE_DATASET",
+      "-DPOLYBENCH_TIME"
+    ],
+    "ldflags": [
+      "-lm"
+    ]
+  },
+  "target": "x86_64-apple-macos13",
+  "mcpu": "cascadelake",
+  "factors": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ]
+}

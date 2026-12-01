@@ -1,0 +1,36 @@
+vmovdqu	-480(%rcx,%r9,8), %ymm0
+vmovdqu	-448(%rcx,%r9,8), %ymm1
+vmovdqu	-416(%rcx,%r9,8), %ymm2
+vmovdqu	-384(%rcx,%r9,8), %ymm3
+vmovdqu	%ymm0, -480(%rdx,%r9,8)
+vmovdqu	%ymm1, -448(%rdx,%r9,8)
+vmovdqu	%ymm2, -416(%rdx,%r9,8)
+vmovdqu	%ymm3, -384(%rdx,%r9,8)
+cmpq	$1984, %r9
+je	LBB0_43
+vmovups	-352(%rcx,%r9,8), %ymm0
+vmovups	-320(%rcx,%r9,8), %ymm1
+vmovups	-288(%rcx,%r9,8), %ymm2
+vmovups	-256(%rcx,%r9,8), %ymm3
+vmovups	%ymm0, -352(%rdx,%r9,8)
+vmovups	%ymm1, -320(%rdx,%r9,8)
+vmovups	%ymm2, -288(%rdx,%r9,8)
+vmovups	%ymm3, -256(%rdx,%r9,8)
+vmovups	-224(%rcx,%r9,8), %ymm0
+vmovups	-192(%rcx,%r9,8), %ymm1
+vmovups	-160(%rcx,%r9,8), %ymm2
+vmovups	-128(%rcx,%r9,8), %ymm3
+vmovups	%ymm0, -224(%rdx,%r9,8)
+vmovups	%ymm1, -192(%rdx,%r9,8)
+vmovups	%ymm2, -160(%rdx,%r9,8)
+vmovups	%ymm3, -128(%rdx,%r9,8)
+vmovdqu	-96(%rcx,%r9,8), %ymm0
+vmovdqu	-64(%rcx,%r9,8), %ymm1
+vmovdqu	-32(%rcx,%r9,8), %ymm2
+vmovdqu	(%rcx,%r9,8), %ymm3
+vmovdqu	%ymm0, -96(%rdx,%r9,8)
+vmovdqu	%ymm1, -64(%rdx,%r9,8)
+vmovdqu	%ymm2, -32(%rdx,%r9,8)
+vmovdqu	%ymm3, (%rdx,%r9,8)
+addq	$64, %r9
+jmp	LBB0_37

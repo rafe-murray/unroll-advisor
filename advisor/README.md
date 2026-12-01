@@ -186,8 +186,11 @@ That covers AVX-512VL forms on `xmm`/`ymm` too, not just `zmm`. A prediction
 is *saturated* if it is below `bhive_insts / 4` cycles. Skylake and Cascade
 Lake rename at most 4 fused-domain uops a cycle, and every instruction takes a
 slot (with the jumps stripped, nothing macro-fuses), so no block can run
-faster. Only a model's ceiling produces such a prediction. `llvm-mca` should
-never trip this check.
+faster. `llvm-mca` trips it too, but only slightly (0.87–0.99 of the bound on
+PolyBench), because its Cascade Lake model dispatches 6 uops a cycle. Ithemal
+goes as low as 0.20, from its ceiling. `at_ceiling` counts predictions within
+5% of Ithemal's ~22 cycles: that's an upper bound on saturation, as a block may
+really take that long, where `saturated` is a lower one.
 
 ## uiCA
 

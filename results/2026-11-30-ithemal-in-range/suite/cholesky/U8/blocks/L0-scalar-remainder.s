@@ -1,0 +1,8 @@
+vcvtsi2sd	%ecx, %xmm14, %xmm0
+vdivsd	%xmm5, %xmm0, %xmm0
+vaddsd	%xmm6, %xmm0, %xmm0
+vmovsd	%xmm0, (%rbx,%rax,8)
+incq	%rax
+decl	%ecx
+cmpq	%rax, %r15
+jne	LBB0_18
