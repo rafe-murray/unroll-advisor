@@ -48,6 +48,10 @@ class EndToEndTest(unittest.TestCase):
                 self.assertEqual(r["loc_ok"], "True")
                 if r["variant"] != "O3" and r["role"] == "main":
                     self.assertEqual(r["applied_U"], r["U"])
+                # Stripping the jumps drops at least the backedge's jne.
+                self.assertLess(int(r["bhive_insts"]), int(r["insts"]))
+                self.assertLessEqual(int(r["bhive_bytes"]), int(r["bytes"]) - 2)
+                self.assertLessEqual(int(r["evex"]), int(r["bhive_insts"]))
             mains = [r for r in ok if r["role"] == "main"]
             # retag measures -O3's own factor; no more guessing from opcodes.
             self.assertTrue(all(r["applied_U"] for r in mains if r["variant"] == "O3"))

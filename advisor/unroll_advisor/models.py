@@ -12,12 +12,23 @@ import sys
 import tempfile
 from pathlib import Path
 
-from .asmblocks import encode
+from .asmblocks import encode, is_jump
 from .toolchain import ADVISOR_DIR, BLOCK_TRIPLE, Toolchain
 
 
 class ModelUnavailable(Exception):
     """The model cannot run on this machine."""
+
+
+class OutOfRange:
+    """predict()'s answer for a block the model could score but is not meant
+    for, as opposed to None, a block it cannot score at all."""
+
+    def __repr__(self) -> str:
+        return "OUT_OF_RANGE"
+
+
+OUT_OF_RANGE = OutOfRange()
 
 
 class ThroughputModel:
@@ -31,8 +42,8 @@ class ThroughputModel:
         before a sweep."""
 
     def predict(self, asm: str, encoding: bytes) -> float | None:
-        """Steady-state cycles per iteration of the block, or None if the model
-        cannot score it.
+        """Steady-state cycles per iteration of the block, None if the model
+        cannot score it, or OUT_OF_RANGE if the model leaves it out by design.
 
         `asm` is AT&T syntax, one instruction per line, ending with the loop's
         branch; `encoding` is the same block as x86-64 machine code.
@@ -69,32 +80,64 @@ class Ithemal(ThroughputModel):
     ../ithemal/predict.sh in the ithemal:skl Docker image.
 
     Jumps are stripped before scoring, as for every BHive-style model (see
-    _run_batch). The tokenizer
-    (DynamoRIO 7.0) cannot decode EVEX, so AVX-512-encoded blocks come back
+    _run_batch). The tokenizer (DynamoRIO 7.0) cannot decode EVEX, so AVX-512-encoded blocks come back
     unscored. Starting the container dominates the cost, so a sweep scores all
-    of its blocks in one predict.sh call.
+    of its blocks in one predict.sh call, and predictions are cached for the
+    process, so ithemal and ithemal-147 in one sweep share that call.
     """
     name = "ithemal"
     script = ADVISOR_DIR.parent / "ithemal" / "predict.sh"
     image = "ithemal:skl"
     weights = ADVISOR_DIR.parent / "third_party" / "Ithemal-models" / "bhive" / "skl.mdl"
+    _cache: dict = {}  # BHive hex -> cycles per iteration, or None; shared by subclasses
+    # Predictions level off here whatever the block: 30, 60 and 100 dependent
+    # adds get 20.7, 21.7 and 21.8, gemm's U=8 and U=16 bodies 22.0-22.1.
+    ceiling = 22.0
 
     def check(self) -> None:
         if not self.weights.exists():
             raise ModelUnavailable(f"missing {self.weights}; run ithemal/setup.sh")
+        # Not `docker image inspect`: with the containerd image store it looks
+        # for the host's platform and misses this amd64-only tag.
         try:
-            subprocess.run(["docker", "image", "inspect", self.image],
-                           capture_output=True, check=True)
+            found = subprocess.run(["docker", "image", "ls", "-q", self.image],
+                                   capture_output=True, text=True, check=True).stdout.strip()
         except (OSError, subprocess.CalledProcessError):
+            found = ""
+        if not found:
             raise ModelUnavailable(f"no Docker image {self.image}; run ithemal/setup.sh")
 
     def predict(self, asm: str, encoding: bytes) -> float | None:
         return self.predict_all([(asm, encoding)])[0]
 
     def predict_all(self, blocks: list) -> list:
-        preds = _run_batch(self.tc, [str(self.script), "skl"], blocks)
+        hexes = _bhive_hexes(self.tc, blocks)
+        return self._predict_hexes(hexes)
+
+    def _predict_hexes(self, hexes: list) -> list:
+        todo = [h for h in hexes if h and h not in self._cache]
+        preds = _run_hexes([str(self.script), "skl"], todo)
         # BHive units: cycles per 100 iterations
-        return [None if p in (None, "fail") else float(p) / 100 for p in preds]
+        self._cache.update((h, None if p == "fail" else float(p) / 100)
+                           for h, p in zip(todo, preds))
+        return [self._cache.get(h) for h in hexes]
+
+
+class IthemalInRange(Ithemal):
+    """Ithemal on blocks within BHive's size range only: at most 147 bytes
+    once the jumps are stripped, the 99th percentile of BHive's Skylake
+    blocks (median 15). Past that, Ithemal's prediction levels off near 22
+    cycles whatever the block's length, so larger bodies are OUT_OF_RANGE,
+    and decide picks among the factors whose bodies are in range.
+    """
+    name = "ithemal-147"
+    max_bytes = 147
+
+    def predict_all(self, blocks: list) -> list:
+        hexes = _bhive_hexes(self.tc, blocks)
+        inside = [h if len(h) // 2 <= self.max_bytes else "" for h in hexes]
+        preds = self._predict_hexes(inside)
+        return [p if h == i else OUT_OF_RANGE for h, i, p in zip(hexes, inside, preds)]
 
 
 class UiCA(ThroughputModel):
@@ -141,9 +184,15 @@ def _run_batch(tc: Toolchain, cmd: list, blocks: list) -> list:
     BHive blocks contain no branches (the harness unrolls them), so the loop's
     jumps are stripped and the rest re-encoded before scoring.
     """
-    with tempfile.TemporaryDirectory() as tmp:
-        hexes = [_bhive_hex(tc, asm, Path(tmp)) for asm, _ in blocks]
+    hexes = _bhive_hexes(tc, blocks)
     todo = sorted({h for h in hexes if h})
+    preds = dict(zip(todo, _run_hexes(cmd, todo)))
+    return [preds.get(h) for h in hexes]
+
+
+def _run_hexes(cmd: list, hexes: list) -> list:
+    """The raw prediction string for each distinct hex block, in order."""
+    todo = sorted(set(hexes))
     if not todo:
         return [None] * len(hexes)
     out = subprocess.run(cmd, input="\n".join(todo) + "\n", capture_output=True, text=True)
@@ -158,14 +207,17 @@ def _run_batch(tc: Toolchain, cmd: list, blocks: list) -> list:
     if out.returncode != 0 or missing:
         raise RuntimeError(f"{cmd[-2]}: no prediction for {len(missing)} of "
                            f"{len(todo)} blocks\n{out.stderr.strip()[-2000:]}")
-    return [preds.get(h) for h in hexes]
+    return [preds[h] for h in hexes]
+
+
+def _bhive_hexes(tc: Toolchain, blocks: list) -> list:
+    with tempfile.TemporaryDirectory() as tmp:
+        return [_bhive_hex(tc, asm, Path(tmp)) for asm, _ in blocks]
 
 
 def _bhive_hex(tc: Toolchain, asm: str, workdir: Path) -> str:
-    body = "".join(line + "\n" for line in asm.splitlines() if not _JUMP.match(line))
+    body = "".join(line + "\n" for line in asm.splitlines() if not is_jump(line))
     return encode(tc, body, workdir).hex() if body else ""
 
 
-_JUMP = re.compile(r"^\s*j[a-z]*\b")
-
-MODELS = {m.name: m for m in (LlvmMca, Ithemal, UiCA, UiCASkl)}
+MODELS = {m.name: m for m in (LlvmMca, Ithemal, IthemalInRange, UiCA, UiCASkl)}

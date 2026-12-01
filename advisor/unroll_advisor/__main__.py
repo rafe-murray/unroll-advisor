@@ -1,11 +1,11 @@
-"""Command line: python3 -m unroll_advisor {sweep,decide,build,run,oracle} ..."""
+"""Command line: python3 -m unroll_advisor {sweep,decide,build,run,coverage,oracle} ..."""
 
 from __future__ import annotations
 
 import argparse
 from pathlib import Path
 
-from . import advisor, oracle
+from . import advisor, coverage, oracle
 from .pipeline import Benchmark, Config
 from .toolchain import DEFAULT_PLUGIN, Toolchain, default_llvm_bin
 
@@ -29,7 +29,8 @@ def main() -> None:
         sp.add_argument("--target", default="x86_64-unknown-linux-gnu")
         sp.add_argument("--mcpu", default="cascadelake")
         sp.add_argument("--factors", default="1,2,4,8,16")
-        sp.add_argument("--models", default="mca", help="comma-separated: mca, ithemal, uica, uica-skl")
+        sp.add_argument("--models", default="mca",
+                        help="comma-separated: mca, ithemal, ithemal-147, uica, uica-skl")
 
     def add_decide_args(sp, out_positional=True):
         if out_positional:
@@ -48,6 +49,10 @@ def main() -> None:
     add_sweep_args(r)
     add_decide_args(r, out_positional=False)
     r.add_argument("-e", "--exe", type=Path, help="also build this executable")
+    c = sub.add_parser("coverage", help="per model: bodies scored, unscored (EVEX or not), "
+                       "out of range, and saturated")
+    c.add_argument("outs", nargs="+", type=Path, help="sweep output directories")
+    c.add_argument("--csv", type=Path, help="default: <out>/coverage.csv for a single sweep")
     o = sub.add_parser("oracle", help="time each loop at each U (after a sweep)")
     osub = o.add_subparsers(dest="ocmd", required=True)
     ob = osub.add_parser("build", help="one executable per (loop, U), plus O3 and nounroll")
@@ -111,6 +116,10 @@ def main() -> None:
                                    args.max_combos))
             else:
                 print(oracle.check(tc, cfg, out))
+    elif args.cmd == "coverage":
+        if not args.csv and len(args.outs) > 1:
+            p.error("give --csv for several sweeps")
+        print(coverage.coverage(args.outs, args.csv or args.outs[0] / "coverage.csv"))
     elif args.cmd == "decide":
         print(advisor.decide(args.out, args.model, args.lam))
     elif args.cmd == "build":
