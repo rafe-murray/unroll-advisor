@@ -1,0 +1,29 @@
+{
+  "bench": {
+    "name": "gemm",
+    "srcs": [
+      "/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/polybench-c-4.2.1-beta/linear-algebra/blas/gemm/gemm.c"
+    ],
+    "extra": [
+      "/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/polybench-c-4.2.1-beta/utilities/polybench.c"
+    ],
+    "cflags": [
+      "-I/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/polybench-c-4.2.1-beta/utilities",
+      "-I/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/polybench-c-4.2.1-beta/linear-algebra/blas/gemm",
+      "-DLARGE_DATASET",
+      "-DPOLYBENCH_TIME"
+    ],
+    "ldflags": [
+      "-lm"
+    ]
+  },
+  "target": "x86_64-apple-macos13",
+  "mcpu": "cascadelake",
+  "factors": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ]
+}

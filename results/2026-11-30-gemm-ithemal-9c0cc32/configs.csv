@@ -1,0 +1,16 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,2904,ae81bfa1492817af0795f0655574bfecf59767090a39c4c7acdc799b87dcd3ca,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/nounroll.txt,oracle/bin/nounroll,2664,7df4037d94e83297e3f24ffc9e292ab1ef603eaba205068a3b4e954e6b44ae15,
+L3-U1,3,1,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L3-U1.txt,oracle/bin/L3-U1,2840,a5e77a543feb1ec5e88946c1818fda4f64886d3810c127ca2379f4348cfdcc85,
+L3-U2,3,2,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L3-U2.txt,,2904,ae81bfa1492817af0795f0655574bfecf59767090a39c4c7acdc799b87dcd3ca,O3
+L3-U4,3,4,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L3-U4.txt,oracle/bin/L3-U4,3080,6dd178bfb50046940417a416a7a6093ad4e5a2547f00de284ea9b1d86e9ba10d,
+L3-U8,3,8,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L3-U8.txt,oracle/bin/L3-U8,3416,a36f91a94cb758254e72341dc3f026272aeeb4948efb7d0f4bad572377f9a71f,
+L3-U16,3,16,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L3-U16.txt,oracle/bin/L3-U16,3912,1a14fefcc1351e32c0e05349850e3c5eb4c0272adbb55a252cf6893c03e692fb,
+L4-U1,4,1,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L4-U1.txt,oracle/bin/L4-U1,2808,b06fdbcba7db7173d3fdc0c3e9e3135a8ff7b16f279c7871fd5a37e340bc81ec,
+L4-U2,4,2,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L4-U2.txt,,2904,ae81bfa1492817af0795f0655574bfecf59767090a39c4c7acdc799b87dcd3ca,O3
+L4-U4,4,4,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L4-U4.txt,oracle/bin/L4-U4,3160,d08cda0c6d809676806a78c54da7c4c8f895c7670b2037f0132f6d995fdce529,
+L4-U8,4,8,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L4-U8.txt,oracle/bin/L4-U8,3640,d2684cb0bd4b82359a02865a20408e1305dd0af72eff26405c5cd9d61cd36076,
+L4-U16,4,16,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/oracle/decisions/L4-U16.txt,oracle/bin/L4-U16,4616,c6d1a0d70e378e727ae8fc29f98f7190d97fe6e727588581bbc63cd24a9911c7,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/decisions-oracle.txt,,2904,ae81bfa1492817af0795f0655574bfecf59767090a39c4c7acdc799b87dcd3ca,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/decisions-mca.txt,oracle/bin/decisions-mca,2904,0514db8c30373589dd7c9d30693d626d27742dea064fa2fb143f27150d841bcd,
+decisions-ithemal,,,/tmp/rmurra04/proj-9c0cc32/advisor/out/gemm-ithemal/decisions-ithemal.txt,oracle/bin/decisions-ithemal,5720,54942b7cc1926c0d49ed07f8395844178a43416299410e1c60212ad0d8dcc952,
