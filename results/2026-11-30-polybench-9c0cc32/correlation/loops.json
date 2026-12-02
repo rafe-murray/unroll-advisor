@@ -1,0 +1,56 @@
+[
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/correlation/correlation.c",
+      "line": 36
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_correlation",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/correlation/correlation.c",
+      "line": 82
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_correlation",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/correlation/correlation.c",
+      "line": 91
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_correlation",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/correlation/correlation.c",
+      "line": 103
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_correlation",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/correlation/correlation.c",
+      "line": 116
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 5,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/correlation/correlation.c",
+      "line": 54
+    }
+  }
+]

@@ -1,0 +1,15 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,4216,9eff91a10e5b66c0d54ef797090fcfe227e5c1b75b149fa5db62e4e0090d3002,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/nounroll.txt,oracle/bin/nounroll,3160,f88a860c98f7be919d2d91c6cda5b404d9cc7bd557c0a57dcc609fb5df5718b5,
+L0-U1,0,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L0-U1.txt,oracle/bin/L0-U1,4120,54356b5c97fb19218bd2b7603cdaaa5b5824408d9997742ec7e2120140375cd6,
+L0-U2,0,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L0-U2.txt,oracle/bin/L0-U2,4232,2ee0cb312b46d1921dfb6f76977bbb386dd59d6ad2f6e01b32d5be765192b137,
+L0-U4,0,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L0-U4.txt,oracle/bin/L0-U4,4184,59fb48b18097effb31f639d1dbe88462fe6dae533da969c97cc7d3f8b68e9047,
+L0-U8,0,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L0-U8.txt,oracle/bin/L0-U8,4376,ad2cde1519844b85e2b0b64576bc181e1e737f78bbcc78411263900ff6f12991,
+L0-U16,0,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L0-U16.txt,oracle/bin/L0-U16,4712,86c0154f5462035274c3df67cf9e1a33638760994780012ea2e1c431daf9a7fa,
+L1-U1,1,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L1-U1.txt,oracle/bin/L1-U1,3592,e21df5ab60a02219121b47ff1cbee1ae4ce4a751b6321d7e82f5ef1691885cc8,
+L1-U2,1,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,3880,7bac7c225aef73afb867036e80acd345c4948ccd51b118dfeb513c7c5ef01798,
+L1-U4,1,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,4312,2fce20addafdb933c5716fa05f0f828b7025fc5f0c3024023bcc1295be95ca00,
+L1-U8,1,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,4952,f9af5cdf5364ccf55cf04db5c70a732e53a36c4845b1c44fcfa3ce3778e8908e,
+L1-U16,1,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,5544,e67fed28a7677ab26dda1dd8ba81f1d3a0bd37bdb1437cbd0a7ee91ea81dfed2,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/decisions-oracle.txt,,4216,9eff91a10e5b66c0d54ef797090fcfe227e5c1b75b149fa5db62e4e0090d3002,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/doitgen/decisions-mca.txt,oracle/bin/decisions-mca,3448,0b455e6eb73b79a2eb088d2c055ac322168aa9a7260ba54ea7cca1761cb30bf2,

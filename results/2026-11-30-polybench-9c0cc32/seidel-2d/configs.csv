@@ -1,0 +1,10 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,1736,6deb204bcc603fee804c84e866ede3197af1917b7950698eb6bcd0a3a6447395,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/seidel-2d/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1448,2060350c4af810b32aebe55078d8533e6a31530aa0a3cab41d4135f8f9ad9a47,
+L1-U1,1,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/seidel-2d/oracle/decisions/L1-U1.txt,oracle/bin/L1-U1,1624,35237866c0835d3bbc5c80d992c129bf4c88df775fa598a65aea3c2d4be0b80b,
+L1-U2,1,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/seidel-2d/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,1672,c31b14586c736c70d7f9312016a5f545b7fef444e4d07dc67643b67695c1b42b,
+L1-U4,1,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/seidel-2d/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,1816,202711d3817988c2a07c05f36127ff41504e1bd7928f7460e0b61be4abcfa352,
+L1-U8,1,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/seidel-2d/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,2072,6d72b322921a097b058cdfbe4957234f2ffbaa45a7f92dca215ff2c49c835447,
+L1-U16,1,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/seidel-2d/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,2696,c3bfa10d9df36f76311c7f5f878b8c239830135c7186efd2983951c83a684941,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/seidel-2d/decisions-oracle.txt,,1736,6deb204bcc603fee804c84e866ede3197af1917b7950698eb6bcd0a3a6447395,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/seidel-2d/decisions-mca.txt,oracle/bin/decisions-mca,1720,ddfee0223fa96ec6e6b0529c32922abc7f6db3f87c50b652ab74a76bb52e7438,

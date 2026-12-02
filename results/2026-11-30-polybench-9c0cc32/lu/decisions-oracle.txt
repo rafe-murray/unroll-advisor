@@ -1,0 +1,3 @@
+# measured oracle: per-loop best U where it beats -O3 (95% bootstrap CI)
+5 16
+6 1

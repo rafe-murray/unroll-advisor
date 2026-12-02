@@ -1,0 +1,15 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,2632,c83684e984daa8d0aaaeec930fae281ec5048435c86d16b8019bb68d931ce635,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/nounroll.txt,oracle/bin/nounroll,2520,1caff09180c301ee969688709acd74a7f7e1291e3175778234a0e3de7fe65df0,
+L1-U1,1,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L1-U1.txt,,2632,c83684e984daa8d0aaaeec930fae281ec5048435c86d16b8019bb68d931ce635,O3
+L1-U2,1,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,2872,43a384def33e62e2941e20259d1afd749821f9ae88bf3d9bf3ae3465ae8ecb93,
+L1-U4,1,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,3384,eb7e1cea29da98d9b46cd1746c9e87fb9e0e58f3975df6d88d303274aa25e2d0,
+L1-U8,1,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,4408,fa912fb534ed28547f26471528186c681847a59cd4651034692e1cfe9e500856,
+L1-U16,1,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,6472,2208efa751196188d5f108d581a202749edc5eca507d29e942c5bfbc4f9ac3c8,
+L2-U1,2,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L2-U1.txt,,2632,c83684e984daa8d0aaaeec930fae281ec5048435c86d16b8019bb68d931ce635,O3
+L2-U2,2,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L2-U2.txt,oracle/bin/L2-U2,2888,512a65bc8dca882b1319281e28bf32d2dc456a1707306599595083aea2cd7ef1,
+L2-U4,2,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L2-U4.txt,oracle/bin/L2-U4,3400,345ddddd10bf3f21e103bb6ef403bf314ce5b301532e4368c04ad0418fb5e017,
+L2-U8,2,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L2-U8.txt,oracle/bin/L2-U8,4424,c4b8f24370ea7c66b37427f4222f62b8c888cf7796878491d9d763495f0bc3dc,
+L2-U16,2,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/oracle/decisions/L2-U16.txt,oracle/bin/L2-U16,6488,bce26a0f3c8765a60484769fe1ada47daa6bae9e3ebb091e6b28d6b8b68e95af,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/decisions-oracle.txt,,2632,c83684e984daa8d0aaaeec930fae281ec5048435c86d16b8019bb68d931ce635,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/jacobi-2d/decisions-mca.txt,oracle/bin/decisions-mca,2792,8ad1fa11b3f299885d2298da3afb9d5996165fd6dc0212c3fc9d8166feeb39ce,

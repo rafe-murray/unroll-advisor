@@ -1,0 +1,10 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,1992,69b9cf4b1071dda056c00b257147c701c353f9f40bee2c4963e9782acd175c78,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/gesummv/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1736,e09f8f23502e725eacf340af4b995922167db0ff051018d90ce4494a1ef182dd,
+L1-U1,1,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/gesummv/oracle/decisions/L1-U1.txt,oracle/bin/L1-U1,1928,08722d0fd1efd99f8df026be49502ff1e9bd0bb01dfcbb9eb0f23ae722f14351,
+L1-U2,1,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/gesummv/oracle/decisions/L1-U2.txt,,1992,69b9cf4b1071dda056c00b257147c701c353f9f40bee2c4963e9782acd175c78,O3
+L1-U4,1,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/gesummv/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,2088,62a5c8f2e1ce187c6f83ced9e9640acddb0dc061235bc99bf6879344a4e21118,
+L1-U8,1,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/gesummv/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,2280,83bf247cd0b0426603167470b477c5b75ef8402c8993b1af123efeeeeccecd1a,
+L1-U16,1,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/gesummv/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,2680,d7679b73aa4204f468bcaf8dae1188e4df4e85e0df3f86bf982e775721cc02d6,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/gesummv/decisions-oracle.txt,,1992,69b9cf4b1071dda056c00b257147c701c353f9f40bee2c4963e9782acd175c78,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/gesummv/decisions-mca.txt,oracle/bin/decisions-mca,1800,9b09c125494fa9da680111d7f37a8985b6288f82ff74245a536b3d3d2eeb06d3,

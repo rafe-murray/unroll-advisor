@@ -1,0 +1,15 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,4392,570f79f8a6b89845124d3793e480544180513446fe4f1fc9adf964d8fbbda8d8,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/nounroll.txt,oracle/bin/nounroll,3112,e6fae5341952412ecbc52d39f8bfb6e2ea1b7fd7fdd630fd6613eb4ded63e562,
+L1-U1,1,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L1-U1.txt,oracle/bin/L1-U1,4216,329cc9ef1fdd211a4dd27a3f8485d0c3607b3d567900e2eddc6d5266651c9a7e,
+L1-U2,1,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L1-U2.txt,,4392,570f79f8a6b89845124d3793e480544180513446fe4f1fc9adf964d8fbbda8d8,O3
+L1-U4,1,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,4568,06e3b548c65818f9ec42416649906377b113c1198e68fa7c3cbc6c154339bf30,
+L1-U8,1,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,5096,a5fa17d0d0417656c43200e4284811195c4912464c2d54fcd0ec717c45e5ed60,
+L1-U16,1,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,6008,c3937d189f72212b4a129c0ff6b6437bb7e2bd18a0dbbe56e7c38d57ccc70b20,
+L2-U1,2,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L2-U1.txt,oracle/bin/L2-U1,4184,e44b3e86c8f6d478b99d7e4840cb94fa9a29d8e075be04e434884b2999786b97,
+L2-U2,2,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L2-U2.txt,,4392,570f79f8a6b89845124d3793e480544180513446fe4f1fc9adf964d8fbbda8d8,O3
+L2-U4,2,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L2-U4.txt,oracle/bin/L2-U4,4600,cac6fcd88f5b226a9f7fe6dae40cdd53d138246fef28d487694ab721c3673707,
+L2-U8,2,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L2-U8.txt,oracle/bin/L2-U8,5048,8fbde6c1f5c8272f1ae8f646db4b713204d434ae12f3f58c8910cf4c6502df6d,
+L2-U16,2,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/oracle/decisions/L2-U16.txt,oracle/bin/L2-U16,5960,6de317df3464427c56618f9879c8d89a9d2a0611468bc89660547e05b79fa3a7,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/decisions-oracle.txt,,4392,570f79f8a6b89845124d3793e480544180513446fe4f1fc9adf964d8fbbda8d8,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/heat-3d/decisions-mca.txt,oracle/bin/decisions-mca,3400,07b67440670e588218a26e0fbfc612274867e3383daec8a0360f90eb52b0dd25,

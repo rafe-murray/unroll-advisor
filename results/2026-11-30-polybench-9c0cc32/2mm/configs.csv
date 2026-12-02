@@ -1,0 +1,15 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,2920,4e6879510502a2c451a16e9f88f944d547267bed458ce9aeac04c0cf650ec02f,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/nounroll.txt,oracle/bin/nounroll,2920,f4f71b4477352c0afa81a2be2f622faa959973f2ea93e1be0fe48af06e87df91,
+L4-U1,4,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L4-U1.txt,oracle/bin/L4-U1,3016,0500a166f3d66819b3b045aa6489e07434c0f784faaa161a72e47fdd3b9b3ac7,
+L4-U2,4,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L4-U2.txt,oracle/bin/L4-U2,2984,8dbed3078bbc3f0f1422881e2c96c1720a51e623ebee55d1924d19f124c526eb,
+L4-U4,4,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L4-U4.txt,oracle/bin/L4-U4,2888,785e4e15baef1fa71316234eaa27a723711657156ef7a34d04c8e993b6a83eca,
+L4-U8,4,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L4-U8.txt,oracle/bin/L4-U8,3000,94cb92831b4585d904684ea81cebb43c28065d1c71ce2155bb47d55bea5b93b7,
+L4-U16,4,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L4-U16.txt,oracle/bin/L4-U16,3160,6b05ef9e16a23459f849104327ba19a14f49efd8c78bc066faf8f1e210790868,
+L5-U1,5,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L5-U1.txt,oracle/bin/L5-U1,2984,9faaa37d000c91ba0d094b9773ee672c1b0a2fa00cc34cb672d4f6b1a139b7d6,
+L5-U2,5,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L5-U2.txt,oracle/bin/L5-U2,2984,a5c99f21d112c3b9066add19a4cd2686fb0846e5c4161776cfd475d546dc1917,
+L5-U4,5,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L5-U4.txt,oracle/bin/L5-U4,2888,63ca8ebf7fa244b797765ea729fb3b68d98f86c76ba4f6db5427b540f71bf8da,
+L5-U8,5,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L5-U8.txt,oracle/bin/L5-U8,2984,1c7ee8531e2cca2c623cadb6f54833f904f03ee9902bbd219ea4602e8236b706,
+L5-U16,5,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/oracle/decisions/L5-U16.txt,oracle/bin/L5-U16,3144,f48da87e0d1263f184c967db1131a3aeaa46172a19f4eacc254bece6d0c8b3b7,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/decisions-oracle.txt,,2920,4e6879510502a2c451a16e9f88f944d547267bed458ce9aeac04c0cf650ec02f,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/2mm/decisions-mca.txt,oracle/bin/decisions-mca,3176,57deb069b8ba3e7a89721c2c574f93a237d44a89a07db16cb514e2c52200087c,

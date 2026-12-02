@@ -1,0 +1,10 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,2040,1b7789a4c74c6ff31fb5d10cd9ed9cf8fc0bb70677661c879f8f5ed15e213517,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/floyd-warshall/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1928,de674703cb824b329ee6b9a687d3e7460a169f382ea4f7344ca07ce1407ccfe3,
+L1-U1,1,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/floyd-warshall/oracle/decisions/L1-U1.txt,,1928,de674703cb824b329ee6b9a687d3e7460a169f382ea4f7344ca07ce1407ccfe3,nounroll
+L1-U2,1,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/floyd-warshall/oracle/decisions/L1-U2.txt,,2040,1b7789a4c74c6ff31fb5d10cd9ed9cf8fc0bb70677661c879f8f5ed15e213517,O3
+L1-U4,1,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/floyd-warshall/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,2280,d0d6d3561c2f0719192296543d269bb53aa3ea9f718757f3db52367390929cf9,
+L1-U8,1,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/floyd-warshall/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,2776,0e14507c4b2a0343fce498db78c3b2a1d5f835762fe2de45e5d70e4cccc2f1cf,
+L1-U16,1,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/floyd-warshall/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,3736,1c2078cc63436c69a1e459dbc0d615e36451a3624e0788206f7695073b3c1c68,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/floyd-warshall/decisions-oracle.txt,,2040,1b7789a4c74c6ff31fb5d10cd9ed9cf8fc0bb70677661c879f8f5ed15e213517,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/floyd-warshall/decisions-mca.txt,oracle/bin/decisions-mca,4584,4e2b71a810dccb151722574d0b5b2e9145dcbb4667f082cceba904eea5fda3c1,

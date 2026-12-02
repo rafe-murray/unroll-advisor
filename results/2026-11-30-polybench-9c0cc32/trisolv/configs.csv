@@ -1,0 +1,10 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,1800,bacc8c477a9c9f5325acec1601230880ccf497b80db168f05da0521e59a00eeb,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/trisolv/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1752,9962c4793d2fa75025518c640ff1d94e23063346eb256744244af058e9b10e1a,
+L1-U1,1,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/trisolv/oracle/decisions/L1-U1.txt,,1752,9962c4793d2fa75025518c640ff1d94e23063346eb256744244af058e9b10e1a,nounroll
+L1-U2,1,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/trisolv/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,1736,a6f17b57525ff11ddd0f2c37f339e68a3851e708ad8c9ad37b874ed4fd4a00b2,
+L1-U4,1,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/trisolv/oracle/decisions/L1-U4.txt,,1800,bacc8c477a9c9f5325acec1601230880ccf497b80db168f05da0521e59a00eeb,O3
+L1-U8,1,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/trisolv/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,1896,e6d0ba6a5dcd3425aa4f07fdf6df7bc35b03e43181550db29e6b33b5a989b621,
+L1-U16,1,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/trisolv/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,2056,97012e2d9a98cc9a060937f01b204759dfcb845d02b27a07d66098f710029259,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/trisolv/decisions-oracle.txt,,1800,bacc8c477a9c9f5325acec1601230880ccf497b80db168f05da0521e59a00eeb,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/trisolv/decisions-mca.txt,oracle/bin/decisions-mca,1848,fd11a521e4c649e2b099103952ab19386f3438bcf61bb24940f3b6ee8041d956,

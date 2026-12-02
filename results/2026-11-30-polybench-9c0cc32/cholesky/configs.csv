@@ -1,0 +1,15 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,3464,157c1eb432521f1172873f0b16a0cb0ec2d596acb6687000a80d039003dc6d66,
+nounroll,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/nounroll.txt,oracle/bin/nounroll,3016,c8a1ef748882fd0ba85ac242aa7c7c08edd48b410910b239896466a2a410e555,
+L5-U1,5,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L5-U1.txt,oracle/bin/L5-U1,3464,9bef42a8e45e7ff8e70fc98c9d8684d6e2fc258509b2fb269b13639291572f17,
+L5-U2,5,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L5-U2.txt,oracle/bin/L5-U2,3400,b53e270a32837953a1d80cebbc8169b619a77e06153958cf2f829197974c246f,
+L5-U4,5,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L5-U4.txt,,3464,157c1eb432521f1172873f0b16a0cb0ec2d596acb6687000a80d039003dc6d66,O3
+L5-U8,5,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L5-U8.txt,oracle/bin/L5-U8,3544,0ecfe9dd542c8a4e9f067f897a10a43d2da327759edd5148607345feba51ea1d,
+L5-U16,5,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L5-U16.txt,oracle/bin/L5-U16,3704,91fe3b50932e4c77ffbf89a0f149dd095604e7a64dc8638d2d8741594cd18153,
+L6-U1,6,1,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L6-U1.txt,oracle/bin/L6-U1,3272,c23d915e7ae336644fbf894150714c26dd242d8e91afbdb3a3ce1cd373c4f4b5,
+L6-U2,6,2,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L6-U2.txt,oracle/bin/L6-U2,3304,4895aa7eaa887eb393c218b262a13d81b25d9f1e2eeaa3f4a102cd7613e7b9f6,
+L6-U4,6,4,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L6-U4.txt,oracle/bin/L6-U4,3384,1df565fee953b191ea7291e0fdecdb86d1471b440fc13574cf68d7fde176cda4,
+L6-U8,6,8,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L6-U8.txt,,3464,157c1eb432521f1172873f0b16a0cb0ec2d596acb6687000a80d039003dc6d66,O3
+L6-U16,6,16,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/oracle/decisions/L6-U16.txt,oracle/bin/L6-U16,3608,5525d2564f701e16f629f1d5c7cff81166e7808d731130c91eb6e894c284dc4b,
+decisions-oracle,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/decisions-oracle.txt,,3464,157c1eb432521f1172873f0b16a0cb0ec2d596acb6687000a80d039003dc6d66,O3
+decisions-mca,,,/tmp/rmurra04/proj-9c0cc32-suite/advisor/out/cholesky/decisions-mca.txt,oracle/bin/decisions-mca,4344,36583a973e87279837dfcaeb94a79f2c94f2ff0e95ae772008f034f91fb643ee,
