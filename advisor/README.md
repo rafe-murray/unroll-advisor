@@ -161,6 +161,36 @@ python3 -m unroll_advisor decide out/gemm --model ithemal
   U=8 and U=16 bodies run to 600–1900 bytes, so T(B_U)/U falls like 22/U and
   Ithemal favours the largest U. On gemm it picks U=16 for both kernel loops.
 
+## uiCA
+
+`--models uica` scores every body with uiCA at `-arch CLX`, the server's
+Cascade Lake, through `../uica/predict.py`. `uica-skl` runs the same blocks at
+`-arch SKL`, the client Skylake that Ithemal's BHive data was measured on, so
+the gap between the two rows measures the Skylake proxy (proposal risk 2).
+`../uica/setup.sh` fetches uiCA at commit `6ebeeab` and builds it natively, on
+the Mac or on the servers, with no Docker. It also records the sha256 of
+uops.info's `instructions.xml`, which is published unversioned.
+
+```sh
+../uica/setup.sh
+python3 -m unroll_advisor sweep ... --models mca,uica,uica-skl -o out/gemm
+python3 -m unroll_advisor decide out/gemm --model uica
+```
+
+- **Branches stripped**, as for Ithemal, so uiCA simulates each body in its
+  unrolled, BHive-style mode rather than as a loop.
+- **Full precision.** `predict.py` calls uiCA's `runSimulation` directly,
+  since `-TPonly` rounds to two decimals, which is coarser than `decide`'s
+  0.25% tie rule on short bodies. Blocks are scored in parallel, one process
+  per core.
+- **Coverage.** A body comes back `unscored` when XED cannot decode it for
+  that arch (AVX-512 on `SKL`, checked against a decode with every extension
+  enabled), or when uiCA's tables lack one of its instructions (EVEX
+  `vpmuludq xmm16+` and `mulx` on `CLX`), which uiCA would count as zero uops.
+- On gemm, `SKL` and `CLX` agree exactly on every body both score, and both
+  pick U=1 for the kernel loops, because uiCA finds the unrolled bodies
+  predecoder-bound. See `../results/2026-11-30-gemm-uica`.
+
 ## Measured oracle
 
 `oracle` finds the best U for each loop by timing, after a sweep. Each

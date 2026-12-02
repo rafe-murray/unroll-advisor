@@ -29,7 +29,7 @@ def main() -> None:
         sp.add_argument("--target", default="x86_64-unknown-linux-gnu")
         sp.add_argument("--mcpu", default="cascadelake")
         sp.add_argument("--factors", default="1,2,4,8,16")
-        sp.add_argument("--models", default="mca", help="comma-separated: mca, ithemal")
+        sp.add_argument("--models", default="mca", help="comma-separated: mca, ithemal, uica, uica-skl")
 
     def add_decide_args(sp, out_positional=True):
         if out_positional:
