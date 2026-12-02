@@ -2,9 +2,12 @@
 
 build   After a sweep, compile one executable per (loop, U) that changes only
         that loop's factor, leaving every other loop at -O3's own choice, plus
-        O3 (no decisions) and nounroll (every tagged loop at U=1). Configs whose
-        assembly is identical share one executable and are timed once.
-        Output: <out>/oracle/configs.csv, bin/, build/.
+        O3 (no decisions) and nounroll (every tagged loop at U=1). For each
+        function whose loops' U choices multiply out to at most --max-combos
+        (5 x 5 = 25 for gemm's two kernel loops), also one executable per
+        combination of U across those loops, so interactions are measured.
+        Configs whose assembly is identical share one executable and are timed
+        once. Output: <out>/oracle/configs.csv, bin/, build/.
 check   Rebuild every distinct config at the MEDIUM dataset with
         POLYBENCH_DUMP_ARRAYS and compare the dump with an -O0 reference.
         Output: <out>/oracle/check.csv.
@@ -14,21 +17,28 @@ time    Run the configs for R rounds, interleaved in a fresh random order each
         <out>/oracle/runs.csv as it goes and skips (round, config) pairs already
         there, so an interrupted session resumes.
 report  Median time per config, ratio to O3 with a bootstrap 95% CI, and the
-        best U per loop. Loops whose best config beats O3 with the whole CI
-        below 1 go into <out>/decisions-oracle.txt (the rest keep -O3's choice).
+        best U per loop. For a function with combinations, the oracle is its
+        fastest config among O3, its per-loop configs and its combinations,
+        taken if the whole CI is below 1. Any other function falls back to the
+        per-loop oracle: each loop whose best config beats O3 with the whole CI
+        below 1. The picks go into <out>/decisions-oracle.txt; every other
+        loop keeps -O3's choice.
         Output: <out>/oracle/summary[-<session>].csv for runs[-<session>].csv;
         only the main session (runs.csv) gets the per-loop table and decisions.
 
-The combined oracle (and any advisor's decisions) is built with
+The oracle's decisions (and any advisor's) are built with
 `build --decisions ...` and timed against O3 in its own session:
-`time --only '^(O3|nounroll|decisions-.*)$' --runs runs-final.csv`.
+`time --only '^(O3|nounroll|decisions-.*)$' --runs runs-final.csv`. Its report
+gives each advisor's headroom captured, (1 - ratio) / (1 - oracle's ratio).
 """
 
 from __future__ import annotations
 
 import csv
 import hashlib
+import itertools
 import json
+import math
 import os
 import random
 import re
@@ -45,9 +55,9 @@ from . import advisor, pipeline
 from .pipeline import Config
 from .toolchain import Toolchain
 
-CONFIG_FIELDS = ["config", "loop", "U", "decisions", "exe", "text_bytes", "asm_sha256", "same_as"]
+CONFIG_FIELDS = ["config", "loop", "U", "combo", "decisions", "exe", "text_bytes", "asm_sha256", "same_as"]
 RUN_FIELDS = ["round", "config", "seconds", "wall_s", "load1", "host", "unix_time"]
-SUMMARY_FIELDS = ["config", "loop", "U", "same_as", "n", "median_s", "ratio_to_O3",
+SUMMARY_FIELDS = ["config", "loop", "U", "combo", "same_as", "n", "median_s", "ratio_to_O3",
                   "ci_lo", "ci_hi", "text_bytes"]
 
 
@@ -81,7 +91,38 @@ def candidates(out: Path, functions: str | None) -> list:
     return sorted(pairs)
 
 
-def build(tc: Toolchain, cfg: Config, out: Path, functions: str | None, extra: list) -> Path:
+def combinations(out: Path, pairs: list, max_combos: int) -> tuple:
+    """Every assignment of U across a function's candidate loops, for each
+    function with at least two of them and at most max_combos assignments.
+    Returns (combos, fallback): combos is a list of [(loop, U), ...] sorted by
+    loop; fallback lists (function, number of assignments) for the functions
+    left to the per-loop oracle."""
+    func = {l["id"]: l["function"] for l in json.loads((out / "loops.json").read_text())}
+    us = defaultdict(lambda: defaultdict(list))
+    for l, u in pairs:
+        us[func[l]][l].append(u)
+    combos, fallback = [], []
+    for f, per_loop in sorted(us.items()):
+        if len(per_loop) < 2:
+            continue
+        n = math.prod(len(v) for v in per_loop.values())
+        if n > max_combos:
+            fallback.append((f, n))
+            continue
+        loops = sorted(per_loop)
+        combos += [list(zip(loops, c)) for c in itertools.product(*(per_loop[l] for l in loops))]
+    return combos, fallback
+
+
+def _assignment(row: dict) -> dict:
+    """{loop: U} that a config sets: one loop, a combination ("3:2 4:16"), or none."""
+    if row["loop"]:
+        return {int(row["loop"]): int(row["U"])}
+    return {int(l): int(u) for l, u in (p.split(":") for p in (row.get("combo") or "").split())}
+
+
+def build(tc: Toolchain, cfg: Config, out: Path, functions: str | None, extra: list,
+          max_combos: int = 64) -> Path:
     odir = out / "oracle"
     for d in ("decisions", "bin", "build"):
         (odir / d).mkdir(parents=True, exist_ok=True)
@@ -89,28 +130,37 @@ def build(tc: Toolchain, cfg: Config, out: Path, functions: str | None, extra: l
     pairs = candidates(out, functions)
     if not pairs:
         sys.exit(f"no loops to time in {out}; did the sweep run, and does --functions match?")
-    print(f"{cfg.bench.name}: {len({l for l, _ in pairs})} loops, {len(pairs)} (loop, U) configs",
-          file=sys.stderr)
+    combos, fallback = combinations(out, pairs, max_combos)
+    print(f"{cfg.bench.name}: {len({l for l, _ in pairs})} loops, {len(pairs)} (loop, U) configs, "
+          f"{len(combos)} combinations", file=sys.stderr)
+    for f, n in fallback:
+        print(f"{f}: {n} combinations > --max-combos {max_combos}; per-loop oracle only",
+              file=sys.stderr)
 
     def decisions_file(name: str, lines: list) -> Path:
         path = odir / "decisions" / f"{name}.txt"
         path.write_text("".join(f"{l} {u}\n" for l, u in lines))
         return path
 
-    configs = [("O3", None, None, None),
-               ("nounroll", None, None, decisions_file("nounroll", [(l["id"], 1) for l in loops]))]
-    configs += [(f"L{l}-U{u}", l, u, decisions_file(f"L{l}-U{u}", [(l, u)])) for l, u in pairs]
-    configs += [(Path(d).stem, None, None, Path(d).resolve()) for d in extra]
+    configs = [("O3", None, None, "", None),
+               ("nounroll", None, None, "",
+                decisions_file("nounroll", [(l["id"], 1) for l in loops]))]
+    configs += [(f"L{l}-U{u}", l, u, "", decisions_file(f"L{l}-U{u}", [(l, u)])) for l, u in pairs]
+    for combo in combos:
+        name = "+".join(f"L{l}-U{u}" for l, u in combo)
+        configs.append((name, None, None, " ".join(f"{l}:{u}" for l, u in combo),
+                        decisions_file(name, combo)))
+    configs += [(Path(d).stem, None, None, "", Path(d).resolve()) for d in extra]
 
     rows, first_with = [], {}
-    for name, loop, u, dec in configs:
+    for name, loop, u, combo, dec in configs:
         exe = odir / "bin" / name
         info = advisor.build(tc, cfg, out, dec, exe, bdir=odir / "build" / name)
         sha = hashlib.sha256(info["asm"].read_bytes()).hexdigest()
         same_as = first_with.setdefault(sha, name)
         if same_as != name:
             exe.unlink()  # identical code: time the first config's executable instead
-        rows.append({"config": name, "loop": loop, "U": u, "decisions": dec or "",
+        rows.append({"config": name, "loop": loop, "U": u, "combo": combo, "decisions": dec or "",
                      "exe": exe.relative_to(out) if same_as == name else "",
                      "text_bytes": info["text_bytes"], "asm_sha256": sha,
                      "same_as": "" if same_as == name else same_as})
@@ -243,7 +293,7 @@ def report(out: Path, runs_name: str, max_load: float | None, seed: int) -> Path
     rows, by_name = [], {}
     for c in configs:
         xs = times.get(c["same_as"] or c["config"], [])
-        row = {k: c[k] for k in ("config", "loop", "U", "same_as", "text_bytes")}
+        row = {k: c.get(k, "") for k in ("config", "loop", "U", "combo", "same_as", "text_bytes")}
         row["n"] = len(xs)
         if xs:
             lo, hi = _bootstrap_ratio(xs, o3, rng)
@@ -258,12 +308,18 @@ def report(out: Path, runs_name: str, max_load: float | None, seed: int) -> Path
     print(f"{summary}\nO3 median {o3_med:.4f} s over {len(o3)} runs"
           + (f"; {dropped} runs above load {max_load} dropped" if dropped else ""), file=sys.stderr)
     if runs_name != "runs.csv":
-        # Another session (combined oracle, advisors): compare whole configs only.
+        # Another session (the oracle's decisions, advisors): compare whole
+        # configs only, with headroom captured when the oracle beats O3 here.
+        orc = by_name.get("decisions-oracle", {})
+        headroom = 1 - float(orc["ratio_to_O3"]) if orc.get("n") else 0.0
         for row in rows:
             if row["n"] and row["config"] != "O3":
-                print(f"{row['config']:>24}: {float(row['ratio_to_O3']):.3f} x O3 time "
+                ratio = float(row["ratio_to_O3"])
+                captured = (f"  headroom captured {(1 - ratio) / headroom:.0%}"
+                            if headroom > 0 and row["config"].startswith("decisions-") else "")
+                print(f"{row['config']:>24}: {ratio:.3f} x O3 time "
                       f"[{float(row['ci_lo']):.3f}, {float(row['ci_hi']):.3f}]  "
-                      f".text {row['text_bytes']} B", file=sys.stderr)
+                      f".text {row['text_bytes']} B{captured}", file=sys.stderr)
         return summary
 
     o3_u = {}
@@ -277,13 +333,13 @@ def report(out: Path, runs_name: str, max_load: float | None, seed: int) -> Path
 
     print(f"{'loop':>4} {'O3 U':>5} {'best U':>6} {'time / O3':>10} {'95% CI':>17}  per-U time / O3",
           file=sys.stderr)
-    decisions = []
+    decisions = {}
     for loop in sorted(per_loop):
         cands = per_loop[loop]
         best = min(cands, key=lambda r: (float(r["median_s"]), int(r["U"])))
         significant = float(best["ci_hi"]) < 1.0
         if significant:
-            decisions.append(f"{loop} {best['U']}")
+            decisions[loop] = int(best["U"])
         per_u = "  ".join(f"U{r['U']}={float(r['ratio_to_O3']):.3f}"
                           for r in sorted(cands, key=lambda r: int(r["U"])))
         print(f"{loop:>4} {o3_u.get(loop, '-'):>5} {best['U']:>6} {float(best['ratio_to_O3']):>10.3f} "
@@ -293,9 +349,37 @@ def report(out: Path, runs_name: str, max_load: float | None, seed: int) -> Path
         nr = by_name["nounroll"]
         print(f"nounroll: {float(nr['ratio_to_O3']):.3f} x O3 time "
               f"[{float(nr['ci_lo']):.3f}, {float(nr['ci_hi']):.3f}]", file=sys.stderr)
-    print("* = whole CI below 1: goes into decisions-oracle.txt", file=sys.stderr)
+    print("* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function "
+          "has combinations", file=sys.stderr)
+
+    # A function with combinations: its oracle is the fastest of O3, its
+    # per-loop configs and its combinations, replacing the per-loop picks.
+    func = {l["id"]: l["function"] for l in json.loads((out / "loops.json").read_text())}
+    by_func = defaultdict(list)
+    for row in rows:
+        if row["combo"] and row.get("median_s"):
+            by_func[func[min(_assignment(row))]].append(row)
+    for f, combo_rows in sorted(by_func.items()):
+        f_loops = sorted({l for row in combo_rows for l in _assignment(row)})
+        cands = combo_rows + [by_name["O3"]] + [r for l in f_loops for r in per_loop.get(l, [])]
+        ranked = sorted(cands, key=lambda r: (float(r["median_s"]), int(r["text_bytes"]),
+                                              r["config"]))
+        best = ranked[0]
+        significant = best["config"] != "O3" and float(best["ci_hi"]) < 1.0
+        for l in f_loops:
+            decisions.pop(l, None)
+        if significant:
+            decisions.update(_assignment(best))
+        print(f"{f}: {len(combo_rows)} combinations of loops {f_loops}; fastest configs:",
+              file=sys.stderr)
+        for r in ranked[:5]:
+            print(f"{r['config']:>28}: {float(r['ratio_to_O3']):.3f} x O3 time "
+                  f"[{float(r['ci_lo']):.3f}, {float(r['ci_hi']):.3f}]"
+                  f"{'*' if r is best and significant else ' '} .text {r['text_bytes']} B",
+                  file=sys.stderr)
 
     path = out / "decisions-oracle.txt"
-    path.write_text("# measured oracle: per-loop best U where it beats -O3 (95% bootstrap CI)\n"
-                    + "".join(d + "\n" for d in decisions))
+    path.write_text("# measured oracle: best U per function's loop combination (else per loop) "
+                    "where it beats -O3 (95% bootstrap CI)\n"
+                    + "".join(f"{l} {u}\n" for l, u in sorted(decisions.items())))
     return path

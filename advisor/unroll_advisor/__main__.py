@@ -55,6 +55,9 @@ def main() -> None:
                     "if there are any, else all)")
     ob.add_argument("--decisions", nargs="*", default=[], type=Path,
                     help="also build these decisions files (e.g. an advisor's) as configs")
+    ob.add_argument("--max-combos", type=int, default=64,
+                    help="time every combination of U across a function's loops when there "
+                    "are at most this many (default 64); 0 for the per-loop oracle only")
     osub.add_parser("check", help="compare every config's output with -O0 (PolyBench, MEDIUM)")
     ot = osub.add_parser("time", help="interleaved, pinned timing runs; resumable")
     ot.add_argument("--rounds", type=int, default=30)
@@ -104,7 +107,8 @@ def main() -> None:
             cfg = Config.load(out)
             tc = toolchain(cfg.target, cfg.mcpu)
             if args.ocmd == "build":
-                print(oracle.build(tc, cfg, out, args.functions, args.decisions))
+                print(oracle.build(tc, cfg, out, args.functions, args.decisions,
+                                   args.max_combos))
             else:
                 print(oracle.check(tc, cfg, out))
     elif args.cmd == "decide":

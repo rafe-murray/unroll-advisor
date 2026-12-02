@@ -202,7 +202,7 @@ AVX-512, which Rosetta cannot run.
 
 ```sh
 python3 -m unroll_advisor sweep --polybench $PB --kernel gemm -o out/gemm
-python3 -m unroll_advisor oracle build  out/gemm   # + O3 and nounroll (every loop at U=1)
+python3 -m unroll_advisor oracle build  out/gemm   # + O3, nounroll (every loop at U=1), combinations
 python3 -m unroll_advisor oracle check  out/gemm   # MEDIUM + POLYBENCH_DUMP_ARRAYS vs -O0
 python3 -m unroll_advisor oracle time   out/gemm --rounds 30 --cpu 3   # resumable
 python3 -m unroll_advisor oracle report out/gemm [--max-load 8]
@@ -212,6 +212,13 @@ python3 -m unroll_advisor oracle time   out/gemm --only '^(O3|nounroll|decisions
 python3 -m unroll_advisor oracle report out/gemm --runs runs-final.csv
 ```
 
+- **Combinations.** Loops interact. On 2026-11-13, neither `gemm` kernel loop
+  beat `-O3` on its own, but the two together at U=16 did. So `build` also
+  makes one config for every combination of U across a function's loops,
+  such as `L3-U16+L4-U16`, when that function has at least two loops and at
+  most `--max-combos` combinations (default 64; `gemm` has 5 x 5 = 25). A
+  function with more combinations keeps the per-loop oracle, and `build`
+  names it.
 - **`time`.** Each round runs every config once, in a new random order, so
   load drift on the shared server affects all configs alike. Each run records
   the `POLYBENCH_TIME` kernel time, the wall time and the 1-minute load
@@ -221,19 +228,24 @@ python3 -m unroll_advisor oracle report out/gemm --runs runs-final.csv
   one executable (the `same_as` column) and are timed once.
 - **`report`.** For each config it gives the median time, and the ratio to
   `O3` with a 95% bootstrap CI. For each loop it shows the time at every U
-  and picks the best U. A loop goes into `decisions-oracle.txt` only if its
-  best config beats `O3` with the whole CI below 1; every other loop keeps
-  `-O3`'s choice. Only the main session (`runs.csv`) produces this per-loop
-  table and the decisions file; other sessions compare whole configs.
+  and picks the best U. In a function with combinations, the oracle is the
+  fastest of `O3`, the function's per-loop configs and its combinations. It
+  goes into `decisions-oracle.txt` only if the whole CI is below 1. In any
+  other function, each loop goes in only if its own best config beats `O3`
+  with the whole CI below 1. Every other loop keeps `-O3`'s choice. Only the
+  main session (`runs.csv`) writes these tables and the decisions file. Other
+  sessions compare whole configs. When `decisions-oracle` beats `O3` in such
+  a session, each `decisions-*` config also gets its headroom captured,
+  (1 − ratio) / (1 − oracle's ratio).
 
 Files written under `<out>/oracle/`:
 
 | File | Contents |
 | :-- | :-- |
-| `configs.csv` | config, loop, U, decisions file, executable, `.text` bytes, assembly hash, `same_as` |
+| `configs.csv` | config, loop, U, combination (`3:16 4:16`), decisions file, executable, `.text` bytes, assembly hash, `same_as` |
 | `check.csv` | config, whether its output matches `-O0`, exit code |
 | `runs[-<session>].csv` | round, config, kernel seconds, wall seconds, load average, host, time |
-| `summary[-<session>].csv` | per config: runs, median, ratio to `O3`, CI, `.text` bytes |
+| `summary[-<session>].csv` | per config: loop, U, combination, runs, median, ratio to `O3`, CI, `.text` bytes |
 
 ## Adding a model
 
