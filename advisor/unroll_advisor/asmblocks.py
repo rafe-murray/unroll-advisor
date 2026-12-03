@@ -27,6 +27,10 @@ _INST = re.compile(r"^\s+[^\s.#]")
 # ELF .LBB0_3 / .L.str.5, Mach-O LBB0_3 / L_.str.5
 _JMP = re.compile(r"^jmp\s+\.?L(BB\d+_\d+)$")
 _LOCAL_SYM = re.compile(r"(?<![\w$%.])\.?L[\w.$]+")
+_JUMP = re.compile(r"^\s*j[a-z]*\b")
+_ENCODING = re.compile(r"#\s*encoding:\s*\[([^\]]*)\]")
+# Legacy prefixes that may precede an EVEX instruction (segment, address size).
+_EVEX_OK_PREFIXES = {0x26, 0x2E, 0x36, 0x3E, 0x64, 0x65, 0x67}
 
 
 @dataclass
@@ -131,3 +135,28 @@ def encode(tc: Toolchain, asm: str, workdir: Path) -> bytes:
                "-filetype=obj", src, "-o", obj])
     tc.output([tc.tool("llvm-objcopy"), "-O", "binary", "--only-section=.text", obj, raw])
     return raw.read_bytes()
+
+
+def is_jump(inst: str) -> bool:
+    return bool(_JUMP.match(inst))
+
+
+def inst_encodings(tc: Toolchain, asm: str) -> list:
+    """(instruction, encoding) for each instruction of a block, from llvm-mc
+    -show-encoding. A byte that waits on a fixup (a branch or constant-pool
+    displacement) is None; branches are shown in their short form."""
+    out = tc.output([tc.tool("llvm-mc"), f"-triple={BLOCK_TRIPLE}", f"-mcpu={tc.mcpu}",
+                     "-show-encoding", "-"], input=to_top_label(asm))
+    encs = []
+    for line in out.splitlines():
+        if m := _ENCODING.search(line):
+            enc = [int(b, 16) if b.strip().startswith("0x") else None
+                   for b in m.group(1).split(",")]
+            encs.append((line.split("#", 1)[0].strip(), enc))
+    return encs
+
+
+def is_evex(enc: list) -> bool:
+    """In 64-bit mode an opcode byte of 0x62 is always the EVEX escape."""
+    op = next((b for b in enc if b not in _EVEX_OK_PREFIXES), None)
+    return op == 0x62

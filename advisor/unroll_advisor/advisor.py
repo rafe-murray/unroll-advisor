@@ -8,7 +8,8 @@ sweep   Compile one variant per unroll factor U, with every tagged loop's main
         constant trip count, also combine the instances, weighted by the
         iterations each one runs. Output: <out>/predictions.csv.
 decide  U* = argmin_U  cycles per source iteration + lambda * bytes(main body),
-        per loop and model, using the combined cost when there is one.
+        per loop and model, using the combined cost when there is one, over
+        the factors whose main body the model scored or left out of range.
         Output: <out>/decisions-<model>[-l<lambda>].txt.
 build   Compile with a decisions file (or none, for the driver's own -O3).
 """
@@ -22,14 +23,15 @@ from collections import defaultdict
 from pathlib import Path
 
 from . import pipeline
-from .asmblocks import encode, find_loop_body, parse_asm
-from .models import ModelUnavailable
+from .asmblocks import encode, find_loop_body, inst_encodings, is_evex, is_jump, parse_asm
+from .models import OUT_OF_RANGE, ModelUnavailable
 from .pipeline import Config
 from .toolchain import Toolchain
 
 FIELDS = ["loop", "variant", "U", "role", "applied_U", "model", "cycles_per_iter",
           "cycles_per_orig_iter", "weighted_cycles_per_orig_iter", "coverage",
-          "pre_step", "elements", "iterations", "insts", "bytes", "blocks", "instance",
+          "pre_step", "elements", "iterations", "insts", "bytes", "blocks", "bhive_insts",
+          "bhive_bytes", "evex", "instance",
           "vectorized", "loc_ok", "names_ok", "status"]
 
 # decide: scores within this fraction of the best count as ties.
@@ -142,8 +144,12 @@ def sweep(tc: Toolchain, cfg: Config, out: Path, models: list) -> Path:
                 name = f"L{loop['id']}" + ("" if inst is parts[0] else f"-{inst['role']}")
                 (vdir / "blocks" / f"{name}.s").write_text(body.text)
                 enc = encode(tc, body.text, vdir)
+                # The body as BHive would measure it: jumps stripped.
+                straight = [e for i, e in inst_encodings(tc, body.text) if not is_jump(i)]
                 loc = loop["loc"]
                 row.update(insts=len(body.insts), bytes=len(enc), blocks=len(body.blocks),
+                           bhive_insts=len(straight), bhive_bytes=sum(map(len, straight)),
+                           evex=sum(map(is_evex, straight)),
                            names_ok=body.names_ok,
                            loc_ok=body.loc_ok(loc["file"], loc["line"]) if loc else None)
                 rows.append({**row, "body": len(bodies)})
@@ -166,6 +172,9 @@ def _score(row: dict, models: list, scores: dict) -> list:
         cyc = scores[m.name][i]
         if cyc is None:  # outside the model's coverage, e.g. EVEX for Ithemal
             rows.append({**row, "model": m.name, "status": "unscored"})
+            continue
+        if cyc is OUT_OF_RANGE:  # scorable, but outside what the model is meant for
+            rows.append({**row, "model": m.name, "status": "out-of-range"})
             continue
         # Per source iteration: a trip covers pre_step x applied_U of them
         # (pre_step is VF x IC for a vector body). Without a pre_step, per
@@ -224,10 +233,14 @@ def decide(out: Path, model: str, lam: float) -> Path:
     cands: dict = defaultdict(list)
     o3: dict = {}
     partial: set = set()  # loops the model could not score at some U
+    out_of_range: dict = defaultdict(set)  # loop -> U left out by design
     with (out / "predictions.csv").open() as f:
         for r in csv.DictReader(f):
             if r["model"] == model and r["status"] == "unscored" and r["variant"] != "O3":
                 partial.add(int(r["loop"]))
+            if (r["model"] == model and r["status"] == "out-of-range" and r["variant"] != "O3"
+                    and (r.get("role") or "main") == "main" and r["applied_U"] == r["U"]):
+                out_of_range[int(r["loop"])].add(int(r["U"]))
             if r["model"] != model or r["status"] != "ok" or (r.get("role") or "main") != "main":
                 continue
             loop = int(r["loop"])
@@ -255,6 +268,12 @@ def decide(out: Path, model: str, lam: float) -> Path:
         print(f"loop {loop}: '{model}' could not score every U; left at -O3's choice",
               file=sys.stderr)
         del best[loop]
+    # Unlike unscored bodies, out-of-range ones are left out on purpose: U* is
+    # chosen among the factors the model is meant for.
+    for loop in sorted(out_of_range.keys() - partial):
+        us = ",".join(map(str, sorted(out_of_range[loop])))
+        what = "chose among the rest" if loop in best else "left at -O3's choice"
+        print(f"loop {loop}: U={us} out of '{model}' range; {what}", file=sys.stderr)
     if not best:
         sys.exit(f"no usable '{model}' predictions in {out / 'predictions.csv'}")
 

@@ -121,7 +121,8 @@ Files written to the output directory:
 | `config.json` | benchmark, target, CPU, factors |
 | `loops.json` | tagged loops: ID, function, source line |
 | `<variant>/` (`O3`, `U1`…`U16`) | `variant.s`, `report.json`, `remarks.yaml` (loop-unroll remarks), `blocks/L<id>.s` (main body) and `blocks/L<id>-<role>.s` |
-| `predictions.csv` | per loop, variant, instance and model: role, applied factor, pre-unroll step, source iterations and trips, cycles per iteration and per source iteration, the weighted cost and coverage (main rows), instructions, bytes, block count, cross-checks, status (`ok`, `absent` = no main instance left, `fully-unrolled`, `not-in-asm`, `unscored` = outside the model's coverage) |
+| `predictions.csv` | per loop, variant, instance and model: role, applied factor, pre-unroll step, source iterations and trips, cycles per iteration and per source iteration, the weighted cost and coverage (main rows), instructions, bytes, block count, the instructions and bytes with jumps stripped (`bhive_insts`, `bhive_bytes`: the block as BHive measures it), EVEX-encoded instructions (`evex`), cross-checks, status (`ok`, `absent` = no main instance left, `fully-unrolled`, `not-in-asm`, `unscored` = outside the model's coverage, `out-of-range` = left out by design) |
+| `coverage.csv` | from `coverage`: per model and BHive size class, bodies scored, unscored with and without EVEX, out of range, and saturated |
 | `timings.csv` | `opt`/`llc` time per variant |
 | `decisions-*.txt` | the advisor's U* per loop |
 
@@ -152,7 +153,8 @@ python3 -m unroll_advisor decide out/gemm --model ithemal
 - **One container run per sweep.** Starting the container under emulation
   dominates the cost, so all bodies go to `predict.sh` in a single batch.
 - **Coverage.** Ithemal's tokenizer (DynamoRIO 7.0) cannot decode EVEX, so a
-  body with AVX-512 instructions comes back `unscored`. `decide` leaves a loop
+  body with AVX-512 instructions comes back `unscored`. So does any block with a
+  `call` (BHive has none), such as `print_array`'s `fprintf` loop. `decide` leaves a loop
   that is unscored at any U out of the decisions file, so it keeps `-O3`'s
   choice, instead of picking U* among only the scored factors.
 - **Saturation.** Ithemal's prediction levels off at about 22 cycles, whatever
@@ -160,6 +162,35 @@ python3 -m unroll_advisor decide out/gemm --model ithemal
   and 21.8 cycles. BHive blocks are short (median 15 bytes, p99 147), while
   U=8 and U=16 bodies run to 600–1900 bytes, so T(B_U)/U falls like 22/U and
   Ithemal favours the largest U. On gemm it picks U=16 for both kernel loops.
+- **In range: `ithemal-147`.** The same model, scoring only bodies of at most
+  147 bytes with the jumps stripped (`bhive_bytes`), the p99 of BHive's 314,876
+  Skylake blocks. Larger bodies are `out-of-range`, and `decide` picks U* among
+  the factors whose main body is in range. This differs from `unscored`: an
+  EVEX gap would bias U*, but a size limit is the point of the variant. A loop
+  with no in-range factor keeps `-O3`'s choice. With both models in one
+  sweep, Ithemal runs once and `ithemal-147` reuses its predictions.
+
+`coverage` reports both problems as results:
+
+```sh
+python3 -m unroll_advisor sweep ... --models mca,ithemal,ithemal-147 -o out/gemm
+python3 -m unroll_advisor decide out/gemm --model ithemal-147
+python3 -m unroll_advisor coverage out/gemm                    # -> out/gemm/coverage.csv
+python3 -m unroll_advisor coverage out/* --csv coverage-all.csv  # several sweeps, with a total
+```
+
+It counts the bodies of the U variants (`O3` repeats one of them), split at
+147 B. A body is *unscored because of EVEX* if the model failed on it and
+`llvm-mc` encodes at least one of its instructions with the EVEX escape (0x62).
+That covers AVX-512VL forms on `xmm`/`ymm` too, not just `zmm`. A prediction
+is *saturated* if it is below `bhive_insts / 4` cycles. Skylake and Cascade
+Lake rename at most 4 fused-domain uops a cycle, and every instruction takes a
+slot (with the jumps stripped, nothing macro-fuses), so no block can run
+faster. `llvm-mca` trips it too, but only slightly (0.87–0.99 of the bound on
+PolyBench), because its Cascade Lake model dispatches 6 uops a cycle. Ithemal
+goes as low as 0.20, from its ceiling. `at_ceiling` counts predictions within
+5% of Ithemal's ~22 cycles: that's an upper bound on saturation, as a block may
+really take that long, where `saturated` is a lower one.
 
 ## uiCA
 

@@ -1,0 +1,34 @@
+vmovupd	-115232(%rax,%r10,8), %ymm4
+vmovupd	-32(%rax,%r10,8), %ymm5
+vfmadd231pd	%ymm2, %ymm4, %ymm5
+vaddpd	-230432(%rax,%r10,8), %ymm5, %ymm5
+vmovupd	-114272(%rax,%r10,8), %ymm6
+vfmadd231pd	%ymm2, %ymm4, %ymm6
+vaddpd	-116192(%rax,%r10,8), %ymm6, %ymm6
+vmulpd	%ymm3, %ymm6, %ymm6
+vmovupd	-115224(%rax,%r10,8), %ymm7
+vfmadd231pd	%ymm2, %ymm4, %ymm7
+vaddpd	-115240(%rax,%r10,8), %ymm7, %ymm7
+vfmadd231pd	%ymm5, %ymm3, %ymm6
+vfmadd213pd	%ymm6, %ymm3, %ymm7
+vaddpd	%ymm7, %ymm4, %ymm4
+vmovupd	%ymm4, -32(%rcx,%r10,8)
+cmpq	$112, %r10
+je	LBB0_17
+vmovupd	-115200(%rax,%r10,8), %ymm4
+vmovupd	(%rax,%r10,8), %ymm5
+vfmadd231pd	%ymm2, %ymm4, %ymm5
+vaddpd	-230400(%rax,%r10,8), %ymm5, %ymm5
+vmovupd	-114240(%rax,%r10,8), %ymm6
+vfmadd231pd	%ymm2, %ymm4, %ymm6
+vaddpd	-116160(%rax,%r10,8), %ymm6, %ymm6
+vmulpd	%ymm3, %ymm6, %ymm6
+vmovupd	-115192(%rax,%r10,8), %ymm7
+vfmadd231pd	%ymm2, %ymm4, %ymm7
+vaddpd	-115208(%rax,%r10,8), %ymm7, %ymm7
+vfmadd231pd	%ymm5, %ymm3, %ymm6
+vfmadd213pd	%ymm6, %ymm3, %ymm7
+vaddpd	%ymm7, %ymm4, %ymm4
+vmovupd	%ymm4, (%rcx,%r10,8)
+addq	$8, %r10
+jmp	LBB0_16
