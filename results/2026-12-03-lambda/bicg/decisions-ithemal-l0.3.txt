@@ -1,0 +1,2 @@
+# model=ithemal lambda=0.3; '<loop id> <U>', read by unroll-advisor-apply
+3 1

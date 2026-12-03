@@ -241,6 +241,8 @@ python3 -m unroll_advisor oracle report out/gemm [--max-load 8]
 python3 -m unroll_advisor oracle build  out/gemm --decisions out/gemm/decisions-oracle.txt out/gemm/decisions-mca.txt
 python3 -m unroll_advisor oracle time   out/gemm --only '^(O3|nounroll|decisions-.*)$' --runs runs-final.csv
 python3 -m unroll_advisor oracle report out/gemm --runs runs-final.csv
+# Decisions files only (e.g. a lambda sweep), in a copy of the sweep directory:
+python3 -m unroll_advisor oracle build  out/gemm-l --no-sweep --decisions out/gemm-l/decisions-mca-l*.txt
 ```
 
 - **Combinations.** Loops interact. On 2026-11-13, neither `gemm` kernel loop

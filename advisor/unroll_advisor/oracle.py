@@ -7,7 +7,8 @@ build   After a sweep, compile one executable per (loop, U) that changes only
         (5 x 5 = 25 for gemm's two kernel loops), also one executable per
         combination of U across those loops, so interactions are measured.
         Configs whose assembly is identical share one executable and are timed
-        once. Output: <out>/oracle/configs.csv, bin/, build/.
+        once. --no-sweep builds only O3, nounroll and the --decisions files.
+        Output: <out>/oracle/configs.csv, bin/, build/.
 check   Rebuild every distinct config at the MEDIUM dataset with
         POLYBENCH_DUMP_ARRAYS and compare the dump with an -O0 reference.
         Output: <out>/oracle/check.csv.
@@ -122,15 +123,15 @@ def _assignment(row: dict) -> dict:
 
 
 def build(tc: Toolchain, cfg: Config, out: Path, functions: str | None, extra: list,
-          max_combos: int = 64) -> Path:
+          max_combos: int = 64, sweep: bool = True) -> Path:
     odir = out / "oracle"
     for d in ("decisions", "bin", "build"):
         (odir / d).mkdir(parents=True, exist_ok=True)
     loops = json.loads((out / "loops.json").read_text())
-    pairs = candidates(out, functions)
-    if not pairs:
+    pairs = candidates(out, functions) if sweep else []
+    if sweep and not pairs:
         sys.exit(f"no loops to time in {out}; did the sweep run, and does --functions match?")
-    combos, fallback = combinations(out, pairs, max_combos)
+    combos, fallback = combinations(out, pairs, max_combos) if sweep else ([], [])
     print(f"{cfg.bench.name}: {len({l for l, _ in pairs})} loops, {len(pairs)} (loop, U) configs, "
           f"{len(combos)} combinations", file=sys.stderr)
     for f, n in fallback:
