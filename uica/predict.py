@@ -43,12 +43,18 @@ def score(arch: str, hexblock: str) -> str:
     return repr(uiCA.runSimulation(disas, cfg, 0, "diff", False, False, False, 10, 500))
 
 
+def quiet_stdout() -> None:
+    # XED writes decode errors to fd 1 from C (every EVEX block on SKL), which
+    # would interleave with, and corrupt, the result lines the parent prints.
+    os.dup2(2, 1)
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(f"usage: {sys.argv[0]} ARCH < blocks.hex")
     arch = sys.argv[1]
     blocks = [line.strip() for line in sys.stdin if line.strip()]
-    with ProcessPoolExecutor(os.cpu_count()) as pool:
+    with ProcessPoolExecutor(os.cpu_count(), initializer=quiet_stdout) as pool:
         for h, tp in zip(blocks, pool.map(score, [arch] * len(blocks), blocks)):
             print(f"{h},{tp}", flush=True)
 
