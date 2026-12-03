@@ -1,0 +1,19 @@
+vmovups	(%r9,%rax,8), %ymm0
+vmovups	32(%r9,%rax,8), %ymm1
+vmovups	64(%r9,%rax,8), %ymm2
+vmovups	96(%r9,%rax,8), %ymm3
+vmovups	%ymm0, -224(%r15,%rax,8)
+vmovups	%ymm1, -192(%r15,%rax,8)
+vmovups	%ymm2, -160(%r15,%rax,8)
+vmovups	%ymm3, -128(%r15,%rax,8)
+vmovupd	128(%r9,%rax,8), %ymm0
+vmovupd	160(%r9,%rax,8), %ymm1
+vmovupd	192(%r9,%rax,8), %ymm2
+vmovups	224(%r9,%rax,8), %ymm3
+vmovupd	%ymm0, -96(%r15,%rax,8)
+vmovupd	%ymm1, -64(%r15,%rax,8)
+vmovupd	%ymm2, -32(%r15,%rax,8)
+vmovups	%ymm3, (%r15,%rax,8)
+addq	$32, %rax
+addq	$-2, %rcx
+jne	LBB0_20

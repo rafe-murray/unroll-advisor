@@ -1,0 +1,23 @@
+vmovsd	-72(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -72(%rdi,%r9,8)
+vmovsd	-64(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -64(%rdi,%r9,8)
+vmovsd	-56(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -56(%rdi,%r9,8)
+vmovsd	-48(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -48(%rdi,%r9,8)
+vmovsd	-40(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -40(%rdi,%r9,8)
+vmovsd	-32(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -32(%rdi,%r9,8)
+vmovsd	-24(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -24(%rdi,%r9,8)
+vmovsd	-16(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -16(%rdi,%r9,8)
+vmovsd	-8(%rsi,%r9,8), %xmm0
+vmovsd	%xmm0, -8(%rdi,%r9,8)
+vmovq	(%rsi,%r9,8), %xmm0
+vmovq	%xmm0, (%rdi,%r9,8)
+addq	$10, %r9
+cmpq	$2000, %r9
+jne	LBB0_35
