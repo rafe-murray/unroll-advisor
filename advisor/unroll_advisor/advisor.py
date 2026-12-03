@@ -228,8 +228,10 @@ def _write_csv(path: Path, fields: list, rows: list) -> None:
         w.writerows(rows)
 
 
-def decide(out: Path, model: str, lam: float) -> Path:
-    best: dict = {}
+def scored_rows(out: Path, model: str) -> tuple:
+    """The model's main-body rows per loop, one per candidate U; -O3's applied
+    factor per loop; the loops the model could not score at some U; and, per
+    loop, the U left out as out of the model's range."""
     cands: dict = defaultdict(list)
     o3: dict = {}
     partial: set = set()  # loops the model could not score at some U
@@ -251,11 +253,21 @@ def decide(out: Path, model: str, lam: float) -> Path:
             if r["applied_U"] != r["U"]:
                 continue
             cands[loop].append(r)
+    return cands, o3, partial, out_of_range
+
+
+def cost_key(rs: list) -> str:
+    """The cost over all of the loop's parts if every U has one, else the main
+    body's alone: never a mix of the two."""
+    return ("weighted_cycles_per_orig_iter"
+            if all(r.get("weighted_cycles_per_orig_iter") for r in rs) else "cycles_per_orig_iter")
+
+
+def decide(out: Path, model: str, lam: float) -> Path:
+    best: dict = {}
+    cands, o3, partial, out_of_range = scored_rows(out, model)
     for loop, rs in cands.items():
-        # The cost over all of the loop's parts if every U has one, else the
-        # main body's alone: never a mix of the two.
-        key = ("weighted_cycles_per_orig_iter"
-               if all(r.get("weighted_cycles_per_orig_iter") for r in rs) else "cycles_per_orig_iter")
+        key = cost_key(rs)
         scored = sorted((float(r[key]) + lam * int(r["bytes"]), int(r["U"]), float(r[key]))
                         for r in rs)
         # Ties (e.g. a latency-bound loop at every U) go to the smallest U

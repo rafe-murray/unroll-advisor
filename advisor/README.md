@@ -283,6 +283,27 @@ Files written under `<out>/oracle/`:
 | `runs[-<session>].csv` | round, config, kernel seconds, wall seconds, load average, host, time |
 | `summary[-<session>].csv` | per config: loop, U, combination, runs, median, ratio to `O3`, CI, `.text` bytes |
 
+### Ranking quality (Kendall τ)
+
+`tau` compares each model's ranking of a loop's U with the oracle's, after
+`oracle report`. The prediction at each U is the cost `decide` ranks by, and
+the measurement is the median time of `L<loop>-U<U>` in `summary.csv`.
+
+```sh
+python3 -m unroll_advisor tau out/gemm [--model mca] [--csv tau.csv]
+python3 -m unroll_advisor tau ../results/2026-11-30-polybench-9c0cc32/*/   # committed results work too
+```
+
+- **τ-b.** It corrects for ties. When a model predicts the same cost at every
+  U, as `llvm-mca` does for gemm, τ is undefined and shown as `-`. Configs
+  that share an executable (`same_as`) count as tied measurements.
+- **Summary.** For each model it gives the mean τ-b over the loops where τ is
+  defined. The pooled τ-b adds up concordant and discordant pairs within each
+  loop, never across loops, before it divides. It also counts the loops where
+  `decide`'s U* (λ = 0) is the U that measured fastest.
+- With 5 factors, each loop has only 10 pairs, so a loop's τ can only take a
+  few values and is noisy where the timing CIs overlap.
+
 ## Adding a model
 
 Subclass `ThroughputModel` in `unroll_advisor/models.py` and register it in
