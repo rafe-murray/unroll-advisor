@@ -1,0 +1,47 @@
+[
+  {
+    "blocks": 3,
+    "function": "kernel_doitgen",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/doitgen/doitgen.c",
+      "line": 77
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_doitgen",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/doitgen/doitgen.c",
+      "line": 80
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/doitgen/doitgen.c",
+      "line": 34
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/doitgen/doitgen.c",
+      "line": 37
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/doitgen/doitgen.c",
+      "line": 54
+    }
+  }
+]

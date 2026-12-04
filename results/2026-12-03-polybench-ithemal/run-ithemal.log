@@ -1,0 +1,2497 @@
++ [correlation] ua oracle build out/correlation --decisions out/correlation/decisions-mca.txt out/correlation/decisions-oracle.txt out/correlation/decisions-ithemal.txt out/correlation/decisions-ithemal-147.txt
+correlation: 4 loops, 20 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/O3: .text=2600 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/nounroll: .text=2680 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L1-U1: .text=2616 B  opt=0.71s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L1-U2: .text=2584 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L1-U4: .text=2520 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L1-U8: .text=2600 B  opt=0.03s llc=0.02s link=0.35s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L1-U16: .text=2728 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L2-U1: .text=2632 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L2-U2: .text=2520 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L2-U4: .text=2568 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L2-U8: .text=2680 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L2-U16: .text=2920 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L3-U1: .text=2536 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L3-U2: .text=2600 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L3-U4: .text=2792 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L3-U8: .text=3208 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L3-U16: .text=4024 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L4-U1: .text=2696 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L4-U2: .text=2776 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L4-U4: .text=2568 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L4-U8: .text=2680 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/L4-U16: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/decisions-mca: .text=3144 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/decisions-oracle: .text=2600 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/decisions-ithemal: .text=4760 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/bin/decisions-ithemal-147: .text=2760 B  opt=0.03s llc=0.02s link=0.03s
+26 configs, 23 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/configs.csv
++ [correlation] ua oracle check out/correlation
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/O3: .text=2344 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/nounroll: .text=2472 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L1-U1: .text=2424 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L1-U2: .text=2392 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L1-U4: .text=2328 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L1-U16: .text=2520 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L2-U1: .text=2392 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L2-U2: .text=2264 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L2-U4: .text=2312 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L2-U8: .text=2424 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L2-U16: .text=2648 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L3-U1: .text=2280 B  opt=0.36s llc=0.10s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L3-U4: .text=2536 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L3-U8: .text=2952 B  opt=0.03s llc=0.03s link=0.08s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L3-U16: .text=3768 B  opt=0.19s llc=0.28s link=0.07s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L4-U1: .text=2424 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L4-U2: .text=2504 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L4-U4: .text=2312 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L4-U8: .text=2440 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/L4-U16: .text=2648 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/decisions-mca: .text=2936 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/decisions-ithemal: .text=4552 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check/bin/decisions-ithemal-147: .text=2568 B  opt=0.03s llc=0.02s link=0.05s
+check: 23/23 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/check.csv
+STATIC OK [correlation]
++ [covariance] ua oracle build out/covariance --decisions out/covariance/decisions-mca.txt out/covariance/decisions-oracle.txt out/covariance/decisions-ithemal.txt out/covariance/decisions-ithemal-147.txt
+covariance: 3 loops, 15 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/O3: .text=2216 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/nounroll: .text=2184 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L1-U1: .text=2232 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L1-U2: .text=2200 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L1-U4: .text=2152 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L1-U8: .text=2216 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L1-U16: .text=2344 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L2-U1: .text=2104 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L2-U2: .text=2216 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L2-U4: .text=2440 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L2-U8: .text=2888 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L2-U16: .text=3816 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L3-U1: .text=2280 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L3-U2: .text=2136 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L3-U4: .text=2184 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L3-U8: .text=2296 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/L3-U16: .text=2520 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/decisions-mca: .text=2456 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/decisions-oracle: .text=2216 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/decisions-ithemal: .text=4232 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/bin/decisions-ithemal-147: .text=2040 B  opt=0.03s llc=0.03s link=0.04s
+21 configs, 18 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/configs.csv
++ [covariance] ua oracle check out/covariance
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/O3: .text=3224 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/nounroll: .text=1976 B  opt=0.03s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L1-U1: .text=3304 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L1-U2: .text=3256 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L1-U4: .text=3208 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L1-U16: .text=3400 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L2-U1: .text=1864 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L2-U4: .text=2200 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L2-U8: .text=2648 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L2-U16: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L3-U1: .text=3272 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L3-U2: .text=3144 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L3-U4: .text=3192 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L3-U8: .text=3304 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/L3-U16: .text=3512 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/decisions-mca: .text=2248 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/decisions-ithemal: .text=3688 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check/bin/decisions-ithemal-147: .text=1848 B  opt=0.03s llc=0.02s link=0.03s
+check: 18/18 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/check.csv
+STATIC OK [covariance]
++ [2mm] ua oracle build out/2mm --decisions out/2mm/decisions-mca.txt out/2mm/decisions-oracle.txt out/2mm/decisions-ithemal.txt out/2mm/decisions-ithemal-147.txt
+2mm: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/O3: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/nounroll: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L4-U1: .text=3016 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L4-U2: .text=2984 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L4-U4: .text=2888 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L4-U8: .text=3000 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L4-U16: .text=3160 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L5-U1: .text=2984 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L5-U2: .text=2984 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L5-U4: .text=2888 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L5-U8: .text=2984 B  opt=0.03s llc=0.51s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/L5-U16: .text=3144 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/decisions-mca: .text=3176 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/decisions-oracle: .text=2920 B  opt=0.21s llc=0.16s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/decisions-ithemal: .text=3384 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/bin/decisions-ithemal-147: .text=3064 B  opt=0.03s llc=0.03s link=0.04s
+16 configs, 15 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/configs.csv
++ [2mm] ua oracle check out/2mm
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/O3: .text=2744 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/nounroll: .text=2600 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L4-U1: .text=2744 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L4-U2: .text=2792 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L4-U4: .text=2712 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L4-U8: .text=2792 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L4-U16: .text=2968 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L5-U1: .text=2776 B  opt=0.04s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L5-U2: .text=2824 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L5-U4: .text=2728 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L5-U8: .text=2808 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/L5-U16: .text=2984 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/decisions-mca: .text=2984 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/decisions-ithemal: .text=3208 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check/bin/decisions-ithemal-147: .text=2760 B  opt=0.05s llc=0.02s link=0.04s
+check: 15/15 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/check.csv
+STATIC OK [2mm]
++ [3mm] ua oracle build out/3mm --decisions out/3mm/decisions-mca.txt out/3mm/decisions-oracle.txt out/3mm/decisions-ithemal.txt out/3mm/decisions-ithemal-147.txt
+3mm: 3 loops, 15 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/O3: .text=3224 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/nounroll: .text=3112 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L4-U1: .text=3288 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L4-U2: .text=3272 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L4-U4: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L4-U8: .text=3288 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L4-U16: .text=3480 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L5-U1: .text=3192 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L5-U2: .text=3256 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L5-U4: .text=3176 B  opt=0.03s llc=0.03s link=0.74s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L5-U8: .text=3256 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L5-U16: .text=3432 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L6-U1: .text=3192 B  opt=0.03s llc=0.03s link=0.75s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L6-U2: .text=3256 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L6-U4: .text=3176 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L6-U8: .text=3272 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/L6-U16: .text=3448 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/decisions-mca: .text=3368 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/decisions-oracle: .text=3224 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/decisions-ithemal: .text=3912 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/bin/decisions-ithemal-147: .text=3240 B  opt=0.04s llc=0.04s link=0.04s
+21 configs, 20 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/configs.csv
++ [3mm] ua oracle check out/3mm
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/O3: .text=3016 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/nounroll: .text=3064 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L4-U1: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L4-U2: .text=3080 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L4-U4: .text=3000 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L4-U8: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L4-U16: .text=3272 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L5-U1: .text=3112 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L5-U2: .text=3096 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L5-U4: .text=3000 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L5-U8: .text=3096 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L5-U16: .text=3272 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L6-U1: .text=3112 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L6-U2: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L6-U4: .text=3000 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L6-U8: .text=3096 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/L6-U16: .text=3256 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/decisions-mca: .text=3320 B  opt=0.03s llc=0.03s link=0.43s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/decisions-ithemal: .text=3768 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check/bin/decisions-ithemal-147: .text=3208 B  opt=0.03s llc=0.03s link=0.15s
+check: 20/20 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/check.csv
+STATIC OK [3mm]
++ [atax] ua oracle build out/atax --decisions out/atax/decisions-mca.txt out/atax/decisions-oracle.txt out/atax/decisions-ithemal.txt out/atax/decisions-ithemal-147.txt
+atax: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/O3: .text=2456 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/nounroll: .text=1976 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L3-U1: .text=2328 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L3-U2: .text=2344 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L3-U4: .text=2392 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L3-U8: .text=2472 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L3-U16: .text=2648 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L4-U1: .text=2344 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L4-U2: .text=2456 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L4-U4: .text=2696 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L4-U8: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/L4-U16: .text=4088 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/decisions-mca: .text=2040 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/decisions-oracle: .text=2456 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/decisions-ithemal: .text=4280 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/bin/decisions-ithemal-147: .text=2056 B  opt=0.02s llc=0.03s link=0.04s
+16 configs, 14 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/configs.csv
++ [atax] ua oracle check out/atax
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/O3: .text=2408 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/nounroll: .text=1880 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L3-U1: .text=2312 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L3-U2: .text=2360 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L3-U4: .text=2408 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L3-U8: .text=2488 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L3-U16: .text=2632 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L4-U1: .text=2280 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L4-U4: .text=2648 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L4-U8: .text=3112 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/L4-U16: .text=4040 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/decisions-mca: .text=1944 B  opt=0.02s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/decisions-ithemal: .text=4264 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check/bin/decisions-ithemal-147: .text=2056 B  opt=0.03s llc=0.03s link=0.04s
+check: 14/14 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/check.csv
+STATIC OK [atax]
++ [bicg] ua oracle build out/bicg --decisions out/bicg/decisions-mca.txt out/bicg/decisions-oracle.txt out/bicg/decisions-ithemal.txt out/bicg/decisions-ithemal-147.txt
+bicg: 1 loops, 5 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/O3: .text=1976 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/nounroll: .text=1944 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/L3-U1: .text=2024 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/L3-U2: .text=1976 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/L3-U4: .text=2088 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/L3-U8: .text=2312 B  opt=0.03s llc=0.02s link=0.62s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/L3-U16: .text=2712 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/decisions-mca: .text=2104 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/decisions-oracle: .text=1976 B  opt=0.02s llc=0.02s link=0.73s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/decisions-ithemal: .text=2712 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/bin/decisions-ithemal-147: .text=1848 B  opt=0.02s llc=0.03s link=0.04s
+11 configs, 8 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/configs.csv
++ [bicg] ua oracle check out/bicg
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check/bin/O3: .text=1960 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check/bin/nounroll: .text=1720 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check/bin/L3-U1: .text=1928 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check/bin/L3-U4: .text=2024 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check/bin/L3-U8: .text=2232 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check/bin/L3-U16: .text=2648 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check/bin/decisions-mca: .text=1880 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check/bin/decisions-ithemal-147: .text=1752 B  opt=0.03s llc=0.02s link=0.05s
+check: 8/8 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/check.csv
+STATIC OK [bicg]
++ [doitgen] ua oracle build out/doitgen --decisions out/doitgen/decisions-mca.txt out/doitgen/decisions-oracle.txt out/doitgen/decisions-ithemal.txt out/doitgen/decisions-ithemal-147.txt
+doitgen: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/O3: .text=4216 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/nounroll: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L0-U1: .text=4120 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L0-U2: .text=4232 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L0-U4: .text=4184 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L0-U8: .text=4376 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L0-U16: .text=4712 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L1-U1: .text=3592 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L1-U2: .text=3880 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L1-U4: .text=4312 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L1-U8: .text=4952 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/L1-U16: .text=5544 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/decisions-mca: .text=3448 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/decisions-oracle: .text=4216 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/decisions-ithemal: .text=6072 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/bin/decisions-ithemal-147: .text=3784 B  opt=0.04s llc=0.04s link=0.04s
+16 configs, 15 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/configs.csv
++ [doitgen] ua oracle check out/doitgen
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/O3: .text=6232 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/nounroll: .text=3976 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L0-U1: .text=6296 B  opt=0.32s llc=0.34s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L0-U2: .text=6216 B  opt=0.04s llc=0.05s link=0.60s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L0-U4: .text=6184 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L0-U8: .text=6376 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L0-U16: .text=6696 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L1-U1: .text=6168 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L1-U2: .text=6504 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L1-U4: .text=6664 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L1-U8: .text=6968 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/L1-U16: .text=7544 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/decisions-mca: .text=4296 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/decisions-ithemal: .text=8056 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check/bin/decisions-ithemal-147: .text=6488 B  opt=0.04s llc=0.04s link=0.04s
+check: 15/15 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/check.csv
+STATIC OK [doitgen]
++ [mvt] ua oracle build out/mvt --decisions out/mvt/decisions-mca.txt out/mvt/decisions-oracle.txt out/mvt/decisions-ithemal.txt out/mvt/decisions-ithemal-147.txt
+mvt: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/O3: .text=2168 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/nounroll: .text=2040 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L1-U1: .text=2168 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L1-U2: .text=2120 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L1-U4: .text=2072 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L1-U8: .text=2168 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L1-U16: .text=2312 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L2-U1: .text=2296 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L2-U2: .text=2184 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L2-U4: .text=2136 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L2-U8: .text=2232 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/L2-U16: .text=2392 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/decisions-mca: .text=2200 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/decisions-oracle: .text=2168 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/decisions-ithemal: .text=2536 B  opt=0.27s llc=0.27s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/bin/decisions-ithemal-147: .text=2200 B  opt=0.03s llc=0.03s link=0.06s
+16 configs, 14 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/configs.csv
++ [mvt] ua oracle check out/mvt
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/O3: .text=1960 B  opt=0.25s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/nounroll: .text=1848 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L1-U1: .text=1960 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L1-U2: .text=1912 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L1-U4: .text=1864 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L1-U16: .text=2104 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L2-U1: .text=2104 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L2-U2: .text=1992 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L2-U4: .text=1944 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L2-U8: .text=2040 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/L2-U16: .text=2200 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/decisions-mca: .text=2008 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/decisions-ithemal: .text=2344 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check/bin/decisions-ithemal-147: .text=2008 B  opt=0.02s llc=0.02s link=0.04s
+check: 14/14 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/check.csv
+STATIC OK [mvt]
++ [gemm] ua oracle build out/gemm --decisions out/gemm/decisions-mca.txt out/gemm/decisions-oracle.txt out/gemm/decisions-ithemal.txt out/gemm/decisions-ithemal-147.txt
+gemm: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/O3: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/nounroll: .text=2664 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L3-U1: .text=2840 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L3-U2: .text=2904 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L3-U4: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L3-U8: .text=3416 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L3-U16: .text=3912 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L4-U1: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L4-U2: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L4-U4: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L4-U8: .text=3640 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/L4-U16: .text=4616 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/decisions-mca: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/decisions-oracle: .text=2904 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/decisions-ithemal: .text=5720 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/bin/decisions-ithemal-147: .text=2696 B  opt=0.03s llc=0.02s link=0.04s
+16 configs, 13 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/configs.csv
++ [gemm] ua oracle check out/gemm
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/O3: .text=4696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/nounroll: .text=2504 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/L3-U1: .text=3768 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/L3-U4: .text=4024 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/L3-U8: .text=4344 B  opt=0.03s llc=0.28s link=0.56s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/L3-U16: .text=4696 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/L4-U1: .text=3464 B  opt=0.02s llc=0.03s link=0.24s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/L4-U4: .text=3816 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/L4-U8: .text=4168 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/L4-U16: .text=4696 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/decisions-mca: .text=2760 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/decisions-ithemal: .text=4696 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check/bin/decisions-ithemal-147: .text=2520 B  opt=0.03s llc=0.02s link=0.03s
+check: 13/13 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/check.csv
+STATIC OK [gemm]
++ [gemver] ua oracle build out/gemver --decisions out/gemver/decisions-mca.txt out/gemver/decisions-oracle.txt out/gemver/decisions-ithemal.txt out/gemver/decisions-ithemal-147.txt
+gemver: 4 loops, 20 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/O3: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/nounroll: .text=2552 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L1-U1: .text=2952 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L1-U2: .text=3016 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L1-U4: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L1-U8: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L1-U16: .text=4088 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L2-U1: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L2-U2: .text=3032 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L2-U4: .text=3000 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L2-U8: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L2-U16: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L3-U1: .text=2904 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L3-U2: .text=3016 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L3-U4: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L3-U8: .text=3672 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L3-U16: .text=4536 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L4-U1: .text=3032 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L4-U2: .text=3032 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L4-U4: .text=3000 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L4-U8: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/L4-U16: .text=3240 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/decisions-mca: .text=2616 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/decisions-oracle: .text=3016 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/decisions-ithemal: .text=6056 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/bin/decisions-ithemal-147: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+26 configs, 23 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/configs.csv
++ [gemver] ua oracle check out/gemver
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/O3: .text=2792 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/nounroll: .text=2312 B  opt=0.47s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L1-U1: .text=2744 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L1-U4: .text=2936 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L1-U8: .text=3256 B  opt=0.34s llc=0.30s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L1-U16: .text=3880 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L2-U1: .text=2776 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L2-U2: .text=2808 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L2-U4: .text=2760 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L2-U8: .text=2856 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L2-U16: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L3-U1: .text=2712 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L3-U4: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L3-U8: .text=3448 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L3-U16: .text=4344 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L4-U1: .text=2760 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L4-U2: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L4-U4: .text=2776 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L4-U8: .text=2856 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/L4-U16: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/decisions-mca: .text=2376 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/decisions-ithemal: .text=5864 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check/bin/decisions-ithemal-147: .text=2712 B  opt=0.03s llc=0.03s link=0.04s
+check: 23/23 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/check.csv
+STATIC OK [gemver]
++ [gesummv] ua oracle build out/gesummv --decisions out/gesummv/decisions-mca.txt out/gesummv/decisions-oracle.txt out/gesummv/decisions-ithemal.txt out/gesummv/decisions-ithemal-147.txt
+gesummv: 1 loops, 5 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/O3: .text=1992 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/nounroll: .text=1736 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/L1-U1: .text=1928 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/L1-U2: .text=1992 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/L1-U4: .text=2088 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/L1-U8: .text=2280 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/L1-U16: .text=2680 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/decisions-mca: .text=1800 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/decisions-oracle: .text=1992 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/decisions-ithemal: .text=2680 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/bin/decisions-ithemal-147: .text=1992 B  opt=0.03s llc=0.02s link=0.04s
+11 configs, 7 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/configs.csv
++ [gesummv] ua oracle check out/gesummv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/check/bin/O3: .text=1800 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/check/bin/nounroll: .text=1528 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/check/bin/L1-U1: .text=1736 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/check/bin/L1-U4: .text=1928 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/check/bin/L1-U8: .text=2136 B  opt=0.03s llc=0.02s link=0.32s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/check/bin/L1-U16: .text=2552 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/check/bin/decisions-mca: .text=1592 B  opt=0.02s llc=0.02s link=0.04s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/check.csv
+STATIC OK [gesummv]
++ [symm] ua oracle build out/symm --decisions out/symm/decisions-mca.txt out/symm/decisions-oracle.txt out/symm/decisions-ithemal.txt out/symm/decisions-ithemal-147.txt
+symm: 1 loops, 5 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/O3: .text=3208 B  opt=0.19s llc=0.35s link=0.34s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/nounroll: .text=2872 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/L3-U1: .text=3080 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/L3-U2: .text=3208 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/L3-U4: .text=3352 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/L3-U8: .text=3544 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/L3-U16: .text=3960 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/decisions-mca: .text=3144 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/decisions-oracle: .text=3208 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/decisions-ithemal: .text=3960 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/bin/decisions-ithemal-147: .text=3080 B  opt=0.04s llc=0.03s link=0.04s
+11 configs, 7 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/configs.csv
++ [symm] ua oracle check out/symm
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/check/bin/O3: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/check/bin/nounroll: .text=2648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/check/bin/L3-U1: .text=2840 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/check/bin/L3-U4: .text=3160 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/check/bin/L3-U8: .text=3368 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/check/bin/L3-U16: .text=3768 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/check/bin/decisions-mca: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/check.csv
+STATIC OK [symm]
++ [syr2k] ua oracle build out/syr2k --decisions out/syr2k/decisions-mca.txt out/syr2k/decisions-oracle.txt out/syr2k/decisions-ithemal.txt out/syr2k/decisions-ithemal-147.txt
+syr2k: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/O3: .text=3224 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/nounroll: .text=2984 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L2-U1: .text=3224 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L2-U2: .text=3368 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L2-U4: .text=3608 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L2-U8: .text=3896 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L2-U16: .text=4472 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L3-U1: .text=3224 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L3-U2: .text=3480 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L3-U4: .text=3672 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L3-U8: .text=4008 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/L3-U16: .text=4648 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/decisions-mca: .text=4664 B  opt=0.03s llc=0.47s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/decisions-oracle: .text=3224 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/decisions-ithemal: .text=4472 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/bin/decisions-ithemal-147: .text=3224 B  opt=0.68s llc=0.06s link=0.05s
+16 configs, 11 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/configs.csv
++ [syr2k] ua oracle check out/syr2k
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/O3: .text=3096 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/nounroll: .text=2824 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/L2-U2: .text=3256 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/L2-U4: .text=3480 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/L2-U8: .text=3768 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/L2-U16: .text=4344 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/L3-U2: .text=3352 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/L3-U4: .text=3560 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/L3-U8: .text=3880 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/L3-U16: .text=4520 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check/bin/decisions-mca: .text=4488 B  opt=0.03s llc=0.04s link=0.04s
+check: 11/11 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/check.csv
+STATIC OK [syr2k]
++ [syrk] ua oracle build out/syrk --decisions out/syrk/decisions-mca.txt out/syrk/decisions-oracle.txt out/syrk/decisions-ithemal.txt out/syrk/decisions-ithemal-147.txt
+syrk: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/O3: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/nounroll: .text=2792 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L2-U1: .text=2808 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L2-U2: .text=2936 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L2-U4: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L2-U8: .text=3496 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L2-U16: .text=4072 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L3-U1: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L3-U2: .text=3192 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L3-U4: .text=3576 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L3-U8: .text=4216 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/L3-U16: .text=5496 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/decisions-mca: .text=3768 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/decisions-oracle: .text=2808 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/decisions-ithemal: .text=4072 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/bin/decisions-ithemal-147: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+16 configs, 11 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/configs.csv
++ [syrk] ua oracle check out/syrk
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/O3: .text=2632 B  opt=0.04s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/nounroll: .text=2616 B  opt=0.52s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/L2-U2: .text=2792 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/L2-U4: .text=3016 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/L2-U8: .text=3304 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/L2-U16: .text=3880 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/L3-U2: .text=3032 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/L3-U4: .text=3416 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/L3-U8: .text=4056 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/L3-U16: .text=5336 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check/bin/decisions-mca: .text=3624 B  opt=0.04s llc=0.05s link=0.05s
+check: 11/11 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/check.csv
+STATIC OK [syrk]
++ [trmm] ua oracle build out/trmm --decisions out/trmm/decisions-mca.txt out/trmm/decisions-oracle.txt out/trmm/decisions-ithemal.txt out/trmm/decisions-ithemal-147.txt
+trmm: 1 loops, 5 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/O3: .text=2520 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/nounroll: .text=2184 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/L2-U1: .text=2456 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/L2-U2: .text=2344 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/L2-U4: .text=2520 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/L2-U8: .text=2616 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/L2-U16: .text=2808 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/decisions-mca: .text=2456 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/decisions-oracle: .text=2520 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/decisions-ithemal: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/bin/decisions-ithemal-147: .text=2456 B  opt=0.03s llc=0.03s link=0.04s
+11 configs, 7 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/configs.csv
++ [trmm] ua oracle check out/trmm
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/check/bin/O3: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/check/bin/nounroll: .text=2776 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/check/bin/L2-U1: .text=3112 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/check/bin/L2-U2: .text=2904 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/check/bin/L2-U8: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/check/bin/L2-U16: .text=3480 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/check/bin/decisions-mca: .text=3048 B  opt=0.03s llc=0.03s link=0.04s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/check.csv
+STATIC OK [trmm]
++ [cholesky] ua oracle build out/cholesky --decisions out/cholesky/decisions-mca.txt out/cholesky/decisions-oracle.txt out/cholesky/decisions-ithemal.txt out/cholesky/decisions-ithemal-147.txt
+cholesky: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/O3: .text=3464 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/nounroll: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L5-U1: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L5-U2: .text=3400 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L5-U4: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L5-U8: .text=3544 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L5-U16: .text=3704 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L6-U1: .text=3272 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L6-U2: .text=3304 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L6-U4: .text=3384 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L6-U8: .text=3464 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/L6-U16: .text=3608 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/decisions-mca: .text=4344 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/decisions-oracle: .text=3464 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/decisions-ithemal: .text=4488 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/bin/decisions-ithemal-147: .text=3080 B  opt=0.04s llc=0.04s link=0.04s
+16 configs, 13 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/configs.csv
++ [cholesky] ua oracle check out/cholesky
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/O3: .text=4632 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/nounroll: .text=2824 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/L5-U1: .text=4600 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/L5-U2: .text=4552 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/L5-U8: .text=4712 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/L5-U16: .text=4872 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/L6-U1: .text=4408 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/L6-U2: .text=4456 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/L6-U4: .text=4536 B  opt=0.57s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/L6-U16: .text=4776 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/decisions-mca: .text=4152 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/decisions-ithemal: .text=4328 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check/bin/decisions-ithemal-147: .text=2904 B  opt=0.04s llc=0.03s link=0.04s
+check: 13/13 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/check.csv
+STATIC OK [cholesky]
++ [durbin] ua oracle build out/durbin --decisions out/durbin/decisions-mca.txt out/durbin/decisions-oracle.txt out/durbin/decisions-ithemal.txt out/durbin/decisions-ithemal-147.txt
+durbin: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/O3: .text=2168 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/nounroll: .text=1672 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L1-U1: .text=1768 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L1-U2: .text=1896 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L1-U4: .text=2008 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L1-U8: .text=2152 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L1-U16: .text=2504 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L2-U1: .text=2168 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L2-U2: .text=2488 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L2-U4: .text=2872 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L2-U8: .text=3320 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/L2-U16: .text=4312 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/decisions-mca: .text=4008 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/decisions-oracle: .text=2168 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/decisions-ithemal: .text=4376 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/bin/decisions-ithemal-147: .text=1912 B  opt=0.03s llc=0.03s link=0.04s
+16 configs, 14 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/configs.csv
++ [durbin] ua oracle check out/durbin
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/O3: .text=1976 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/nounroll: .text=1464 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L1-U1: .text=1608 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L1-U2: .text=1720 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L1-U4: .text=1800 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L1-U8: .text=1976 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L1-U16: .text=2280 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L2-U2: .text=2296 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L2-U4: .text=2648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L2-U8: .text=3144 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/L2-U16: .text=4136 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/decisions-mca: .text=3816 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/decisions-ithemal: .text=4216 B  opt=0.03s llc=0.04s link=0.51s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check/bin/decisions-ithemal-147: .text=1688 B  opt=0.04s llc=0.03s link=0.06s
+check: 14/14 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/check.csv
+STATIC OK [durbin]
++ [gramschmidt] ua oracle build out/gramschmidt --decisions out/gramschmidt/decisions-mca.txt out/gramschmidt/decisions-oracle.txt out/gramschmidt/decisions-ithemal.txt out/gramschmidt/decisions-ithemal-147.txt
+gramschmidt: 4 loops, 20 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/O3: .text=3800 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/nounroll: .text=2888 B  opt=0.32s llc=0.36s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L2-U1: .text=3672 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L2-U2: .text=3688 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L2-U4: .text=3720 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L2-U8: .text=3768 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L2-U16: .text=3880 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L3-U1: .text=3656 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L3-U2: .text=3688 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L3-U4: .text=3784 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L3-U8: .text=3944 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L3-U16: .text=4248 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L4-U1: .text=3656 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L4-U2: .text=3720 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L4-U4: .text=3752 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L4-U8: .text=3880 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L4-U16: .text=4104 B  opt=0.04s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L5-U1: .text=3560 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L5-U2: .text=3624 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L5-U4: .text=3752 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L5-U8: .text=3992 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/L5-U16: .text=4456 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/decisions-mca: .text=5640 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/decisions-oracle: .text=3880 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/decisions-ithemal: .text=4184 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/bin/decisions-ithemal-147: .text=3592 B  opt=0.03s llc=0.03s link=0.04s
+26 configs, 25 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/configs.csv
++ [gramschmidt] ua oracle check out/gramschmidt
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/O3: .text=3608 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/nounroll: .text=2696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L2-U1: .text=3480 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L2-U2: .text=3496 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L2-U4: .text=3528 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L2-U8: .text=3576 B  opt=0.15s llc=0.36s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L2-U16: .text=3688 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L3-U1: .text=3464 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L3-U2: .text=3512 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L3-U4: .text=3608 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L3-U8: .text=3752 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L3-U16: .text=4056 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L4-U1: .text=3480 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L4-U2: .text=3528 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L4-U4: .text=3560 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L4-U8: .text=3688 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L4-U16: .text=3912 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L5-U1: .text=3384 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L5-U2: .text=3448 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L5-U4: .text=3576 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L5-U8: .text=3816 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/L5-U16: .text=4280 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-mca: .text=5464 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-ithemal: .text=3992 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-ithemal-147: .text=3400 B  opt=0.04s llc=0.03s link=0.07s
+check: 25/25 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/check.csv
+STATIC OK [gramschmidt]
++ [lu] ua oracle build out/lu --decisions out/lu/decisions-mca.txt out/lu/decisions-oracle.txt out/lu/decisions-ithemal.txt out/lu/decisions-ithemal-147.txt
+lu: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/O3: .text=3432 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/nounroll: .text=3144 B  opt=0.05s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L5-U1: .text=3400 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L5-U2: .text=3352 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L5-U4: .text=3432 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L5-U8: .text=3512 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L5-U16: .text=3688 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L6-U1: .text=3368 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L6-U2: .text=3320 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L6-U4: .text=3432 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L6-U8: .text=3528 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/L6-U16: .text=3704 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/decisions-mca: .text=3880 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/decisions-oracle: .text=3656 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/decisions-ithemal: .text=4920 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/bin/decisions-ithemal-147: .text=3224 B  opt=0.03s llc=0.04s link=0.04s
+16 configs, 14 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/configs.csv
++ [lu] ua oracle check out/lu
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/O3: .text=4568 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/nounroll: .text=3000 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/L5-U1: .text=4600 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/L5-U2: .text=4520 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/L5-U8: .text=4664 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/L5-U16: .text=4840 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/L6-U1: .text=4536 B  opt=0.04s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/L6-U2: .text=4488 B  opt=0.04s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/L6-U8: .text=4664 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/L6-U16: .text=4824 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/decisions-mca: .text=3736 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/decisions-oracle: .text=4792 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/decisions-ithemal: .text=4728 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check/bin/decisions-ithemal-147: .text=3064 B  opt=0.04s llc=0.03s link=0.04s
+check: 14/14 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/check.csv
+STATIC OK [lu]
++ [ludcmp] ua oracle build out/ludcmp --decisions out/ludcmp/decisions-mca.txt out/ludcmp/decisions-oracle.txt out/ludcmp/decisions-ithemal.txt out/ludcmp/decisions-ithemal-147.txt
+ludcmp: 4 loops, 20 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/O3: .text=4680 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/nounroll: .text=4120 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L6-U1: .text=4664 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L6-U2: .text=4568 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L6-U4: .text=4616 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L6-U8: .text=4680 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L6-U16: .text=4808 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L7-U1: .text=4600 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L7-U2: .text=4552 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L7-U4: .text=4616 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L7-U8: .text=4680 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L7-U16: .text=4808 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L8-U1: .text=4520 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L8-U2: .text=4568 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L8-U4: .text=4632 B  opt=0.04s llc=0.50s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L8-U8: .text=4680 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L8-U16: .text=4792 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L9-U1: .text=4584 B  opt=0.59s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L9-U2: .text=4552 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L9-U4: .text=4648 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L9-U8: .text=4680 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/L9-U16: .text=4808 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/decisions-mca: .text=4648 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/decisions-oracle: .text=4680 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/decisions-ithemal: .text=5752 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/bin/decisions-ithemal-147: .text=4296 B  opt=0.04s llc=0.04s link=0.04s
+26 configs, 21 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/configs.csv
++ [ludcmp] ua oracle check out/ludcmp
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/O3: .text=5832 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/nounroll: .text=3960 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L6-U1: .text=5832 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L6-U2: .text=5736 B  opt=0.04s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L6-U4: .text=5768 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L6-U16: .text=5960 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L7-U1: .text=5752 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L7-U2: .text=5704 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L7-U4: .text=5768 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L7-U16: .text=5944 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L8-U1: .text=5688 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L8-U2: .text=5704 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L8-U4: .text=5784 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L8-U16: .text=5944 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L9-U1: .text=5720 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L9-U2: .text=5704 B  opt=0.34s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L9-U4: .text=5800 B  opt=0.06s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/L9-U16: .text=5960 B  opt=0.62s llc=0.26s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/decisions-mca: .text=4488 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/decisions-ithemal: .text=5592 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check/bin/decisions-ithemal-147: .text=4136 B  opt=0.04s llc=0.04s link=0.04s
+check: 21/21 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/check.csv
+STATIC OK [ludcmp]
++ [trisolv] ua oracle build out/trisolv --decisions out/trisolv/decisions-mca.txt out/trisolv/decisions-oracle.txt out/trisolv/decisions-ithemal.txt out/trisolv/decisions-ithemal-147.txt
+trisolv: 1 loops, 5 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/O3: .text=1800 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/nounroll: .text=1752 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/L1-U1: .text=1752 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/L1-U2: .text=1736 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/L1-U4: .text=1800 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/L1-U8: .text=1896 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/L1-U16: .text=2056 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/decisions-mca: .text=1848 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/decisions-oracle: .text=1800 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/decisions-ithemal: .text=2056 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/bin/decisions-ithemal-147: .text=1736 B  opt=0.03s llc=0.02s link=0.04s
+11 configs, 6 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/configs.csv
++ [trisolv] ua oracle check out/trisolv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/check/bin/O3: .text=1608 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/check/bin/nounroll: .text=1560 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/check/bin/L1-U2: .text=1544 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/check/bin/L1-U8: .text=1688 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/check/bin/L1-U16: .text=1848 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/check/bin/decisions-mca: .text=1656 B  opt=0.02s llc=0.02s link=0.04s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/check.csv
+STATIC OK [trisolv]
++ [deriche] ua oracle build out/deriche --decisions out/deriche/decisions-mca.txt out/deriche/decisions-oracle.txt out/deriche/decisions-ithemal.txt out/deriche/decisions-ithemal-147.txt
+deriche: 6 loops, 30 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/O3: .text=3656 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/nounroll: .text=3448 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L1-U1: .text=3624 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L1-U2: .text=3704 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L1-U4: .text=3624 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L1-U8: .text=3736 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L1-U16: .text=3976 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L2-U1: .text=3592 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L2-U2: .text=3640 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L2-U4: .text=3592 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L2-U8: .text=3704 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L2-U16: .text=3976 B  opt=0.03s llc=0.04s link=0.42s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L3-U1: .text=3544 B  opt=0.06s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L3-U2: .text=3656 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L3-U4: .text=3880 B  opt=0.04s llc=0.03s link=0.16s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L3-U8: .text=4344 B  opt=0.27s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L3-U16: .text=5240 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L4-U1: .text=3704 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L4-U2: .text=3576 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L4-U4: .text=3656 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L4-U8: .text=3816 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L4-U16: .text=4136 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L5-U1: .text=3704 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L5-U2: .text=3688 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L5-U4: .text=3656 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L5-U8: .text=3816 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L5-U16: .text=4120 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L6-U1: .text=3560 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L6-U2: .text=3656 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L6-U4: .text=3880 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L6-U8: .text=4312 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/L6-U16: .text=5160 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/decisions-mca: .text=3816 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/decisions-oracle: .text=3704 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/decisions-ithemal: .text=8280 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/bin/decisions-ithemal-147: .text=3432 B  opt=0.03s llc=0.03s link=0.04s
+36 configs, 31 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/configs.csv
++ [deriche] ua oracle check out/deriche
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/O3: .text=6024 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/nounroll: .text=3272 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L1-U1: .text=6072 B  opt=0.04s llc=0.05s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L1-U2: .text=6056 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L1-U4: .text=5992 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L1-U8: .text=6104 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L1-U16: .text=6344 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L2-U1: .text=6040 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L2-U2: .text=5992 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L2-U4: .text=5944 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L2-U8: .text=6088 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L2-U16: .text=6328 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L3-U1: .text=4568 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L3-U4: .text=4888 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L3-U8: .text=5352 B  opt=0.42s llc=0.12s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L3-U16: .text=6024 B  opt=0.42s llc=0.34s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L4-U1: .text=6072 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L4-U2: .text=5944 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L4-U8: .text=6184 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L4-U16: .text=6504 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L5-U1: .text=6104 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L5-U2: .text=6056 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L5-U8: .text=6168 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L5-U16: .text=6488 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L6-U1: .text=4568 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L6-U4: .text=4920 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L6-U8: .text=5400 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/L6-U16: .text=6024 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/decisions-mca: .text=3464 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/decisions-ithemal: .text=7592 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check/bin/decisions-ithemal-147: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+check: 31/31 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/check.csv
+STATIC OK [deriche]
++ [floyd-warshall] ua oracle build out/floyd-warshall --decisions out/floyd-warshall/decisions-mca.txt out/floyd-warshall/decisions-oracle.txt out/floyd-warshall/decisions-ithemal.txt out/floyd-warshall/decisions-ithemal-147.txt
+floyd-warshall: 1 loops, 5 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/O3: .text=2040 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/nounroll: .text=1928 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/L1-U1: .text=1928 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/L1-U2: .text=2040 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/L1-U4: .text=2280 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/L1-U8: .text=2776 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/L1-U16: .text=3736 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/decisions-mca: .text=4584 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/decisions-oracle: .text=2040 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/decisions-ithemal: .text=3736 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/bin/decisions-ithemal-147: .text=1928 B  opt=0.03s llc=0.03s link=0.04s
+11 configs, 6 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/configs.csv
++ [floyd-warshall] ua oracle check out/floyd-warshall
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/check/bin/O3: .text=2312 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/check/bin/nounroll: .text=2200 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/check/bin/L1-U4: .text=2552 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/check/bin/L1-U8: .text=3032 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/check/bin/L1-U16: .text=3576 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/check/bin/decisions-mca: .text=4440 B  opt=0.03s llc=0.03s link=0.04s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/check.csv
+STATIC OK [floyd-warshall]
++ [nussinov] ua oracle build out/nussinov --decisions out/nussinov/decisions-mca.txt out/nussinov/decisions-oracle.txt out/nussinov/decisions-ithemal.txt out/nussinov/decisions-ithemal-147.txt
+nussinov: 1 loops, 5 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/O3: .text=1816 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/nounroll: .text=1528 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/L2-U1: .text=1544 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/L2-U2: .text=1640 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/L2-U4: .text=1816 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/L2-U8: .text=1928 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/L2-U16: .text=2120 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/decisions-mca: .text=3048 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/decisions-oracle: .text=2120 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/decisions-ithemal: .text=2120 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/bin/decisions-ithemal-147: .text=1816 B  opt=0.03s llc=0.02s link=0.03s
+11 configs, 7 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/configs.csv
++ [nussinov] ua oracle check out/nussinov
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/check/bin/O3: .text=1528 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/check/bin/nounroll: .text=1256 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/check/bin/L2-U1: .text=1272 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/check/bin/L2-U2: .text=1352 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/check/bin/L2-U8: .text=1624 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/check/bin/L2-U16: .text=1800 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/check/bin/decisions-mca: .text=2728 B  opt=0.04s llc=0.05s link=0.06s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/check.csv
+STATIC OK [nussinov]
++ [adi] ua oracle build out/adi --decisions out/adi/decisions-mca.txt out/adi/decisions-oracle.txt out/adi/decisions-ithemal.txt out/adi/decisions-ithemal-147.txt
+adi: 4 loops, 20 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/O3: .text=2904 B  opt=0.11s llc=0.49s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/nounroll: .text=2568 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L1-U1: .text=2760 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L1-U2: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L1-U4: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L1-U8: .text=3736 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L1-U16: .text=4760 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L2-U1: .text=2872 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L2-U2: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L2-U4: .text=2968 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L2-U8: .text=3064 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L2-U16: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L3-U1: .text=2760 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L3-U2: .text=2904 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L3-U4: .text=3208 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L3-U8: .text=3640 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L3-U16: .text=4680 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L4-U1: .text=2856 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L4-U2: .text=2904 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L4-U4: .text=2952 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L4-U8: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/L4-U16: .text=3176 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/decisions-mca: .text=3192 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/decisions-oracle: .text=2904 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/decisions-ithemal: .text=7240 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/bin/decisions-ithemal-147: .text=2728 B  opt=0.03s llc=0.03s link=0.04s
+26 configs, 21 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/configs.csv
++ [adi] ua oracle check out/adi
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/O3: .text=3208 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/nounroll: .text=2376 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L1-U1: .text=2984 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L1-U4: .text=3400 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L1-U8: .text=3912 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L1-U16: .text=4952 B  opt=0.04s llc=0.04s link=0.40s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L2-U1: .text=3128 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L2-U4: .text=3192 B  opt=0.05s llc=0.08s link=0.07s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L2-U8: .text=3288 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L2-U16: .text=3464 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L3-U1: .text=2984 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L3-U4: .text=3368 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L3-U8: .text=3832 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L3-U16: .text=4872 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L4-U1: .text=3080 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L4-U4: .text=3176 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L4-U8: .text=3272 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/L4-U16: .text=3448 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/decisions-mca: .text=3032 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/decisions-ithemal: .text=7016 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check/bin/decisions-ithemal-147: .text=2536 B  opt=0.02s llc=0.03s link=0.04s
+check: 21/21 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/check.csv
+STATIC OK [adi]
++ [fdtd-2d] ua oracle build out/fdtd-2d --decisions out/fdtd-2d/decisions-mca.txt out/fdtd-2d/decisions-oracle.txt out/fdtd-2d/decisions-ithemal.txt out/fdtd-2d/decisions-ithemal-147.txt
+fdtd-2d: 4 loops, 20 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/O3: .text=4744 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/nounroll: .text=4040 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L2-U1: .text=4600 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L2-U2: .text=4632 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L2-U4: .text=4712 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L2-U8: .text=4856 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L2-U16: .text=5160 B  opt=0.03s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L3-U1: .text=4616 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L3-U2: .text=4648 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L3-U4: .text=4824 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L3-U8: .text=5080 B  opt=0.04s llc=0.05s link=0.80s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L3-U16: .text=5736 B  opt=0.04s llc=0.07s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L4-U1: .text=4744 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L4-U2: .text=4872 B  opt=0.04s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L4-U4: .text=5192 B  opt=0.05s llc=0.07s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L4-U8: .text=5832 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L4-U16: .text=7096 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L5-U1: .text=4600 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L5-U2: .text=4744 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L5-U4: .text=4872 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L5-U8: .text=5352 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/L5-U16: .text=6312 B  opt=0.04s llc=0.07s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/decisions-mca: .text=4760 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/decisions-oracle: .text=4744 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/decisions-ithemal: .text=10200 B  opt=0.05s llc=0.07s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/bin/decisions-ithemal-147: .text=4440 B  opt=0.03s llc=0.04s link=0.04s
+26 configs, 23 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/configs.csv
++ [fdtd-2d] ua oracle check out/fdtd-2d
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/O3: .text=4936 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/nounroll: .text=3816 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L2-U1: .text=4520 B  opt=0.03s llc=0.05s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L2-U2: .text=4568 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L2-U4: .text=4648 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L2-U8: .text=4856 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L2-U16: .text=4936 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L3-U1: .text=4808 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L3-U2: .text=4872 B  opt=0.04s llc=0.36s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L3-U4: .text=5032 B  opt=0.04s llc=0.06s link=0.22s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L3-U8: .text=5304 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L3-U16: .text=5960 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L4-U2: .text=5096 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L4-U4: .text=5416 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L4-U8: .text=6056 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L4-U16: .text=6824 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L5-U1: .text=4792 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L5-U4: .text=5176 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L5-U8: .text=5656 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/L5-U16: .text=6600 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/decisions-mca: .text=4536 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/decisions-ithemal: .text=9400 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check/bin/decisions-ithemal-147: .text=4248 B  opt=0.03s llc=0.05s link=0.04s
+check: 23/23 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/check.csv
+STATIC OK [fdtd-2d]
++ [heat-3d] ua oracle build out/heat-3d --decisions out/heat-3d/decisions-mca.txt out/heat-3d/decisions-oracle.txt out/heat-3d/decisions-ithemal.txt out/heat-3d/decisions-ithemal-147.txt
+heat-3d: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/O3: .text=4392 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/nounroll: .text=3112 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L1-U1: .text=4216 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L1-U2: .text=4392 B  opt=0.05s llc=0.04s link=0.45s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L1-U4: .text=4568 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L1-U8: .text=5096 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L1-U16: .text=6008 B  opt=0.04s llc=0.05s link=0.23s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L2-U1: .text=4184 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L2-U2: .text=4392 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L2-U4: .text=4600 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L2-U8: .text=5048 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/L2-U16: .text=5960 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/decisions-mca: .text=3400 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/decisions-oracle: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/decisions-ithemal: .text=7592 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/bin/decisions-ithemal-147: .text=3944 B  opt=0.03s llc=0.04s link=0.04s
+16 configs, 13 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/configs.csv
++ [heat-3d] ua oracle check out/heat-3d
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/O3: .text=4472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/nounroll: .text=2920 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/L1-U1: .text=3800 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/L1-U4: .text=4136 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/L1-U8: .text=4568 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/L1-U16: .text=4472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/L2-U1: .text=3816 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/L2-U4: .text=4200 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/L2-U8: .text=4632 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/L2-U16: .text=4472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/decisions-mca: .text=3208 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/decisions-ithemal: .text=4472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check/bin/decisions-ithemal-147: .text=2968 B  opt=0.03s llc=0.03s link=0.04s
+check: 13/13 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/check.csv
+STATIC OK [heat-3d]
++ [jacobi-1d] ua oracle build out/jacobi-1d --decisions out/jacobi-1d/decisions-mca.txt out/jacobi-1d/decisions-oracle.txt out/jacobi-1d/decisions-ithemal.txt out/jacobi-1d/decisions-ithemal-147.txt
+jacobi-1d: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/O3: .text=2472 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/nounroll: .text=2280 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L1-U1: .text=2472 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L1-U2: .text=2648 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L1-U4: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L1-U8: .text=3736 B  opt=0.03s llc=0.04s link=0.66s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L1-U16: .text=4952 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L2-U1: .text=2472 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L2-U2: .text=2648 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L2-U4: .text=2984 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L2-U8: .text=3688 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/L2-U16: .text=5064 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/decisions-mca: .text=2344 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/decisions-oracle: .text=3688 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/decisions-ithemal: .text=7544 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/bin/decisions-ithemal-147: .text=2344 B  opt=0.02s llc=0.02s link=0.03s
+16 configs, 13 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/configs.csv
++ [jacobi-1d] ua oracle check out/jacobi-1d
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/O3: .text=2280 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/nounroll: .text=2088 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/L1-U2: .text=2456 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/L1-U4: .text=2824 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/L1-U8: .text=3528 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/L1-U16: .text=4760 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/L2-U2: .text=2456 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/L2-U4: .text=2744 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/L2-U8: .text=3384 B  opt=0.02s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/L2-U16: .text=4872 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/decisions-mca: .text=2152 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/decisions-ithemal: .text=7352 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check/bin/decisions-ithemal-147: .text=2168 B  opt=0.02s llc=0.02s link=0.04s
+check: 13/13 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/check.csv
+STATIC OK [jacobi-1d]
++ [jacobi-2d] ua oracle build out/jacobi-2d --decisions out/jacobi-2d/decisions-mca.txt out/jacobi-2d/decisions-oracle.txt out/jacobi-2d/decisions-ithemal.txt
+jacobi-2d: 2 loops, 10 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/O3: .text=2632 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/nounroll: .text=2520 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L1-U1: .text=2632 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L1-U2: .text=2872 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L1-U4: .text=3384 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L1-U8: .text=4408 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L1-U16: .text=6472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L2-U1: .text=2632 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L2-U2: .text=2888 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L2-U4: .text=3400 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L2-U8: .text=4424 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/L2-U16: .text=6488 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/decisions-mca: .text=2792 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/decisions-oracle: .text=2632 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/bin/decisions-ithemal: .text=10328 B  opt=0.04s llc=0.06s link=0.04s
+15 configs, 12 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/configs.csv
++ [jacobi-2d] ua oracle check out/jacobi-2d
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/O3: .text=2552 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/nounroll: .text=2488 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/L1-U2: .text=2792 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/L1-U4: .text=3304 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/L1-U8: .text=4328 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/L1-U16: .text=5720 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/L2-U2: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/L2-U4: .text=3320 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/L2-U8: .text=4344 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/L2-U16: .text=5720 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/decisions-mca: .text=2952 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check/bin/decisions-ithemal: .text=8888 B  opt=0.03s llc=0.04s link=0.03s
+check: 12/12 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/check.csv
+STATIC OK [jacobi-2d]
++ [seidel-2d] ua oracle build out/seidel-2d --decisions out/seidel-2d/decisions-mca.txt out/seidel-2d/decisions-oracle.txt out/seidel-2d/decisions-ithemal.txt out/seidel-2d/decisions-ithemal-147.txt
+seidel-2d: 1 loops, 5 (loop, U) configs
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/O3: .text=1736 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/nounroll: .text=1448 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/L1-U1: .text=1624 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/L1-U2: .text=1672 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/L1-U4: .text=1816 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/L1-U8: .text=2072 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/L1-U16: .text=2696 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/decisions-mca: .text=1720 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/decisions-oracle: .text=1736 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/decisions-ithemal: .text=2696 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/bin/decisions-ithemal-147: .text=1496 B  opt=0.02s llc=0.02s link=0.04s
+11 configs, 9 distinct executables
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/configs.csv
++ [seidel-2d] ua oracle check out/seidel-2d
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/O3: .text=1480 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/nounroll: .text=1240 B  opt=0.05s llc=0.31s link=0.16s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/L1-U1: .text=1416 B  opt=0.03s llc=0.03s link=0.48s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/L1-U2: .text=1480 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/L1-U4: .text=1640 B  opt=0.04s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/L1-U8: .text=1896 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/L1-U16: .text=2520 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/decisions-mca: .text=1512 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check/bin/decisions-ithemal-147: .text=1304 B  opt=0.02s llc=0.02s link=0.03s
+check: 9/9 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/check.csv
+STATIC OK [seidel-2d]
++ [correlation] ua oracle time out/correlation --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~17 min left
+round 2/30 done, ~17 min left
+round 3/30 done, ~16 min left
+round 4/30 done, ~16 min left
+round 5/30 done, ~15 min left
+round 6/30 done, ~14 min left
+round 7/30 done, ~14 min left
+round 8/30 done, ~13 min left
+round 9/30 done, ~13 min left
+round 10/30 done, ~12 min left
+round 11/30 done, ~12 min left
+round 12/30 done, ~11 min left
+round 13/30 done, ~10 min left
+round 14/30 done, ~10 min left
+round 15/30 done, ~9 min left
+round 16/30 done, ~9 min left
+round 17/30 done, ~8 min left
+round 18/30 done, ~7 min left
+round 19/30 done, ~7 min left
+round 20/30 done, ~6 min left
+round 21/30 done, ~6 min left
+round 22/30 done, ~5 min left
+round 23/30 done, ~4 min left
+round 24/30 done, ~4 min left
+round 25/30 done, ~3 min left
+round 26/30 done, ~2 min left
+round 27/30 done, ~2 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/runs-ithemal.csv
++ [correlation] ua oracle report out/correlation --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/summary-ithemal.csv
+O3 median 9.5578 s over 30 runs
+                   L1-U8: 1.000 x O3 time [0.961, 1.042]  .text 2600 B
+                   L3-U2: 1.000 x O3 time [0.961, 1.043]  .text 2600 B
+           decisions-mca: 0.964 x O3 time [0.922, 1.029]  .text 3144 B
+        decisions-oracle: 1.000 x O3 time [0.959, 1.044]  .text 2600 B
+       decisions-ithemal: 0.949 x O3 time [0.914, 1.005]  .text 4760 B
+   decisions-ithemal-147: 0.949 x O3 time [0.921, 0.996]  .text 2760 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/correlation/oracle/summary-ithemal.csv
+TIMED OK [correlation]
++ [covariance] ua oracle time out/covariance --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~19 min left
+round 2/30 done, ~19 min left
+round 3/30 done, ~18 min left
+round 4/30 done, ~17 min left
+round 5/30 done, ~17 min left
+round 6/30 done, ~16 min left
+round 7/30 done, ~15 min left
+round 8/30 done, ~15 min left
+round 9/30 done, ~14 min left
+round 10/30 done, ~13 min left
+round 11/30 done, ~13 min left
+round 12/30 done, ~12 min left
+round 13/30 done, ~11 min left
+round 14/30 done, ~11 min left
+round 15/30 done, ~10 min left
+round 16/30 done, ~9 min left
+round 17/30 done, ~9 min left
+round 18/30 done, ~8 min left
+round 19/30 done, ~7 min left
+round 20/30 done, ~7 min left
+round 21/30 done, ~6 min left
+round 22/30 done, ~5 min left
+round 23/30 done, ~5 min left
+round 24/30 done, ~4 min left
+round 25/30 done, ~3 min left
+round 26/30 done, ~3 min left
+round 27/30 done, ~2 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/runs-ithemal.csv
++ [covariance] ua oracle report out/covariance --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/summary-ithemal.csv
+O3 median 9.8611 s over 30 runs
+                   L1-U8: 1.000 x O3 time [0.969, 1.030]  .text 2216 B
+                   L2-U2: 1.000 x O3 time [0.969, 1.031]  .text 2216 B
+           decisions-mca: 0.975 x O3 time [0.956, 1.018]  .text 2456 B
+        decisions-oracle: 1.000 x O3 time [0.972, 1.031]  .text 2216 B
+       decisions-ithemal: 1.015 x O3 time [0.980, 1.103]  .text 4232 B
+   decisions-ithemal-147: 1.003 x O3 time [0.970, 1.046]  .text 2040 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/covariance/oracle/summary-ithemal.csv
+TIMED OK [covariance]
++ [2mm] ua oracle time out/2mm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~5 min left
+round 2/30 done, ~5 min left
+round 3/30 done, ~5 min left
+round 4/30 done, ~5 min left
+round 5/30 done, ~5 min left
+round 6/30 done, ~5 min left
+round 7/30 done, ~4 min left
+round 8/30 done, ~4 min left
+round 9/30 done, ~4 min left
+round 10/30 done, ~4 min left
+round 11/30 done, ~4 min left
+round 12/30 done, ~3 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~3 min left
+round 15/30 done, ~3 min left
+round 16/30 done, ~3 min left
+round 17/30 done, ~3 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~2 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/runs-ithemal.csv
++ [2mm] ua oracle report out/2mm --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/summary-ithemal.csv
+O3 median 2.8129 s over 30 runs
+           decisions-mca: 0.963 x O3 time [0.654, 1.233]  .text 3176 B
+        decisions-oracle: 1.000 x O3 time [0.690, 1.443]  .text 2920 B
+       decisions-ithemal: 1.045 x O3 time [0.665, 1.231]  .text 3384 B
+   decisions-ithemal-147: 0.838 x O3 time [0.640, 1.185]  .text 3064 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/2mm/oracle/summary-ithemal.csv
+TIMED OK [2mm]
++ [3mm] ua oracle time out/3mm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~9 min left
+round 2/30 done, ~9 min left
+round 3/30 done, ~9 min left
+round 4/30 done, ~8 min left
+round 5/30 done, ~8 min left
+round 6/30 done, ~8 min left
+round 7/30 done, ~8 min left
+round 8/30 done, ~7 min left
+round 9/30 done, ~7 min left
+round 10/30 done, ~7 min left
+round 11/30 done, ~6 min left
+round 12/30 done, ~6 min left
+round 13/30 done, ~5 min left
+round 14/30 done, ~5 min left
+round 15/30 done, ~5 min left
+round 16/30 done, ~4 min left
+round 17/30 done, ~4 min left
+round 18/30 done, ~4 min left
+round 19/30 done, ~4 min left
+round 20/30 done, ~3 min left
+round 21/30 done, ~3 min left
+round 22/30 done, ~3 min left
+round 23/30 done, ~2 min left
+round 24/30 done, ~2 min left
+round 25/30 done, ~2 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/runs-ithemal.csv
++ [3mm] ua oracle report out/3mm --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/summary-ithemal.csv
+O3 median 4.5528 s over 30 runs
+           decisions-mca: 1.043 x O3 time [0.830, 1.173]  .text 3368 B
+        decisions-oracle: 1.000 x O3 time [0.876, 1.144]  .text 3224 B
+       decisions-ithemal: 1.086 x O3 time [0.961, 1.203]  .text 3912 B
+   decisions-ithemal-147: 1.106 x O3 time [0.980, 1.228]  .text 3240 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/3mm/oracle/summary-ithemal.csv
+TIMED OK [3mm]
++ [atax] ua oracle time out/atax --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/runs-ithemal.csv
++ [atax] ua oracle report out/atax --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/summary-ithemal.csv
+O3 median 0.0063 s over 30 runs
+                   L4-U2: 1.000 x O3 time [0.978, 1.023]  .text 2456 B
+           decisions-mca: 1.002 x O3 time [0.982, 1.013]  .text 2040 B
+        decisions-oracle: 1.000 x O3 time [0.977, 1.022]  .text 2456 B
+       decisions-ithemal: 1.006 x O3 time [0.981, 1.024]  .text 4280 B
+   decisions-ithemal-147: 1.006 x O3 time [0.979, 1.027]  .text 2056 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/atax/oracle/summary-ithemal.csv
+TIMED OK [atax]
++ [bicg] ua oracle time out/bicg --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/runs-ithemal.csv
++ [bicg] ua oracle report out/bicg --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/summary-ithemal.csv
+O3 median 0.0110 s over 30 runs
+                   L3-U2: 1.000 x O3 time [0.969, 1.032]  .text 1976 B
+                  L3-U16: 1.003 x O3 time [0.966, 1.046]  .text 2712 B
+           decisions-mca: 0.998 x O3 time [0.970, 1.014]  .text 2104 B
+        decisions-oracle: 1.000 x O3 time [0.969, 1.032]  .text 1976 B
+       decisions-ithemal: 1.003 x O3 time [0.967, 1.046]  .text 2712 B
+   decisions-ithemal-147: 0.992 x O3 time [0.962, 1.008]  .text 1848 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/bicg/oracle/summary-ithemal.csv
+TIMED OK [bicg]
++ [doitgen] ua oracle time out/doitgen --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~1 min left
+round 14/30 done, ~1 min left
+round 15/30 done, ~1 min left
+round 16/30 done, ~1 min left
+round 17/30 done, ~1 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/runs-ithemal.csv
++ [doitgen] ua oracle report out/doitgen --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/summary-ithemal.csv
+O3 median 0.4978 s over 30 runs
+           decisions-mca: 1.013 x O3 time [0.993, 1.028]  .text 3448 B
+        decisions-oracle: 1.000 x O3 time [0.984, 1.018]  .text 4216 B
+       decisions-ithemal: 0.993 x O3 time [0.977, 1.008]  .text 6072 B
+   decisions-ithemal-147: 0.999 x O3 time [0.978, 1.028]  .text 3784 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/doitgen/oracle/summary-ithemal.csv
+TIMED OK [doitgen]
++ [mvt] ua oracle time out/mvt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/runs-ithemal.csv
++ [mvt] ua oracle report out/mvt --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/summary-ithemal.csv
+O3 median 0.0254 s over 30 runs
+                   L1-U8: 1.000 x O3 time [0.976, 1.027]  .text 2168 B
+           decisions-mca: 0.987 x O3 time [0.958, 1.020]  .text 2200 B
+        decisions-oracle: 1.000 x O3 time [0.975, 1.026]  .text 2168 B
+       decisions-ithemal: 1.006 x O3 time [0.995, 1.038]  .text 2536 B
+   decisions-ithemal-147: 0.988 x O3 time [0.969, 1.031]  .text 2200 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/mvt/oracle/summary-ithemal.csv
+TIMED OK [mvt]
++ [gemm] ua oracle time out/gemm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~1 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/runs-ithemal.csv
++ [gemm] ua oracle report out/gemm --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/summary-ithemal.csv
+O3 median 0.3541 s over 30 runs
+                   L3-U2: 1.000 x O3 time [0.987, 1.015]  .text 2904 B
+                   L4-U2: 1.000 x O3 time [0.987, 1.013]  .text 2904 B
+           decisions-mca: 1.004 x O3 time [0.990, 1.018]  .text 2904 B
+        decisions-oracle: 1.000 x O3 time [0.986, 1.013]  .text 2904 B
+       decisions-ithemal: 0.985 x O3 time [0.972, 1.000]  .text 5720 B
+   decisions-ithemal-147: 0.997 x O3 time [0.987, 1.018]  .text 2696 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemm/oracle/summary-ithemal.csv
+TIMED OK [gemm]
++ [gemver] ua oracle time out/gemver --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/runs-ithemal.csv
++ [gemver] ua oracle report out/gemver --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/summary-ithemal.csv
+O3 median 0.0293 s over 30 runs
+                   L1-U2: 1.000 x O3 time [0.980, 1.020]  .text 3016 B
+                   L3-U2: 1.000 x O3 time [0.980, 1.020]  .text 3016 B
+           decisions-mca: 0.971 x O3 time [0.950, 0.999]  .text 2616 B
+        decisions-oracle: 1.000 x O3 time [0.979, 1.021]  .text 3016 B
+       decisions-ithemal: 0.970 x O3 time [0.952, 1.000]  .text 6056 B
+   decisions-ithemal-147: 0.986 x O3 time [0.961, 1.037]  .text 2920 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gemver/oracle/summary-ithemal.csv
+TIMED OK [gemver]
++ [gesummv] ua oracle time out/gesummv --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/runs-ithemal.csv
++ [gesummv] ua oracle report out/gesummv --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/summary-ithemal.csv
+O3 median 0.0048 s over 30 runs
+                   L1-U2: 1.000 x O3 time [0.986, 1.015]  .text 1992 B
+                  L1-U16: 0.993 x O3 time [0.980, 1.008]  .text 2680 B
+           decisions-mca: 0.992 x O3 time [0.982, 1.006]  .text 1800 B
+        decisions-oracle: 1.000 x O3 time [0.985, 1.016]  .text 1992 B
+       decisions-ithemal: 0.993 x O3 time [0.980, 1.008]  .text 2680 B
+   decisions-ithemal-147: 1.000 x O3 time [0.985, 1.015]  .text 1992 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gesummv/oracle/summary-ithemal.csv
+TIMED OK [gesummv]
++ [symm] ua oracle time out/symm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~5 min left
+round 2/30 done, ~5 min left
+round 3/30 done, ~5 min left
+round 4/30 done, ~4 min left
+round 5/30 done, ~4 min left
+round 6/30 done, ~4 min left
+round 7/30 done, ~4 min left
+round 8/30 done, ~4 min left
+round 9/30 done, ~3 min left
+round 10/30 done, ~3 min left
+round 11/30 done, ~3 min left
+round 12/30 done, ~3 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~3 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/runs-ithemal.csv
++ [symm] ua oracle report out/symm --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/summary-ithemal.csv
+O3 median 2.0793 s over 30 runs
+                   L3-U1: 1.016 x O3 time [0.863, 1.146]  .text 3080 B
+                   L3-U2: 1.000 x O3 time [0.860, 1.171]  .text 3208 B
+                  L3-U16: 1.030 x O3 time [0.879, 1.271]  .text 3960 B
+           decisions-mca: 0.991 x O3 time [0.845, 1.059]  .text 3144 B
+        decisions-oracle: 1.000 x O3 time [0.861, 1.141]  .text 3208 B
+       decisions-ithemal: 1.030 x O3 time [0.879, 1.268]  .text 3960 B
+   decisions-ithemal-147: 1.016 x O3 time [0.853, 1.137]  .text 3080 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/summary-ithemal.csv
+TIMED OK [symm]
++ [syr2k] ua oracle time out/syr2k --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~8 min left
+round 2/30 done, ~8 min left
+round 3/30 done, ~8 min left
+round 4/30 done, ~7 min left
+round 5/30 done, ~7 min left
+round 6/30 done, ~6 min left
+round 7/30 done, ~6 min left
+round 8/30 done, ~6 min left
+round 9/30 done, ~6 min left
+round 10/30 done, ~5 min left
+round 11/30 done, ~5 min left
+round 12/30 done, ~5 min left
+round 13/30 done, ~5 min left
+round 14/30 done, ~4 min left
+round 15/30 done, ~4 min left
+round 16/30 done, ~4 min left
+round 17/30 done, ~3 min left
+round 18/30 done, ~3 min left
+round 19/30 done, ~3 min left
+round 20/30 done, ~3 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~2 min left
+round 23/30 done, ~2 min left
+round 24/30 done, ~2 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/runs-ithemal.csv
++ [syr2k] ua oracle report out/syr2k --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/summary-ithemal.csv
+O3 median 5.4204 s over 30 runs
+                   L2-U1: 1.000 x O3 time [0.937, 1.067]  .text 3224 B
+                  L2-U16: 1.012 x O3 time [0.955, 1.075]  .text 4472 B
+                   L3-U1: 1.000 x O3 time [0.934, 1.063]  .text 3224 B
+           decisions-mca: 0.986 x O3 time [0.925, 1.044]  .text 4664 B
+        decisions-oracle: 1.000 x O3 time [0.929, 1.076]  .text 3224 B
+       decisions-ithemal: 1.012 x O3 time [0.961, 1.070]  .text 4472 B
+   decisions-ithemal-147: 1.000 x O3 time [0.933, 1.069]  .text 3224 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syr2k/oracle/summary-ithemal.csv
+TIMED OK [syr2k]
++ [syrk] ua oracle time out/syrk --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/runs-ithemal.csv
++ [syrk] ua oracle report out/syrk --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/summary-ithemal.csv
+O3 median 0.4743 s over 30 runs
+                   L2-U1: 1.000 x O3 time [0.965, 1.038]  .text 2808 B
+                  L2-U16: 1.005 x O3 time [0.964, 1.032]  .text 4072 B
+                   L3-U1: 1.000 x O3 time [0.966, 1.036]  .text 2808 B
+           decisions-mca: 0.992 x O3 time [0.960, 1.014]  .text 3768 B
+        decisions-oracle: 1.000 x O3 time [0.965, 1.038]  .text 2808 B
+       decisions-ithemal: 1.005 x O3 time [0.965, 1.033]  .text 4072 B
+   decisions-ithemal-147: 1.000 x O3 time [0.964, 1.037]  .text 2808 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/syrk/oracle/summary-ithemal.csv
+TIMED OK [syrk]
++ [trmm] ua oracle time out/trmm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~4 min left
+round 2/30 done, ~4 min left
+round 3/30 done, ~3 min left
+round 4/30 done, ~3 min left
+round 5/30 done, ~3 min left
+round 6/30 done, ~3 min left
+round 7/30 done, ~3 min left
+round 8/30 done, ~3 min left
+round 9/30 done, ~3 min left
+round 10/30 done, ~3 min left
+round 11/30 done, ~2 min left
+round 12/30 done, ~2 min left
+round 13/30 done, ~2 min left
+round 14/30 done, ~2 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/runs-ithemal.csv
++ [trmm] ua oracle report out/trmm --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/summary-ithemal.csv
+O3 median 1.7502 s over 30 runs
+                   L2-U1: 1.056 x O3 time [0.940, 1.181]  .text 2456 B
+                   L2-U4: 1.000 x O3 time [0.941, 1.065]  .text 2520 B
+                  L2-U16: 1.010 x O3 time [0.946, 1.145]  .text 2808 B
+           decisions-mca: 1.060 x O3 time [0.957, 1.230]  .text 2456 B
+        decisions-oracle: 1.000 x O3 time [0.939, 1.068]  .text 2520 B
+       decisions-ithemal: 1.010 x O3 time [0.951, 1.144]  .text 2808 B
+   decisions-ithemal-147: 1.056 x O3 time [0.937, 1.185]  .text 2456 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trmm/oracle/summary-ithemal.csv
+TIMED OK [trmm]
++ [cholesky] ua oracle time out/cholesky --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~65 min left
+round 2/30 done, ~65 min left
+round 3/30 done, ~62 min left
+round 4/30 done, ~59 min left
+round 5/30 done, ~58 min left
+round 6/30 done, ~56 min left
+round 7/30 done, ~53 min left
+round 8/30 done, ~51 min left
+round 9/30 done, ~49 min left
+round 10/30 done, ~47 min left
+round 11/30 done, ~45 min left
+round 12/30 done, ~43 min left
+round 13/30 done, ~40 min left
+round 14/30 done, ~38 min left
+round 15/30 done, ~36 min left
+round 16/30 done, ~34 min left
+round 17/30 done, ~32 min left
+round 18/30 done, ~29 min left
+round 19/30 done, ~27 min left
+round 20/30 done, ~24 min left
+round 21/30 done, ~22 min left
+round 22/30 done, ~19 min left
+round 23/30 done, ~17 min left
+round 24/30 done, ~14 min left
+round 25/30 done, ~12 min left
+round 26/30 done, ~10 min left
+round 27/30 done, ~7 min left
+round 28/30 done, ~5 min left
+round 29/30 done, ~2 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/runs-ithemal.csv
++ [cholesky] ua oracle report out/cholesky --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/summary-ithemal.csv
+O3 median 1.7767 s over 30 runs
+                   L5-U4: 1.000 x O3 time [0.939, 1.063]  .text 3464 B
+                   L6-U8: 1.000 x O3 time [0.937, 1.068]  .text 3464 B
+           decisions-mca: 1.000 x O3 time [0.928, 1.099]  .text 4344 B
+        decisions-oracle: 1.000 x O3 time [0.932, 1.074]  .text 3464 B
+       decisions-ithemal: 1.013 x O3 time [0.945, 1.282]  .text 4488 B
+   decisions-ithemal-147: 1.017 x O3 time [0.951, 1.160]  .text 3080 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/cholesky/oracle/summary-ithemal.csv
+TIMED OK [cholesky]
++ [durbin] ua oracle time out/durbin --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/runs-ithemal.csv
++ [durbin] ua oracle report out/durbin --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/summary-ithemal.csv
+O3 median 0.0028 s over 30 runs
+                   L2-U1: 1.000 x O3 time [0.989, 1.011]  .text 2168 B
+           decisions-mca: 0.995 x O3 time [0.974, 1.024]  .text 4008 B
+        decisions-oracle: 1.000 x O3 time [0.990, 1.011]  .text 2168 B
+       decisions-ithemal: 1.024 x O3 time [0.990, 1.042]  .text 4376 B
+   decisions-ithemal-147: 1.013 x O3 time [0.993, 1.022]  .text 1912 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/durbin/oracle/summary-ithemal.csv
+TIMED OK [durbin]
++ [gramschmidt] ua oracle time out/gramschmidt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~20 min left
+round 2/30 done, ~19 min left
+round 3/30 done, ~18 min left
+round 4/30 done, ~17 min left
+round 5/30 done, ~17 min left
+round 6/30 done, ~16 min left
+round 7/30 done, ~15 min left
+round 8/30 done, ~15 min left
+round 9/30 done, ~14 min left
+round 10/30 done, ~13 min left
+round 11/30 done, ~13 min left
+round 12/30 done, ~12 min left
+round 13/30 done, ~11 min left
+round 14/30 done, ~11 min left
+round 15/30 done, ~10 min left
+round 16/30 done, ~9 min left
+round 17/30 done, ~9 min left
+round 18/30 done, ~8 min left
+round 19/30 done, ~7 min left
+round 20/30 done, ~7 min left
+round 21/30 done, ~6 min left
+round 22/30 done, ~5 min left
+round 23/30 done, ~5 min left
+round 24/30 done, ~4 min left
+round 25/30 done, ~3 min left
+round 26/30 done, ~3 min left
+round 27/30 done, ~2 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/runs-ithemal.csv
++ [gramschmidt] ua oracle report out/gramschmidt --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/summary-ithemal.csv
+O3 median 7.9393 s over 30 runs
+                  L2-U16: 0.975 x O3 time [0.949, 1.007]  .text 3880 B
+           decisions-mca: 1.008 x O3 time [0.986, 1.036]  .text 5640 B
+        decisions-oracle: 0.975 x O3 time [0.950, 1.004]  .text 3880 B
+       decisions-ithemal: 0.977 x O3 time [0.950, 1.011]  .text 4184 B
+   decisions-ithemal-147: 0.991 x O3 time [0.957, 1.022]  .text 3592 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/gramschmidt/oracle/summary-ithemal.csv
+TIMED OK [gramschmidt]
++ [lu] ua oracle time out/lu --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~92 min left
+round 2/30 done, ~90 min left
+round 3/30 done, ~86 min left
+round 4/30 done, ~83 min left
+round 5/30 done, ~80 min left
+round 6/30 done, ~77 min left
+round 7/30 done, ~74 min left
+round 8/30 done, ~70 min left
+round 9/30 done, ~67 min left
+round 10/30 done, ~64 min left
+round 11/30 done, ~61 min left
+round 12/30 done, ~58 min left
+round 13/30 done, ~55 min left
+round 14/30 done, ~52 min left
+round 15/30 done, ~48 min left
+round 16/30 done, ~45 min left
+round 17/30 done, ~42 min left
+round 18/30 done, ~39 min left
+round 19/30 done, ~36 min left
+round 20/30 done, ~32 min left
+round 21/30 done, ~29 min left
+round 22/30 done, ~26 min left
+round 23/30 done, ~23 min left
+round 24/30 done, ~19 min left
+round 25/30 done, ~16 min left
+round 26/30 done, ~13 min left
+round 27/30 done, ~10 min left
+round 28/30 done, ~6 min left
+round 29/30 done, ~3 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/runs-ithemal.csv
++ [lu] ua oracle report out/lu --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/summary-ithemal.csv
+O3 median 6.3751 s over 30 runs
+                   L5-U4: 1.000 x O3 time [0.964, 1.035]  .text 3432 B
+                   L6-U4: 1.000 x O3 time [0.965, 1.039]  .text 3432 B
+           decisions-mca: 0.931 x O3 time [0.895, 0.969]  .text 3880 B
+        decisions-oracle: 0.921 x O3 time [0.889, 0.951]  .text 3656 B
+       decisions-ithemal: 0.964 x O3 time [0.914, 0.989]  .text 4920 B
+   decisions-ithemal-147: 0.934 x O3 time [0.890, 0.957]  .text 3224 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/lu/oracle/summary-ithemal.csv
+TIMED OK [lu]
++ [ludcmp] ua oracle time out/ludcmp --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~73 min left
+round 2/30 done, ~70 min left
+round 3/30 done, ~68 min left
+round 4/30 done, ~66 min left
+round 5/30 done, ~64 min left
+round 6/30 done, ~62 min left
+round 7/30 done, ~59 min left
+round 8/30 done, ~56 min left
+round 9/30 done, ~53 min left
+round 10/30 done, ~51 min left
+round 11/30 done, ~48 min left
+round 12/30 done, ~46 min left
+round 13/30 done, ~43 min left
+round 14/30 done, ~41 min left
+round 15/30 done, ~38 min left
+round 16/30 done, ~35 min left
+round 17/30 done, ~33 min left
+round 18/30 done, ~30 min left
+round 19/30 done, ~28 min left
+round 20/30 done, ~25 min left
+round 21/30 done, ~23 min left
+round 22/30 done, ~20 min left
+round 23/30 done, ~18 min left
+round 24/30 done, ~15 min left
+round 25/30 done, ~13 min left
+round 26/30 done, ~10 min left
+round 27/30 done, ~8 min left
+round 28/30 done, ~5 min left
+round 29/30 done, ~3 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/runs-ithemal.csv
++ [ludcmp] ua oracle report out/ludcmp --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/summary-ithemal.csv
+O3 median 5.7016 s over 30 runs
+                   L6-U8: 1.000 x O3 time [0.931, 1.073]  .text 4680 B
+                   L7-U8: 1.000 x O3 time [0.931, 1.074]  .text 4680 B
+                   L8-U8: 1.000 x O3 time [0.931, 1.075]  .text 4680 B
+                   L9-U8: 1.000 x O3 time [0.932, 1.074]  .text 4680 B
+           decisions-mca: 0.994 x O3 time [0.923, 1.024]  .text 4648 B
+        decisions-oracle: 1.000 x O3 time [0.932, 1.073]  .text 4680 B
+       decisions-ithemal: 1.048 x O3 time [0.970, 1.084]  .text 5752 B
+   decisions-ithemal-147: 1.064 x O3 time [0.990, 1.092]  .text 4296 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/ludcmp/oracle/summary-ithemal.csv
+TIMED OK [ludcmp]
++ [trisolv] ua oracle time out/trisolv --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/runs-ithemal.csv
++ [trisolv] ua oracle report out/trisolv --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/summary-ithemal.csv
+O3 median 0.0033 s over 30 runs
+                   L1-U2: 1.004 x O3 time [0.978, 1.028]  .text 1736 B
+                   L1-U4: 1.000 x O3 time [0.980, 1.023]  .text 1800 B
+                  L1-U16: 1.014 x O3 time [0.991, 1.048]  .text 2056 B
+           decisions-mca: 1.018 x O3 time [0.993, 1.040]  .text 1848 B
+        decisions-oracle: 1.000 x O3 time [0.979, 1.021]  .text 1800 B
+       decisions-ithemal: 1.014 x O3 time [0.991, 1.049]  .text 2056 B
+   decisions-ithemal-147: 1.004 x O3 time [0.979, 1.029]  .text 1736 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/trisolv/oracle/summary-ithemal.csv
+TIMED OK [trisolv]
++ [deriche] ua oracle time out/deriche --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~1 min left
+round 14/30 done, ~1 min left
+round 15/30 done, ~1 min left
+round 16/30 done, ~1 min left
+round 17/30 done, ~1 min left
+round 18/30 done, ~1 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/runs-ithemal.csv
++ [deriche] ua oracle report out/deriche --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/summary-ithemal.csv
+O3 median 0.4268 s over 30 runs
+                   L3-U2: 1.000 x O3 time [0.985, 1.018]  .text 3656 B
+                   L4-U1: 0.976 x O3 time [0.962, 0.986]  .text 3704 B
+                   L4-U4: 1.000 x O3 time [0.983, 1.018]  .text 3656 B
+                   L5-U4: 1.000 x O3 time [0.985, 1.017]  .text 3656 B
+                   L6-U2: 1.000 x O3 time [0.982, 1.018]  .text 3656 B
+           decisions-mca: 0.999 x O3 time [0.981, 1.019]  .text 3816 B
+        decisions-oracle: 0.976 x O3 time [0.961, 0.986]  .text 3704 B
+       decisions-ithemal: 0.995 x O3 time [0.979, 1.008]  .text 8280 B
+   decisions-ithemal-147: 0.984 x O3 time [0.967, 1.002]  .text 3432 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/deriche/oracle/summary-ithemal.csv
+TIMED OK [deriche]
++ [floyd-warshall] ua oracle time out/floyd-warshall --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~31 min left
+round 2/30 done, ~30 min left
+round 3/30 done, ~29 min left
+round 4/30 done, ~28 min left
+round 5/30 done, ~27 min left
+round 6/30 done, ~26 min left
+round 7/30 done, ~24 min left
+round 8/30 done, ~23 min left
+round 9/30 done, ~22 min left
+round 10/30 done, ~21 min left
+round 11/30 done, ~20 min left
+round 12/30 done, ~19 min left
+round 13/30 done, ~18 min left
+round 14/30 done, ~17 min left
+round 15/30 done, ~16 min left
+round 16/30 done, ~15 min left
+round 17/30 done, ~14 min left
+round 18/30 done, ~13 min left
+round 19/30 done, ~12 min left
+round 20/30 done, ~11 min left
+round 21/30 done, ~10 min left
+round 22/30 done, ~9 min left
+round 23/30 done, ~8 min left
+round 24/30 done, ~6 min left
+round 25/30 done, ~5 min left
+round 26/30 done, ~4 min left
+round 27/30 done, ~3 min left
+round 28/30 done, ~2 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/runs-ithemal.csv
++ [floyd-warshall] ua oracle report out/floyd-warshall --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/summary-ithemal.csv
+O3 median 16.3072 s over 30 runs
+                nounroll: 1.000 x O3 time [0.984, 1.033]  .text 1928 B
+                   L1-U1: 1.000 x O3 time [0.984, 1.032]  .text 1928 B
+                   L1-U2: 1.000 x O3 time [0.984, 1.017]  .text 2040 B
+                  L1-U16: 0.980 x O3 time [0.958, 1.002]  .text 3736 B
+           decisions-mca: 0.988 x O3 time [0.971, 1.002]  .text 4584 B
+        decisions-oracle: 1.000 x O3 time [0.984, 1.017]  .text 2040 B
+       decisions-ithemal: 0.980 x O3 time [0.959, 1.002]  .text 3736 B
+   decisions-ithemal-147: 1.000 x O3 time [0.984, 1.033]  .text 1928 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/floyd-warshall/oracle/summary-ithemal.csv
+TIMED OK [floyd-warshall]
++ [nussinov] ua oracle time out/nussinov --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~6 min left
+round 2/30 done, ~6 min left
+round 3/30 done, ~5 min left
+round 4/30 done, ~5 min left
+round 5/30 done, ~5 min left
+round 6/30 done, ~5 min left
+round 7/30 done, ~5 min left
+round 8/30 done, ~4 min left
+round 9/30 done, ~4 min left
+round 10/30 done, ~4 min left
+round 11/30 done, ~4 min left
+round 12/30 done, ~4 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~3 min left
+round 15/30 done, ~3 min left
+round 16/30 done, ~3 min left
+round 17/30 done, ~3 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~2 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/runs-ithemal.csv
++ [nussinov] ua oracle report out/nussinov --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/summary-ithemal.csv
+O3 median 4.2241 s over 30 runs
+                   L2-U4: 1.000 x O3 time [0.911, 1.091]  .text 1816 B
+                  L2-U16: 0.931 x O3 time [0.846, 1.013]  .text 2120 B
+           decisions-mca: 0.986 x O3 time [0.891, 1.074]  .text 3048 B
+        decisions-oracle: 0.931 x O3 time [0.848, 1.012]  .text 2120 B
+       decisions-ithemal: 0.931 x O3 time [0.843, 1.014]  .text 2120 B
+   decisions-ithemal-147: 1.000 x O3 time [0.917, 1.090]  .text 1816 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/nussinov/oracle/summary-ithemal.csv
+TIMED OK [nussinov]
++ [adi] ua oracle time out/adi --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~18 min left
+round 2/30 done, ~18 min left
+round 3/30 done, ~17 min left
+round 4/30 done, ~17 min left
+round 5/30 done, ~16 min left
+round 6/30 done, ~16 min left
+round 7/30 done, ~15 min left
+round 8/30 done, ~14 min left
+round 9/30 done, ~14 min left
+round 10/30 done, ~13 min left
+round 11/30 done, ~12 min left
+round 12/30 done, ~12 min left
+round 13/30 done, ~11 min left
+round 14/30 done, ~10 min left
+round 15/30 done, ~10 min left
+round 16/30 done, ~9 min left
+round 17/30 done, ~8 min left
+round 18/30 done, ~8 min left
+round 19/30 done, ~7 min left
+round 20/30 done, ~7 min left
+round 21/30 done, ~6 min left
+round 22/30 done, ~5 min left
+round 23/30 done, ~5 min left
+round 24/30 done, ~4 min left
+round 25/30 done, ~3 min left
+round 26/30 done, ~3 min left
+round 27/30 done, ~2 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/runs-ithemal.csv
++ [adi] ua oracle report out/adi --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/summary-ithemal.csv
+O3 median 9.9716 s over 30 runs
+                   L1-U2: 1.000 x O3 time [0.972, 1.030]  .text 2904 B
+                   L2-U2: 1.000 x O3 time [0.973, 1.030]  .text 2904 B
+                   L3-U2: 1.000 x O3 time [0.971, 1.030]  .text 2904 B
+                   L4-U2: 1.000 x O3 time [0.973, 1.030]  .text 2904 B
+           decisions-mca: 0.973 x O3 time [0.942, 1.010]  .text 3192 B
+        decisions-oracle: 1.000 x O3 time [0.970, 1.032]  .text 2904 B
+       decisions-ithemal: 0.973 x O3 time [0.945, 1.007]  .text 7240 B
+   decisions-ithemal-147: 0.937 x O3 time [0.912, 0.974]  .text 2728 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/adi/oracle/summary-ithemal.csv
+TIMED OK [adi]
++ [fdtd-2d] ua oracle time out/fdtd-2d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~3 min left
+round 2/30 done, ~3 min left
+round 3/30 done, ~3 min left
+round 4/30 done, ~3 min left
+round 5/30 done, ~3 min left
+round 6/30 done, ~3 min left
+round 7/30 done, ~3 min left
+round 8/30 done, ~3 min left
+round 9/30 done, ~2 min left
+round 10/30 done, ~2 min left
+round 11/30 done, ~2 min left
+round 12/30 done, ~2 min left
+round 13/30 done, ~2 min left
+round 14/30 done, ~2 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~1 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/runs-ithemal.csv
++ [fdtd-2d] ua oracle report out/fdtd-2d --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/summary-ithemal.csv
+O3 median 1.6393 s over 30 runs
+                   L4-U1: 1.000 x O3 time [0.847, 1.182]  .text 4744 B
+                   L5-U2: 1.000 x O3 time [0.846, 1.182]  .text 4744 B
+           decisions-mca: 1.013 x O3 time [0.861, 1.178]  .text 4760 B
+        decisions-oracle: 1.000 x O3 time [0.846, 1.182]  .text 4744 B
+       decisions-ithemal: 0.930 x O3 time [0.790, 1.042]  .text 10200 B
+   decisions-ithemal-147: 0.969 x O3 time [0.831, 1.127]  .text 4440 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/fdtd-2d/oracle/summary-ithemal.csv
+TIMED OK [fdtd-2d]
++ [heat-3d] ua oracle time out/heat-3d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~4 min left
+round 2/30 done, ~4 min left
+round 3/30 done, ~4 min left
+round 4/30 done, ~4 min left
+round 5/30 done, ~4 min left
+round 6/30 done, ~4 min left
+round 7/30 done, ~4 min left
+round 8/30 done, ~3 min left
+round 9/30 done, ~3 min left
+round 10/30 done, ~3 min left
+round 11/30 done, ~3 min left
+round 12/30 done, ~3 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~2 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/runs-ithemal.csv
++ [heat-3d] ua oracle report out/heat-3d --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/summary-ithemal.csv
+O3 median 2.1044 s over 30 runs
+                   L1-U2: 1.000 x O3 time [0.875, 1.143]  .text 4392 B
+                   L2-U2: 1.000 x O3 time [0.875, 1.141]  .text 4392 B
+           decisions-mca: 0.994 x O3 time [0.873, 1.172]  .text 3400 B
+        decisions-oracle: 1.000 x O3 time [0.881, 1.140]  .text 4392 B
+       decisions-ithemal: 0.977 x O3 time [0.849, 1.134]  .text 7592 B
+   decisions-ithemal-147: 0.993 x O3 time [0.864, 1.163]  .text 3944 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/heat-3d/oracle/summary-ithemal.csv
+TIMED OK [heat-3d]
++ [jacobi-1d] ua oracle time out/jacobi-1d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/runs-ithemal.csv
++ [jacobi-1d] ua oracle report out/jacobi-1d --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/summary-ithemal.csv
+O3 median 0.0003 s over 30 runs
+                   L1-U1: 1.000 x O3 time [0.957, 1.045]  .text 2472 B
+                   L2-U1: 1.000 x O3 time [0.957, 1.044]  .text 2472 B
+                   L2-U8: 0.981 x O3 time [0.931, 1.017]  .text 3688 B
+           decisions-mca: 0.997 x O3 time [0.951, 1.042]  .text 2344 B
+        decisions-oracle: 0.981 x O3 time [0.930, 1.020]  .text 3688 B
+       decisions-ithemal: 0.955 x O3 time [0.909, 0.998]  .text 7544 B
+   decisions-ithemal-147: 1.017 x O3 time [0.966, 1.048]  .text 2344 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-1d/oracle/summary-ithemal.csv
+TIMED OK [jacobi-1d]
++ [jacobi-2d] ua oracle time out/jacobi-2d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~2 min left
+round 2/30 done, ~2 min left
+round 3/30 done, ~2 min left
+round 4/30 done, ~2 min left
+round 5/30 done, ~2 min left
+round 6/30 done, ~2 min left
+round 7/30 done, ~2 min left
+round 8/30 done, ~2 min left
+round 9/30 done, ~2 min left
+round 10/30 done, ~2 min left
+round 11/30 done, ~2 min left
+round 12/30 done, ~2 min left
+round 13/30 done, ~1 min left
+round 14/30 done, ~1 min left
+round 15/30 done, ~1 min left
+round 16/30 done, ~1 min left
+round 17/30 done, ~1 min left
+round 18/30 done, ~1 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/runs-ithemal.csv
++ [jacobi-2d] ua oracle report out/jacobi-2d --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/summary-ithemal.csv
+O3 median 1.5328 s over 30 runs
+                   L1-U1: 1.000 x O3 time [0.963, 1.039]  .text 2632 B
+                   L2-U1: 1.000 x O3 time [0.959, 1.039]  .text 2632 B
+           decisions-mca: 0.980 x O3 time [0.946, 1.016]  .text 2792 B
+        decisions-oracle: 1.000 x O3 time [0.964, 1.037]  .text 2632 B
+       decisions-ithemal: 0.998 x O3 time [0.957, 1.183]  .text 10328 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/jacobi-2d/oracle/summary-ithemal.csv
+TIMED OK [jacobi-2d]
++ [seidel-2d] ua oracle time out/seidel-2d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-ithemal.csv
+round 1/30 done, ~33 min left
+round 2/30 done, ~31 min left
+round 3/30 done, ~30 min left
+round 4/30 done, ~29 min left
+round 5/30 done, ~28 min left
+round 6/30 done, ~27 min left
+round 7/30 done, ~26 min left
+round 8/30 done, ~25 min left
+round 9/30 done, ~24 min left
+round 10/30 done, ~23 min left
+round 11/30 done, ~22 min left
+round 12/30 done, ~21 min left
+round 13/30 done, ~20 min left
+round 14/30 done, ~18 min left
+round 15/30 done, ~17 min left
+round 16/30 done, ~16 min left
+round 17/30 done, ~15 min left
+round 18/30 done, ~14 min left
+round 19/30 done, ~13 min left
+round 20/30 done, ~11 min left
+round 21/30 done, ~10 min left
+round 22/30 done, ~9 min left
+round 23/30 done, ~8 min left
+round 24/30 done, ~7 min left
+round 25/30 done, ~6 min left
+round 26/30 done, ~5 min left
+round 27/30 done, ~4 min left
+round 28/30 done, ~2 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/runs-ithemal.csv
++ [seidel-2d] ua oracle report out/seidel-2d --runs runs-ithemal.csv
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/summary-ithemal.csv
+O3 median 17.2136 s over 30 runs
+                  L1-U16: 1.000 x O3 time [0.924, 1.079]  .text 2696 B
+           decisions-mca: 1.003 x O3 time [0.925, 1.058]  .text 1720 B
+        decisions-oracle: 1.000 x O3 time [0.921, 1.086]  .text 1736 B
+       decisions-ithemal: 1.000 x O3 time [0.922, 1.083]  .text 2696 B
+   decisions-ithemal-147: 0.997 x O3 time [0.918, 1.085]  .text 1496 B
+/tmp/rmurra04/proj-ithemal-suite/advisor/out/seidel-2d/oracle/summary-ithemal.csv
+TIMED OK [seidel-2d]
+DONE
