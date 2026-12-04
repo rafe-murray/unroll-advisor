@@ -1,0 +1,26 @@
+{
+  "bench": {
+    "name": "Packing-dbl",
+    "srcs": [
+      "/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC/Packing-dbl/tsc.c"
+    ],
+    "extra": [
+      "/Users/rafe/notes/year4/eece_578a/assignments/project/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC/Packing-dbl/dummy.c"
+    ],
+    "cflags": [
+      "-std=c99"
+    ],
+    "ldflags": [
+      "-lm"
+    ]
+  },
+  "target": "x86_64-apple-macos13",
+  "mcpu": "cascadelake",
+  "factors": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ]
+}

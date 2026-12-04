@@ -1,0 +1,12 @@
+# model=ithemal-147 lambda=0; '<loop id> <U>', read by unroll-advisor-apply
+0 2
+6 2
+7 2
+8 2
+9 16
+11 4
+12 4
+14 1
+15 1
+16 1
+17 1
