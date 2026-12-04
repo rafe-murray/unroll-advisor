@@ -26,6 +26,7 @@ def main() -> None:
         sp.add_argument("--extra", nargs="*", default=[], help="support sources, plain -O3")
         sp.add_argument("--cflags", default="")
         sp.add_argument("--ldflags", default="")
+        sp.add_argument("--name", help="benchmark name (default: --kernel, or the first --src's stem)")
         sp.add_argument("--target", default="x86_64-unknown-linux-gnu")
         sp.add_argument("--mcpu", default="cascadelake")
         sp.add_argument("--factors", default="1,2,4,8,16")
@@ -92,6 +93,8 @@ def main() -> None:
             bench = Benchmark.from_args(args.src, args.extra, args.cflags, args.ldflags)
         else:
             p.error("give --polybench/--kernel or --src")
+        if args.name:
+            bench.name = args.name
         cfg = Config(bench, args.target, args.mcpu,
                      [int(u) for u in args.factors.split(",")])
         tc = toolchain(cfg.target, cfg.mcpu)

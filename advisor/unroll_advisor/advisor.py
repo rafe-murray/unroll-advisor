@@ -19,6 +19,7 @@ from __future__ import annotations
 import csv
 import json
 import sys
+import time
 from collections import defaultdict
 from pathlib import Path
 
@@ -155,11 +156,18 @@ def sweep(tc: Toolchain, cfg: Config, out: Path, models: list) -> Path:
                 rows.append({**row, "body": len(bodies)})
                 bodies.append((body.text, enc))
 
-    scores = {m.name: m.predict_all(bodies) for m in models}
+    scores, model_timings = {}, []
+    for m in models:
+        t0 = time.perf_counter()
+        scores[m.name] = m.predict_all(bodies)
+        model_timings.append({"model": m.name, "bodies": len(bodies),
+                              "seconds": f"{time.perf_counter() - t0:.3f}"})
     rows = [scored for row in rows for scored in _score(row, models, scores)]
     _combine_parts(rows)
     _write_csv(out / "predictions.csv", FIELDS, rows)
     _write_csv(out / "timings.csv", ["variant", "opt_s", "llc_s"], timings)
+    # Ithemal models share a cache, so a later one only pays for new bodies.
+    _write_csv(out / "model_timings.csv", ["model", "bodies", "seconds"], model_timings)
     return out / "predictions.csv"
 
 
