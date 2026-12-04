@@ -80,6 +80,9 @@ extraction and the `llvm-mca` and Ithemal advisors, end to end.
 
 ## Build the plugin
 
+`../setup.sh` does this, and fetches PolyBench, Ithemal and uiCA, on the
+development machine; `../server/setup.sh` does the same on a UBC server. By hand:
+
 ```sh
 cmake -S plugin -B plugin/build -G Ninja -DLLVM_DIR=<llvm>/lib/cmake/llvm -DCMAKE_BUILD_TYPE=Release
 ninja -C plugin/build        # -> plugin/build/UnrollAdvisor.so
