@@ -1,0 +1,20 @@
+[submodule "third_party/polybench-c-4.2.1-beta"]
+	path = third_party/polybench-c-4.2.1-beta
+	url = https://github.com/MatthiasJReisinger/PolyBenchC-4.2.1.git
+[submodule "third_party/Ithemal"]
+	path = third_party/Ithemal
+	url = https://github.com/ithemal/Ithemal.git
+[submodule "third_party/Ithemal-models"]
+	path = third_party/Ithemal-models
+	url = https://github.com/ithemal/Ithemal-models.git
+[submodule "third_party/bhive"]
+	path = third_party/bhive
+	url = https://github.com/ithemal/bhive.git
+[submodule "third_party/uiCA"]
+	path = third_party/uiCA
+	url = https://github.com/andreas-abel/uiCA.git
+	ignore = untracked
+[submodule "third_party/llvm-test-suite-682520a"]
+	path = third_party/llvm-test-suite-682520a
+	url = https://github.com/llvm/llvm-test-suite.git
+	shallow = true
