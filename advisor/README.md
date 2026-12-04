@@ -102,7 +102,7 @@ python3 -m unroll_advisor run --polybench /tmp/rmurra04/polybench-c-4.2.1-beta \
     --kernel gemm -o out/gemm -e out/gemm/gemm_mca
 python3 -m unroll_advisor build out/gemm -e out/gemm/gemm_o3   # driver's own -O3
 
-# The same steps one at a time; any C sources work.
+# The same steps one at a time; any C sources work (--name sets the benchmark name).
 python3 -m unroll_advisor sweep --src tests/loops.c -o out/loops
 python3 -m unroll_advisor decide out/loops --model mca --lambda 0.01
 python3 -m unroll_advisor build out/loops --decisions out/loops/decisions-mca-l0.01.txt -e out/loops/exe
@@ -124,6 +124,7 @@ Files written to the output directory:
 | `predictions.csv` | per loop, variant, instance and model: role, applied factor, pre-unroll step, source iterations and trips, cycles per iteration and per source iteration, the weighted cost and coverage (main rows), instructions, bytes, block count, the instructions and bytes with jumps stripped (`bhive_insts`, `bhive_bytes`: the block as BHive measures it), EVEX-encoded instructions (`evex`), cross-checks, status (`ok`, `absent` = no main instance left, `fully-unrolled`, `not-in-asm`, `unscored` = outside the model's coverage, `out-of-range` = left out by design) |
 | `coverage.csv` | from `coverage`: per model and BHive size class, bodies scored, unscored with and without EVEX, out of range, and saturated |
 | `timings.csv` | `opt`/`llc` time per variant |
+| `model_timings.csv` | seconds each model took to score the sweep's bodies (`ithemal-147` reuses `ithemal`'s cache) |
 | `decisions-*.txt` | the advisor's U* per loop |
 
 `applied_U` is the factor retag measured, so the `O3` variant's main rows give
