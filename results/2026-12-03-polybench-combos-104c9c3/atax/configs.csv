@@ -1,0 +1,40 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,2456,cd327a22842af5519cb9e7a704119ee43af9739d3614f759c77b5760b1b63b8d,
+nounroll,,,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1976,6f857eef94affae874bc8b851a2e481998f4366c74aeecd79261ca6503477694,
+L3-U1,3,1,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U1.txt,oracle/bin/L3-U1,2328,f2cf93614b83b37fdfb7d16504832d6834f4bfcf811a3afbd4cb2d195ebb9506,
+L3-U2,3,2,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U2.txt,oracle/bin/L3-U2,2344,cbad7d2ef45c4fa1a6321a811d9b8e95dda557c0000599a9c2211760627d254d,
+L3-U4,3,4,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U4.txt,oracle/bin/L3-U4,2392,5451d52d86e6000fd83f92c03ae705c597cab66dd68234582836a3fec762d26b,
+L3-U8,3,8,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U8.txt,oracle/bin/L3-U8,2472,c45113e7f6608ff5fd1bdcdfa8e26e06edf8626681653426108337e27208d07d,
+L3-U16,3,16,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U16.txt,oracle/bin/L3-U16,2648,b6a9d24325d90f0419e4ea59742b0f846d68fbf3496b9aebcc6c63c90caac6fa,
+L4-U1,4,1,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L4-U1.txt,oracle/bin/L4-U1,2344,9809fdc8ca2de3dddb8eaccc5593f6041e552c78f4e63366c3fe02102101941f,
+L4-U2,4,2,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L4-U2.txt,,2456,cd327a22842af5519cb9e7a704119ee43af9739d3614f759c77b5760b1b63b8d,O3
+L4-U4,4,4,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L4-U4.txt,oracle/bin/L4-U4,2696,32e6dd27ff2bc91571694e1ac818e8082cbcffda0bff7ab2837062670009829d,
+L4-U8,4,8,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L4-U8.txt,oracle/bin/L4-U8,3160,33f8c4280d7add96423682dc9c96bca188febe39736ea3ed08537372ffcb6ab5,
+L4-U16,4,16,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L4-U16.txt,oracle/bin/L4-U16,4088,4e65b2dbee82dcb5dfa26e1f0592d99847b31b098f1d01f47ea77a9122dd353f,
+L3-U1+L4-U1,,,3:1 4:1,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U1+L4-U1.txt,oracle/bin/L3-U1+L4-U1,2200,4dada135348fd1f3ddaba7da3ca638a1e3db3167dc046ac5280127c50cce727c,
+L3-U1+L4-U2,,,3:1 4:2,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U1+L4-U2.txt,,2328,f2cf93614b83b37fdfb7d16504832d6834f4bfcf811a3afbd4cb2d195ebb9506,L3-U1
+L3-U1+L4-U4,,,3:1 4:4,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U1+L4-U4.txt,oracle/bin/L3-U1+L4-U4,2568,b1d764f6cfc9e619dfeaf36afb8fcff4d85d2491255a90dc429251042956410d,
+L3-U1+L4-U8,,,3:1 4:8,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U1+L4-U8.txt,oracle/bin/L3-U1+L4-U8,3032,8b949827d16cd5798b3f13c80909c8f6a178dd6450c8100289e4561f323b89ce,
+L3-U1+L4-U16,,,3:1 4:16,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U1+L4-U16.txt,oracle/bin/L3-U1+L4-U16,3960,a3efbace3d3c92d0e681ad49e526604687602b7deb98c76170b6a4a8c5e2f4dc,
+L3-U2+L4-U1,,,3:2 4:1,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U2+L4-U1.txt,oracle/bin/L3-U2+L4-U1,2232,8ef38989f0950e5aeb0c90cc68fe3e32a157237649e0352721fff317dfd981fd,
+L3-U2+L4-U2,,,3:2 4:2,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U2+L4-U2.txt,,2344,cbad7d2ef45c4fa1a6321a811d9b8e95dda557c0000599a9c2211760627d254d,L3-U2
+L3-U2+L4-U4,,,3:2 4:4,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U2+L4-U4.txt,oracle/bin/L3-U2+L4-U4,2584,491a32729ae88428a8d56a45a72bec273f748b508a14618ef71ffbafa910f231,
+L3-U2+L4-U8,,,3:2 4:8,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U2+L4-U8.txt,oracle/bin/L3-U2+L4-U8,3048,6db6d6765d458c6cb8b02f9cbab4910807a95d4cd6d0e8aaef69aed2a658ecac,
+L3-U2+L4-U16,,,3:2 4:16,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U2+L4-U16.txt,oracle/bin/L3-U2+L4-U16,3976,88fab3a98da1188e73de1c52fd86b35f01630e459a569788194eb71f8c393eb1,
+L3-U4+L4-U1,,,3:4 4:1,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U4+L4-U1.txt,oracle/bin/L3-U4+L4-U1,2280,f734a7f2114f9fb06d5e5059393dd3ec6e822f5dfc9f7a9a939f3bf76d96ea5a,
+L3-U4+L4-U2,,,3:4 4:2,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U4+L4-U2.txt,,2392,5451d52d86e6000fd83f92c03ae705c597cab66dd68234582836a3fec762d26b,L3-U4
+L3-U4+L4-U4,,,3:4 4:4,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U4+L4-U4.txt,oracle/bin/L3-U4+L4-U4,2632,c25300ac7873812d0865082d9a689d7c1ba11ee967266b0ea0f139fd8114c531,
+L3-U4+L4-U8,,,3:4 4:8,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U4+L4-U8.txt,oracle/bin/L3-U4+L4-U8,3096,f4bff00a8043b1e4d9b3a9c54016e373715226cc7b21551482d86b8b9d8c131f,
+L3-U4+L4-U16,,,3:4 4:16,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U4+L4-U16.txt,oracle/bin/L3-U4+L4-U16,4024,a9c52d6beb8e68bbcc659270cd37ea3722e6dcbada719d4b445f0ea66c3911a7,
+L3-U8+L4-U1,,,3:8 4:1,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U8+L4-U1.txt,oracle/bin/L3-U8+L4-U1,2360,cf03565761010bf6341decee579fbb6b34725d679409f14e28e75779350372c5,
+L3-U8+L4-U2,,,3:8 4:2,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U8+L4-U2.txt,,2472,c45113e7f6608ff5fd1bdcdfa8e26e06edf8626681653426108337e27208d07d,L3-U8
+L3-U8+L4-U4,,,3:8 4:4,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U8+L4-U4.txt,oracle/bin/L3-U8+L4-U4,2712,da4049a8de5207df1c241bc9bfb74749ba2bc913bf9d43955f9ed087a3f1f502,
+L3-U8+L4-U8,,,3:8 4:8,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U8+L4-U8.txt,oracle/bin/L3-U8+L4-U8,3176,ca3b6fed0b2b69db049e90d376757dc28adc10ac66a8d8c18cd6e940cfc6b8f0,
+L3-U8+L4-U16,,,3:8 4:16,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U8+L4-U16.txt,oracle/bin/L3-U8+L4-U16,4104,654cfa372e0eaac58b5a8686b6ca259cb62199762b5da984315a3190f93c0f9a,
+L3-U16+L4-U1,,,3:16 4:1,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U16+L4-U1.txt,oracle/bin/L3-U16+L4-U1,2536,7f6145264de717b7be07ad4904444031ebb5375c08050c905f9a80a03ce59ebd,
+L3-U16+L4-U2,,,3:16 4:2,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U16+L4-U2.txt,,2648,b6a9d24325d90f0419e4ea59742b0f846d68fbf3496b9aebcc6c63c90caac6fa,L3-U16
+L3-U16+L4-U4,,,3:16 4:4,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U16+L4-U4.txt,oracle/bin/L3-U16+L4-U4,2888,bb9c1df63a274b1a2ac5d840af5c31d4e3ff20d8fb16304c15815deb33a333f3,
+L3-U16+L4-U8,,,3:16 4:8,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U16+L4-U8.txt,oracle/bin/L3-U16+L4-U8,3352,7470de265332df4d5bc426b5bec0a7c6ed6ba6cd83189543350a19e8a88390ff,
+L3-U16+L4-U16,,,3:16 4:16,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/decisions/L3-U16+L4-U16.txt,oracle/bin/L3-U16+L4-U16,4280,d26698b525f4eea2d8d8cdb6b745ed90c15a55b51b03abafbb60e98a2b18228e,
+decisions-oracle,,,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/decisions-oracle.txt,,2456,cd327a22842af5519cb9e7a704119ee43af9739d3614f759c77b5760b1b63b8d,O3
+decisions-mca,,,,/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/decisions-mca.txt,oracle/bin/decisions-mca,2040,963e614477bc0ba6f4ccf08870af33fb4ee4691d2797a1c2ba99f0fa62b0d3e2,

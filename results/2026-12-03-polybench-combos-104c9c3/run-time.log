@@ -1,0 +1,1720 @@
++ [durbin] ua oracle time out/durbin --rounds 30 --cpu 3
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/runs.csv
++ [durbin] ua oracle report out/durbin
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/summary.csv
+O3 median 0.0029 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   1     8      2      0.979 [0.958, 1.008]  U1=0.998  U2=0.979  U4=0.990  U8=1.003  U16=0.996
+   2     1     16      0.999 [0.967, 1.039]  U1=1.000  U2=1.008  U4=1.005  U8=1.019  U16=0.999
+nounroll: 0.990 x O3 time [0.963, 1.022]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_durbin: 25 combinations of loops [1, 2]; fastest configs:
+                       L1-U2: 0.979 x O3 time [0.958, 1.008]  .text 1896 B
+                 L1-U2+L2-U1: 0.979 x O3 time [0.957, 1.010]  .text 1896 B
+                 L1-U1+L2-U4: 0.981 x O3 time [0.959, 1.007]  .text 2472 B
+                 L1-U1+L2-U2: 0.982 x O3 time [0.958, 1.008]  .text 2104 B
+                L1-U2+L2-U16: 0.983 x O3 time [0.958, 1.010]  .text 4056 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/decisions-oracle.txt
++ [durbin] ua oracle build out/durbin --decisions out/durbin/decisions-oracle.txt out/durbin/decisions-mca.txt
+durbin: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/O3: .text=2168 B  opt=0.04s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/nounroll: .text=1672 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1: .text=1768 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2: .text=1896 B  opt=0.04s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4: .text=2008 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8: .text=2152 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16: .text=2504 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U1: .text=2168 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U2: .text=2488 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U4: .text=2872 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U8: .text=3320 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U16: .text=4312 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U1: .text=1768 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U2: .text=2104 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U4: .text=2472 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U8: .text=2936 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U16: .text=3944 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U1: .text=1896 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U2: .text=2200 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U4: .text=2552 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U8: .text=3064 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U16: .text=4056 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U1: .text=2008 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U2: .text=2280 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U4: .text=2696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U8: .text=3192 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U16: .text=4152 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U1: .text=2152 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U2: .text=2536 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U4: .text=2872 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U8: .text=3352 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U16: .text=4376 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U1: .text=2504 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U2: .text=2824 B  opt=0.04s llc=0.43s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U4: .text=3160 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U8: .text=3656 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U16: .text=4696 B  opt=0.18s llc=0.39s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/decisions-oracle: .text=2168 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/decisions-mca: .text=4008 B  opt=0.02s llc=0.03s link=0.04s
+39 configs, 32 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/configs.csv
++ [durbin] ua oracle time out/durbin --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/runs-final.csv
++ [durbin] ua oracle report out/durbin --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/summary-final.csv
+O3 median 0.0029 s over 30 runs
+                nounroll: 0.995 x O3 time [0.972, 1.032]  .text 1672 B
+                   L2-U1: 1.000 x O3 time [0.974, 1.027]  .text 2168 B
+        decisions-oracle: 1.000 x O3 time [0.976, 1.024]  .text 2168 B
+           decisions-mca: 0.982 x O3 time [0.964, 1.019]  .text 4008 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/summary-final.csv
+TIMED OK [durbin]
++ [jacobi-1d] ua oracle time out/jacobi-1d --rounds 30 --cpu 3
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/runs.csv
++ [jacobi-1d] ua oracle report out/jacobi-1d
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/summary.csv
+O3 median 0.0004 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   1     1      8      0.956 [0.833, 1.225]  U1=1.000  U2=1.082  U4=1.111  U8=0.956  U16=1.064
+   2     1      4      0.955 [0.827, 1.171]  U1=1.000  U2=1.089  U4=0.955  U8=0.981  U16=1.080
+nounroll: 1.017 x O3 time [0.836, 1.207]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_jacobi_1d: 25 combinations of loops [1, 2]; fastest configs:
+                 L1-U4+L2-U2: 0.883 x O3 time [0.775, 1.110]  .text 3192 B
+                 L1-U2+L2-U2: 0.902 x O3 time [0.803, 1.165]  .text 2824 B
+                 L1-U4+L2-U8: 0.923 x O3 time [0.806, 1.209]  .text 4248 B
+                L1-U16+L2-U8: 0.928 x O3 time [0.799, 1.107]  .text 6168 B
+                 L1-U8+L2-U8: 0.944 x O3 time [0.799, 1.182]  .text 4968 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/decisions-oracle.txt
++ [jacobi-1d] ua oracle build out/jacobi-1d --decisions out/jacobi-1d/decisions-oracle.txt out/jacobi-1d/decisions-mca.txt
+jacobi-1d: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/O3: .text=2472 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/nounroll: .text=2280 B  opt=0.02s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1: .text=2472 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2: .text=2648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8: .text=3736 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16: .text=4952 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U1: .text=2472 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U2: .text=2648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U4: .text=2984 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U8: .text=3688 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U16: .text=5064 B  opt=0.03s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U1: .text=2472 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U2: .text=2648 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U4: .text=2984 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U8: .text=3688 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U16: .text=5064 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U1: .text=2648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U2: .text=2824 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U4: .text=3160 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U8: .text=3864 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U16: .text=5240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U1: .text=3016 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U2: .text=3192 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U4: .text=3544 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U8: .text=4248 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U16: .text=5608 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U1: .text=3736 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U2: .text=3912 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U4: .text=4264 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U8: .text=4968 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U16: .text=6328 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U1: .text=4952 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U2: .text=5128 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U4: .text=5464 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U8: .text=6168 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U16: .text=7544 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/decisions-oracle: .text=2472 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/decisions-mca: .text=2344 B  opt=0.02s llc=0.03s link=0.05s
+39 configs, 27 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/configs.csv
++ [jacobi-1d] ua oracle time out/jacobi-1d --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/runs-final.csv
++ [jacobi-1d] ua oracle report out/jacobi-1d --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/summary-final.csv
+O3 median 0.0003 s over 30 runs
+                nounroll: 1.021 x O3 time [0.953, 1.092]  .text 2280 B
+                   L1-U1: 1.000 x O3 time [0.930, 1.079]  .text 2472 B
+                   L2-U1: 1.000 x O3 time [0.930, 1.070]  .text 2472 B
+             L1-U1+L2-U1: 1.000 x O3 time [0.932, 1.081]  .text 2472 B
+        decisions-oracle: 1.000 x O3 time [0.933, 1.069]  .text 2472 B
+           decisions-mca: 1.006 x O3 time [0.937, 1.050]  .text 2344 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/summary-final.csv
+TIMED OK [jacobi-1d]
++ [atax] ua oracle time out/atax --rounds 30 --cpu 3
+round 1/30 done, ~0 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/runs.csv
++ [atax] ua oracle report out/atax
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/summary.csv
+O3 median 0.0063 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   3     7      4      0.989 [0.971, 1.012]  U1=1.000  U2=1.005  U4=0.989  U8=0.995  U16=0.996
+   4     2      8      0.990 [0.974, 1.022]  U1=0.994  U2=1.000  U4=1.008  U8=0.990  U16=0.993
+nounroll: 0.997 x O3 time [0.980, 1.020]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_atax: 25 combinations of loops [3, 4]; fastest configs:
+                L3-U8+L4-U16: 0.984 x O3 time [0.967, 1.005]  .text 4104 B
+                L3-U16+L4-U4: 0.986 x O3 time [0.969, 1.002]  .text 2888 B
+                L3-U16+L4-U8: 0.987 x O3 time [0.970, 1.004]  .text 3352 B
+                 L3-U1+L4-U8: 0.988 x O3 time [0.972, 1.006]  .text 3032 B
+                L3-U4+L4-U16: 0.988 x O3 time [0.971, 1.005]  .text 4024 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/decisions-oracle.txt
++ [atax] ua oracle build out/atax --decisions out/atax/decisions-oracle.txt out/atax/decisions-mca.txt
+atax: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/O3: .text=2456 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/nounroll: .text=1976 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1: .text=2328 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2: .text=2344 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4: .text=2392 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8: .text=2472 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16: .text=2648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U1: .text=2344 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U2: .text=2456 B  opt=0.04s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U4: .text=2696 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U8: .text=3160 B  opt=0.02s llc=0.46s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U16: .text=4088 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U1: .text=2200 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U2: .text=2328 B  opt=0.02s llc=0.02s link=0.30s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U4: .text=2568 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U8: .text=3032 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U16: .text=3960 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U1: .text=2232 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U2: .text=2344 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U4: .text=2584 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U8: .text=3048 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U16: .text=3976 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U1: .text=2280 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U2: .text=2392 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U4: .text=2632 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U8: .text=3096 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U16: .text=4024 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U1: .text=2360 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U2: .text=2472 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U4: .text=2712 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U8: .text=3176 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U16: .text=4104 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U1: .text=2536 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U2: .text=2648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U4: .text=2888 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U8: .text=3352 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U16: .text=4280 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/decisions-oracle: .text=2456 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/decisions-mca: .text=2040 B  opt=0.03s llc=0.02s link=0.04s
+39 configs, 32 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/configs.csv
++ [atax] ua oracle time out/atax --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/runs-final.csv
++ [atax] ua oracle report out/atax --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/summary-final.csv
+O3 median 0.0064 s over 30 runs
+                nounroll: 1.026 x O3 time [0.982, 1.054]  .text 1976 B
+                   L4-U2: 1.000 x O3 time [0.958, 1.044]  .text 2456 B
+        decisions-oracle: 1.000 x O3 time [0.961, 1.045]  .text 2456 B
+           decisions-mca: 1.023 x O3 time [0.991, 1.060]  .text 2040 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/summary-final.csv
+TIMED OK [atax]
++ [mvt] ua oracle time out/mvt --rounds 30 --cpu 3
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/runs.csv
++ [mvt] ua oracle report out/mvt
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/summary.csv
+O3 median 0.0254 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   1     8      8      1.000 [0.962, 1.039]  U1=1.004  U2=1.011  U4=1.002  U8=1.000  U16=1.037
+   2     5      8      1.000 [0.957, 1.041]  U1=1.006  U2=1.011  U4=1.017  U8=1.000  U16=1.008
+nounroll: 0.991 x O3 time [0.956, 1.019]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_mvt: 25 combinations of loops [1, 2]; fastest configs:
+                 L1-U2+L2-U1: 0.979 x O3 time [0.952, 1.016]  .text 2248 B
+                L1-U16+L2-U1: 0.986 x O3 time [0.952, 1.014]  .text 2440 B
+                 L1-U4+L2-U1: 0.989 x O3 time [0.953, 1.026]  .text 2200 B
+                L1-U4+L2-U16: 0.990 x O3 time [0.943, 1.021]  .text 2296 B
+                L1-U16+L2-U2: 0.992 x O3 time [0.959, 1.018]  .text 2344 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/decisions-oracle.txt
++ [mvt] ua oracle build out/mvt --decisions out/mvt/decisions-oracle.txt out/mvt/decisions-mca.txt
+mvt: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/O3: .text=2168 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/nounroll: .text=2040 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1: .text=2168 B  opt=0.23s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2: .text=2120 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4: .text=2072 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8: .text=2168 B  opt=0.57s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16: .text=2312 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U1: .text=2296 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U2: .text=2184 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U4: .text=2136 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U8: .text=2232 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U16: .text=2392 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U1: .text=2296 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U2: .text=2200 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U4: .text=2136 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U8: .text=2232 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U16: .text=2392 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U1: .text=2248 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U2: .text=2136 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U4: .text=2088 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U8: .text=2184 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U16: .text=2344 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U1: .text=2200 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U2: .text=2104 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U4: .text=2040 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U8: .text=2136 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U16: .text=2296 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U1: .text=2296 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U2: .text=2184 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U4: .text=2136 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U8: .text=2232 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U16: .text=2392 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U1: .text=2440 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U2: .text=2344 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U4: .text=2280 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U8: .text=2376 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U16: .text=2536 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/decisions-oracle: .text=2168 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/decisions-mca: .text=2200 B  opt=0.02s llc=0.02s link=0.04s
+39 configs, 32 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/configs.csv
++ [mvt] ua oracle time out/mvt --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/runs-final.csv
++ [mvt] ua oracle report out/mvt --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/summary-final.csv
+O3 median 0.0262 s over 30 runs
+                nounroll: 0.977 x O3 time [0.918, 1.004]  .text 2040 B
+                   L1-U8: 1.000 x O3 time [0.962, 1.040]  .text 2168 B
+        decisions-oracle: 1.000 x O3 time [0.962, 1.040]  .text 2168 B
+           decisions-mca: 0.956 x O3 time [0.926, 0.984]  .text 2200 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/summary-final.csv
+TIMED OK [mvt]
++ [gemm] ua oracle time out/gemm --rounds 30 --cpu 3
+round 1/30 done, ~6 min left
+round 2/30 done, ~5 min left
+round 3/30 done, ~5 min left
+round 4/30 done, ~5 min left
+round 5/30 done, ~5 min left
+round 6/30 done, ~5 min left
+round 7/30 done, ~4 min left
+round 8/30 done, ~4 min left
+round 9/30 done, ~4 min left
+round 10/30 done, ~4 min left
+round 11/30 done, ~4 min left
+round 12/30 done, ~3 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~3 min left
+round 15/30 done, ~3 min left
+round 16/30 done, ~3 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/runs.csv
++ [gemm] ua oracle report out/gemm
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/summary.csv
+O3 median 0.3530 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   3     2      2      1.000 [0.987, 1.013]  U1=1.045  U2=1.000  U4=1.051  U8=1.048  U16=1.001
+   4     2      2      1.000 [0.987, 1.013]  U1=1.062  U2=1.000  U4=1.061  U8=1.034  U16=1.011
+nounroll: 0.999 x O3 time [0.987, 1.038]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_gemm: 25 combinations of loops [3, 4]; fastest configs:
+               L3-U16+L4-U16: 0.984 x O3 time [0.968, 1.000]* .text 5720 B
+                 L3-U4+L4-U4: 0.998 x O3 time [0.985, 1.008]  .text 3304 B
+                 L3-U8+L4-U8: 1.000 x O3 time [0.986, 1.012]  .text 4104 B
+                       L3-U2: 1.000 x O3 time [0.987, 1.013]  .text 2904 B
+                 L3-U2+L4-U2: 1.000 x O3 time [0.987, 1.013]  .text 2904 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/decisions-oracle.txt
++ [gemm] ua oracle build out/gemm --decisions out/gemm/decisions-oracle.txt out/gemm/decisions-mca.txt
+gemm: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/O3: .text=2904 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/nounroll: .text=2664 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1: .text=2840 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2: .text=2904 B  opt=0.03s llc=0.02s link=0.42s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4: .text=3080 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8: .text=3416 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16: .text=3912 B  opt=0.03s llc=0.03s link=0.38s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U1: .text=2808 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U2: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U4: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U8: .text=3640 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U16: .text=4616 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U1: .text=2696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U2: .text=2840 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U4: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U8: .text=3560 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U16: .text=4536 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U1: .text=2808 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U2: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U4: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U8: .text=3640 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U16: .text=4616 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U1: .text=2968 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U2: .text=3080 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U4: .text=3304 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U8: .text=3800 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U16: .text=4776 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U1: .text=3304 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U2: .text=3416 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U4: .text=3656 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U8: .text=4104 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U16: .text=5112 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U1: .text=3800 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U2: .text=3912 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U4: .text=4152 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U8: .text=4776 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U16: .text=5720 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/decisions-oracle: .text=5720 B  opt=0.03s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/decisions-mca: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+39 configs, 27 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/configs.csv
++ [gemm] ua oracle time out/gemm --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/runs-final.csv
++ [gemm] ua oracle report out/gemm --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/summary-final.csv
+O3 median 0.3548 s over 30 runs
+                nounroll: 1.002 x O3 time [0.987, 1.023]  .text 2664 B
+                   L3-U2: 1.000 x O3 time [0.984, 1.015]  .text 2904 B
+                   L4-U2: 1.000 x O3 time [0.984, 1.015]  .text 2904 B
+             L3-U2+L4-U2: 1.000 x O3 time [0.985, 1.016]  .text 2904 B
+           L3-U16+L4-U16: 0.990 x O3 time [0.976, 1.016]  .text 5720 B
+        decisions-oracle: 0.990 x O3 time [0.976, 1.016]  .text 5720 B  headroom captured 100%
+           decisions-mca: 1.000 x O3 time [0.988, 1.019]  .text 2904 B  headroom captured 1%
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/summary-final.csv
+TIMED OK [gemm]
++ [syrk] ua oracle time out/syrk --rounds 30 --cpu 3
+round 1/30 done, ~7 min left
+round 2/30 done, ~7 min left
+round 3/30 done, ~6 min left
+round 4/30 done, ~6 min left
+round 5/30 done, ~6 min left
+round 6/30 done, ~6 min left
+round 7/30 done, ~5 min left
+round 8/30 done, ~5 min left
+round 9/30 done, ~5 min left
+round 10/30 done, ~5 min left
+round 11/30 done, ~5 min left
+round 12/30 done, ~4 min left
+round 13/30 done, ~4 min left
+round 14/30 done, ~4 min left
+round 15/30 done, ~4 min left
+round 16/30 done, ~3 min left
+round 17/30 done, ~3 min left
+round 18/30 done, ~3 min left
+round 19/30 done, ~3 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~2 min left
+round 23/30 done, ~2 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/runs.csv
++ [syrk] ua oracle report out/syrk
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/summary.csv
+O3 median 0.4752 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   2     1     16      0.992 [0.944, 1.020]  U1=1.000  U2=0.994  U4=1.012  U8=1.006  U16=0.992
+   3     1      4      0.983 [0.940, 1.008]  U1=1.000  U2=1.026  U4=0.983  U8=1.067  U16=0.995
+nounroll: 0.995 x O3 time [0.954, 1.021]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_syrk: 25 combinations of loops [2, 3]; fastest configs:
+                 L2-U2+L3-U2: 0.982 x O3 time [0.941, 1.025]  .text 3320 B
+                 L2-U1+L3-U4: 0.983 x O3 time [0.939, 1.009]  .text 3576 B
+                       L3-U4: 0.983 x O3 time [0.940, 1.008]  .text 3576 B
+                 L2-U4+L3-U2: 0.984 x O3 time [0.940, 1.033]  .text 3560 B
+                 L2-U8+L3-U2: 0.985 x O3 time [0.937, 1.016]  .text 3848 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/decisions-oracle.txt
++ [syrk] ua oracle build out/syrk --decisions out/syrk/decisions-oracle.txt out/syrk/decisions-mca.txt
+syrk: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/O3: .text=2808 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/nounroll: .text=2792 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2: .text=2936 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8: .text=3496 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16: .text=4072 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U1: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U2: .text=3192 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U4: .text=3576 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U8: .text=4216 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U16: .text=5496 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U1: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U2: .text=3192 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U4: .text=3576 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U8: .text=4216 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U16: .text=5496 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U1: .text=2936 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U2: .text=3320 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U4: .text=3720 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U8: .text=4360 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U16: .text=5640 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U1: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U2: .text=3560 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U4: .text=3880 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U8: .text=4552 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U16: .text=5848 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U1: .text=3496 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U2: .text=3848 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U4: .text=4200 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U8: .text=4792 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U16: .text=6136 B  opt=0.03s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U1: .text=4072 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U2: .text=4424 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U4: .text=4776 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U8: .text=5416 B  opt=0.44s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U16: .text=6632 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/decisions-oracle: .text=2808 B  opt=0.03s llc=0.03s link=0.41s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/decisions-mca: .text=3768 B  opt=0.04s llc=0.05s link=0.05s
+39 configs, 27 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/configs.csv
++ [syrk] ua oracle time out/syrk --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/runs-final.csv
++ [syrk] ua oracle report out/syrk --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/summary-final.csv
+O3 median 0.4848 s over 30 runs
+                nounroll: 0.984 x O3 time [0.947, 1.016]  .text 2792 B
+                   L2-U1: 1.000 x O3 time [0.961, 1.042]  .text 2808 B
+                   L3-U1: 1.000 x O3 time [0.958, 1.041]  .text 2808 B
+             L2-U1+L3-U1: 1.000 x O3 time [0.959, 1.042]  .text 2808 B
+        decisions-oracle: 1.000 x O3 time [0.957, 1.045]  .text 2808 B
+           decisions-mca: 0.982 x O3 time [0.941, 1.016]  .text 3768 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/summary-final.csv
+TIMED OK [syrk]
++ [doitgen] ua oracle time out/doitgen --rounds 30 --cpu 3
+round 1/30 done, ~10 min left
+round 2/30 done, ~10 min left
+round 3/30 done, ~9 min left
+round 4/30 done, ~9 min left
+round 5/30 done, ~9 min left
+round 6/30 done, ~8 min left
+round 7/30 done, ~8 min left
+round 8/30 done, ~8 min left
+round 9/30 done, ~7 min left
+round 10/30 done, ~7 min left
+round 11/30 done, ~6 min left
+round 12/30 done, ~6 min left
+round 13/30 done, ~6 min left
+round 14/30 done, ~5 min left
+round 15/30 done, ~5 min left
+round 16/30 done, ~5 min left
+round 17/30 done, ~4 min left
+round 18/30 done, ~4 min left
+round 19/30 done, ~4 min left
+round 20/30 done, ~3 min left
+round 21/30 done, ~3 min left
+round 22/30 done, ~3 min left
+round 23/30 done, ~2 min left
+round 24/30 done, ~2 min left
+round 25/30 done, ~2 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/runs.csv
++ [doitgen] ua oracle report out/doitgen
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/summary.csv
+O3 median 0.4996 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   0     5      1      0.994 [0.972, 1.015]  U1=0.994  U2=0.995  U4=0.995  U8=1.007  U16=0.996
+   1     1      1      0.993 [0.975, 1.005]  U1=0.993  U2=0.998  U4=0.997  U8=0.999  U16=0.997
+nounroll: 0.994 x O3 time [0.975, 1.000]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_doitgen: 25 combinations of loops [0, 1]; fastest configs:
+                 L0-U2+L1-U1: 0.986 x O3 time [0.969, 1.003]  .text 3592 B
+                 L0-U2+L1-U4: 0.987 x O3 time [0.971, 0.997]  .text 4328 B
+                L0-U16+L1-U8: 0.990 x O3 time [0.974, 1.002]  .text 5448 B
+                L0-U16+L1-U4: 0.991 x O3 time [0.972, 1.000]  .text 4824 B
+                 L0-U1+L1-U8: 0.991 x O3 time [0.971, 0.997]  .text 4744 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/decisions-oracle.txt
++ [doitgen] ua oracle build out/doitgen --decisions out/doitgen/decisions-oracle.txt out/doitgen/decisions-mca.txt
+doitgen: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/O3: .text=4216 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/nounroll: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1: .text=4120 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2: .text=4232 B  opt=0.04s llc=0.04s link=0.10s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4: .text=4184 B  opt=0.06s llc=0.05s link=0.09s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8: .text=4376 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16: .text=4712 B  opt=0.06s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U1: .text=3592 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U2: .text=3880 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U4: .text=4312 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U8: .text=4952 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U16: .text=5544 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U1: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U2: .text=3784 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U4: .text=4120 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U8: .text=4744 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U16: .text=5560 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U1: .text=3592 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U2: .text=3848 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U4: .text=4328 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U8: .text=4952 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U16: .text=5592 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U1: .text=3560 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U2: .text=3848 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U4: .text=4280 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U8: .text=4920 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U16: .text=5512 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U1: .text=3752 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U2: .text=4040 B  opt=0.04s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U4: .text=4488 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U8: .text=5112 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U16: .text=5800 B  opt=0.20s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U1: .text=4072 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U2: .text=4376 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U4: .text=4824 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U8: .text=5448 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U16: .text=6072 B  opt=0.04s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/decisions-oracle: .text=4216 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/decisions-mca: .text=3448 B  opt=0.03s llc=0.03s link=0.04s
+39 configs, 38 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/configs.csv
++ [doitgen] ua oracle time out/doitgen --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/runs-final.csv
++ [doitgen] ua oracle report out/doitgen --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/summary-final.csv
+O3 median 0.4964 s over 30 runs
+                nounroll: 0.991 x O3 time [0.981, 1.003]  .text 3160 B
+        decisions-oracle: 1.000 x O3 time [0.990, 1.010]  .text 4216 B
+           decisions-mca: 1.020 x O3 time [1.003, 1.031]  .text 3448 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/summary-final.csv
+TIMED OK [doitgen]
++ [jacobi-2d] ua oracle time out/jacobi-2d --rounds 30 --cpu 3
+round 1/30 done, ~21 min left
+round 2/30 done, ~20 min left
+round 3/30 done, ~19 min left
+round 4/30 done, ~19 min left
+round 5/30 done, ~18 min left
+round 6/30 done, ~17 min left
+round 7/30 done, ~17 min left
+round 8/30 done, ~16 min left
+round 9/30 done, ~15 min left
+round 10/30 done, ~14 min left
+round 11/30 done, ~14 min left
+round 12/30 done, ~13 min left
+round 13/30 done, ~12 min left
+round 14/30 done, ~11 min left
+round 15/30 done, ~11 min left
+round 16/30 done, ~10 min left
+round 17/30 done, ~9 min left
+round 18/30 done, ~9 min left
+round 19/30 done, ~8 min left
+round 20/30 done, ~7 min left
+round 21/30 done, ~6 min left
+round 22/30 done, ~6 min left
+round 23/30 done, ~5 min left
+round 24/30 done, ~4 min left
+round 25/30 done, ~4 min left
+round 26/30 done, ~3 min left
+round 27/30 done, ~2 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/runs.csv
++ [jacobi-2d] ua oracle report out/jacobi-2d
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/summary.csv
+O3 median 1.5128 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   1     1      2      0.971 [0.902, 1.198]  U1=1.000  U2=0.971  U4=0.974  U8=0.981  U16=0.972
+   2     1      8      0.964 [0.884, 1.005]  U1=1.000  U2=1.022  U4=0.990  U8=0.964  U16=0.965
+nounroll: 0.982 x O3 time [0.914, 1.110]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_jacobi_2d: 25 combinations of loops [1, 2]; fastest configs:
+                L1-U2+L2-U16: 0.962 x O3 time [0.884, 1.030]  .text 6728 B
+                 L1-U1+L2-U8: 0.964 x O3 time [0.904, 1.006]  .text 4424 B
+                       L2-U8: 0.964 x O3 time [0.884, 1.005]  .text 4424 B
+                L1-U1+L2-U16: 0.965 x O3 time [0.894, 1.062]  .text 6488 B
+                      L2-U16: 0.965 x O3 time [0.903, 1.081]  .text 6488 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/decisions-oracle.txt
++ [jacobi-2d] ua oracle build out/jacobi-2d --decisions out/jacobi-2d/decisions-oracle.txt out/jacobi-2d/decisions-mca.txt
+jacobi-2d: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/O3: .text=2632 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/nounroll: .text=2520 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1: .text=2632 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2: .text=2872 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4: .text=3384 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8: .text=4408 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16: .text=6472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U1: .text=2632 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U2: .text=2888 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U4: .text=3400 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U8: .text=4424 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U16: .text=6488 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U1: .text=2632 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U2: .text=2888 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U4: .text=3400 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U8: .text=4424 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U16: .text=6488 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U1: .text=2872 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U2: .text=3128 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U4: .text=3640 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U8: .text=4664 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U16: .text=6728 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U1: .text=3384 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U2: .text=3640 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U4: .text=4152 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U8: .text=5176 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U16: .text=7240 B  opt=0.03s llc=0.37s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U1: .text=4408 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U2: .text=4664 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U4: .text=5176 B  opt=0.08s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U8: .text=6200 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U16: .text=8264 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U1: .text=6472 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U2: .text=6728 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U4: .text=7240 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U8: .text=8264 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U16: .text=10328 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/decisions-oracle: .text=2632 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/decisions-mca: .text=2792 B  opt=0.02s llc=0.02s link=0.03s
+39 configs, 27 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/configs.csv
++ [jacobi-2d] ua oracle time out/jacobi-2d --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~2 min left
+round 2/30 done, ~2 min left
+round 3/30 done, ~2 min left
+round 4/30 done, ~2 min left
+round 5/30 done, ~2 min left
+round 6/30 done, ~2 min left
+round 7/30 done, ~2 min left
+round 8/30 done, ~2 min left
+round 9/30 done, ~2 min left
+round 10/30 done, ~2 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~1 min left
+round 14/30 done, ~1 min left
+round 15/30 done, ~1 min left
+round 16/30 done, ~1 min left
+round 17/30 done, ~1 min left
+round 18/30 done, ~1 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/runs-final.csv
++ [jacobi-2d] ua oracle report out/jacobi-2d --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/summary-final.csv
+O3 median 1.4191 s over 30 runs
+                nounroll: 0.962 x O3 time [0.854, 1.003]  .text 2520 B
+                   L1-U1: 1.000 x O3 time [0.886, 1.128]  .text 2632 B
+                   L2-U1: 1.000 x O3 time [0.887, 1.127]  .text 2632 B
+             L1-U1+L2-U1: 1.000 x O3 time [0.887, 1.124]  .text 2632 B
+        decisions-oracle: 1.000 x O3 time [0.884, 1.123]  .text 2632 B
+           decisions-mca: 0.992 x O3 time [0.870, 1.159]  .text 2792 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/summary-final.csv
+TIMED OK [jacobi-2d]
++ [heat-3d] ua oracle time out/heat-3d --rounds 30 --cpu 3
+round 1/30 done, ~25 min left
+round 2/30 done, ~25 min left
+round 3/30 done, ~24 min left
+round 4/30 done, ~23 min left
+round 5/30 done, ~23 min left
+round 6/30 done, ~22 min left
+round 7/30 done, ~22 min left
+round 8/30 done, ~21 min left
+round 9/30 done, ~20 min left
+round 10/30 done, ~19 min left
+round 11/30 done, ~18 min left
+round 12/30 done, ~17 min left
+round 13/30 done, ~16 min left
+round 14/30 done, ~15 min left
+round 15/30 done, ~14 min left
+round 16/30 done, ~13 min left
+round 17/30 done, ~12 min left
+round 18/30 done, ~11 min left
+round 19/30 done, ~10 min left
+round 20/30 done, ~9 min left
+round 21/30 done, ~8 min left
+round 22/30 done, ~7 min left
+round 23/30 done, ~6 min left
+round 24/30 done, ~6 min left
+round 25/30 done, ~5 min left
+round 26/30 done, ~4 min left
+round 27/30 done, ~3 min left
+round 28/30 done, ~2 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/runs.csv
++ [heat-3d] ua oracle report out/heat-3d
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/summary.csv
+O3 median 1.9679 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   1     2      2      1.000 [0.871, 1.142]  U1=1.020  U2=1.000  U4=1.001  U8=1.095  U16=1.074
+   2     2      1      0.996 [0.854, 1.039]  U1=0.996  U2=1.000  U4=1.002  U8=1.013  U16=1.073
+nounroll: 0.980 x O3 time [0.852, 1.056]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_heat_3d: 25 combinations of loops [1, 2]; fastest configs:
+               L1-U16+L2-U16: 0.923 x O3 time [0.797, 1.027]  .text 7592 B
+                L1-U8+L2-U16: 0.959 x O3 time [0.828, 1.100]  .text 6600 B
+                 L1-U8+L2-U4: 0.982 x O3 time [0.845, 1.125]  .text 5320 B
+                 L1-U4+L2-U8: 0.992 x O3 time [0.852, 1.052]  .text 5256 B
+                 L1-U8+L2-U8: 0.995 x O3 time [0.862, 1.118]  .text 5768 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/decisions-oracle.txt
++ [heat-3d] ua oracle build out/heat-3d --decisions out/heat-3d/decisions-oracle.txt out/heat-3d/decisions-mca.txt
+heat-3d: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/O3: .text=4392 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/nounroll: .text=3112 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1: .text=4216 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4: .text=4568 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8: .text=5096 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16: .text=6008 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U1: .text=4184 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U2: .text=4392 B  opt=0.03s llc=0.35s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U4: .text=4600 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U8: .text=5048 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U16: .text=5960 B  opt=0.28s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U1: .text=3944 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U2: .text=4216 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U4: .text=4424 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U8: .text=4872 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U16: .text=5784 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U1: .text=4184 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U2: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U4: .text=4600 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U8: .text=5048 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U16: .text=5960 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U1: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U2: .text=4568 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U4: .text=4808 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U8: .text=5256 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U16: .text=6152 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U1: .text=4904 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U2: .text=5096 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U4: .text=5320 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U8: .text=5768 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U16: .text=6600 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U1: .text=5816 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U2: .text=6008 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U4: .text=6200 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U8: .text=6648 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U16: .text=7592 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/decisions-oracle: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/decisions-mca: .text=3400 B  opt=0.03s llc=0.05s link=0.04s
+39 configs, 27 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/configs.csv
++ [heat-3d] ua oracle time out/heat-3d --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~3 min left
+round 2/30 done, ~3 min left
+round 3/30 done, ~3 min left
+round 4/30 done, ~3 min left
+round 5/30 done, ~3 min left
+round 6/30 done, ~3 min left
+round 7/30 done, ~2 min left
+round 8/30 done, ~2 min left
+round 9/30 done, ~2 min left
+round 10/30 done, ~2 min left
+round 11/30 done, ~2 min left
+round 12/30 done, ~2 min left
+round 13/30 done, ~2 min left
+round 14/30 done, ~2 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~1 min left
+round 17/30 done, ~1 min left
+round 18/30 done, ~1 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/runs-final.csv
++ [heat-3d] ua oracle report out/heat-3d --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/summary-final.csv
+O3 median 2.0647 s over 30 runs
+                nounroll: 0.869 x O3 time [0.749, 0.975]  .text 3112 B
+                   L1-U2: 1.000 x O3 time [0.816, 1.222]  .text 4392 B
+                   L2-U2: 1.000 x O3 time [0.822, 1.217]  .text 4392 B
+             L1-U2+L2-U2: 1.000 x O3 time [0.822, 1.222]  .text 4392 B
+        decisions-oracle: 1.000 x O3 time [0.820, 1.217]  .text 4392 B
+           decisions-mca: 0.884 x O3 time [0.764, 1.121]  .text 3400 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/summary-final.csv
+TIMED OK [heat-3d]
++ [2mm] ua oracle time out/2mm --rounds 30 --cpu 3
+round 1/30 done, ~46 min left
+round 2/30 done, ~45 min left
+round 3/30 done, ~43 min left
+round 4/30 done, ~42 min left
+round 5/30 done, ~40 min left
+round 6/30 done, ~39 min left
+round 7/30 done, ~37 min left
+round 8/30 done, ~35 min left
+round 9/30 done, ~34 min left
+round 10/30 done, ~32 min left
+round 11/30 done, ~31 min left
+round 12/30 done, ~29 min left
+round 13/30 done, ~27 min left
+round 14/30 done, ~26 min left
+round 15/30 done, ~24 min left
+round 16/30 done, ~23 min left
+round 17/30 done, ~21 min left
+round 18/30 done, ~19 min left
+round 19/30 done, ~18 min left
+round 20/30 done, ~16 min left
+round 21/30 done, ~14 min left
+round 22/30 done, ~13 min left
+round 23/30 done, ~11 min left
+round 24/30 done, ~10 min left
+round 25/30 done, ~8 min left
+round 26/30 done, ~6 min left
+round 27/30 done, ~5 min left
+round 28/30 done, ~3 min left
+round 29/30 done, ~2 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/runs.csv
++ [2mm] ua oracle report out/2mm
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/summary.csv
+O3 median 2.4782 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   4     5      2      0.983 [0.833, 1.118]  U1=1.104  U2=0.983  U4=1.066  U8=1.116  U16=1.112
+   5     6      2      0.911 [0.777, 1.034]  U1=1.025  U2=0.911  U4=1.079  U8=0.980  U16=1.020
+nounroll: 0.916 x O3 time [0.778, 1.045]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_2mm: 25 combinations of loops [4, 5]; fastest configs:
+                 L4-U2+L5-U2: 0.910 x O3 time [0.773, 1.048]  .text 3016 B
+                L4-U16+L5-U2: 0.911 x O3 time [0.776, 1.044]  .text 3224 B
+                       L5-U2: 0.911 x O3 time [0.777, 1.034]  .text 2984 B
+                 L4-U8+L5-U1: 0.919 x O3 time [0.780, 1.000]  .text 3064 B
+                 L4-U8+L5-U2: 0.921 x O3 time [0.801, 1.056]  .text 3064 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/decisions-oracle.txt
++ [2mm] ua oracle build out/2mm --decisions out/2mm/decisions-oracle.txt out/2mm/decisions-mca.txt
+2mm: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/O3: .text=2920 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/nounroll: .text=2920 B  opt=0.19s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1: .text=3016 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2: .text=2984 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4: .text=2888 B  opt=0.30s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8: .text=3000 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16: .text=3160 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U1: .text=2984 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U2: .text=2984 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U4: .text=2888 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U8: .text=2984 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U16: .text=3144 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U1: .text=3064 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U2: .text=3048 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U4: .text=2968 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U8: .text=3064 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U16: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U1: .text=3032 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U2: .text=3016 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U4: .text=2936 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U8: .text=3032 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U16: .text=3192 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U1: .text=2968 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U2: .text=2968 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U4: .text=2856 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U8: .text=2952 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U16: .text=3112 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U1: .text=3064 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U2: .text=3064 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U4: .text=2968 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U8: .text=3064 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U16: .text=3224 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U1: .text=3224 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U2: .text=3224 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U4: .text=3128 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U8: .text=3224 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U16: .text=3384 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/decisions-oracle: .text=2920 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/decisions-mca: .text=3176 B  opt=0.02s llc=0.03s link=0.04s
+39 configs, 38 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/configs.csv
++ [2mm] ua oracle time out/2mm --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~4 min left
+round 2/30 done, ~4 min left
+round 3/30 done, ~3 min left
+round 4/30 done, ~3 min left
+round 5/30 done, ~3 min left
+round 6/30 done, ~3 min left
+round 7/30 done, ~3 min left
+round 8/30 done, ~3 min left
+round 9/30 done, ~3 min left
+round 10/30 done, ~3 min left
+round 11/30 done, ~2 min left
+round 12/30 done, ~2 min left
+round 13/30 done, ~2 min left
+round 14/30 done, ~2 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/runs-final.csv
++ [2mm] ua oracle report out/2mm --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/summary-final.csv
+O3 median 2.6930 s over 30 runs
+                nounroll: 0.835 x O3 time [0.752, 0.924]  .text 2920 B
+        decisions-oracle: 1.000 x O3 time [0.887, 1.135]  .text 2920 B
+           decisions-mca: 0.840 x O3 time [0.756, 0.960]  .text 3176 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/summary-final.csv
+TIMED OK [2mm]
++ [syr2k] ua oracle time out/syr2k --rounds 30 --cpu 3
+round 1/30 done, ~65 min left
+round 2/30 done, ~62 min left
+round 3/30 done, ~60 min left
+round 4/30 done, ~58 min left
+round 5/30 done, ~56 min left
+round 6/30 done, ~54 min left
+round 7/30 done, ~51 min left
+round 8/30 done, ~49 min left
+round 9/30 done, ~47 min left
+round 10/30 done, ~45 min left
+round 11/30 done, ~42 min left
+round 12/30 done, ~40 min left
+round 13/30 done, ~38 min left
+round 14/30 done, ~36 min left
+round 15/30 done, ~33 min left
+round 16/30 done, ~31 min left
+round 17/30 done, ~29 min left
+round 18/30 done, ~27 min left
+round 19/30 done, ~25 min left
+round 20/30 done, ~22 min left
+round 21/30 done, ~20 min left
+round 22/30 done, ~18 min left
+round 23/30 done, ~16 min left
+round 24/30 done, ~13 min left
+round 25/30 done, ~11 min left
+round 26/30 done, ~9 min left
+round 27/30 done, ~7 min left
+round 28/30 done, ~4 min left
+round 29/30 done, ~2 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/runs.csv
++ [syr2k] ua oracle report out/syr2k
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/summary.csv
+O3 median 5.0777 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   2     1      2      0.978 [0.917, 1.050]  U1=1.000  U2=0.978  U4=1.049  U8=1.008  U16=1.003
+   3     1      1      1.000 [0.937, 1.069]  U1=1.000  U2=1.081  U4=1.034  U8=1.012  U16=1.024
+nounroll: 1.000 x O3 time [0.922, 1.050]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_syr2k: 25 combinations of loops [2, 3]; fastest configs:
+                 L2-U8+L3-U8: 0.948 x O3 time [0.893, 1.023]  .text 4680 B
+                       L2-U2: 0.978 x O3 time [0.917, 1.050]  .text 3368 B
+                 L2-U2+L3-U1: 0.978 x O3 time [0.918, 1.049]  .text 3368 B
+                L2-U8+L3-U16: 0.993 x O3 time [0.924, 1.072]  .text 5320 B
+                L2-U16+L3-U4: 0.998 x O3 time [0.931, 1.082]  .text 4920 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/decisions-oracle.txt
++ [syr2k] ua oracle build out/syr2k --decisions out/syr2k/decisions-oracle.txt out/syr2k/decisions-mca.txt
+syr2k: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/O3: .text=3224 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/nounroll: .text=2984 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1: .text=3224 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2: .text=3368 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4: .text=3608 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8: .text=3896 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16: .text=4472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U1: .text=3224 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U2: .text=3480 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U4: .text=3672 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U8: .text=4008 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U16: .text=4648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U1: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U2: .text=3480 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U4: .text=3672 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U8: .text=4008 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U16: .text=4648 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U1: .text=3368 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U2: .text=3640 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U4: .text=3848 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U8: .text=4168 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U16: .text=4824 B  opt=0.04s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U1: .text=3608 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U2: .text=3864 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U4: .text=4056 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U8: .text=4392 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U16: .text=5032 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U1: .text=3896 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U2: .text=4152 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U4: .text=4344 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U8: .text=4680 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U16: .text=5320 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U1: .text=4472 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U2: .text=4728 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U4: .text=4920 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U8: .text=5256 B  opt=0.03s llc=0.04s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U16: .text=5896 B  opt=0.04s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/decisions-oracle: .text=3224 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/decisions-mca: .text=4664 B  opt=0.03s llc=0.04s link=0.04s
+39 configs, 27 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/configs.csv
++ [syr2k] ua oracle time out/syr2k --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~7 min left
+round 2/30 done, ~7 min left
+round 3/30 done, ~7 min left
+round 4/30 done, ~7 min left
+round 5/30 done, ~6 min left
+round 6/30 done, ~6 min left
+round 7/30 done, ~6 min left
+round 8/30 done, ~6 min left
+round 9/30 done, ~5 min left
+round 10/30 done, ~5 min left
+round 11/30 done, ~5 min left
+round 12/30 done, ~5 min left
+round 13/30 done, ~4 min left
+round 14/30 done, ~4 min left
+round 15/30 done, ~4 min left
+round 16/30 done, ~4 min left
+round 17/30 done, ~3 min left
+round 18/30 done, ~3 min left
+round 19/30 done, ~3 min left
+round 20/30 done, ~3 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~2 min left
+round 23/30 done, ~2 min left
+round 24/30 done, ~2 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/runs-final.csv
++ [syr2k] ua oracle report out/syr2k --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/summary-final.csv
+O3 median 5.1328 s over 30 runs
+                nounroll: 1.005 x O3 time [0.952, 1.054]  .text 2984 B
+                   L2-U1: 1.000 x O3 time [0.942, 1.060]  .text 3224 B
+                   L3-U1: 1.000 x O3 time [0.944, 1.061]  .text 3224 B
+             L2-U1+L3-U1: 1.000 x O3 time [0.944, 1.058]  .text 3224 B
+        decisions-oracle: 1.000 x O3 time [0.942, 1.064]  .text 3224 B
+           decisions-mca: 1.051 x O3 time [0.969, 1.103]  .text 4664 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/summary-final.csv
+TIMED OK [syr2k]
++ [cholesky] ua oracle time out/cholesky --rounds 30 --cpu 3
+round 1/30 done, ~431 min left
+round 2/30 done, ~413 min left
+round 3/30 done, ~400 min left
+round 4/30 done, ~384 min left
+round 5/30 done, ~368 min left
+round 6/30 done, ~353 min left
+round 7/30 done, ~338 min left
+round 8/30 done, ~322 min left
+round 9/30 done, ~307 min left
+round 10/30 done, ~293 min left
+round 11/30 done, ~278 min left
+round 12/30 done, ~263 min left
+round 13/30 done, ~248 min left
+round 14/30 done, ~233 min left
+round 15/30 done, ~219 min left
+round 16/30 done, ~204 min left
+round 17/30 done, ~189 min left
+round 18/30 done, ~175 min left
+round 19/30 done, ~160 min left
+round 20/30 done, ~146 min left
+round 21/30 done, ~131 min left
+round 22/30 done, ~116 min left
+round 23/30 done, ~102 min left
+round 24/30 done, ~87 min left
+round 25/30 done, ~73 min left
+round 26/30 done, ~58 min left
+round 27/30 done, ~44 min left
+round 28/30 done, ~29 min left
+round 29/30 done, ~15 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/runs.csv
++ [cholesky] ua oracle report out/cholesky
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/summary.csv
+O3 median 1.7954 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   5     4      1      0.969 [0.872, 1.134]  U1=0.969  U2=1.004  U4=1.000  U8=0.974  U16=0.996
+   6     8      2      0.977 [0.875, 1.090]  U1=1.060  U2=0.977  U4=0.977  U8=1.000  U16=0.978
+nounroll: 0.993 x O3 time [0.879, 1.139]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_cholesky: 25 combinations of loops [5, 6]; fastest configs:
+                 L5-U2+L6-U2: 0.951 x O3 time [0.859, 0.998]* .text 3240 B
+                L5-U1+L6-U16: 0.956 x O3 time [0.862, 0.994]  .text 3608 B
+               L5-U16+L6-U16: 0.962 x O3 time [0.868, 1.101]  .text 3848 B
+                L5-U8+L6-U16: 0.964 x O3 time [0.869, 1.003]  .text 3688 B
+                 L5-U2+L6-U1: 0.964 x O3 time [0.869, 1.090]  .text 3176 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/decisions-oracle.txt
++ [cholesky] ua oracle build out/cholesky --decisions out/cholesky/decisions-oracle.txt out/cholesky/decisions-mca.txt
+cholesky: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/O3: .text=3464 B  opt=0.06s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/nounroll: .text=3016 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2: .text=3400 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8: .text=3544 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16: .text=3704 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U1: .text=3272 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U2: .text=3304 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U4: .text=3384 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U8: .text=3464 B  opt=0.03s llc=0.04s link=0.43s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U16: .text=3608 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U1: .text=3256 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U2: .text=3320 B  opt=0.04s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U4: .text=3384 B  opt=0.06s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U8: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U16: .text=3608 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U1: .text=3176 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U2: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U4: .text=3304 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U8: .text=3400 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U16: .text=3544 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U1: .text=3272 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U2: .text=3304 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U4: .text=3384 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U8: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U16: .text=3608 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U1: .text=3336 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U2: .text=3384 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U4: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U8: .text=3544 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U16: .text=3688 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U1: .text=3480 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U2: .text=3528 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U4: .text=3624 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U8: .text=3704 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U16: .text=3848 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/decisions-oracle: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/decisions-mca: .text=4344 B  opt=0.03s llc=0.04s link=0.04s
+39 configs, 27 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/configs.csv
++ [cholesky] ua oracle time out/cholesky --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~64 min left
+round 2/30 done, ~65 min left
+round 3/30 done, ~68 min left
+round 4/30 done, ~66 min left
+round 5/30 done, ~63 min left
+round 6/30 done, ~59 min left
+round 7/30 done, ~57 min left
+round 8/30 done, ~55 min left
+round 9/30 done, ~53 min left
+round 10/30 done, ~51 min left
+round 11/30 done, ~48 min left
+round 12/30 done, ~46 min left
+round 13/30 done, ~43 min left
+round 14/30 done, ~41 min left
+round 15/30 done, ~38 min left
+round 16/30 done, ~35 min left
+round 17/30 done, ~33 min left
+round 18/30 done, ~30 min left
+round 19/30 done, ~28 min left
+round 20/30 done, ~25 min left
+round 21/30 done, ~23 min left
+round 22/30 done, ~20 min left
+round 23/30 done, ~18 min left
+round 24/30 done, ~15 min left
+round 25/30 done, ~13 min left
+round 26/30 done, ~10 min left
+round 27/30 done, ~8 min left
+round 28/30 done, ~5 min left
+round 29/30 done, ~3 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/runs-final.csv
++ [cholesky] ua oracle report out/cholesky --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/summary-final.csv
+O3 median 1.9861 s over 30 runs
+                nounroll: 0.923 x O3 time [0.740, 1.013]  .text 3016 B
+                   L5-U4: 1.000 x O3 time [0.781, 1.286]  .text 3464 B
+                   L6-U8: 1.000 x O3 time [0.773, 1.282]  .text 3464 B
+             L5-U2+L6-U2: 0.915 x O3 time [0.734, 0.995]  .text 3240 B
+             L5-U4+L6-U8: 1.000 x O3 time [0.780, 1.280]  .text 3464 B
+        decisions-oracle: 0.915 x O3 time [0.733, 0.994]  .text 3240 B  headroom captured 100%
+           decisions-mca: 0.965 x O3 time [0.759, 1.158]  .text 4344 B  headroom captured 41%
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/summary-final.csv
+TIMED OK [cholesky]
++ [lu] ua oracle time out/lu --rounds 30 --cpu 3
+round 1/30 done, ~513 min left
+round 2/30 done, ~493 min left
+round 3/30 done, ~477 min left
+round 4/30 done, ~454 min left
+round 5/30 done, ~432 min left
+round 6/30 done, ~415 min left
+round 7/30 done, ~398 min left
+round 8/30 done, ~381 min left
+round 9/30 done, ~363 min left
+round 10/30 done, ~347 min left
+round 11/30 done, ~330 min left
+round 12/30 done, ~313 min left
+round 13/30 done, ~297 min left
+round 14/30 done, ~280 min left
+round 15/30 done, ~265 min left
+round 16/30 done, ~250 min left
+round 17/30 done, ~232 min left
+round 18/30 done, ~216 min left
+round 19/30 done, ~199 min left
+round 20/30 done, ~182 min left
+round 21/30 done, ~165 min left
+round 22/30 done, ~147 min left
+round 23/30 done, ~129 min left
+round 24/30 done, ~111 min left
+round 25/30 done, ~93 min left
+round 26/30 done, ~75 min left
+round 27/30 done, ~56 min left
+round 28/30 done, ~37 min left
+round 29/30 done, ~19 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/runs.csv
++ [lu] ua oracle report out/lu
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/summary.csv
+O3 median 6.9957 s over 30 runs
+loop  O3 U best U  time / O3            95% CI  per-U time / O3
+   5     4      8      0.958 [0.884, 1.069]  U1=0.959  U2=0.969  U4=1.000  U8=0.958  U16=1.016
+   6     4      8      0.917 [0.868, 1.056]  U1=0.998  U2=0.989  U4=1.000  U8=0.917  U16=0.987
+nounroll: 0.965 x O3 time [0.889, 1.064]
+* = whole CI below 1: goes into decisions-oracle.txt, unless the loop's function has combinations
+kernel_lu: 25 combinations of loops [5, 6]; fastest configs:
+                 L5-U2+L6-U2: 0.893 x O3 time [0.826, 1.021]  .text 3256 B
+                L5-U16+L6-U2: 0.910 x O3 time [0.855, 0.998]  .text 3608 B
+                 L5-U8+L6-U8: 0.913 x O3 time [0.860, 1.065]  .text 3608 B
+                L5-U16+L6-U1: 0.915 x O3 time [0.852, 0.994]  .text 3656 B
+                 L5-U1+L6-U2: 0.916 x O3 time [0.867, 1.065]  .text 3320 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/decisions-oracle.txt
++ [lu] ua oracle build out/lu --decisions out/lu/decisions-oracle.txt out/lu/decisions-mca.txt
+lu: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/O3: .text=3432 B  opt=0.06s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/nounroll: .text=3144 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1: .text=3400 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2: .text=3352 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4: .text=3432 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8: .text=3512 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16: .text=3688 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U1: .text=3368 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U2: .text=3320 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U4: .text=3432 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U8: .text=3528 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U16: .text=3704 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U1: .text=3384 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U2: .text=3320 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U4: .text=3400 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U8: .text=3496 B  opt=0.04s llc=0.04s link=0.34s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U16: .text=3672 B  opt=0.05s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U1: .text=3304 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U2: .text=3256 B  opt=0.04s llc=0.03s link=0.23s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U4: .text=3352 B  opt=0.08s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U8: .text=3448 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U16: .text=3608 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U1: .text=3368 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U2: .text=3320 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U4: .text=3432 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U8: .text=3528 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U16: .text=3704 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U1: .text=3480 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U2: .text=3432 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U4: .text=3512 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U8: .text=3608 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U16: .text=3784 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U1: .text=3656 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U2: .text=3608 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U4: .text=3688 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U8: .text=3784 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U16: .text=3960 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/decisions-oracle: .text=3432 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/decisions-mca: .text=3880 B  opt=0.04s llc=0.04s link=0.04s
+39 configs, 27 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/configs.csv
++ [lu] ua oracle time out/lu --rounds 30 --cpu 3 --only ^(O3|nounroll|decisions-.*)$ --runs runs-final.csv
+round 1/30 done, ~64 min left
+round 2/30 done, ~62 min left
+round 3/30 done, ~60 min left
+round 4/30 done, ~58 min left
+round 5/30 done, ~55 min left
+round 6/30 done, ~53 min left
+round 7/30 done, ~50 min left
+round 8/30 done, ~48 min left
+round 9/30 done, ~46 min left
+round 10/30 done, ~43 min left
+round 11/30 done, ~41 min left
+round 12/30 done, ~39 min left
+round 13/30 done, ~36 min left
+round 14/30 done, ~34 min left
+round 15/30 done, ~32 min left
+round 16/30 done, ~30 min left
+round 17/30 done, ~28 min left
+round 18/30 done, ~26 min left
+round 19/30 done, ~23 min left
+round 20/30 done, ~21 min left
+round 21/30 done, ~19 min left
+round 22/30 done, ~17 min left
+round 23/30 done, ~15 min left
+round 24/30 done, ~13 min left
+round 25/30 done, ~11 min left
+round 26/30 done, ~8 min left
+round 27/30 done, ~6 min left
+round 28/30 done, ~4 min left
+round 29/30 done, ~2 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/runs-final.csv
++ [lu] ua oracle report out/lu --runs runs-final.csv
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/summary-final.csv
+O3 median 6.9821 s over 30 runs
+                nounroll: 0.886 x O3 time [0.865, 0.938]  .text 3144 B
+                   L5-U4: 1.000 x O3 time [0.971, 1.030]  .text 3432 B
+                   L6-U4: 1.000 x O3 time [0.972, 1.028]  .text 3432 B
+             L5-U4+L6-U4: 1.000 x O3 time [0.972, 1.029]  .text 3432 B
+        decisions-oracle: 1.000 x O3 time [0.972, 1.030]  .text 3432 B
+           decisions-mca: 0.911 x O3 time [0.895, 0.950]  .text 3880 B
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/summary-final.csv
+TIMED OK [lu]
+DONE
