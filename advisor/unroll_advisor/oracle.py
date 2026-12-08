@@ -151,7 +151,13 @@ def build(tc: Toolchain, cfg: Config, out: Path, functions: str | None, extra: l
         configs.append((name, None, None, " ".join(f"{l}:{u}" for l, u in combo),
                         decisions_file(name, combo)))
     configs += [(Path(d).stem, None, None, "", Path(d).resolve()) for d in extra]
+    return build_configs(tc, cfg, out, odir, configs)
 
+
+def build_configs(tc: Toolchain, cfg: Config, out: Path, odir: Path, configs: list) -> Path:
+    """Build (name, loop, U, combo, decisions file) configs into <odir>/bin and
+    write <odir>/configs.csv. Configs with identical assembly share the first
+    one's executable."""
     rows, first_with = [], {}
     for name, loop, u, combo, dec in configs:
         exe = odir / "bin" / name

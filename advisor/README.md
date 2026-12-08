@@ -279,6 +279,49 @@ Files written under `<out>/oracle/`:
 | `runs[-<session>].csv` | round, config, kernel seconds, wall seconds, load average, host, time |
 | `summary[-<session>].csv` | per config: loop, U, combination, runs, median, ratio to `O3`, CI, `.text` bytes |
 
+## TSVC
+
+`--tsvc <llvm-test-suite>/MultiSource/Benchmarks/TSVC --program <name>` sweeps
+one of TSVC's 36 programs (18 categories × `-dbl`/`-flt`) as `llvm-test-suite`
+builds it: `tsc.c` advised, `dummy.c` compiled separately, C99, `-lm`.
+
+- **Timer.** `llvm-test-suite` disables TSVC's timer (`clock()` is 0 unless
+  `USE_CLOCK`), and with `USE_CLOCK` each test's time prints as `%.2f` of
+  `clock() / 1e6`, 10 ms resolution. `--tsvc` adds `-DUSE_CLOCK
+  -Dclock=ua_tsvc_clock` and `harness/tsvc_clock.c`, which returns
+  `CLOCK_MONOTONIC` nanoseconds, so the same `printf` gives each test's wall
+  time in ms with 10 µs resolution. `tsc.inc` is not modified. The sweep uses
+  the same flags, so the advisors see the code that is timed.
+- **Per-test timing.** A program runs its category's tests in turn and prints
+  one time per test, and each test function holds its loop(s). So one
+  executable with every kernel loop at U gives every test's time at U, and
+  the per-loop oracle needs O3 plus U1…U16 per program, not one executable
+  per (loop, U). A test with several innermost loops has them all at the same
+  U. Kernel loops are the ones in test functions; the harness (`set1d`,
+  `check`, `init`, `main`, …) runs outside the timed region and keeps `-O3`'s
+  choice.
+
+```sh
+TS=<llvm-test-suite>/MultiSource/Benchmarks/TSVC
+python3 -m unroll_advisor sweep --tsvc $TS --program Searching-dbl -o out/Searching-dbl
+python3 -m unroll_advisor tsvc build  out/Searching-dbl   # O3, U1..U16 (+ --decisions ...)
+python3 -m unroll_advisor tsvc check  out/Searching-dbl   # RUN_OPTIONS vs .reference_output
+python3 -m unroll_advisor tsvc time   out/Searching-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+python3 -m unroll_advisor tsvc report out/Searching-dbl   # -> decisions-oracle.txt
+```
+
+- **`check`** runs each distinct executable with the program's `RUN_OPTIONS`
+  (from its `CMakeLists.txt`) and compares the output, with the time column
+  zeroed and `exit <code>` appended, with its `.reference_output`.
+- **`time`** runs at `RUN_OPTIONS` too, interleaved and resumable like
+  `oracle time`, with one row per (round, config, test).
+- **`report`** gives each (config, test) its median and ratio to O3 with a
+  95% bootstrap CI. Each config's `total` row is the program's total over
+  its tests, run by run, with a CI, plus the geometric mean of the per-test
+  ratios. From `runs.csv`, each test's fastest U goes into
+  `decisions-oracle.txt` for all of the test's loops when its whole CI is
+  below 1. Other sessions (`--runs runs-final.csv`) only compare configs.
+
 ## Adding a model
 
 Subclass `ThroughputModel` in `unroll_advisor/models.py` and register it in
