@@ -111,6 +111,24 @@ def _normalize(stdout: str, returncode: int) -> str:
     return "\n".join(lines + [f"exit {returncode}"]) + "\n"
 
 
+def _same_output(got: str, expected: str) -> bool:
+    """Token by token, numbers by value: llvm-test-suite compares TSVC with
+    fpcmp at a tolerance of 0, since glibc prints %G as 7.4503E+07 where the
+    reference has 7.4503e+07."""
+    a, b = got.split(), expected.split()
+    if len(a) != len(b):
+        return False
+    for x, y in zip(a, b):
+        if x == y:
+            continue
+        try:
+            if float(x) != float(y):
+                return False
+        except ValueError:
+            return False
+    return True
+
+
 def check(cfg: Config, out: Path) -> Path:
     odir = out / "oracle"
     ref_path = program_dir(cfg) / f"{program_dir(cfg).name}.reference_output"
@@ -121,7 +139,7 @@ def check(cfg: Config, out: Path) -> Path:
         if c["same_as"]:
             continue
         proc = subprocess.run([out / c["exe"], *args], capture_output=True, text=True)
-        ok = _normalize(proc.stdout, proc.returncode) == expected
+        ok = _same_output(_normalize(proc.stdout, proc.returncode), expected)
         bad += not ok
         rows.append({"config": c["config"], "ok": ok, "returncode": proc.returncode})
     _write_csv(odir / "check.csv", ["config", "ok", "returncode"], rows)

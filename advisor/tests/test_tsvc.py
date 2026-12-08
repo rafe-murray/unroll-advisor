@@ -86,6 +86,8 @@ class TsvcTest(unittest.TestCase):
 
     def test_check(self):
         tsvc.check(self.cfg, self.out)  # times differ from the reference's 0.00; fine
+        self.fake("U4", 80, 50, checksum="1.5E+00")  # same value, glibc's %G spelling
+        tsvc.check(self.cfg, self.out)
         self.fake("U4", 80, 50, checksum="1.6")
         with self.assertRaises(SystemExit):
             tsvc.check(self.cfg, self.out)

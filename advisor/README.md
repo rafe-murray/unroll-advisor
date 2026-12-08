@@ -312,7 +312,10 @@ python3 -m unroll_advisor tsvc report out/Searching-dbl   # -> decisions-oracle.
 
 - **`check`** runs each distinct executable with the program's `RUN_OPTIONS`
   (from its `CMakeLists.txt`) and compares the output, with the time column
-  zeroed and `exit <code>` appended, with its `.reference_output`.
+  zeroed and `exit <code>` appended, with its `.reference_output`: token by
+  token, numbers by value, as `llvm-test-suite`'s `fpcmp` does at TSVC's
+  tolerance of 0 (glibc prints `%G` as `7.4503E+07`, the reference
+  `7.4503e+07`).
 - **`time`** runs at `RUN_OPTIONS` too, interleaved and resumable like
   `oracle time`, with one row per (round, config, test).
 - **`report`** gives each (config, test) its median and ratio to O3 with a
