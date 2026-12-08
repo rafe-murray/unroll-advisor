@@ -18,7 +18,7 @@ each model, as the size penalty λ in
   decisions for jacobi-2d, so that kernel is left out of its curve.
 - **Build** (`run-static.sh`, linux1). Builds each kernel's decisions files,
   plus O3 and nounroll, from the suite sweep's `tagged.bc` with the new
-  `oracle build --no-sweep`. 1,341 configs share 316 distinct executables, and
+  `oracle build --no-sweep`. 1,401 configs share 316 distinct executables, and
   all 316 match `-O0` on MEDIUM with `POLYBENCH_DUMP_ARRAYS` (`check.csv`).
 - **Timing** (`run-time.sh`, linux2, CPU 3). 10 interleaved rounds per kernel
   in the `runs-lambda.csv` session: 3,160 runs from 11:54 to 19:19 MST on
