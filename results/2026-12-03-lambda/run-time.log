@@ -1,0 +1,1882 @@
++ [2mm] ua oracle time out/2mm --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~4 min left
+round 2/10 done, ~3 min left
+round 3/10 done, ~3 min left
+round 4/10 done, ~2 min left
+round 5/10 done, ~2 min left
+round 6/10 done, ~2 min left
+round 7/10 done, ~1 min left
+round 8/10 done, ~1 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/2mm/oracle/runs-lambda.csv
++ [2mm] ua oracle report out/2mm --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/2mm/oracle/summary-lambda.csv
+O3 median 2.9599 s over 10 runs
+                nounroll: 0.833 x O3 time [0.616, 1.102]  .text 2920 B
+decisions-ithemal-147-l0.0001: 0.821 x O3 time [0.607, 1.466]  .text 3064 B
+decisions-ithemal-147-l0.0003: 0.821 x O3 time [0.610, 1.463]  .text 3064 B
+decisions-ithemal-147-l0.001: 0.821 x O3 time [0.607, 1.463]  .text 3064 B
+decisions-ithemal-147-l0.003: 0.821 x O3 time [0.603, 1.463]  .text 3064 B
+decisions-ithemal-147-l0.01: 0.821 x O3 time [0.607, 1.472]  .text 3064 B
+decisions-ithemal-147-l0.03: 0.821 x O3 time [0.603, 1.472]  .text 3064 B
+decisions-ithemal-147-l0.1: 0.821 x O3 time [0.607, 1.466]  .text 3064 B
+decisions-ithemal-147-l0.3: 0.821 x O3 time [0.603, 1.472]  .text 3064 B
+decisions-ithemal-147-l0: 0.821 x O3 time [0.603, 1.476]  .text 3064 B
+decisions-ithemal-l0.0001: 0.850 x O3 time [0.614, 1.226]  .text 3384 B
+decisions-ithemal-l0.0003: 0.850 x O3 time [0.615, 1.226]  .text 3384 B
+decisions-ithemal-l0.001: 0.850 x O3 time [0.630, 1.237]  .text 3384 B
+decisions-ithemal-l0.003: 0.817 x O3 time [0.604, 1.324]  .text 3224 B
+ decisions-ithemal-l0.01: 0.821 x O3 time [0.603, 1.466]  .text 3064 B
+ decisions-ithemal-l0.03: 0.821 x O3 time [0.610, 1.485]  .text 3064 B
+  decisions-ithemal-l0.1: 0.821 x O3 time [0.605, 1.472]  .text 3064 B
+  decisions-ithemal-l0.3: 0.821 x O3 time [0.607, 1.463]  .text 3064 B
+    decisions-ithemal-l0: 0.850 x O3 time [0.628, 1.237]  .text 3384 B
+   decisions-mca-l0.0001: 1.275 x O3 time [0.881, 1.558]  .text 3176 B
+   decisions-mca-l0.0003: 1.275 x O3 time [0.887, 1.558]  .text 3176 B
+    decisions-mca-l0.001: 0.806 x O3 time [0.591, 0.982]  .text 3016 B
+    decisions-mca-l0.003: 0.806 x O3 time [0.595, 0.975]  .text 3016 B
+     decisions-mca-l0.01: 0.806 x O3 time [0.590, 0.973]  .text 3016 B
+     decisions-mca-l0.03: 0.806 x O3 time [0.590, 0.971]  .text 3016 B
+      decisions-mca-l0.1: 1.015 x O3 time [0.689, 1.268]  .text 2968 B
+      decisions-mca-l0.3: 0.833 x O3 time [0.616, 1.102]  .text 2920 B
+        decisions-mca-l0: 1.275 x O3 time [0.881, 1.553]  .text 3176 B
+  decisions-uica-l0.0001: 0.821 x O3 time [0.607, 1.463]  .text 3064 B
+  decisions-uica-l0.0003: 0.821 x O3 time [0.603, 1.472]  .text 3064 B
+   decisions-uica-l0.001: 0.821 x O3 time [0.603, 1.472]  .text 3064 B
+   decisions-uica-l0.003: 0.821 x O3 time [0.607, 1.476]  .text 3064 B
+    decisions-uica-l0.01: 0.821 x O3 time [0.607, 1.476]  .text 3064 B
+    decisions-uica-l0.03: 0.821 x O3 time [0.603, 1.460]  .text 3064 B
+     decisions-uica-l0.1: 0.821 x O3 time [0.607, 1.463]  .text 3064 B
+     decisions-uica-l0.3: 0.821 x O3 time [0.631, 1.474]  .text 3064 B
+       decisions-uica-l0: 0.821 x O3 time [0.622, 1.463]  .text 3064 B
+decisions-uica-skl-l0.0001: 0.821 x O3 time [0.607, 1.463]  .text 3064 B
+decisions-uica-skl-l0.0003: 0.821 x O3 time [0.610, 1.476]  .text 3064 B
+decisions-uica-skl-l0.001: 0.821 x O3 time [0.610, 1.472]  .text 3064 B
+decisions-uica-skl-l0.003: 0.821 x O3 time [0.610, 1.454]  .text 3064 B
+decisions-uica-skl-l0.01: 0.821 x O3 time [0.607, 1.466]  .text 3064 B
+decisions-uica-skl-l0.03: 0.821 x O3 time [0.610, 1.476]  .text 3064 B
+ decisions-uica-skl-l0.1: 0.821 x O3 time [0.607, 1.472]  .text 3064 B
+ decisions-uica-skl-l0.3: 0.821 x O3 time [0.610, 1.463]  .text 3064 B
+   decisions-uica-skl-l0: 0.821 x O3 time [0.605, 1.476]  .text 3064 B
+/tmp/rmurra04/proj-lambda/advisor/out/2mm/oracle/summary-lambda.csv
+TIMED OK [2mm]
++ [3mm] ua oracle time out/3mm --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~6 min left
+round 2/10 done, ~5 min left
+round 3/10 done, ~5 min left
+round 4/10 done, ~4 min left
+round 5/10 done, ~3 min left
+round 6/10 done, ~3 min left
+round 7/10 done, ~2 min left
+round 8/10 done, ~1 min left
+round 9/10 done, ~1 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/3mm/oracle/runs-lambda.csv
++ [3mm] ua oracle report out/3mm --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/3mm/oracle/summary-lambda.csv
+O3 median 5.3826 s over 10 runs
+                nounroll: 0.845 x O3 time [0.721, 1.098]  .text 3112 B
+decisions-ithemal-147-l0.0001: 0.920 x O3 time [0.728, 1.115]  .text 3240 B
+decisions-ithemal-147-l0.0003: 0.920 x O3 time [0.736, 1.113]  .text 3240 B
+decisions-ithemal-147-l0.001: 0.920 x O3 time [0.728, 1.101]  .text 3240 B
+decisions-ithemal-147-l0.003: 0.920 x O3 time [0.730, 1.116]  .text 3240 B
+decisions-ithemal-147-l0.01: 0.920 x O3 time [0.731, 1.115]  .text 3240 B
+decisions-ithemal-147-l0.03: 0.920 x O3 time [0.728, 1.098]  .text 3240 B
+decisions-ithemal-147-l0.1: 0.920 x O3 time [0.730, 1.113]  .text 3240 B
+decisions-ithemal-147-l0.3: 0.920 x O3 time [0.730, 1.110]  .text 3240 B
+decisions-ithemal-147-l0: 0.920 x O3 time [0.730, 1.110]  .text 3240 B
+decisions-ithemal-l0.0001: 0.961 x O3 time [0.759, 1.136]  .text 3912 B
+decisions-ithemal-l0.0003: 0.961 x O3 time [0.756, 1.145]  .text 3912 B
+decisions-ithemal-l0.001: 0.961 x O3 time [0.757, 1.139]  .text 3912 B
+decisions-ithemal-l0.003: 0.920 x O3 time [0.728, 1.117]  .text 3240 B
+ decisions-ithemal-l0.01: 0.920 x O3 time [0.733, 1.116]  .text 3240 B
+ decisions-ithemal-l0.03: 0.920 x O3 time [0.728, 1.102]  .text 3240 B
+  decisions-ithemal-l0.1: 0.920 x O3 time [0.728, 1.116]  .text 3240 B
+  decisions-ithemal-l0.3: 0.920 x O3 time [0.728, 1.112]  .text 3240 B
+    decisions-ithemal-l0: 0.961 x O3 time [0.740, 1.141]  .text 3912 B
+   decisions-mca-l0.0001: 1.011 x O3 time [0.777, 1.204]  .text 3368 B
+   decisions-mca-l0.0003: 1.011 x O3 time [0.777, 1.201]  .text 3368 B
+    decisions-mca-l0.001: 0.770 x O3 time [0.712, 1.088]  .text 3384 B
+    decisions-mca-l0.003: 0.903 x O3 time [0.732, 1.093]  .text 3208 B
+     decisions-mca-l0.01: 0.903 x O3 time [0.735, 1.088]  .text 3208 B
+     decisions-mca-l0.03: 0.903 x O3 time [0.735, 1.106]  .text 3208 B
+      decisions-mca-l0.1: 0.947 x O3 time [0.830, 1.149]  .text 3160 B
+      decisions-mca-l0.3: 0.845 x O3 time [0.721, 1.098]  .text 3112 B
+        decisions-mca-l0: 1.011 x O3 time [0.775, 1.201]  .text 3368 B
+  decisions-uica-l0.0001: 0.920 x O3 time [0.728, 1.097]  .text 3240 B
+  decisions-uica-l0.0003: 0.920 x O3 time [0.728, 1.115]  .text 3240 B
+   decisions-uica-l0.001: 0.920 x O3 time [0.728, 1.116]  .text 3240 B
+   decisions-uica-l0.003: 0.920 x O3 time [0.738, 1.110]  .text 3240 B
+    decisions-uica-l0.01: 0.920 x O3 time [0.728, 1.115]  .text 3240 B
+    decisions-uica-l0.03: 0.920 x O3 time [0.730, 1.115]  .text 3240 B
+     decisions-uica-l0.1: 0.920 x O3 time [0.730, 1.109]  .text 3240 B
+     decisions-uica-l0.3: 0.920 x O3 time [0.726, 1.116]  .text 3240 B
+       decisions-uica-l0: 0.920 x O3 time [0.738, 1.115]  .text 3240 B
+decisions-uica-skl-l0.0001: 0.920 x O3 time [0.730, 1.115]  .text 3240 B
+decisions-uica-skl-l0.0003: 0.920 x O3 time [0.728, 1.105]  .text 3240 B
+decisions-uica-skl-l0.001: 0.920 x O3 time [0.726, 1.110]  .text 3240 B
+decisions-uica-skl-l0.003: 0.920 x O3 time [0.730, 1.116]  .text 3240 B
+decisions-uica-skl-l0.01: 0.920 x O3 time [0.728, 1.115]  .text 3240 B
+decisions-uica-skl-l0.03: 0.920 x O3 time [0.724, 1.102]  .text 3240 B
+ decisions-uica-skl-l0.1: 0.920 x O3 time [0.738, 1.115]  .text 3240 B
+ decisions-uica-skl-l0.3: 0.920 x O3 time [0.730, 1.104]  .text 3240 B
+   decisions-uica-skl-l0: 0.920 x O3 time [0.730, 1.116]  .text 3240 B
+/tmp/rmurra04/proj-lambda/advisor/out/3mm/oracle/summary-lambda.csv
+TIMED OK [3mm]
++ [adi] ua oracle time out/adi --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~29 min left
+round 2/10 done, ~26 min left
+round 3/10 done, ~22 min left
+round 4/10 done, ~19 min left
+round 5/10 done, ~16 min left
+round 6/10 done, ~13 min left
+round 7/10 done, ~10 min left
+round 8/10 done, ~6 min left
+round 9/10 done, ~3 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/adi/oracle/runs-lambda.csv
++ [adi] ua oracle report out/adi --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/adi/oracle/summary-lambda.csv
+O3 median 10.6079 s over 10 runs
+                nounroll: 1.014 x O3 time [0.913, 1.114]  .text 2568 B
+decisions-ithemal-147-l0.0001: 1.036 x O3 time [0.934, 1.145]  .text 2728 B
+decisions-ithemal-147-l0.0003: 1.036 x O3 time [0.943, 1.144]  .text 2728 B
+decisions-ithemal-147-l0.001: 1.036 x O3 time [0.940, 1.144]  .text 2728 B
+decisions-ithemal-147-l0.003: 1.036 x O3 time [0.938, 1.135]  .text 2728 B
+decisions-ithemal-147-l0.01: 1.036 x O3 time [0.934, 1.144]  .text 2728 B
+decisions-ithemal-147-l0.03: 0.985 x O3 time [0.898, 1.048]  .text 2744 B
+decisions-ithemal-147-l0.1: 0.985 x O3 time [0.899, 1.052]  .text 2744 B
+decisions-ithemal-147-l0.3: 1.014 x O3 time [0.908, 1.112]  .text 2568 B
+decisions-ithemal-147-l0: 1.036 x O3 time [0.937, 1.144]  .text 2728 B
+decisions-ithemal-l0.0001: 1.110 x O3 time [0.979, 1.192]  .text 7240 B
+decisions-ithemal-l0.0003: 1.110 x O3 time [0.982, 1.193]  .text 7240 B
+decisions-ithemal-l0.001: 1.110 x O3 time [0.979, 1.189]  .text 7240 B
+decisions-ithemal-l0.003: 1.089 x O3 time [0.987, 1.178]  .text 5176 B
+ decisions-ithemal-l0.01: 1.048 x O3 time [0.936, 1.121]  .text 3912 B
+ decisions-ithemal-l0.03: 1.028 x O3 time [0.927, 1.105]  .text 3384 B
+  decisions-ithemal-l0.1: 0.996 x O3 time [0.912, 1.047]  .text 2808 B
+  decisions-ithemal-l0.3: 1.014 x O3 time [0.910, 1.114]  .text 2568 B
+    decisions-ithemal-l0: 1.110 x O3 time [0.982, 1.189]  .text 7240 B
+   decisions-mca-l0.0001: 1.033 x O3 time [0.941, 1.105]  .text 3192 B
+   decisions-mca-l0.0003: 1.033 x O3 time [0.944, 1.106]  .text 3192 B
+    decisions-mca-l0.001: 1.015 x O3 time [0.933, 1.196]  .text 2840 B
+    decisions-mca-l0.003: 1.026 x O3 time [0.930, 1.074]  .text 2696 B
+     decisions-mca-l0.01: 1.026 x O3 time [0.928, 1.074]  .text 2696 B
+     decisions-mca-l0.03: 1.030 x O3 time [0.932, 1.114]  .text 2664 B
+      decisions-mca-l0.1: 1.031 x O3 time [0.935, 1.111]  .text 2616 B
+      decisions-mca-l0.3: 1.014 x O3 time [0.914, 1.107]  .text 2568 B
+        decisions-mca-l0: 1.033 x O3 time [0.941, 1.106]  .text 3192 B
+  decisions-uica-l0.0001: 1.030 x O3 time [0.929, 1.158]  .text 3784 B
+  decisions-uica-l0.0003: 1.027 x O3 time [0.927, 1.085]  .text 3608 B
+   decisions-uica-l0.001: 1.027 x O3 time [0.930, 1.103]  .text 3608 B
+   decisions-uica-l0.003: 1.027 x O3 time [0.933, 1.093]  .text 3608 B
+    decisions-uica-l0.01: 1.093 x O3 time [0.976, 1.187]  .text 2600 B
+    decisions-uica-l0.03: 1.093 x O3 time [0.976, 1.186]  .text 2600 B
+     decisions-uica-l0.1: 1.014 x O3 time [0.910, 1.112]  .text 2568 B
+     decisions-uica-l0.3: 1.014 x O3 time [0.914, 1.109]  .text 2568 B
+       decisions-uica-l0: 1.030 x O3 time [0.933, 1.146]  .text 3784 B
+decisions-uica-skl-l0.0001: 1.030 x O3 time [0.941, 1.160]  .text 3784 B
+decisions-uica-skl-l0.0003: 1.027 x O3 time [0.928, 1.114]  .text 3608 B
+decisions-uica-skl-l0.001: 1.027 x O3 time [0.930, 1.114]  .text 3608 B
+decisions-uica-skl-l0.003: 1.027 x O3 time [0.928, 1.093]  .text 3608 B
+decisions-uica-skl-l0.01: 1.093 x O3 time [0.982, 1.195]  .text 2600 B
+decisions-uica-skl-l0.03: 1.093 x O3 time [0.971, 1.197]  .text 2600 B
+ decisions-uica-skl-l0.1: 1.014 x O3 time [0.910, 1.116]  .text 2568 B
+ decisions-uica-skl-l0.3: 1.014 x O3 time [0.912, 1.114]  .text 2568 B
+   decisions-uica-skl-l0: 1.030 x O3 time [0.934, 1.158]  .text 3784 B
+/tmp/rmurra04/proj-lambda/advisor/out/adi/oracle/summary-lambda.csv
+TIMED OK [adi]
++ [atax] ua oracle time out/atax --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~0 min left
+round 2/10 done, ~0 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/atax/oracle/runs-lambda.csv
++ [atax] ua oracle report out/atax --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/atax/oracle/summary-lambda.csv
+O3 median 0.0065 s over 10 runs
+                nounroll: 1.014 x O3 time [0.949, 1.174]  .text 1976 B
+decisions-ithemal-147-l0.0001: 0.990 x O3 time [0.914, 1.048]  .text 2056 B
+decisions-ithemal-147-l0.0003: 0.990 x O3 time [0.903, 1.048]  .text 2056 B
+decisions-ithemal-147-l0.001: 0.990 x O3 time [0.908, 1.046]  .text 2056 B
+decisions-ithemal-147-l0.003: 0.990 x O3 time [0.908, 1.046]  .text 2056 B
+decisions-ithemal-147-l0.01: 0.990 x O3 time [0.906, 1.058]  .text 2056 B
+decisions-ithemal-147-l0.03: 0.990 x O3 time [0.917, 1.050]  .text 2056 B
+decisions-ithemal-147-l0.1: 0.990 x O3 time [0.908, 1.051]  .text 2056 B
+decisions-ithemal-147-l0.3: 0.990 x O3 time [0.904, 1.052]  .text 2056 B
+decisions-ithemal-147-l0: 0.990 x O3 time [0.904, 1.049]  .text 2056 B
+decisions-ithemal-l0.0001: 0.997 x O3 time [0.924, 1.082]  .text 3352 B
+decisions-ithemal-l0.0003: 0.998 x O3 time [0.920, 1.047]  .text 2536 B
+decisions-ithemal-l0.001: 0.998 x O3 time [0.909, 1.042]  .text 2536 B
+decisions-ithemal-l0.003: 1.013 x O3 time [0.936, 1.118]  .text 2200 B
+ decisions-ithemal-l0.01: 1.013 x O3 time [0.930, 1.119]  .text 2200 B
+ decisions-ithemal-l0.03: 1.013 x O3 time [0.930, 1.110]  .text 2200 B
+  decisions-ithemal-l0.1: 1.013 x O3 time [0.932, 1.113]  .text 2200 B
+  decisions-ithemal-l0.3: 1.013 x O3 time [0.942, 1.118]  .text 2200 B
+    decisions-ithemal-l0: 1.002 x O3 time [0.920, 1.107]  .text 4280 B
+   decisions-mca-l0.0001: 1.017 x O3 time [0.940, 1.113]  .text 2040 B
+   decisions-mca-l0.0003: 1.017 x O3 time [0.943, 1.113]  .text 2040 B
+    decisions-mca-l0.001: 1.017 x O3 time [0.942, 1.113]  .text 2040 B
+    decisions-mca-l0.003: 1.017 x O3 time [0.942, 1.098]  .text 2040 B
+     decisions-mca-l0.01: 1.017 x O3 time [0.944, 1.114]  .text 2040 B
+     decisions-mca-l0.03: 1.017 x O3 time [0.934, 1.112]  .text 2040 B
+      decisions-mca-l0.1: 0.995 x O3 time [0.913, 1.103]  .text 2008 B
+      decisions-mca-l0.3: 1.014 x O3 time [0.946, 1.175]  .text 1976 B
+        decisions-mca-l0: 1.017 x O3 time [0.944, 1.099]  .text 2040 B
+  decisions-uica-l0.0001: 0.990 x O3 time [0.930, 1.050]  .text 2056 B
+  decisions-uica-l0.0003: 0.990 x O3 time [0.904, 1.050]  .text 2056 B
+   decisions-uica-l0.001: 0.990 x O3 time [0.913, 1.046]  .text 2056 B
+   decisions-uica-l0.003: 0.990 x O3 time [0.906, 1.048]  .text 2056 B
+    decisions-uica-l0.01: 0.990 x O3 time [0.913, 1.046]  .text 2056 B
+    decisions-uica-l0.03: 0.990 x O3 time [0.908, 1.046]  .text 2056 B
+     decisions-uica-l0.1: 0.990 x O3 time [0.903, 1.048]  .text 2056 B
+     decisions-uica-l0.3: 0.990 x O3 time [0.903, 1.048]  .text 2056 B
+       decisions-uica-l0: 0.990 x O3 time [0.916, 1.046]  .text 2056 B
+decisions-uica-skl-l0.0001: 1.013 x O3 time [0.931, 1.103]  .text 2200 B
+decisions-uica-skl-l0.0003: 1.013 x O3 time [0.930, 1.111]  .text 2200 B
+decisions-uica-skl-l0.001: 1.013 x O3 time [0.935, 1.101]  .text 2200 B
+decisions-uica-skl-l0.003: 1.013 x O3 time [0.929, 1.120]  .text 2200 B
+decisions-uica-skl-l0.01: 1.013 x O3 time [0.935, 1.117]  .text 2200 B
+decisions-uica-skl-l0.03: 1.013 x O3 time [0.930, 1.111]  .text 2200 B
+ decisions-uica-skl-l0.1: 1.013 x O3 time [0.942, 1.119]  .text 2200 B
+ decisions-uica-skl-l0.3: 1.013 x O3 time [0.929, 1.120]  .text 2200 B
+   decisions-uica-skl-l0: 1.013 x O3 time [0.938, 1.069]  .text 2200 B
+/tmp/rmurra04/proj-lambda/advisor/out/atax/oracle/summary-lambda.csv
+TIMED OK [atax]
++ [bicg] ua oracle time out/bicg --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~0 min left
+round 2/10 done, ~0 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/bicg/oracle/runs-lambda.csv
++ [bicg] ua oracle report out/bicg --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/bicg/oracle/summary-lambda.csv
+O3 median 0.0109 s over 10 runs
+                nounroll: 1.001 x O3 time [0.971, 1.051]  .text 1944 B
+decisions-ithemal-147-l0.0001: 1.013 x O3 time [0.972, 1.034]  .text 1848 B
+decisions-ithemal-147-l0.0003: 1.013 x O3 time [0.972, 1.034]  .text 1848 B
+decisions-ithemal-147-l0.001: 1.013 x O3 time [0.975, 1.035]  .text 1848 B
+decisions-ithemal-147-l0.003: 1.013 x O3 time [0.977, 1.035]  .text 1848 B
+decisions-ithemal-147-l0.01: 1.013 x O3 time [0.970, 1.044]  .text 1848 B
+decisions-ithemal-147-l0.03: 1.013 x O3 time [0.972, 1.044]  .text 1848 B
+decisions-ithemal-147-l0.1: 1.007 x O3 time [0.977, 1.060]  .text 1896 B
+decisions-ithemal-147-l0.3: 1.007 x O3 time [0.975, 1.061]  .text 1896 B
+decisions-ithemal-147-l0: 1.013 x O3 time [0.972, 1.042]  .text 1848 B
+decisions-ithemal-l0.0001: 0.999 x O3 time [0.962, 1.040]  .text 2712 B
+decisions-ithemal-l0.0003: 0.999 x O3 time [0.970, 1.042]  .text 2712 B
+decisions-ithemal-l0.001: 0.999 x O3 time [0.973, 1.045]  .text 2712 B
+decisions-ithemal-l0.003: 0.999 x O3 time [0.975, 1.044]  .text 2712 B
+ decisions-ithemal-l0.01: 1.010 x O3 time [0.974, 1.051]  .text 2312 B
+ decisions-ithemal-l0.03: 0.998 x O3 time [0.960, 1.018]  .text 2088 B
+  decisions-ithemal-l0.1: 1.013 x O3 time [0.970, 1.032]  .text 2024 B
+  decisions-ithemal-l0.3: 1.013 x O3 time [0.977, 1.035]  .text 2024 B
+    decisions-ithemal-l0: 0.999 x O3 time [0.968, 1.044]  .text 2712 B
+   decisions-mca-l0.0001: 0.997 x O3 time [0.956, 1.008]  .text 2104 B
+   decisions-mca-l0.0003: 0.997 x O3 time [0.962, 1.008]  .text 2104 B
+    decisions-mca-l0.001: 0.997 x O3 time [0.956, 1.010]  .text 2104 B
+    decisions-mca-l0.003: 0.997 x O3 time [0.963, 1.007]  .text 2104 B
+     decisions-mca-l0.01: 0.997 x O3 time [0.958, 1.010]  .text 2104 B
+     decisions-mca-l0.03: 0.997 x O3 time [0.956, 1.009]  .text 2104 B
+      decisions-mca-l0.1: 1.006 x O3 time [0.969, 1.028]  .text 2008 B
+      decisions-mca-l0.3: 1.001 x O3 time [0.972, 1.051]  .text 1944 B
+        decisions-mca-l0: 0.997 x O3 time [0.961, 1.010]  .text 2104 B
+  decisions-uica-l0.0001: 1.007 x O3 time [0.975, 1.066]  .text 1896 B
+  decisions-uica-l0.0003: 1.007 x O3 time [0.976, 1.058]  .text 1896 B
+   decisions-uica-l0.001: 1.007 x O3 time [0.979, 1.059]  .text 1896 B
+   decisions-uica-l0.003: 1.007 x O3 time [0.976, 1.061]  .text 1896 B
+    decisions-uica-l0.01: 1.007 x O3 time [0.971, 1.057]  .text 1896 B
+    decisions-uica-l0.03: 1.007 x O3 time [0.975, 1.070]  .text 1896 B
+     decisions-uica-l0.1: 1.007 x O3 time [0.972, 1.071]  .text 1896 B
+     decisions-uica-l0.3: 1.007 x O3 time [0.977, 1.073]  .text 1896 B
+       decisions-uica-l0: 1.007 x O3 time [0.980, 1.067]  .text 1896 B
+decisions-uica-skl-l0.0001: 1.013 x O3 time [0.972, 1.033]  .text 2024 B
+decisions-uica-skl-l0.0003: 1.013 x O3 time [0.977, 1.032]  .text 2024 B
+decisions-uica-skl-l0.001: 1.013 x O3 time [0.975, 1.032]  .text 2024 B
+decisions-uica-skl-l0.003: 1.013 x O3 time [0.977, 1.032]  .text 2024 B
+decisions-uica-skl-l0.01: 1.013 x O3 time [0.976, 1.033]  .text 2024 B
+decisions-uica-skl-l0.03: 1.013 x O3 time [0.972, 1.033]  .text 2024 B
+ decisions-uica-skl-l0.1: 1.013 x O3 time [0.972, 1.034]  .text 2024 B
+ decisions-uica-skl-l0.3: 1.013 x O3 time [0.973, 1.032]  .text 2024 B
+   decisions-uica-skl-l0: 1.013 x O3 time [0.978, 1.032]  .text 2024 B
+/tmp/rmurra04/proj-lambda/advisor/out/bicg/oracle/summary-lambda.csv
+TIMED OK [bicg]
++ [cholesky] ua oracle time out/cholesky --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~68 min left
+round 2/10 done, ~60 min left
+round 3/10 done, ~54 min left
+round 4/10 done, ~48 min left
+round 5/10 done, ~41 min left
+round 6/10 done, ~33 min left
+round 7/10 done, ~25 min left
+round 8/10 done, ~16 min left
+round 9/10 done, ~8 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/cholesky/oracle/runs-lambda.csv
++ [cholesky] ua oracle report out/cholesky --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/cholesky/oracle/summary-lambda.csv
+O3 median 1.8365 s over 10 runs
+                nounroll: 1.004 x O3 time [0.626, 1.640]  .text 3016 B
+decisions-ithemal-147-l0.0001: 1.002 x O3 time [0.626, 1.512]  .text 3080 B
+decisions-ithemal-147-l0.0003: 0.986 x O3 time [0.593, 1.030]  .text 2984 B
+decisions-ithemal-147-l0.001: 0.986 x O3 time [0.607, 1.031]  .text 2984 B
+decisions-ithemal-147-l0.003: 0.986 x O3 time [0.602, 1.028]  .text 2984 B
+decisions-ithemal-147-l0.01: 0.986 x O3 time [0.602, 1.031]  .text 2984 B
+decisions-ithemal-147-l0.03: 1.132 x O3 time [0.708, 1.477]  .text 3080 B
+decisions-ithemal-147-l0.1: 1.004 x O3 time [0.628, 1.672]  .text 3016 B
+decisions-ithemal-147-l0.3: 1.004 x O3 time [0.636, 1.640]  .text 3016 B
+decisions-ithemal-147-l0: 1.002 x O3 time [0.635, 1.513]  .text 3080 B
+decisions-ithemal-l0.0001: 1.019 x O3 time [0.632, 1.636]  .text 4488 B
+decisions-ithemal-l0.0003: 0.975 x O3 time [0.604, 1.482]  .text 3272 B
+decisions-ithemal-l0.001: 0.975 x O3 time [0.602, 1.496]  .text 3272 B
+decisions-ithemal-l0.003: 0.986 x O3 time [0.593, 1.031]  .text 2984 B
+ decisions-ithemal-l0.01: 0.986 x O3 time [0.602, 1.031]  .text 2984 B
+ decisions-ithemal-l0.03: 1.132 x O3 time [0.705, 1.493]  .text 3080 B
+  decisions-ithemal-l0.1: 1.004 x O3 time [0.626, 1.659]  .text 3016 B
+  decisions-ithemal-l0.3: 1.004 x O3 time [0.628, 1.659]  .text 3016 B
+    decisions-ithemal-l0: 1.019 x O3 time [0.619, 1.623]  .text 4488 B
+   decisions-mca-l0.0001: 1.039 x O3 time [0.662, 1.635]  .text 4344 B
+   decisions-mca-l0.0003: 0.985 x O3 time [0.616, 1.720]  .text 3880 B
+    decisions-mca-l0.001: 1.011 x O3 time [0.630, 1.494]  .text 3288 B
+    decisions-mca-l0.003: 1.011 x O3 time [0.632, 1.421]  .text 3288 B
+     decisions-mca-l0.01: 1.011 x O3 time [0.630, 1.429]  .text 3288 B
+     decisions-mca-l0.03: 1.011 x O3 time [0.629, 1.416]  .text 3288 B
+      decisions-mca-l0.1: 0.991 x O3 time [0.618, 1.300]  .text 3224 B
+      decisions-mca-l0.3: 1.004 x O3 time [0.622, 1.659]  .text 3016 B
+        decisions-mca-l0: 1.039 x O3 time [0.650, 1.625]  .text 4344 B
+  decisions-uica-l0.0001: 0.985 x O3 time [0.611, 1.520]  .text 3880 B
+  decisions-uica-l0.0003: 1.011 x O3 time [0.630, 1.463]  .text 3288 B
+   decisions-uica-l0.001: 1.011 x O3 time [0.627, 1.429]  .text 3288 B
+   decisions-uica-l0.003: 1.011 x O3 time [0.697, 1.416]  .text 3288 B
+    decisions-uica-l0.01: 1.011 x O3 time [0.632, 1.431]  .text 3288 B
+    decisions-uica-l0.03: 1.004 x O3 time [0.628, 1.640]  .text 3016 B
+     decisions-uica-l0.1: 1.004 x O3 time [0.618, 1.665]  .text 3016 B
+     decisions-uica-l0.3: 1.004 x O3 time [0.622, 1.672]  .text 3016 B
+       decisions-uica-l0: 1.008 x O3 time [0.611, 1.473]  .text 4040 B
+decisions-uica-skl-l0.0001: 0.985 x O3 time [0.623, 1.706]  .text 3880 B
+decisions-uica-skl-l0.0003: 1.011 x O3 time [0.634, 1.463]  .text 3288 B
+decisions-uica-skl-l0.001: 1.011 x O3 time [0.632, 1.412]  .text 3288 B
+decisions-uica-skl-l0.003: 1.011 x O3 time [0.630, 1.496]  .text 3288 B
+decisions-uica-skl-l0.01: 1.011 x O3 time [0.632, 1.469]  .text 3288 B
+decisions-uica-skl-l0.03: 1.004 x O3 time [0.620, 1.665]  .text 3016 B
+ decisions-uica-skl-l0.1: 1.004 x O3 time [0.622, 1.665]  .text 3016 B
+ decisions-uica-skl-l0.3: 1.004 x O3 time [0.622, 1.672]  .text 3016 B
+   decisions-uica-skl-l0: 0.985 x O3 time [0.616, 1.734]  .text 3880 B
+/tmp/rmurra04/proj-lambda/advisor/out/cholesky/oracle/summary-lambda.csv
+TIMED OK [cholesky]
++ [correlation] ua oracle time out/correlation --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~16 min left
+round 2/10 done, ~14 min left
+round 3/10 done, ~13 min left
+round 4/10 done, ~11 min left
+round 5/10 done, ~9 min left
+round 6/10 done, ~7 min left
+round 7/10 done, ~5 min left
+round 8/10 done, ~4 min left
+round 9/10 done, ~2 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/correlation/oracle/runs-lambda.csv
++ [correlation] ua oracle report out/correlation --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/correlation/oracle/summary-lambda.csv
+O3 median 9.6384 s over 10 runs
+                nounroll: 1.064 x O3 time [0.976, 1.186]  .text 2680 B
+decisions-ithemal-147-l0.0001: 1.014 x O3 time [0.957, 1.077]  .text 2760 B
+decisions-ithemal-147-l0.0003: 1.014 x O3 time [0.962, 1.078]  .text 2760 B
+decisions-ithemal-147-l0.001: 1.014 x O3 time [0.960, 1.083]  .text 2760 B
+decisions-ithemal-147-l0.003: 1.014 x O3 time [0.955, 1.081]  .text 2760 B
+decisions-ithemal-147-l0.01: 1.014 x O3 time [0.957, 1.080]  .text 2760 B
+decisions-ithemal-147-l0.03: 1.064 x O3 time [0.975, 1.186]  .text 2680 B
+decisions-ithemal-147-l0.1: 1.064 x O3 time [0.978, 1.188]  .text 2680 B
+decisions-ithemal-147-l0.3: 1.064 x O3 time [0.974, 1.186]  .text 2680 B
+decisions-ithemal-147-l0: 1.014 x O3 time [0.957, 1.084]  .text 2760 B
+decisions-ithemal-l0.0001: 1.016 x O3 time [0.961, 1.069]  .text 4760 B
+decisions-ithemal-l0.0003: 0.991 x O3 time [0.952, 1.059]  .text 3944 B
+decisions-ithemal-l0.001: 1.037 x O3 time [0.963, 1.111]  .text 3528 B
+decisions-ithemal-l0.003: 1.004 x O3 time [0.959, 1.097]  .text 2936 B
+ decisions-ithemal-l0.01: 0.993 x O3 time [0.947, 1.066]  .text 2824 B
+ decisions-ithemal-l0.03: 1.064 x O3 time [0.976, 1.188]  .text 2680 B
+  decisions-ithemal-l0.1: 1.064 x O3 time [0.976, 1.184]  .text 2680 B
+  decisions-ithemal-l0.3: 1.064 x O3 time [0.973, 1.188]  .text 2680 B
+    decisions-ithemal-l0: 1.016 x O3 time [0.955, 1.076]  .text 4760 B
+   decisions-mca-l0.0001: 0.977 x O3 time [0.928, 1.017]  .text 3144 B
+   decisions-mca-l0.0003: 0.977 x O3 time [0.928, 1.016]  .text 3144 B
+    decisions-mca-l0.001: 0.994 x O3 time [0.951, 1.105]  .text 2776 B
+    decisions-mca-l0.003: 0.994 x O3 time [0.951, 1.111]  .text 2776 B
+     decisions-mca-l0.01: 0.994 x O3 time [0.951, 1.107]  .text 2776 B
+     decisions-mca-l0.03: 0.994 x O3 time [0.953, 1.108]  .text 2776 B
+      decisions-mca-l0.1: 1.023 x O3 time [0.978, 1.093]  .text 2728 B
+      decisions-mca-l0.3: 1.064 x O3 time [0.974, 1.189]  .text 2680 B
+        decisions-mca-l0: 0.977 x O3 time [0.928, 1.016]  .text 3144 B
+  decisions-uica-l0.0001: 1.064 x O3 time [0.976, 1.183]  .text 2680 B
+  decisions-uica-l0.0003: 1.064 x O3 time [0.975, 1.186]  .text 2680 B
+   decisions-uica-l0.001: 1.064 x O3 time [0.974, 1.180]  .text 2680 B
+   decisions-uica-l0.003: 1.064 x O3 time [0.974, 1.177]  .text 2680 B
+    decisions-uica-l0.01: 1.064 x O3 time [0.974, 1.186]  .text 2680 B
+    decisions-uica-l0.03: 1.064 x O3 time [0.977, 1.184]  .text 2680 B
+     decisions-uica-l0.1: 1.064 x O3 time [0.977, 1.186]  .text 2680 B
+     decisions-uica-l0.3: 1.064 x O3 time [0.977, 1.186]  .text 2680 B
+       decisions-uica-l0: 1.064 x O3 time [0.974, 1.186]  .text 2680 B
+decisions-uica-skl-l0.0001: 1.064 x O3 time [0.975, 1.180]  .text 2680 B
+decisions-uica-skl-l0.0003: 1.064 x O3 time [0.976, 1.184]  .text 2680 B
+decisions-uica-skl-l0.001: 1.064 x O3 time [0.974, 1.188]  .text 2680 B
+decisions-uica-skl-l0.003: 1.064 x O3 time [0.975, 1.186]  .text 2680 B
+decisions-uica-skl-l0.01: 1.064 x O3 time [0.978, 1.186]  .text 2680 B
+decisions-uica-skl-l0.03: 1.064 x O3 time [0.981, 1.186]  .text 2680 B
+ decisions-uica-skl-l0.1: 1.064 x O3 time [0.976, 1.186]  .text 2680 B
+ decisions-uica-skl-l0.3: 1.064 x O3 time [0.976, 1.186]  .text 2680 B
+   decisions-uica-skl-l0: 1.064 x O3 time [0.976, 1.188]  .text 2680 B
+/tmp/rmurra04/proj-lambda/advisor/out/correlation/oracle/summary-lambda.csv
+TIMED OK [correlation]
++ [covariance] ua oracle time out/covariance --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~15 min left
+round 2/10 done, ~14 min left
+round 3/10 done, ~12 min left
+round 4/10 done, ~10 min left
+round 5/10 done, ~8 min left
+round 6/10 done, ~7 min left
+round 7/10 done, ~5 min left
+round 8/10 done, ~3 min left
+round 9/10 done, ~2 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/covariance/oracle/runs-lambda.csv
++ [covariance] ua oracle report out/covariance --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/covariance/oracle/summary-lambda.csv
+O3 median 10.1864 s over 10 runs
+                nounroll: 1.006 x O3 time [0.914, 1.062]  .text 2184 B
+decisions-ithemal-147-l0.0001: 1.060 x O3 time [0.903, 1.188]  .text 2040 B
+decisions-ithemal-147-l0.0003: 1.060 x O3 time [0.914, 1.195]  .text 2040 B
+decisions-ithemal-147-l0.001: 1.060 x O3 time [0.915, 1.195]  .text 2040 B
+decisions-ithemal-147-l0.003: 1.060 x O3 time [0.915, 1.195]  .text 2040 B
+decisions-ithemal-147-l0.01: 1.060 x O3 time [0.908, 1.189]  .text 2040 B
+decisions-ithemal-147-l0.03: 1.060 x O3 time [0.902, 1.181]  .text 2040 B
+decisions-ithemal-147-l0.1: 1.006 x O3 time [0.916, 1.062]  .text 2184 B
+decisions-ithemal-147-l0.3: 1.006 x O3 time [0.911, 1.061]  .text 2184 B
+decisions-ithemal-147-l0: 1.060 x O3 time [0.915, 1.189]  .text 2040 B
+decisions-ithemal-l0.0001: 0.962 x O3 time [0.889, 1.073]  .text 3320 B
+decisions-ithemal-l0.0003: 0.953 x O3 time [0.884, 1.058]  .text 2536 B
+decisions-ithemal-l0.001: 0.953 x O3 time [0.885, 1.058]  .text 2536 B
+decisions-ithemal-l0.003: 1.129 x O3 time [0.968, 1.227]  .text 2152 B
+ decisions-ithemal-l0.01: 1.060 x O3 time [0.915, 1.193]  .text 2040 B
+ decisions-ithemal-l0.03: 1.060 x O3 time [0.913, 1.198]  .text 2040 B
+  decisions-ithemal-l0.1: 1.006 x O3 time [0.911, 1.064]  .text 2184 B
+  decisions-ithemal-l0.3: 1.006 x O3 time [0.911, 1.061]  .text 2184 B
+    decisions-ithemal-l0: 0.956 x O3 time [0.888, 1.015]  .text 4232 B
+   decisions-mca-l0.0001: 1.011 x O3 time [0.887, 1.060]  .text 2456 B
+   decisions-mca-l0.0003: 1.011 x O3 time [0.883, 1.060]  .text 2456 B
+    decisions-mca-l0.001: 0.982 x O3 time [0.911, 1.102]  .text 2280 B
+    decisions-mca-l0.003: 0.982 x O3 time [0.908, 1.102]  .text 2280 B
+     decisions-mca-l0.01: 0.982 x O3 time [0.912, 1.102]  .text 2280 B
+     decisions-mca-l0.03: 0.982 x O3 time [0.910, 1.099]  .text 2280 B
+      decisions-mca-l0.1: 0.999 x O3 time [0.924, 1.122]  .text 2232 B
+      decisions-mca-l0.3: 1.006 x O3 time [0.911, 1.061]  .text 2184 B
+        decisions-mca-l0: 1.011 x O3 time [0.894, 1.060]  .text 2456 B
+  decisions-uica-l0.0001: 1.006 x O3 time [0.909, 1.061]  .text 2184 B
+  decisions-uica-l0.0003: 1.006 x O3 time [0.916, 1.062]  .text 2184 B
+   decisions-uica-l0.001: 1.006 x O3 time [0.908, 1.061]  .text 2184 B
+   decisions-uica-l0.003: 1.006 x O3 time [0.914, 1.059]  .text 2184 B
+    decisions-uica-l0.01: 1.006 x O3 time [0.908, 1.064]  .text 2184 B
+    decisions-uica-l0.03: 1.006 x O3 time [0.916, 1.059]  .text 2184 B
+     decisions-uica-l0.1: 1.006 x O3 time [0.909, 1.061]  .text 2184 B
+     decisions-uica-l0.3: 1.006 x O3 time [0.916, 1.063]  .text 2184 B
+       decisions-uica-l0: 1.006 x O3 time [0.909, 1.059]  .text 2184 B
+decisions-uica-skl-l0.0001: 1.006 x O3 time [0.914, 1.061]  .text 2184 B
+decisions-uica-skl-l0.0003: 1.006 x O3 time [0.914, 1.062]  .text 2184 B
+decisions-uica-skl-l0.001: 1.006 x O3 time [0.916, 1.063]  .text 2184 B
+decisions-uica-skl-l0.003: 1.006 x O3 time [0.915, 1.062]  .text 2184 B
+decisions-uica-skl-l0.01: 1.006 x O3 time [0.914, 1.063]  .text 2184 B
+decisions-uica-skl-l0.03: 1.006 x O3 time [0.916, 1.066]  .text 2184 B
+ decisions-uica-skl-l0.1: 1.006 x O3 time [0.914, 1.063]  .text 2184 B
+ decisions-uica-skl-l0.3: 1.006 x O3 time [0.909, 1.061]  .text 2184 B
+   decisions-uica-skl-l0: 1.006 x O3 time [0.916, 1.061]  .text 2184 B
+/tmp/rmurra04/proj-lambda/advisor/out/covariance/oracle/summary-lambda.csv
+TIMED OK [covariance]
++ [deriche] ua oracle time out/deriche --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~2 min left
+round 2/10 done, ~2 min left
+round 3/10 done, ~1 min left
+round 4/10 done, ~1 min left
+round 5/10 done, ~1 min left
+round 6/10 done, ~1 min left
+round 7/10 done, ~1 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/deriche/oracle/runs-lambda.csv
++ [deriche] ua oracle report out/deriche --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/deriche/oracle/summary-lambda.csv
+O3 median 0.4352 s over 10 runs
+                nounroll: 0.958 x O3 time [0.902, 1.012]  .text 3448 B
+decisions-ithemal-147-l0.0001: 0.986 x O3 time [0.937, 3.112]  .text 3432 B
+decisions-ithemal-147-l0.0003: 0.986 x O3 time [0.935, 3.117]  .text 3432 B
+decisions-ithemal-147-l0.001: 0.986 x O3 time [0.934, 3.103]  .text 3432 B
+decisions-ithemal-147-l0.003: 0.986 x O3 time [0.937, 3.101]  .text 3432 B
+decisions-ithemal-147-l0.01: 0.970 x O3 time [0.915, 0.992]  .text 3496 B
+decisions-ithemal-147-l0.03: 0.957 x O3 time [0.904, 0.991]  .text 3624 B
+decisions-ithemal-147-l0.1: 0.987 x O3 time [0.918, 3.310]  .text 3480 B
+decisions-ithemal-147-l0.3: 0.987 x O3 time [0.920, 3.319]  .text 3480 B
+decisions-ithemal-147-l0: 0.986 x O3 time [0.934, 3.103]  .text 3432 B
+decisions-ithemal-l0.0001: 1.055 x O3 time [0.948, 2.530]  .text 6584 B
+decisions-ithemal-l0.0003: 0.993 x O3 time [0.933, 1.075]  .text 5048 B
+decisions-ithemal-l0.001: 0.993 x O3 time [0.935, 1.060]  .text 5048 B
+decisions-ithemal-l0.003: 0.992 x O3 time [0.936, 1.024]  .text 4184 B
+ decisions-ithemal-l0.01: 0.970 x O3 time [0.915, 0.990]  .text 3496 B
+ decisions-ithemal-l0.03: 0.957 x O3 time [0.908, 0.991]  .text 3624 B
+  decisions-ithemal-l0.1: 0.987 x O3 time [0.919, 3.323]  .text 3480 B
+  decisions-ithemal-l0.3: 0.987 x O3 time [0.919, 3.304]  .text 3480 B
+    decisions-ithemal-l0: 0.997 x O3 time [0.935, 2.172]  .text 8280 B
+   decisions-mca-l0.0001: 0.997 x O3 time [0.944, 1.025]  .text 3816 B
+   decisions-mca-l0.0003: 0.995 x O3 time [0.940, 3.035]  .text 3720 B
+    decisions-mca-l0.001: 0.995 x O3 time [0.943, 3.024]  .text 3720 B
+    decisions-mca-l0.003: 0.994 x O3 time [0.943, 2.238]  .text 3528 B
+     decisions-mca-l0.01: 0.995 x O3 time [0.938, 1.016]  .text 3528 B
+     decisions-mca-l0.03: 0.979 x O3 time [0.925, 2.285]  .text 3576 B
+      decisions-mca-l0.1: 0.955 x O3 time [0.901, 1.019]  .text 3512 B
+      decisions-mca-l0.3: 0.958 x O3 time [0.904, 1.012]  .text 3448 B
+        decisions-mca-l0: 0.997 x O3 time [0.942, 1.031]  .text 3816 B
+  decisions-uica-l0.0001: 0.950 x O3 time [0.897, 2.508]  .text 3464 B
+  decisions-uica-l0.0003: 0.950 x O3 time [0.896, 2.566]  .text 3464 B
+   decisions-uica-l0.001: 0.950 x O3 time [0.894, 2.516]  .text 3464 B
+   decisions-uica-l0.003: 0.964 x O3 time [0.909, 0.986]  .text 3512 B
+    decisions-uica-l0.01: 0.964 x O3 time [0.908, 0.986]  .text 3512 B
+    decisions-uica-l0.03: 0.958 x O3 time [0.901, 1.013]  .text 3448 B
+     decisions-uica-l0.1: 0.958 x O3 time [0.904, 1.014]  .text 3448 B
+     decisions-uica-l0.3: 0.958 x O3 time [0.904, 1.014]  .text 3448 B
+       decisions-uica-l0: 0.950 x O3 time [0.895, 2.542]  .text 3464 B
+decisions-uica-skl-l0.0001: 0.957 x O3 time [0.900, 0.988]  .text 3544 B
+decisions-uica-skl-l0.0003: 0.957 x O3 time [0.900, 0.991]  .text 3544 B
+decisions-uica-skl-l0.001: 0.957 x O3 time [0.900, 0.987]  .text 3544 B
+decisions-uica-skl-l0.003: 0.957 x O3 time [0.897, 0.989]  .text 3544 B
+decisions-uica-skl-l0.01: 0.957 x O3 time [0.894, 0.990]  .text 3544 B
+decisions-uica-skl-l0.03: 0.987 x O3 time [0.920, 3.310]  .text 3480 B
+ decisions-uica-skl-l0.1: 0.987 x O3 time [0.918, 3.317]  .text 3480 B
+ decisions-uica-skl-l0.3: 0.987 x O3 time [0.921, 3.310]  .text 3480 B
+   decisions-uica-skl-l0: 0.957 x O3 time [0.898, 0.991]  .text 3544 B
+/tmp/rmurra04/proj-lambda/advisor/out/deriche/oracle/summary-lambda.csv
+TIMED OK [deriche]
++ [doitgen] ua oracle time out/doitgen --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~1 min left
+round 2/10 done, ~1 min left
+round 3/10 done, ~1 min left
+round 4/10 done, ~1 min left
+round 5/10 done, ~1 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/doitgen/oracle/runs-lambda.csv
++ [doitgen] ua oracle report out/doitgen --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/doitgen/oracle/summary-lambda.csv
+O3 median 0.4996 s over 10 runs
+                nounroll: 0.981 x O3 time [0.893, 0.994]  .text 3160 B
+decisions-ithemal-147-l0.0001: 0.996 x O3 time [0.916, 1.040]  .text 3784 B
+decisions-ithemal-147-l0.0003: 0.996 x O3 time [0.908, 1.035]  .text 3784 B
+decisions-ithemal-147-l0.001: 1.015 x O3 time [0.927, 1.044]  .text 3464 B
+decisions-ithemal-147-l0.003: 1.015 x O3 time [0.927, 1.046]  .text 3464 B
+decisions-ithemal-147-l0.01: 1.015 x O3 time [0.924, 1.046]  .text 3464 B
+decisions-ithemal-147-l0.03: 1.015 x O3 time [0.958, 1.046]  .text 3464 B
+decisions-ithemal-147-l0.1: 1.015 x O3 time [0.922, 1.038]  .text 3464 B
+decisions-ithemal-147-l0.3: 1.015 x O3 time [0.923, 1.045]  .text 3464 B
+decisions-ithemal-147-l0: 0.996 x O3 time [0.907, 1.044]  .text 3784 B
+decisions-ithemal-l0.0001: 1.605 x O3 time [0.976, 2.504]  .text 6072 B
+decisions-ithemal-l0.0003: 0.987 x O3 time [0.901, 1.002]  .text 4376 B
+decisions-ithemal-l0.001: 0.993 x O3 time [0.970, 2.344]  .text 4072 B
+decisions-ithemal-l0.003: 1.015 x O3 time [0.922, 1.046]  .text 3464 B
+ decisions-ithemal-l0.01: 1.015 x O3 time [0.926, 1.043]  .text 3464 B
+ decisions-ithemal-l0.03: 1.015 x O3 time [0.928, 1.049]  .text 3464 B
+  decisions-ithemal-l0.1: 1.015 x O3 time [0.932, 1.046]  .text 3464 B
+  decisions-ithemal-l0.3: 1.015 x O3 time [0.926, 1.046]  .text 3464 B
+    decisions-ithemal-l0: 1.605 x O3 time [0.976, 2.499]  .text 6072 B
+   decisions-mca-l0.0001: 1.020 x O3 time [0.927, 1.751]  .text 3448 B
+   decisions-mca-l0.0003: 1.020 x O3 time [0.926, 1.737]  .text 3448 B
+    decisions-mca-l0.001: 0.997 x O3 time [0.915, 1.858]  .text 3256 B
+    decisions-mca-l0.003: 0.997 x O3 time [0.922, 1.859]  .text 3256 B
+     decisions-mca-l0.01: 0.997 x O3 time [0.908, 1.849]  .text 3256 B
+     decisions-mca-l0.03: 0.997 x O3 time [0.913, 1.853]  .text 3256 B
+      decisions-mca-l0.1: 1.010 x O3 time [0.921, 1.206]  .text 3208 B
+      decisions-mca-l0.3: 0.981 x O3 time [0.891, 0.994]  .text 3160 B
+        decisions-mca-l0: 1.020 x O3 time [0.935, 1.745]  .text 3448 B
+  decisions-uica-l0.0001: 1.015 x O3 time [0.925, 1.045]  .text 3464 B
+  decisions-uica-l0.0003: 1.015 x O3 time [0.922, 1.045]  .text 3464 B
+   decisions-uica-l0.001: 1.015 x O3 time [0.924, 1.038]  .text 3464 B
+   decisions-uica-l0.003: 1.015 x O3 time [0.925, 1.046]  .text 3464 B
+    decisions-uica-l0.01: 1.015 x O3 time [0.919, 1.045]  .text 3464 B
+    decisions-uica-l0.03: 1.015 x O3 time [0.926, 1.045]  .text 3464 B
+     decisions-uica-l0.1: 1.015 x O3 time [0.926, 1.046]  .text 3464 B
+     decisions-uica-l0.3: 1.015 x O3 time [0.951, 1.045]  .text 3464 B
+       decisions-uica-l0: 1.015 x O3 time [0.929, 1.046]  .text 3464 B
+decisions-uica-skl-l0.0001: 1.015 x O3 time [0.922, 1.042]  .text 3464 B
+decisions-uica-skl-l0.0003: 1.015 x O3 time [0.925, 1.045]  .text 3464 B
+decisions-uica-skl-l0.001: 1.015 x O3 time [0.922, 1.046]  .text 3464 B
+decisions-uica-skl-l0.003: 1.015 x O3 time [0.925, 1.042]  .text 3464 B
+decisions-uica-skl-l0.01: 1.015 x O3 time [0.922, 1.040]  .text 3464 B
+decisions-uica-skl-l0.03: 1.015 x O3 time [0.929, 1.041]  .text 3464 B
+ decisions-uica-skl-l0.1: 1.015 x O3 time [0.932, 1.046]  .text 3464 B
+ decisions-uica-skl-l0.3: 1.015 x O3 time [0.929, 1.044]  .text 3464 B
+   decisions-uica-skl-l0: 1.015 x O3 time [0.924, 1.046]  .text 3464 B
+/tmp/rmurra04/proj-lambda/advisor/out/doitgen/oracle/summary-lambda.csv
+TIMED OK [doitgen]
++ [durbin] ua oracle time out/durbin --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~0 min left
+round 2/10 done, ~0 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/durbin/oracle/runs-lambda.csv
++ [durbin] ua oracle report out/durbin --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/durbin/oracle/summary-lambda.csv
+O3 median 0.0029 s over 10 runs
+                nounroll: 0.982 x O3 time [0.890, 1.244]  .text 1672 B
+decisions-ithemal-147-l0.0001: 1.012 x O3 time [0.911, 1.546]  .text 1912 B
+decisions-ithemal-147-l0.0003: 1.012 x O3 time [0.918, 1.514]  .text 1912 B
+decisions-ithemal-147-l0.001: 1.012 x O3 time [0.913, 1.501]  .text 1912 B
+decisions-ithemal-147-l0.003: 1.012 x O3 time [0.913, 1.514]  .text 1912 B
+decisions-ithemal-147-l0.01: 1.011 x O3 time [0.884, 1.178]  .text 1784 B
+decisions-ithemal-147-l0.03: 1.011 x O3 time [0.883, 1.187]  .text 1784 B
+decisions-ithemal-147-l0.1: 1.011 x O3 time [0.886, 1.174]  .text 1784 B
+decisions-ithemal-147-l0.3: 0.982 x O3 time [0.892, 1.244]  .text 1672 B
+decisions-ithemal-147-l0: 1.012 x O3 time [0.913, 1.520]  .text 1912 B
+decisions-ithemal-l0.0001: 1.019 x O3 time [0.916, 1.104]  .text 3352 B
+decisions-ithemal-l0.0003: 0.981 x O3 time [0.889, 1.326]  .text 2152 B
+decisions-ithemal-l0.001: 0.985 x O3 time [0.896, 1.112]  .text 2008 B
+decisions-ithemal-l0.003: 0.985 x O3 time [0.896, 1.112]  .text 2008 B
+ decisions-ithemal-l0.01: 0.954 x O3 time [0.872, 1.030]  .text 1896 B
+ decisions-ithemal-l0.03: 0.954 x O3 time [0.873, 1.035]  .text 1896 B
+  decisions-ithemal-l0.1: 0.954 x O3 time [0.872, 1.030]  .text 1896 B
+  decisions-ithemal-l0.3: 0.978 x O3 time [0.889, 1.286]  .text 1768 B
+    decisions-ithemal-l0: 0.983 x O3 time [0.885, 1.175]  .text 4376 B
+   decisions-mca-l0.0001: 0.972 x O3 time [0.883, 1.071]  .text 1832 B
+   decisions-mca-l0.0003: 0.972 x O3 time [0.877, 1.024]  .text 1736 B
+    decisions-mca-l0.001: 0.972 x O3 time [0.875, 1.026]  .text 1736 B
+    decisions-mca-l0.003: 0.972 x O3 time [0.876, 1.024]  .text 1736 B
+     decisions-mca-l0.01: 0.972 x O3 time [0.875, 1.023]  .text 1736 B
+     decisions-mca-l0.03: 0.972 x O3 time [0.877, 1.022]  .text 1736 B
+      decisions-mca-l0.1: 0.965 x O3 time [0.879, 1.033]  .text 1704 B
+      decisions-mca-l0.3: 0.982 x O3 time [0.891, 1.233]  .text 1672 B
+        decisions-mca-l0: 1.003 x O3 time [0.898, 1.201]  .text 4008 B
+  decisions-uica-l0.0001: 0.982 x O3 time [0.890, 1.244]  .text 1672 B
+  decisions-uica-l0.0003: 0.982 x O3 time [0.889, 1.231]  .text 1672 B
+   decisions-uica-l0.001: 0.982 x O3 time [0.887, 1.233]  .text 1672 B
+   decisions-uica-l0.003: 0.982 x O3 time [0.890, 1.242]  .text 1672 B
+    decisions-uica-l0.01: 0.982 x O3 time [0.890, 1.242]  .text 1672 B
+    decisions-uica-l0.03: 0.982 x O3 time [0.889, 1.242]  .text 1672 B
+     decisions-uica-l0.1: 0.982 x O3 time [0.889, 1.267]  .text 1672 B
+     decisions-uica-l0.3: 0.982 x O3 time [0.890, 1.242]  .text 1672 B
+       decisions-uica-l0: 0.975 x O3 time [0.878, 1.184]  .text 3272 B
+decisions-uica-skl-l0.0001: 0.978 x O3 time [0.887, 1.288]  .text 1768 B
+decisions-uica-skl-l0.0003: 0.978 x O3 time [0.889, 1.288]  .text 1768 B
+decisions-uica-skl-l0.001: 0.978 x O3 time [0.890, 1.251]  .text 1768 B
+decisions-uica-skl-l0.003: 0.978 x O3 time [0.890, 1.272]  .text 1768 B
+decisions-uica-skl-l0.01: 0.978 x O3 time [0.890, 1.277]  .text 1768 B
+decisions-uica-skl-l0.03: 0.978 x O3 time [0.890, 1.300]  .text 1768 B
+ decisions-uica-skl-l0.1: 0.978 x O3 time [0.889, 1.327]  .text 1768 B
+ decisions-uica-skl-l0.3: 0.978 x O3 time [0.889, 1.302]  .text 1768 B
+   decisions-uica-skl-l0: 0.978 x O3 time [0.889, 1.288]  .text 1768 B
+/tmp/rmurra04/proj-lambda/advisor/out/durbin/oracle/summary-lambda.csv
+TIMED OK [durbin]
++ [fdtd-2d] ua oracle time out/fdtd-2d --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~5 min left
+round 2/10 done, ~4 min left
+round 3/10 done, ~4 min left
+round 4/10 done, ~3 min left
+round 5/10 done, ~3 min left
+round 6/10 done, ~2 min left
+round 7/10 done, ~2 min left
+round 8/10 done, ~1 min left
+round 9/10 done, ~1 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/fdtd-2d/oracle/runs-lambda.csv
++ [fdtd-2d] ua oracle report out/fdtd-2d --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/fdtd-2d/oracle/summary-lambda.csv
+O3 median 1.5080 s over 10 runs
+                nounroll: 1.669 x O3 time [1.031, 2.327]  .text 4040 B
+decisions-ithemal-147-l0.0001: 1.028 x O3 time [0.752, 1.405]  .text 4392 B
+decisions-ithemal-147-l0.0003: 1.028 x O3 time [0.705, 1.435]  .text 4392 B
+decisions-ithemal-147-l0.001: 1.028 x O3 time [0.711, 1.435]  .text 4392 B
+decisions-ithemal-147-l0.003: 1.082 x O3 time [0.975, 1.817]  .text 4312 B
+decisions-ithemal-147-l0.01: 1.025 x O3 time [0.709, 2.162]  .text 4216 B
+decisions-ithemal-147-l0.03: 1.025 x O3 time [0.710, 2.010]  .text 4216 B
+decisions-ithemal-147-l0.1: 1.025 x O3 time [0.978, 2.020]  .text 4216 B
+decisions-ithemal-147-l0.3: 1.025 x O3 time [0.720, 2.029]  .text 4216 B
+decisions-ithemal-147-l0: 1.045 x O3 time [0.722, 1.462]  .text 4440 B
+decisions-ithemal-l0.0001: 1.537 x O3 time [0.942, 1.749]  .text 8888 B
+decisions-ithemal-l0.0003: 1.355 x O3 time [1.015, 2.134]  .text 5416 B
+decisions-ithemal-l0.001: 1.028 x O3 time [0.720, 1.429]  .text 4392 B
+decisions-ithemal-l0.003: 1.082 x O3 time [0.908, 1.825]  .text 4312 B
+ decisions-ithemal-l0.01: 1.082 x O3 time [0.911, 1.843]  .text 4312 B
+ decisions-ithemal-l0.03: 1.082 x O3 time [0.983, 1.826]  .text 4312 B
+  decisions-ithemal-l0.1: 1.082 x O3 time [0.762, 1.842]  .text 4312 B
+  decisions-ithemal-l0.3: 1.082 x O3 time [0.977, 1.834]  .text 4312 B
+    decisions-ithemal-l0: 1.668 x O3 time [0.985, 1.825]  .text 10200 B
+   decisions-mca-l0.0001: 1.030 x O3 time [0.715, 1.277]  .text 4520 B
+   decisions-mca-l0.0003: 1.030 x O3 time [0.712, 1.294]  .text 4520 B
+    decisions-mca-l0.001: 1.030 x O3 time [0.716, 1.289]  .text 4520 B
+    decisions-mca-l0.003: 1.072 x O3 time [0.937, 1.766]  .text 4280 B
+     decisions-mca-l0.01: 1.072 x O3 time [1.007, 1.774]  .text 4280 B
+     decisions-mca-l0.03: 1.072 x O3 time [0.942, 1.692]  .text 4280 B
+      decisions-mca-l0.1: 1.083 x O3 time [0.774, 1.736]  .text 4168 B
+      decisions-mca-l0.3: 1.669 x O3 time [1.033, 2.326]  .text 4040 B
+        decisions-mca-l0: 1.048 x O3 time [0.749, 1.755]  .text 4760 B
+  decisions-uica-l0.0001: 1.320 x O3 time [1.007, 2.122]  .text 4104 B
+  decisions-uica-l0.0003: 1.320 x O3 time [1.012, 2.107]  .text 4104 B
+   decisions-uica-l0.001: 1.669 x O3 time [1.030, 2.319]  .text 4040 B
+   decisions-uica-l0.003: 1.669 x O3 time [1.033, 2.317]  .text 4040 B
+    decisions-uica-l0.01: 1.669 x O3 time [1.030, 2.326]  .text 4040 B
+    decisions-uica-l0.03: 1.669 x O3 time [1.034, 2.317]  .text 4040 B
+     decisions-uica-l0.1: 1.669 x O3 time [1.032, 2.317]  .text 4040 B
+     decisions-uica-l0.3: 1.669 x O3 time [1.030, 2.328]  .text 4040 B
+       decisions-uica-l0: 1.030 x O3 time [0.706, 1.065]  .text 5576 B
+decisions-uica-skl-l0.0001: 1.028 x O3 time [0.764, 1.442]  .text 4392 B
+decisions-uica-skl-l0.0003: 1.028 x O3 time [0.967, 1.422]  .text 4392 B
+decisions-uica-skl-l0.001: 1.082 x O3 time [0.908, 1.826]  .text 4312 B
+decisions-uica-skl-l0.003: 1.082 x O3 time [0.864, 1.826]  .text 4312 B
+decisions-uica-skl-l0.01: 1.082 x O3 time [0.767, 1.834]  .text 4312 B
+decisions-uica-skl-l0.03: 1.082 x O3 time [0.974, 1.842]  .text 4312 B
+ decisions-uica-skl-l0.1: 1.082 x O3 time [0.911, 1.817]  .text 4312 B
+ decisions-uica-skl-l0.3: 1.082 x O3 time [0.985, 1.834]  .text 4312 B
+   decisions-uica-skl-l0: 1.028 x O3 time [0.712, 1.442]  .text 4392 B
+/tmp/rmurra04/proj-lambda/advisor/out/fdtd-2d/oracle/summary-lambda.csv
+TIMED OK [fdtd-2d]
++ [floyd-warshall] ua oracle time out/floyd-warshall --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~23 min left
+round 2/10 done, ~21 min left
+round 3/10 done, ~18 min left
+round 4/10 done, ~16 min left
+round 5/10 done, ~13 min left
+round 6/10 done, ~11 min left
+round 7/10 done, ~8 min left
+round 8/10 done, ~5 min left
+round 9/10 done, ~3 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/floyd-warshall/oracle/runs-lambda.csv
++ [floyd-warshall] ua oracle report out/floyd-warshall --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/floyd-warshall/oracle/summary-lambda.csv
+O3 median 19.5654 s over 10 runs
+                nounroll: 0.988 x O3 time [0.919, 1.060]  .text 1928 B
+decisions-ithemal-147-l0.0001: 0.988 x O3 time [0.915, 1.062]  .text 1928 B
+decisions-ithemal-147-l0.0003: 0.988 x O3 time [0.919, 1.058]  .text 1928 B
+decisions-ithemal-147-l0.001: 0.988 x O3 time [0.919, 1.060]  .text 1928 B
+decisions-ithemal-147-l0.003: 0.988 x O3 time [0.919, 1.062]  .text 1928 B
+decisions-ithemal-147-l0.01: 0.988 x O3 time [0.919, 1.061]  .text 1928 B
+decisions-ithemal-147-l0.03: 0.988 x O3 time [0.919, 1.060]  .text 1928 B
+decisions-ithemal-147-l0.1: 0.988 x O3 time [0.919, 1.060]  .text 1928 B
+decisions-ithemal-147-l0.3: 0.988 x O3 time [0.921, 1.055]  .text 1928 B
+decisions-ithemal-147-l0: 0.988 x O3 time [0.916, 1.062]  .text 1928 B
+decisions-ithemal-l0.0001: 0.988 x O3 time [0.923, 1.057]  .text 1928 B
+decisions-ithemal-l0.0003: 0.988 x O3 time [0.915, 1.062]  .text 1928 B
+decisions-ithemal-l0.001: 0.988 x O3 time [0.919, 1.062]  .text 1928 B
+decisions-ithemal-l0.003: 0.988 x O3 time [0.916, 1.060]  .text 1928 B
+ decisions-ithemal-l0.01: 0.988 x O3 time [0.918, 1.064]  .text 1928 B
+ decisions-ithemal-l0.03: 0.988 x O3 time [0.921, 1.060]  .text 1928 B
+  decisions-ithemal-l0.1: 0.988 x O3 time [0.922, 1.057]  .text 1928 B
+  decisions-ithemal-l0.3: 0.988 x O3 time [0.921, 1.060]  .text 1928 B
+    decisions-ithemal-l0: 0.982 x O3 time [0.921, 1.064]  .text 3736 B
+   decisions-mca-l0.0001: 0.999 x O3 time [0.934, 1.054]  .text 2376 B
+   decisions-mca-l0.0003: 0.999 x O3 time [0.934, 1.058]  .text 2376 B
+    decisions-mca-l0.001: 0.981 x O3 time [0.917, 1.043]  .text 2168 B
+    decisions-mca-l0.003: 1.054 x O3 time [0.972, 1.118]  .text 2008 B
+     decisions-mca-l0.01: 1.054 x O3 time [0.969, 1.122]  .text 2008 B
+     decisions-mca-l0.03: 1.054 x O3 time [0.961, 1.119]  .text 2008 B
+      decisions-mca-l0.1: 1.033 x O3 time [0.944, 1.091]  .text 1960 B
+      decisions-mca-l0.3: 0.988 x O3 time [0.919, 1.062]  .text 1928 B
+        decisions-mca-l0: 0.960 x O3 time [0.906, 1.053]  .text 4584 B
+  decisions-uica-l0.0001: 0.988 x O3 time [0.919, 1.057]  .text 1928 B
+  decisions-uica-l0.0003: 0.988 x O3 time [0.919, 1.060]  .text 1928 B
+   decisions-uica-l0.001: 0.988 x O3 time [0.919, 1.060]  .text 1928 B
+   decisions-uica-l0.003: 0.988 x O3 time [0.916, 1.057]  .text 1928 B
+    decisions-uica-l0.01: 0.988 x O3 time [0.919, 1.058]  .text 1928 B
+    decisions-uica-l0.03: 0.988 x O3 time [0.917, 1.057]  .text 1928 B
+     decisions-uica-l0.1: 0.988 x O3 time [0.919, 1.060]  .text 1928 B
+     decisions-uica-l0.3: 0.988 x O3 time [0.919, 1.061]  .text 1928 B
+       decisions-uica-l0: 0.988 x O3 time [0.916, 1.061]  .text 1928 B
+decisions-uica-skl-l0.0001: 0.988 x O3 time [0.921, 1.060]  .text 1928 B
+decisions-uica-skl-l0.0003: 0.988 x O3 time [0.915, 1.060]  .text 1928 B
+decisions-uica-skl-l0.001: 0.988 x O3 time [0.919, 1.061]  .text 1928 B
+decisions-uica-skl-l0.003: 0.988 x O3 time [0.919, 1.060]  .text 1928 B
+decisions-uica-skl-l0.01: 0.988 x O3 time [0.916, 1.057]  .text 1928 B
+decisions-uica-skl-l0.03: 0.988 x O3 time [0.916, 1.058]  .text 1928 B
+ decisions-uica-skl-l0.1: 0.988 x O3 time [0.917, 1.058]  .text 1928 B
+ decisions-uica-skl-l0.3: 0.988 x O3 time [0.919, 1.058]  .text 1928 B
+   decisions-uica-skl-l0: 0.988 x O3 time [0.919, 1.057]  .text 1928 B
+/tmp/rmurra04/proj-lambda/advisor/out/floyd-warshall/oracle/summary-lambda.csv
+TIMED OK [floyd-warshall]
++ [gemm] ua oracle time out/gemm --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~1 min left
+round 2/10 done, ~1 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/gemm/oracle/runs-lambda.csv
++ [gemm] ua oracle report out/gemm --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/gemm/oracle/summary-lambda.csv
+O3 median 0.3523 s over 10 runs
+                nounroll: 1.009 x O3 time [0.518, 1.060]  .text 2664 B
+decisions-ithemal-147-l0.0001: 1.011 x O3 time [0.517, 3.294]  .text 2696 B
+decisions-ithemal-147-l0.0003: 1.011 x O3 time [0.952, 3.277]  .text 2696 B
+decisions-ithemal-147-l0.001: 1.011 x O3 time [0.956, 3.277]  .text 2696 B
+decisions-ithemal-147-l0.003: 1.011 x O3 time [0.516, 3.294]  .text 2696 B
+decisions-ithemal-147-l0.01: 1.011 x O3 time [0.952, 3.275]  .text 2696 B
+decisions-ithemal-147-l0.03: 1.011 x O3 time [0.521, 3.296]  .text 2696 B
+decisions-ithemal-147-l0.1: 1.011 x O3 time [0.736, 3.275]  .text 2696 B
+decisions-ithemal-147-l0.3: 1.011 x O3 time [0.521, 3.279]  .text 2696 B
+decisions-ithemal-147-l0: 1.011 x O3 time [0.952, 3.265]  .text 2696 B
+decisions-ithemal-l0.0001: 1.041 x O3 time [0.641, 1.789]  .text 4776 B
+decisions-ithemal-l0.0003: 1.011 x O3 time [0.518, 3.277]  .text 2696 B
+decisions-ithemal-l0.001: 1.011 x O3 time [0.523, 3.294]  .text 2696 B
+decisions-ithemal-l0.003: 1.011 x O3 time [0.516, 3.277]  .text 2696 B
+ decisions-ithemal-l0.01: 1.011 x O3 time [0.517, 3.275]  .text 2696 B
+ decisions-ithemal-l0.03: 1.011 x O3 time [0.519, 3.294]  .text 2696 B
+  decisions-ithemal-l0.1: 1.011 x O3 time [0.517, 3.296]  .text 2696 B
+  decisions-ithemal-l0.3: 1.011 x O3 time [0.517, 3.277]  .text 2696 B
+    decisions-ithemal-l0: 1.022 x O3 time [0.525, 1.044]  .text 5720 B
+   decisions-mca-l0.0001: 1.020 x O3 time [0.521, 1.655]  .text 2904 B
+   decisions-mca-l0.0003: 1.020 x O3 time [0.516, 1.659]  .text 2904 B
+    decisions-mca-l0.001: 1.004 x O3 time [0.512, 1.042]  .text 2936 B
+    decisions-mca-l0.003: 1.018 x O3 time [0.521, 1.041]  .text 2760 B
+     decisions-mca-l0.01: 1.018 x O3 time [0.518, 1.041]  .text 2760 B
+     decisions-mca-l0.03: 1.018 x O3 time [0.524, 1.041]  .text 2760 B
+      decisions-mca-l0.1: 1.001 x O3 time [0.512, 1.579]  .text 2712 B
+      decisions-mca-l0.3: 1.009 x O3 time [0.518, 1.052]  .text 2664 B
+        decisions-mca-l0: 1.020 x O3 time [0.523, 1.661]  .text 2904 B
+  decisions-uica-l0.0001: 1.011 x O3 time [0.738, 3.294]  .text 2696 B
+  decisions-uica-l0.0003: 1.011 x O3 time [0.521, 3.277]  .text 2696 B
+   decisions-uica-l0.001: 1.011 x O3 time [0.517, 3.279]  .text 2696 B
+   decisions-uica-l0.003: 1.011 x O3 time [0.519, 3.279]  .text 2696 B
+    decisions-uica-l0.01: 1.011 x O3 time [0.519, 3.277]  .text 2696 B
+    decisions-uica-l0.03: 1.011 x O3 time [0.517, 3.277]  .text 2696 B
+     decisions-uica-l0.1: 1.011 x O3 time [0.952, 3.277]  .text 2696 B
+     decisions-uica-l0.3: 1.011 x O3 time [0.518, 3.277]  .text 2696 B
+       decisions-uica-l0: 1.011 x O3 time [0.736, 3.275]  .text 2696 B
+decisions-uica-skl-l0.0001: 1.011 x O3 time [0.952, 3.265]  .text 2696 B
+decisions-uica-skl-l0.0003: 1.011 x O3 time [0.952, 3.279]  .text 2696 B
+decisions-uica-skl-l0.001: 1.011 x O3 time [0.516, 3.275]  .text 2696 B
+decisions-uica-skl-l0.003: 1.011 x O3 time [0.952, 3.275]  .text 2696 B
+decisions-uica-skl-l0.01: 1.011 x O3 time [0.518, 3.277]  .text 2696 B
+decisions-uica-skl-l0.03: 1.011 x O3 time [0.519, 3.322]  .text 2696 B
+ decisions-uica-skl-l0.1: 1.011 x O3 time [0.952, 3.277]  .text 2696 B
+ decisions-uica-skl-l0.3: 1.011 x O3 time [0.520, 3.277]  .text 2696 B
+   decisions-uica-skl-l0: 1.011 x O3 time [0.517, 3.279]  .text 2696 B
+/tmp/rmurra04/proj-lambda/advisor/out/gemm/oracle/summary-lambda.csv
+TIMED OK [gemm]
++ [gemver] ua oracle time out/gemver --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~0 min left
+round 2/10 done, ~0 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/gemver/oracle/runs-lambda.csv
++ [gemver] ua oracle report out/gemver --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/gemver/oracle/summary-lambda.csv
+O3 median 0.0308 s over 10 runs
+                nounroll: 0.966 x O3 time [0.918, 1.043]  .text 2552 B
+decisions-ithemal-147-l0.0001: 0.967 x O3 time [0.918, 1.041]  .text 2920 B
+decisions-ithemal-147-l0.0003: 0.967 x O3 time [0.918, 1.041]  .text 2920 B
+decisions-ithemal-147-l0.001: 0.967 x O3 time [0.918, 1.040]  .text 2920 B
+decisions-ithemal-147-l0.003: 0.976 x O3 time [0.918, 1.078]  .text 2872 B
+decisions-ithemal-147-l0.01: 0.976 x O3 time [0.920, 1.082]  .text 2872 B
+decisions-ithemal-147-l0.03: 0.976 x O3 time [0.918, 1.080]  .text 2872 B
+decisions-ithemal-147-l0.1: 0.960 x O3 time [0.903, 1.021]  .text 2840 B
+decisions-ithemal-147-l0.3: 0.960 x O3 time [0.901, 1.018]  .text 2840 B
+decisions-ithemal-147-l0: 0.967 x O3 time [0.918, 1.041]  .text 2920 B
+decisions-ithemal-l0.0001: 0.964 x O3 time [0.900, 1.092]  .text 5192 B
+decisions-ithemal-l0.0003: 0.979 x O3 time [0.910, 1.050]  .text 3800 B
+decisions-ithemal-l0.001: 1.001 x O3 time [0.929, 1.130]  .text 3352 B
+decisions-ithemal-l0.003: 0.993 x O3 time [0.945, 1.156]  .text 3288 B
+ decisions-ithemal-l0.01: 0.976 x O3 time [0.918, 1.082]  .text 2872 B
+ decisions-ithemal-l0.03: 0.976 x O3 time [0.918, 1.086]  .text 2872 B
+  decisions-ithemal-l0.1: 0.960 x O3 time [0.901, 1.015]  .text 2840 B
+  decisions-ithemal-l0.3: 0.960 x O3 time [0.901, 1.013]  .text 2840 B
+    decisions-ithemal-l0: 0.973 x O3 time [0.922, 1.043]  .text 6056 B
+   decisions-mca-l0.0001: 0.967 x O3 time [0.923, 1.087]  .text 2616 B
+   decisions-mca-l0.0003: 0.967 x O3 time [0.921, 1.088]  .text 2616 B
+    decisions-mca-l0.001: 0.967 x O3 time [0.921, 1.091]  .text 2616 B
+    decisions-mca-l0.003: 0.967 x O3 time [0.921, 1.079]  .text 2616 B
+     decisions-mca-l0.01: 0.967 x O3 time [0.923, 1.088]  .text 2616 B
+     decisions-mca-l0.03: 0.967 x O3 time [0.923, 1.086]  .text 2616 B
+      decisions-mca-l0.1: 0.973 x O3 time [0.915, 3.553]  .text 2584 B
+      decisions-mca-l0.3: 0.966 x O3 time [0.922, 1.047]  .text 2552 B
+        decisions-mca-l0: 0.967 x O3 time [0.919, 1.079]  .text 2616 B
+  decisions-uica-l0.0001: 0.960 x O3 time [0.901, 1.018]  .text 2840 B
+  decisions-uica-l0.0003: 0.960 x O3 time [0.903, 1.022]  .text 2840 B
+   decisions-uica-l0.001: 0.960 x O3 time [0.902, 1.013]  .text 2840 B
+   decisions-uica-l0.003: 0.960 x O3 time [0.901, 1.014]  .text 2840 B
+    decisions-uica-l0.01: 0.960 x O3 time [0.901, 1.018]  .text 2840 B
+    decisions-uica-l0.03: 0.960 x O3 time [0.902, 1.022]  .text 2840 B
+     decisions-uica-l0.1: 0.960 x O3 time [0.901, 1.014]  .text 2840 B
+     decisions-uica-l0.3: 0.960 x O3 time [0.901, 1.014]  .text 2840 B
+       decisions-uica-l0: 0.943 x O3 time [0.891, 1.046]  .text 2888 B
+decisions-uica-skl-l0.0001: 0.960 x O3 time [0.901, 1.021]  .text 2840 B
+decisions-uica-skl-l0.0003: 0.960 x O3 time [0.902, 1.019]  .text 2840 B
+decisions-uica-skl-l0.001: 0.960 x O3 time [0.901, 1.019]  .text 2840 B
+decisions-uica-skl-l0.003: 0.960 x O3 time [0.901, 1.019]  .text 2840 B
+decisions-uica-skl-l0.01: 0.960 x O3 time [0.901, 1.020]  .text 2840 B
+decisions-uica-skl-l0.03: 0.960 x O3 time [0.901, 1.018]  .text 2840 B
+ decisions-uica-skl-l0.1: 0.960 x O3 time [0.901, 1.014]  .text 2840 B
+ decisions-uica-skl-l0.3: 0.960 x O3 time [0.895, 1.020]  .text 2840 B
+   decisions-uica-skl-l0: 0.943 x O3 time [0.895, 1.041]  .text 2888 B
+/tmp/rmurra04/proj-lambda/advisor/out/gemver/oracle/summary-lambda.csv
+TIMED OK [gemver]
++ [gesummv] ua oracle time out/gesummv --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~0 min left
+round 2/10 done, ~0 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/gesummv/oracle/runs-lambda.csv
++ [gesummv] ua oracle report out/gesummv --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/gesummv/oracle/summary-lambda.csv
+O3 median 0.0048 s over 10 runs
+                nounroll: 0.994 x O3 time [0.851, 1.014]  .text 1736 B
+decisions-ithemal-147-l0.0001: 1.000 x O3 time [0.863, 1.136]  .text 1992 B
+decisions-ithemal-147-l0.0003: 1.000 x O3 time [0.866, 1.165]  .text 1992 B
+decisions-ithemal-147-l0.001: 1.000 x O3 time [0.855, 1.153]  .text 1992 B
+decisions-ithemal-147-l0.003: 1.000 x O3 time [0.852, 1.161]  .text 1992 B
+decisions-ithemal-147-l0.01: 1.000 x O3 time [0.883, 1.169]  .text 1992 B
+decisions-ithemal-147-l0.03: 1.000 x O3 time [0.877, 1.174]  .text 1992 B
+decisions-ithemal-147-l0.1: 1.029 x O3 time [0.873, 1.057]  .text 1928 B
+decisions-ithemal-147-l0.3: 1.029 x O3 time [0.870, 1.056]  .text 1928 B
+decisions-ithemal-147-l0: 1.000 x O3 time [0.861, 1.152]  .text 1992 B
+decisions-ithemal-l0.0001: 1.008 x O3 time [0.863, 1.079]  .text 2680 B
+decisions-ithemal-l0.0003: 1.008 x O3 time [0.872, 1.083]  .text 2680 B
+decisions-ithemal-l0.001: 1.008 x O3 time [0.862, 1.083]  .text 2680 B
+decisions-ithemal-l0.003: 1.008 x O3 time [0.871, 1.083]  .text 2680 B
+ decisions-ithemal-l0.01: 1.004 x O3 time [0.872, 1.061]  .text 2280 B
+ decisions-ithemal-l0.03: 1.038 x O3 time [0.911, 1.169]  .text 2088 B
+  decisions-ithemal-l0.1: 1.029 x O3 time [0.923, 1.056]  .text 1928 B
+  decisions-ithemal-l0.3: 1.029 x O3 time [0.879, 1.057]  .text 1928 B
+    decisions-ithemal-l0: 1.008 x O3 time [0.850, 1.079]  .text 2680 B
+   decisions-mca-l0.0001: 1.004 x O3 time [0.869, 1.057]  .text 1800 B
+   decisions-mca-l0.0003: 1.004 x O3 time [0.866, 1.056]  .text 1800 B
+    decisions-mca-l0.001: 1.004 x O3 time [0.869, 1.057]  .text 1800 B
+    decisions-mca-l0.003: 1.004 x O3 time [0.873, 1.055]  .text 1800 B
+     decisions-mca-l0.01: 1.004 x O3 time [0.871, 1.056]  .text 1800 B
+     decisions-mca-l0.03: 1.004 x O3 time [0.891, 1.055]  .text 1800 B
+      decisions-mca-l0.1: 1.001 x O3 time [0.874, 1.061]  .text 1768 B
+      decisions-mca-l0.3: 0.994 x O3 time [0.852, 1.015]  .text 1736 B
+        decisions-mca-l0: 1.004 x O3 time [0.871, 1.053]  .text 1800 B
+  decisions-uica-l0.0001: 1.029 x O3 time [0.877, 1.057]  .text 1928 B
+  decisions-uica-l0.0003: 1.029 x O3 time [0.880, 1.055]  .text 1928 B
+   decisions-uica-l0.001: 1.029 x O3 time [0.879, 1.055]  .text 1928 B
+   decisions-uica-l0.003: 1.029 x O3 time [0.870, 1.055]  .text 1928 B
+    decisions-uica-l0.01: 1.029 x O3 time [0.874, 1.055]  .text 1928 B
+    decisions-uica-l0.03: 1.029 x O3 time [0.880, 1.056]  .text 1928 B
+     decisions-uica-l0.1: 1.029 x O3 time [0.879, 1.056]  .text 1928 B
+     decisions-uica-l0.3: 1.029 x O3 time [0.888, 1.056]  .text 1928 B
+       decisions-uica-l0: 1.029 x O3 time [0.881, 1.060]  .text 1928 B
+decisions-uica-skl-l0.0001: 1.029 x O3 time [0.885, 1.056]  .text 1928 B
+decisions-uica-skl-l0.0003: 1.029 x O3 time [0.879, 1.056]  .text 1928 B
+decisions-uica-skl-l0.001: 1.029 x O3 time [0.881, 1.055]  .text 1928 B
+decisions-uica-skl-l0.003: 1.029 x O3 time [0.876, 1.059]  .text 1928 B
+decisions-uica-skl-l0.01: 1.029 x O3 time [0.882, 1.056]  .text 1928 B
+decisions-uica-skl-l0.03: 1.029 x O3 time [0.861, 1.055]  .text 1928 B
+ decisions-uica-skl-l0.1: 1.029 x O3 time [0.882, 1.056]  .text 1928 B
+ decisions-uica-skl-l0.3: 1.029 x O3 time [0.877, 1.060]  .text 1928 B
+   decisions-uica-skl-l0: 1.029 x O3 time [0.891, 1.056]  .text 1928 B
+/tmp/rmurra04/proj-lambda/advisor/out/gesummv/oracle/summary-lambda.csv
+TIMED OK [gesummv]
++ [gramschmidt] ua oracle time out/gramschmidt --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~18 min left
+round 2/10 done, ~17 min left
+round 3/10 done, ~14 min left
+round 4/10 done, ~12 min left
+round 5/10 done, ~10 min left
+round 6/10 done, ~8 min left
+round 7/10 done, ~6 min left
+round 8/10 done, ~4 min left
+round 9/10 done, ~2 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/gramschmidt/oracle/runs-lambda.csv
++ [gramschmidt] ua oracle report out/gramschmidt --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/gramschmidt/oracle/summary-lambda.csv
+O3 median 9.5248 s over 10 runs
+                nounroll: 0.932 x O3 time [0.843, 1.026]  .text 2888 B
+decisions-ithemal-147-l0.0001: 1.000 x O3 time [0.888, 1.182]  .text 3592 B
+decisions-ithemal-147-l0.0003: 1.000 x O3 time [0.901, 1.190]  .text 3592 B
+decisions-ithemal-147-l0.001: 1.000 x O3 time [0.887, 1.189]  .text 3592 B
+decisions-ithemal-147-l0.003: 1.000 x O3 time [0.893, 1.189]  .text 3592 B
+decisions-ithemal-147-l0.01: 1.000 x O3 time [0.893, 1.200]  .text 3592 B
+decisions-ithemal-147-l0.03: 0.969 x O3 time [0.870, 1.077]  .text 3528 B
+decisions-ithemal-147-l0.1: 0.969 x O3 time [0.870, 1.078]  .text 3528 B
+decisions-ithemal-147-l0.3: 0.969 x O3 time [0.866, 1.077]  .text 3528 B
+decisions-ithemal-147-l0: 1.000 x O3 time [0.888, 1.194]  .text 3592 B
+decisions-ithemal-l0.0001: 0.990 x O3 time [0.900, 1.110]  .text 4184 B
+decisions-ithemal-l0.0003: 0.990 x O3 time [0.882, 1.110]  .text 4184 B
+decisions-ithemal-l0.001: 0.990 x O3 time [0.897, 1.104]  .text 4184 B
+decisions-ithemal-l0.003: 0.990 x O3 time [0.893, 1.108]  .text 4184 B
+ decisions-ithemal-l0.01: 1.000 x O3 time [0.896, 1.189]  .text 3592 B
+ decisions-ithemal-l0.03: 0.969 x O3 time [0.866, 1.077]  .text 3528 B
+  decisions-ithemal-l0.1: 0.969 x O3 time [0.865, 1.077]  .text 3528 B
+  decisions-ithemal-l0.3: 0.969 x O3 time [0.884, 1.076]  .text 3528 B
+    decisions-ithemal-l0: 0.990 x O3 time [0.899, 1.111]  .text 4184 B
+   decisions-mca-l0.0001: 0.956 x O3 time [0.879, 1.084]  .text 3496 B
+   decisions-mca-l0.0003: 0.956 x O3 time [0.851, 1.085]  .text 3496 B
+    decisions-mca-l0.001: 0.953 x O3 time [0.851, 1.069]  .text 3288 B
+    decisions-mca-l0.003: 0.976 x O3 time [0.883, 1.104]  .text 3160 B
+     decisions-mca-l0.01: 0.951 x O3 time [0.862, 1.060]  .text 3064 B
+     decisions-mca-l0.03: 0.951 x O3 time [0.866, 1.057]  .text 3064 B
+      decisions-mca-l0.1: 0.974 x O3 time [0.877, 1.124]  .text 2968 B
+      decisions-mca-l0.3: 0.932 x O3 time [0.836, 1.031]  .text 2888 B
+        decisions-mca-l0: 0.986 x O3 time [0.879, 1.095]  .text 5640 B
+  decisions-uica-l0.0001: 0.959 x O3 time [0.861, 1.065]  .text 3224 B
+  decisions-uica-l0.0003: 0.959 x O3 time [0.853, 1.064]  .text 3224 B
+   decisions-uica-l0.001: 0.959 x O3 time [0.864, 1.066]  .text 3224 B
+   decisions-uica-l0.003: 0.959 x O3 time [0.858, 1.067]  .text 3224 B
+    decisions-uica-l0.01: 1.011 x O3 time [0.900, 1.135]  .text 3112 B
+    decisions-uica-l0.03: 1.011 x O3 time [0.908, 1.136]  .text 3112 B
+     decisions-uica-l0.1: 1.011 x O3 time [0.892, 1.136]  .text 3112 B
+     decisions-uica-l0.3: 1.011 x O3 time [0.908, 1.136]  .text 3112 B
+       decisions-uica-l0: 0.959 x O3 time [0.867, 1.063]  .text 3224 B
+decisions-uica-skl-l0.0001: 0.969 x O3 time [0.881, 1.077]  .text 3528 B
+decisions-uica-skl-l0.0003: 0.969 x O3 time [0.883, 1.077]  .text 3528 B
+decisions-uica-skl-l0.001: 0.969 x O3 time [0.872, 1.075]  .text 3528 B
+decisions-uica-skl-l0.003: 0.969 x O3 time [0.870, 1.077]  .text 3528 B
+decisions-uica-skl-l0.01: 0.969 x O3 time [0.865, 1.077]  .text 3528 B
+decisions-uica-skl-l0.03: 0.969 x O3 time [0.878, 1.077]  .text 3528 B
+ decisions-uica-skl-l0.1: 0.969 x O3 time [0.870, 1.077]  .text 3528 B
+ decisions-uica-skl-l0.3: 0.969 x O3 time [0.878, 1.077]  .text 3528 B
+   decisions-uica-skl-l0: 0.969 x O3 time [0.876, 1.075]  .text 3528 B
+/tmp/rmurra04/proj-lambda/advisor/out/gramschmidt/oracle/summary-lambda.csv
+TIMED OK [gramschmidt]
++ [heat-3d] ua oracle time out/heat-3d --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~3 min left
+round 2/10 done, ~3 min left
+round 3/10 done, ~3 min left
+round 4/10 done, ~2 min left
+round 5/10 done, ~2 min left
+round 6/10 done, ~2 min left
+round 7/10 done, ~1 min left
+round 8/10 done, ~1 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/heat-3d/oracle/runs-lambda.csv
++ [heat-3d] ua oracle report out/heat-3d --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/heat-3d/oracle/summary-lambda.csv
+O3 median 2.4770 s over 10 runs
+                nounroll: 0.866 x O3 time [0.628, 1.341]  .text 3112 B
+decisions-ithemal-147-l0.0001: 0.854 x O3 time [0.614, 1.373]  .text 3944 B
+decisions-ithemal-147-l0.0003: 0.854 x O3 time [0.618, 1.371]  .text 3944 B
+decisions-ithemal-147-l0.001: 0.854 x O3 time [0.614, 1.395]  .text 3944 B
+decisions-ithemal-147-l0.003: 0.854 x O3 time [0.614, 1.414]  .text 3944 B
+decisions-ithemal-147-l0.01: 0.854 x O3 time [0.614, 1.380]  .text 3944 B
+decisions-ithemal-147-l0.03: 0.854 x O3 time [0.614, 1.373]  .text 3944 B
+decisions-ithemal-147-l0.1: 0.854 x O3 time [0.614, 1.429]  .text 3944 B
+decisions-ithemal-147-l0.3: 0.854 x O3 time [0.618, 1.441]  .text 3944 B
+decisions-ithemal-147-l0: 0.854 x O3 time [0.617, 1.400]  .text 3944 B
+decisions-ithemal-l0.0001: 0.885 x O3 time [0.612, 1.629]  .text 7592 B
+decisions-ithemal-l0.0003: 0.885 x O3 time [0.632, 1.532]  .text 7592 B
+decisions-ithemal-l0.001: 1.260 x O3 time [0.660, 1.755]  .text 5768 B
+decisions-ithemal-l0.003: 0.854 x O3 time [0.617, 1.388]  .text 3944 B
+ decisions-ithemal-l0.01: 0.854 x O3 time [0.618, 1.457]  .text 3944 B
+ decisions-ithemal-l0.03: 0.854 x O3 time [0.618, 1.429]  .text 3944 B
+  decisions-ithemal-l0.1: 0.854 x O3 time [0.622, 1.429]  .text 3944 B
+  decisions-ithemal-l0.3: 0.854 x O3 time [0.622, 1.395]  .text 3944 B
+    decisions-ithemal-l0: 0.885 x O3 time [0.628, 1.600]  .text 7592 B
+   decisions-mca-l0.0001: 0.984 x O3 time [0.656, 1.584]  .text 3400 B
+   decisions-mca-l0.0003: 0.984 x O3 time [0.637, 1.584]  .text 3400 B
+    decisions-mca-l0.001: 1.245 x O3 time [0.774, 1.673]  .text 3208 B
+    decisions-mca-l0.003: 1.245 x O3 time [0.797, 1.646]  .text 3208 B
+     decisions-mca-l0.01: 1.245 x O3 time [0.824, 1.654]  .text 3208 B
+     decisions-mca-l0.03: 1.245 x O3 time [0.808, 1.654]  .text 3208 B
+      decisions-mca-l0.1: 0.884 x O3 time [0.640, 1.174]  .text 3160 B
+      decisions-mca-l0.3: 0.866 x O3 time [0.617, 1.368]  .text 3112 B
+        decisions-mca-l0: 0.984 x O3 time [0.640, 1.621]  .text 3400 B
+  decisions-uica-l0.0001: 0.886 x O3 time [0.621, 1.325]  .text 4392 B
+  decisions-uica-l0.0003: 0.854 x O3 time [0.622, 1.467]  .text 3944 B
+   decisions-uica-l0.001: 0.854 x O3 time [0.622, 1.388]  .text 3944 B
+   decisions-uica-l0.003: 0.854 x O3 time [0.625, 1.395]  .text 3944 B
+    decisions-uica-l0.01: 0.854 x O3 time [0.618, 1.373]  .text 3944 B
+    decisions-uica-l0.03: 0.854 x O3 time [0.625, 1.469]  .text 3944 B
+     decisions-uica-l0.1: 0.854 x O3 time [0.618, 1.427]  .text 3944 B
+     decisions-uica-l0.3: 0.854 x O3 time [0.622, 1.400]  .text 3944 B
+       decisions-uica-l0: 0.886 x O3 time [0.624, 1.353]  .text 4392 B
+decisions-uica-skl-l0.0001: 0.886 x O3 time [0.627, 1.352]  .text 4392 B
+decisions-uica-skl-l0.0003: 0.854 x O3 time [0.618, 1.400]  .text 3944 B
+decisions-uica-skl-l0.001: 0.854 x O3 time [0.618, 1.395]  .text 3944 B
+decisions-uica-skl-l0.003: 0.854 x O3 time [0.614, 1.395]  .text 3944 B
+decisions-uica-skl-l0.01: 0.854 x O3 time [0.625, 1.395]  .text 3944 B
+decisions-uica-skl-l0.03: 0.854 x O3 time [0.622, 1.419]  .text 3944 B
+ decisions-uica-skl-l0.1: 0.854 x O3 time [0.607, 1.403]  .text 3944 B
+ decisions-uica-skl-l0.3: 0.854 x O3 time [0.618, 1.467]  .text 3944 B
+   decisions-uica-skl-l0: 0.886 x O3 time [0.627, 1.352]  .text 4392 B
+/tmp/rmurra04/proj-lambda/advisor/out/heat-3d/oracle/summary-lambda.csv
+TIMED OK [heat-3d]
++ [jacobi-1d] ua oracle time out/jacobi-1d --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~0 min left
+round 2/10 done, ~0 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/jacobi-1d/oracle/runs-lambda.csv
++ [jacobi-1d] ua oracle report out/jacobi-1d --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/jacobi-1d/oracle/summary-lambda.csv
+O3 median 0.0003 s over 10 runs
+                nounroll: 1.033 x O3 time [0.776, 1.108]  .text 2280 B
+decisions-ithemal-147-l0.0001: 1.175 x O3 time [0.795, 1.245]  .text 2344 B
+decisions-ithemal-147-l0.0003: 1.175 x O3 time [0.835, 1.238]  .text 2344 B
+decisions-ithemal-147-l0.001: 1.175 x O3 time [0.832, 1.248]  .text 2344 B
+decisions-ithemal-147-l0.003: 1.175 x O3 time [0.818, 1.242]  .text 2344 B
+decisions-ithemal-147-l0.01: 1.175 x O3 time [0.824, 1.241]  .text 2344 B
+decisions-ithemal-147-l0.03: 1.175 x O3 time [0.818, 1.241]  .text 2344 B
+decisions-ithemal-147-l0.1: 1.033 x O3 time [0.783, 1.109]  .text 2280 B
+decisions-ithemal-147-l0.3: 1.033 x O3 time [0.782, 1.100]  .text 2280 B
+decisions-ithemal-147-l0: 1.175 x O3 time [0.832, 1.244]  .text 2344 B
+decisions-ithemal-l0.0001: 0.965 x O3 time [0.731, 1.142]  .text 4968 B
+decisions-ithemal-l0.0003: 1.000 x O3 time [0.775, 1.312]  .text 2472 B
+decisions-ithemal-l0.001: 1.000 x O3 time [0.771, 1.297]  .text 2472 B
+decisions-ithemal-l0.003: 1.000 x O3 time [0.773, 1.304]  .text 2472 B
+ decisions-ithemal-l0.01: 1.000 x O3 time [0.776, 1.304]  .text 2472 B
+ decisions-ithemal-l0.03: 1.000 x O3 time [0.773, 1.294]  .text 2472 B
+  decisions-ithemal-l0.1: 1.000 x O3 time [0.771, 1.296]  .text 2472 B
+  decisions-ithemal-l0.3: 1.000 x O3 time [0.771, 1.310]  .text 2472 B
+    decisions-ithemal-l0: 1.044 x O3 time [0.775, 1.396]  .text 7544 B
+   decisions-mca-l0.0001: 1.188 x O3 time [0.822, 1.361]  .text 2344 B
+   decisions-mca-l0.0003: 1.188 x O3 time [0.846, 1.365]  .text 2344 B
+    decisions-mca-l0.001: 1.188 x O3 time [0.858, 1.365]  .text 2344 B
+    decisions-mca-l0.003: 1.188 x O3 time [0.863, 1.370]  .text 2344 B
+     decisions-mca-l0.01: 1.188 x O3 time [0.863, 1.359]  .text 2344 B
+     decisions-mca-l0.03: 1.188 x O3 time [0.859, 1.369]  .text 2344 B
+      decisions-mca-l0.1: 1.052 x O3 time [0.792, 2.786]  .text 2312 B
+      decisions-mca-l0.3: 1.033 x O3 time [0.786, 1.110]  .text 2280 B
+        decisions-mca-l0: 1.188 x O3 time [0.849, 1.361]  .text 2344 B
+  decisions-uica-l0.0001: 1.033 x O3 time [0.789, 1.102]  .text 2280 B
+  decisions-uica-l0.0003: 1.033 x O3 time [0.783, 1.106]  .text 2280 B
+   decisions-uica-l0.001: 1.033 x O3 time [0.769, 1.102]  .text 2280 B
+   decisions-uica-l0.003: 1.033 x O3 time [0.781, 1.101]  .text 2280 B
+    decisions-uica-l0.01: 1.033 x O3 time [0.780, 1.108]  .text 2280 B
+    decisions-uica-l0.03: 1.033 x O3 time [0.780, 1.103]  .text 2280 B
+     decisions-uica-l0.1: 1.033 x O3 time [0.776, 1.106]  .text 2280 B
+     decisions-uica-l0.3: 1.033 x O3 time [0.776, 1.108]  .text 2280 B
+       decisions-uica-l0: 1.033 x O3 time [0.769, 1.102]  .text 2280 B
+decisions-uica-skl-l0.0001: 1.000 x O3 time [0.758, 1.288]  .text 2472 B
+decisions-uica-skl-l0.0003: 1.000 x O3 time [0.773, 1.310]  .text 2472 B
+decisions-uica-skl-l0.001: 1.000 x O3 time [0.767, 1.288]  .text 2472 B
+decisions-uica-skl-l0.003: 1.000 x O3 time [0.754, 1.298]  .text 2472 B
+decisions-uica-skl-l0.01: 1.000 x O3 time [0.767, 1.298]  .text 2472 B
+decisions-uica-skl-l0.03: 1.000 x O3 time [0.775, 1.312]  .text 2472 B
+ decisions-uica-skl-l0.1: 1.000 x O3 time [0.776, 1.294]  .text 2472 B
+ decisions-uica-skl-l0.3: 1.000 x O3 time [0.758, 1.288]  .text 2472 B
+   decisions-uica-skl-l0: 1.000 x O3 time [0.776, 1.304]  .text 2472 B
+/tmp/rmurra04/proj-lambda/advisor/out/jacobi-1d/oracle/summary-lambda.csv
+TIMED OK [jacobi-1d]
++ [jacobi-2d] ua oracle time out/jacobi-2d --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~3 min left
+round 2/10 done, ~2 min left
+round 3/10 done, ~2 min left
+round 4/10 done, ~2 min left
+round 5/10 done, ~1 min left
+round 6/10 done, ~1 min left
+round 7/10 done, ~1 min left
+round 8/10 done, ~1 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/jacobi-2d/oracle/runs-lambda.csv
++ [jacobi-2d] ua oracle report out/jacobi-2d --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/jacobi-2d/oracle/summary-lambda.csv
+O3 median 2.5733 s over 10 runs
+                nounroll: 0.715 x O3 time [0.518, 1.391]  .text 2520 B
+decisions-ithemal-l0.0001: 0.643 x O3 time [0.479, 1.240]  .text 6200 B
+decisions-ithemal-l0.0003: 0.672 x O3 time [0.496, 1.159]  .text 4152 B
+decisions-ithemal-l0.001: 1.000 x O3 time [0.556, 1.758]  .text 2632 B
+decisions-ithemal-l0.003: 1.000 x O3 time [0.589, 1.688]  .text 2632 B
+ decisions-ithemal-l0.01: 1.000 x O3 time [0.541, 1.770]  .text 2632 B
+ decisions-ithemal-l0.03: 1.000 x O3 time [0.595, 1.680]  .text 2632 B
+  decisions-ithemal-l0.1: 1.000 x O3 time [0.597, 1.700]  .text 2632 B
+  decisions-ithemal-l0.3: 1.000 x O3 time [0.595, 1.758]  .text 2632 B
+    decisions-ithemal-l0: 0.632 x O3 time [0.470, 1.229]  .text 10328 B
+   decisions-mca-l0.0001: 0.792 x O3 time [0.522, 1.495]  .text 2792 B
+   decisions-mca-l0.0003: 0.792 x O3 time [0.510, 1.480]  .text 2792 B
+    decisions-mca-l0.001: 0.792 x O3 time [0.515, 1.495]  .text 2792 B
+    decisions-mca-l0.003: 0.647 x O3 time [0.481, 1.069]  .text 2616 B
+     decisions-mca-l0.01: 0.647 x O3 time [0.481, 1.047]  .text 2616 B
+     decisions-mca-l0.03: 0.647 x O3 time [0.481, 1.060]  .text 2616 B
+      decisions-mca-l0.1: 0.655 x O3 time [0.482, 1.069]  .text 2568 B
+      decisions-mca-l0.3: 0.715 x O3 time [0.515, 1.449]  .text 2520 B
+        decisions-mca-l0: 0.792 x O3 time [0.519, 1.505]  .text 2792 B
+  decisions-uica-l0.0001: 0.715 x O3 time [0.513, 1.449]  .text 2520 B
+  decisions-uica-l0.0003: 0.715 x O3 time [0.516, 1.430]  .text 2520 B
+   decisions-uica-l0.001: 0.715 x O3 time [0.516, 1.449]  .text 2520 B
+   decisions-uica-l0.003: 0.715 x O3 time [0.518, 1.449]  .text 2520 B
+    decisions-uica-l0.01: 0.715 x O3 time [0.509, 1.430]  .text 2520 B
+    decisions-uica-l0.03: 0.715 x O3 time [0.518, 1.430]  .text 2520 B
+     decisions-uica-l0.1: 0.715 x O3 time [0.518, 1.449]  .text 2520 B
+     decisions-uica-l0.3: 0.715 x O3 time [0.516, 1.430]  .text 2520 B
+       decisions-uica-l0: 0.715 x O3 time [0.521, 1.430]  .text 2520 B
+decisions-uica-skl-l0.0001: 1.000 x O3 time [0.595, 1.712]  .text 2632 B
+decisions-uica-skl-l0.0003: 1.000 x O3 time [0.584, 1.699]  .text 2632 B
+decisions-uica-skl-l0.001: 1.000 x O3 time [0.593, 1.676]  .text 2632 B
+decisions-uica-skl-l0.003: 1.000 x O3 time [0.595, 1.688]  .text 2632 B
+decisions-uica-skl-l0.01: 1.000 x O3 time [0.595, 1.676]  .text 2632 B
+decisions-uica-skl-l0.03: 1.000 x O3 time [0.565, 1.680]  .text 2632 B
+ decisions-uica-skl-l0.1: 1.000 x O3 time [0.595, 1.758]  .text 2632 B
+ decisions-uica-skl-l0.3: 1.000 x O3 time [0.593, 1.699]  .text 2632 B
+   decisions-uica-skl-l0: 1.000 x O3 time [0.569, 1.758]  .text 2632 B
+/tmp/rmurra04/proj-lambda/advisor/out/jacobi-2d/oracle/summary-lambda.csv
+TIMED OK [jacobi-2d]
++ [lu] ua oracle time out/lu --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~75 min left
+round 2/10 done, ~67 min left
+round 3/10 done, ~59 min left
+round 4/10 done, ~50 min left
+round 5/10 done, ~42 min left
+round 6/10 done, ~33 min left
+round 7/10 done, ~25 min left
+round 8/10 done, ~16 min left
+round 9/10 done, ~8 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/lu/oracle/runs-lambda.csv
++ [lu] ua oracle report out/lu --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/lu/oracle/summary-lambda.csv
+O3 median 7.3789 s over 10 runs
+                nounroll: 0.928 x O3 time [0.828, 1.098]  .text 3144 B
+decisions-ithemal-147-l0.0001: 0.947 x O3 time [0.871, 1.122]  .text 3224 B
+decisions-ithemal-147-l0.0003: 0.928 x O3 time [0.829, 1.086]  .text 3144 B
+decisions-ithemal-147-l0.001: 0.928 x O3 time [0.828, 1.098]  .text 3144 B
+decisions-ithemal-147-l0.003: 0.928 x O3 time [0.829, 1.100]  .text 3144 B
+decisions-ithemal-147-l0.01: 0.928 x O3 time [0.828, 1.086]  .text 3144 B
+decisions-ithemal-147-l0.03: 0.928 x O3 time [0.829, 1.097]  .text 3144 B
+decisions-ithemal-147-l0.1: 0.928 x O3 time [0.823, 1.083]  .text 3144 B
+decisions-ithemal-147-l0.3: 0.928 x O3 time [0.831, 1.086]  .text 3144 B
+decisions-ithemal-147-l0: 0.947 x O3 time [0.870, 1.139]  .text 3224 B
+decisions-ithemal-l0.0001: 0.905 x O3 time [0.802, 1.077]  .text 4920 B
+decisions-ithemal-l0.0003: 0.946 x O3 time [0.859, 1.111]  .text 3704 B
+decisions-ithemal-l0.001: 0.895 x O3 time [0.837, 1.056]  .text 3400 B
+decisions-ithemal-l0.003: 0.928 x O3 time [0.828, 1.100]  .text 3144 B
+ decisions-ithemal-l0.01: 0.928 x O3 time [0.828, 1.098]  .text 3144 B
+ decisions-ithemal-l0.03: 0.928 x O3 time [0.823, 1.092]  .text 3144 B
+  decisions-ithemal-l0.1: 0.928 x O3 time [0.829, 1.079]  .text 3144 B
+  decisions-ithemal-l0.3: 0.928 x O3 time [0.821, 1.086]  .text 3144 B
+    decisions-ithemal-l0: 0.905 x O3 time [0.800, 1.087]  .text 4920 B
+   decisions-mca-l0.0001: 0.930 x O3 time [0.827, 1.112]  .text 3880 B
+   decisions-mca-l0.0003: 0.924 x O3 time [0.836, 1.122]  .text 3416 B
+    decisions-mca-l0.001: 0.868 x O3 time [0.818, 1.041]  .text 3240 B
+    decisions-mca-l0.003: 0.868 x O3 time [0.820, 1.029]  .text 3240 B
+     decisions-mca-l0.01: 0.868 x O3 time [0.819, 1.038]  .text 3240 B
+     decisions-mca-l0.03: 0.868 x O3 time [0.823, 1.037]  .text 3240 B
+      decisions-mca-l0.1: 0.864 x O3 time [0.786, 1.046]  .text 3192 B
+      decisions-mca-l0.3: 0.928 x O3 time [0.823, 1.097]  .text 3144 B
+        decisions-mca-l0: 0.930 x O3 time [0.827, 1.123]  .text 3880 B
+  decisions-uica-l0.0001: 0.928 x O3 time [0.830, 1.097]  .text 3144 B
+  decisions-uica-l0.0003: 0.928 x O3 time [0.829, 1.100]  .text 3144 B
+   decisions-uica-l0.001: 0.928 x O3 time [0.829, 1.086]  .text 3144 B
+   decisions-uica-l0.003: 0.928 x O3 time [0.828, 1.100]  .text 3144 B
+    decisions-uica-l0.01: 0.928 x O3 time [0.835, 1.087]  .text 3144 B
+    decisions-uica-l0.03: 0.928 x O3 time [0.831, 1.097]  .text 3144 B
+     decisions-uica-l0.1: 0.928 x O3 time [0.830, 1.086]  .text 3144 B
+     decisions-uica-l0.3: 0.928 x O3 time [0.823, 1.086]  .text 3144 B
+       decisions-uica-l0: 0.879 x O3 time [0.784, 1.075]  .text 3304 B
+decisions-uica-skl-l0.0001: 0.928 x O3 time [0.829, 1.086]  .text 3144 B
+decisions-uica-skl-l0.0003: 0.928 x O3 time [0.834, 1.100]  .text 3144 B
+decisions-uica-skl-l0.001: 0.928 x O3 time [0.823, 1.100]  .text 3144 B
+decisions-uica-skl-l0.003: 0.928 x O3 time [0.834, 1.088]  .text 3144 B
+decisions-uica-skl-l0.01: 0.928 x O3 time [0.828, 1.086]  .text 3144 B
+decisions-uica-skl-l0.03: 0.928 x O3 time [0.829, 1.097]  .text 3144 B
+ decisions-uica-skl-l0.1: 0.928 x O3 time [0.830, 1.097]  .text 3144 B
+ decisions-uica-skl-l0.3: 0.928 x O3 time [0.829, 1.086]  .text 3144 B
+   decisions-uica-skl-l0: 0.928 x O3 time [0.823, 1.086]  .text 3144 B
+/tmp/rmurra04/proj-lambda/advisor/out/lu/oracle/summary-lambda.csv
+TIMED OK [lu]
++ [ludcmp] ua oracle time out/ludcmp --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~72 min left
+round 2/10 done, ~66 min left
+round 3/10 done, ~57 min left
+round 4/10 done, ~49 min left
+round 5/10 done, ~41 min left
+round 6/10 done, ~33 min left
+round 7/10 done, ~25 min left
+round 8/10 done, ~16 min left
+round 9/10 done, ~8 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/ludcmp/oracle/runs-lambda.csv
++ [ludcmp] ua oracle report out/ludcmp --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/ludcmp/oracle/summary-lambda.csv
+O3 median 6.0065 s over 10 runs
+                nounroll: 1.049 x O3 time [0.929, 1.138]  .text 4120 B
+decisions-ithemal-147-l0.0001: 1.097 x O3 time [0.966, 1.153]  .text 4296 B
+decisions-ithemal-147-l0.0003: 1.097 x O3 time [0.967, 1.154]  .text 4296 B
+decisions-ithemal-147-l0.001: 1.113 x O3 time [1.007, 1.172]  .text 4216 B
+decisions-ithemal-147-l0.003: 1.113 x O3 time [1.011, 1.169]  .text 4216 B
+decisions-ithemal-147-l0.01: 1.113 x O3 time [1.014, 1.165]  .text 4216 B
+decisions-ithemal-147-l0.03: 1.025 x O3 time [0.946, 1.119]  .text 3848 B
+decisions-ithemal-147-l0.1: 1.025 x O3 time [0.944, 1.120]  .text 3848 B
+decisions-ithemal-147-l0.3: 1.049 x O3 time [0.929, 1.144]  .text 4120 B
+decisions-ithemal-147-l0: 1.097 x O3 time [0.962, 1.159]  .text 4296 B
+decisions-ithemal-l0.0001: 1.092 x O3 time [1.007, 1.171]  .text 5752 B
+decisions-ithemal-l0.0003: 1.063 x O3 time [0.965, 1.161]  .text 4632 B
+decisions-ithemal-l0.001: 1.051 x O3 time [0.970, 1.204]  .text 4376 B
+decisions-ithemal-l0.003: 1.113 x O3 time [1.007, 1.166]  .text 4216 B
+ decisions-ithemal-l0.01: 1.113 x O3 time [1.017, 1.170]  .text 4216 B
+ decisions-ithemal-l0.03: 1.025 x O3 time [0.946, 1.125]  .text 3848 B
+  decisions-ithemal-l0.1: 1.025 x O3 time [0.941, 1.122]  .text 3848 B
+  decisions-ithemal-l0.3: 1.049 x O3 time [0.937, 1.138]  .text 4120 B
+    decisions-ithemal-l0: 1.092 x O3 time [0.997, 1.173]  .text 5752 B
+   decisions-mca-l0.0001: 1.034 x O3 time [0.953, 1.085]  .text 4648 B
+   decisions-mca-l0.0003: 1.040 x O3 time [0.963, 1.123]  .text 4184 B
+    decisions-mca-l0.001: 1.040 x O3 time [0.954, 1.120]  .text 4184 B
+    decisions-mca-l0.003: 1.040 x O3 time [0.958, 1.119]  .text 4184 B
+     decisions-mca-l0.01: 1.040 x O3 time [0.955, 1.125]  .text 4184 B
+     decisions-mca-l0.03: 1.040 x O3 time [0.963, 1.119]  .text 4184 B
+      decisions-mca-l0.1: 1.064 x O3 time [0.948, 1.127]  .text 4152 B
+      decisions-mca-l0.3: 1.049 x O3 time [0.931, 1.145]  .text 4120 B
+        decisions-mca-l0: 1.034 x O3 time [0.953, 1.085]  .text 4648 B
+  decisions-uica-l0.0001: 1.049 x O3 time [0.928, 1.138]  .text 4120 B
+  decisions-uica-l0.0003: 1.049 x O3 time [0.936, 1.143]  .text 4120 B
+   decisions-uica-l0.001: 1.049 x O3 time [0.928, 1.138]  .text 4120 B
+   decisions-uica-l0.003: 1.049 x O3 time [0.937, 1.136]  .text 4120 B
+    decisions-uica-l0.01: 1.049 x O3 time [0.934, 1.138]  .text 4120 B
+    decisions-uica-l0.03: 1.049 x O3 time [0.928, 1.138]  .text 4120 B
+     decisions-uica-l0.1: 1.049 x O3 time [0.928, 1.140]  .text 4120 B
+     decisions-uica-l0.3: 1.049 x O3 time [0.937, 1.138]  .text 4120 B
+       decisions-uica-l0: 1.068 x O3 time [0.948, 1.147]  .text 4280 B
+decisions-uica-skl-l0.0001: 1.049 x O3 time [0.928, 1.138]  .text 4120 B
+decisions-uica-skl-l0.0003: 1.049 x O3 time [0.937, 1.138]  .text 4120 B
+decisions-uica-skl-l0.001: 1.049 x O3 time [0.928, 1.136]  .text 4120 B
+decisions-uica-skl-l0.003: 1.049 x O3 time [0.937, 1.138]  .text 4120 B
+decisions-uica-skl-l0.01: 1.049 x O3 time [0.928, 1.146]  .text 4120 B
+decisions-uica-skl-l0.03: 1.049 x O3 time [0.937, 1.138]  .text 4120 B
+ decisions-uica-skl-l0.1: 1.049 x O3 time [0.928, 1.144]  .text 4120 B
+ decisions-uica-skl-l0.3: 1.049 x O3 time [0.935, 1.135]  .text 4120 B
+   decisions-uica-skl-l0: 1.049 x O3 time [0.937, 1.137]  .text 4120 B
+/tmp/rmurra04/proj-lambda/advisor/out/ludcmp/oracle/summary-lambda.csv
+TIMED OK [ludcmp]
++ [mvt] ua oracle time out/mvt --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~0 min left
+round 2/10 done, ~0 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/mvt/oracle/runs-lambda.csv
++ [mvt] ua oracle report out/mvt --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/mvt/oracle/summary-lambda.csv
+O3 median 0.0263 s over 10 runs
+                nounroll: 0.984 x O3 time [0.929, 1.027]  .text 2040 B
+decisions-ithemal-147-l0.0001: 0.980 x O3 time [0.932, 1.016]  .text 2200 B
+decisions-ithemal-147-l0.0003: 0.980 x O3 time [0.934, 1.014]  .text 2200 B
+decisions-ithemal-147-l0.001: 0.980 x O3 time [0.926, 1.016]  .text 2200 B
+decisions-ithemal-147-l0.003: 0.980 x O3 time [0.931, 1.015]  .text 2200 B
+decisions-ithemal-147-l0.01: 0.980 x O3 time [0.932, 1.017]  .text 2200 B
+decisions-ithemal-147-l0.03: 0.980 x O3 time [0.930, 1.016]  .text 2200 B
+decisions-ithemal-147-l0.1: 0.933 x O3 time [0.914, 0.969]  .text 2296 B
+decisions-ithemal-147-l0.3: 0.933 x O3 time [0.914, 0.971]  .text 2296 B
+decisions-ithemal-147-l0: 0.980 x O3 time [0.930, 1.014]  .text 2200 B
+decisions-ithemal-l0.0001: 0.974 x O3 time [0.939, 1.009]  .text 2536 B
+decisions-ithemal-l0.0003: 0.974 x O3 time [0.939, 1.010]  .text 2536 B
+decisions-ithemal-l0.001: 0.974 x O3 time [0.940, 1.011]  .text 2536 B
+decisions-ithemal-l0.003: 0.982 x O3 time [0.938, 1.021]  .text 2392 B
+ decisions-ithemal-l0.01: 0.980 x O3 time [0.924, 1.014]  .text 2200 B
+ decisions-ithemal-l0.03: 0.980 x O3 time [0.926, 1.016]  .text 2200 B
+  decisions-ithemal-l0.1: 0.933 x O3 time [0.914, 0.969]  .text 2296 B
+  decisions-ithemal-l0.3: 0.933 x O3 time [0.914, 0.968]  .text 2296 B
+    decisions-ithemal-l0: 0.974 x O3 time [0.939, 1.011]  .text 2536 B
+   decisions-mca-l0.0001: 0.968 x O3 time [0.934, 1.008]  .text 2200 B
+   decisions-mca-l0.0003: 0.968 x O3 time [0.938, 1.008]  .text 2200 B
+    decisions-mca-l0.001: 0.968 x O3 time [0.938, 1.006]  .text 2200 B
+    decisions-mca-l0.003: 0.968 x O3 time [0.935, 1.008]  .text 2200 B
+     decisions-mca-l0.01: 0.968 x O3 time [0.939, 1.005]  .text 2200 B
+     decisions-mca-l0.03: 0.968 x O3 time [0.938, 1.008]  .text 2200 B
+      decisions-mca-l0.1: 0.972 x O3 time [0.916, 1.016]  .text 2104 B
+      decisions-mca-l0.3: 0.984 x O3 time [0.926, 1.031]  .text 2040 B
+        decisions-mca-l0: 0.968 x O3 time [0.938, 1.008]  .text 2200 B
+  decisions-uica-l0.0001: 0.933 x O3 time [0.914, 0.968]  .text 2296 B
+  decisions-uica-l0.0003: 0.933 x O3 time [0.914, 0.971]  .text 2296 B
+   decisions-uica-l0.001: 0.933 x O3 time [0.915, 0.968]  .text 2296 B
+   decisions-uica-l0.003: 0.933 x O3 time [0.914, 0.969]  .text 2296 B
+    decisions-uica-l0.01: 0.933 x O3 time [0.914, 0.968]  .text 2296 B
+    decisions-uica-l0.03: 0.933 x O3 time [0.914, 0.971]  .text 2296 B
+     decisions-uica-l0.1: 0.933 x O3 time [0.913, 0.969]  .text 2296 B
+     decisions-uica-l0.3: 0.933 x O3 time [0.914, 0.969]  .text 2296 B
+       decisions-uica-l0: 0.933 x O3 time [0.915, 0.971]  .text 2296 B
+decisions-uica-skl-l0.0001: 0.933 x O3 time [0.914, 0.969]  .text 2296 B
+decisions-uica-skl-l0.0003: 0.933 x O3 time [0.913, 0.969]  .text 2296 B
+decisions-uica-skl-l0.001: 0.933 x O3 time [0.914, 0.968]  .text 2296 B
+decisions-uica-skl-l0.003: 0.933 x O3 time [0.913, 0.969]  .text 2296 B
+decisions-uica-skl-l0.01: 0.933 x O3 time [0.915, 0.969]  .text 2296 B
+decisions-uica-skl-l0.03: 0.933 x O3 time [0.914, 0.969]  .text 2296 B
+ decisions-uica-skl-l0.1: 0.933 x O3 time [0.912, 0.969]  .text 2296 B
+ decisions-uica-skl-l0.3: 0.933 x O3 time [0.913, 0.969]  .text 2296 B
+   decisions-uica-skl-l0: 0.933 x O3 time [0.914, 0.968]  .text 2296 B
+/tmp/rmurra04/proj-lambda/advisor/out/mvt/oracle/summary-lambda.csv
+TIMED OK [mvt]
++ [nussinov] ua oracle time out/nussinov --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~10 min left
+round 2/10 done, ~9 min left
+round 3/10 done, ~8 min left
+round 4/10 done, ~7 min left
+round 5/10 done, ~6 min left
+round 6/10 done, ~5 min left
+round 7/10 done, ~3 min left
+round 8/10 done, ~2 min left
+round 9/10 done, ~1 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/nussinov/oracle/runs-lambda.csv
++ [nussinov] ua oracle report out/nussinov --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/nussinov/oracle/summary-lambda.csv
+O3 median 4.5037 s over 10 runs
+                nounroll: 0.963 x O3 time [0.852, 1.144]  .text 1528 B
+decisions-ithemal-147-l0.0001: 1.000 x O3 time [0.852, 1.167]  .text 1816 B
+decisions-ithemal-147-l0.0003: 1.000 x O3 time [0.854, 1.172]  .text 1816 B
+decisions-ithemal-147-l0.001: 1.000 x O3 time [0.854, 1.160]  .text 1816 B
+decisions-ithemal-147-l0.003: 1.000 x O3 time [0.851, 1.167]  .text 1816 B
+decisions-ithemal-147-l0.01: 1.087 x O3 time [0.962, 1.237]  .text 1544 B
+decisions-ithemal-147-l0.03: 1.087 x O3 time [0.962, 1.237]  .text 1544 B
+decisions-ithemal-147-l0.1: 1.087 x O3 time [0.972, 1.245]  .text 1544 B
+decisions-ithemal-147-l0.3: 1.087 x O3 time [0.961, 1.226]  .text 1544 B
+decisions-ithemal-147-l0: 1.000 x O3 time [0.853, 1.173]  .text 1816 B
+decisions-ithemal-l0.0001: 0.728 x O3 time [0.648, 0.954]  .text 2120 B
+decisions-ithemal-l0.0003: 0.728 x O3 time [0.643, 0.966]  .text 2120 B
+decisions-ithemal-l0.001: 0.728 x O3 time [0.646, 0.963]  .text 2120 B
+decisions-ithemal-l0.003: 1.000 x O3 time [0.851, 1.163]  .text 1816 B
+ decisions-ithemal-l0.01: 1.087 x O3 time [0.978, 1.245]  .text 1544 B
+ decisions-ithemal-l0.03: 1.087 x O3 time [0.953, 1.245]  .text 1544 B
+  decisions-ithemal-l0.1: 1.087 x O3 time [0.962, 1.239]  .text 1544 B
+  decisions-ithemal-l0.3: 1.087 x O3 time [0.961, 1.247]  .text 1544 B
+    decisions-ithemal-l0: 0.728 x O3 time [0.645, 0.971]  .text 2120 B
+   decisions-mca-l0.0001: 0.886 x O3 time [0.737, 1.106]  .text 3048 B
+   decisions-mca-l0.0003: 0.973 x O3 time [0.868, 1.117]  .text 2168 B
+    decisions-mca-l0.001: 0.906 x O3 time [0.796, 1.108]  .text 2104 B
+    decisions-mca-l0.003: 0.998 x O3 time [0.854, 1.171]  .text 2056 B
+     decisions-mca-l0.01: 1.040 x O3 time [0.776, 1.197]  .text 2024 B
+     decisions-mca-l0.03: 0.980 x O3 time [0.790, 1.128]  .text 1832 B
+      decisions-mca-l0.1: 0.963 x O3 time [0.855, 1.147]  .text 1528 B
+      decisions-mca-l0.3: 0.963 x O3 time [0.860, 1.164]  .text 1528 B
+        decisions-mca-l0: 0.886 x O3 time [0.737, 1.106]  .text 3048 B
+  decisions-uica-l0.0001: 0.896 x O3 time [0.766, 1.085]  .text 2072 B
+  decisions-uica-l0.0003: 0.896 x O3 time [0.772, 1.082]  .text 2072 B
+   decisions-uica-l0.001: 0.898 x O3 time [0.746, 1.081]  .text 1992 B
+   decisions-uica-l0.003: 0.947 x O3 time [0.843, 1.068]  .text 1960 B
+    decisions-uica-l0.01: 1.004 x O3 time [0.894, 1.121]  .text 1624 B
+    decisions-uica-l0.03: 1.004 x O3 time [0.887, 1.132]  .text 1624 B
+     decisions-uica-l0.1: 0.963 x O3 time [0.853, 1.156]  .text 1528 B
+     decisions-uica-l0.3: 0.963 x O3 time [0.852, 1.164]  .text 1528 B
+       decisions-uica-l0: 0.896 x O3 time [0.766, 1.081]  .text 2072 B
+decisions-uica-skl-l0.0001: 0.877 x O3 time [0.768, 1.064]  .text 1928 B
+decisions-uica-skl-l0.0003: 0.877 x O3 time [0.761, 1.064]  .text 1928 B
+decisions-uica-skl-l0.001: 0.877 x O3 time [0.768, 1.064]  .text 1928 B
+decisions-uica-skl-l0.003: 0.877 x O3 time [0.757, 1.066]  .text 1928 B
+decisions-uica-skl-l0.01: 1.036 x O3 time [0.942, 1.173]  .text 1640 B
+decisions-uica-skl-l0.03: 1.036 x O3 time [0.942, 1.177]  .text 1640 B
+ decisions-uica-skl-l0.1: 1.087 x O3 time [0.950, 1.232]  .text 1544 B
+ decisions-uica-skl-l0.3: 1.087 x O3 time [0.974, 1.237]  .text 1544 B
+   decisions-uica-skl-l0: 0.877 x O3 time [0.760, 1.057]  .text 1928 B
+/tmp/rmurra04/proj-lambda/advisor/out/nussinov/oracle/summary-lambda.csv
+TIMED OK [nussinov]
++ [seidel-2d] ua oracle time out/seidel-2d --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~26 min left
+round 2/10 done, ~24 min left
+round 3/10 done, ~21 min left
+round 4/10 done, ~18 min left
+round 5/10 done, ~15 min left
+round 6/10 done, ~12 min left
+round 7/10 done, ~9 min left
+round 8/10 done, ~6 min left
+round 9/10 done, ~3 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/seidel-2d/oracle/runs-lambda.csv
++ [seidel-2d] ua oracle report out/seidel-2d --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/seidel-2d/oracle/summary-lambda.csv
+O3 median 17.4466 s over 10 runs
+                nounroll: 1.011 x O3 time [0.983, 1.033]  .text 1448 B
+decisions-ithemal-147-l0.0001: 1.008 x O3 time [0.968, 1.033]  .text 1496 B
+decisions-ithemal-147-l0.0003: 1.008 x O3 time [0.968, 1.035]  .text 1496 B
+decisions-ithemal-147-l0.001: 1.008 x O3 time [0.968, 1.035]  .text 1496 B
+decisions-ithemal-147-l0.003: 1.008 x O3 time [0.968, 1.035]  .text 1496 B
+decisions-ithemal-147-l0.01: 1.008 x O3 time [0.966, 1.034]  .text 1496 B
+decisions-ithemal-147-l0.03: 1.008 x O3 time [0.968, 1.034]  .text 1496 B
+decisions-ithemal-147-l0.1: 1.011 x O3 time [0.979, 1.034]  .text 1448 B
+decisions-ithemal-147-l0.3: 1.011 x O3 time [0.983, 1.034]  .text 1448 B
+decisions-ithemal-147-l0: 1.008 x O3 time [0.968, 1.034]  .text 1496 B
+decisions-ithemal-l0.0001: 1.001 x O3 time [0.970, 1.055]  .text 2696 B
+decisions-ithemal-l0.0003: 1.001 x O3 time [0.970, 1.055]  .text 2696 B
+decisions-ithemal-l0.001: 1.001 x O3 time [0.970, 1.055]  .text 2696 B
+decisions-ithemal-l0.003: 1.021 x O3 time [0.987, 1.046]  .text 2072 B
+ decisions-ithemal-l0.01: 1.021 x O3 time [0.989, 1.045]  .text 2072 B
+ decisions-ithemal-l0.03: 1.031 x O3 time [0.997, 1.048]  .text 1816 B
+  decisions-ithemal-l0.1: 1.022 x O3 time [0.986, 1.052]  .text 1624 B
+  decisions-ithemal-l0.3: 1.022 x O3 time [0.988, 1.055]  .text 1624 B
+    decisions-ithemal-l0: 1.001 x O3 time [0.971, 1.055]  .text 2696 B
+   decisions-mca-l0.0001: 1.007 x O3 time [0.967, 1.026]  .text 1720 B
+   decisions-mca-l0.0003: 1.007 x O3 time [0.968, 1.026]  .text 1720 B
+    decisions-mca-l0.001: 1.025 x O3 time [0.992, 1.038]  .text 1544 B
+    decisions-mca-l0.003: 1.025 x O3 time [0.993, 1.038]  .text 1544 B
+     decisions-mca-l0.01: 1.025 x O3 time [0.993, 1.037]  .text 1544 B
+     decisions-mca-l0.03: 1.025 x O3 time [0.996, 1.038]  .text 1544 B
+      decisions-mca-l0.1: 0.995 x O3 time [0.968, 1.018]  .text 1496 B
+      decisions-mca-l0.3: 1.011 x O3 time [0.980, 1.034]  .text 1448 B
+        decisions-mca-l0: 1.007 x O3 time [0.970, 1.028]  .text 1720 B
+  decisions-uica-l0.0001: 1.011 x O3 time [0.980, 1.033]  .text 1448 B
+  decisions-uica-l0.0003: 1.011 x O3 time [0.982, 1.033]  .text 1448 B
+   decisions-uica-l0.001: 1.011 x O3 time [0.984, 1.033]  .text 1448 B
+   decisions-uica-l0.003: 1.011 x O3 time [0.985, 1.033]  .text 1448 B
+    decisions-uica-l0.01: 1.011 x O3 time [0.980, 1.034]  .text 1448 B
+    decisions-uica-l0.03: 1.011 x O3 time [0.980, 1.033]  .text 1448 B
+     decisions-uica-l0.1: 1.011 x O3 time [0.979, 1.033]  .text 1448 B
+     decisions-uica-l0.3: 1.011 x O3 time [0.980, 1.033]  .text 1448 B
+       decisions-uica-l0: 1.011 x O3 time [0.982, 1.034]  .text 1448 B
+decisions-uica-skl-l0.0001: 1.022 x O3 time [0.989, 1.053]  .text 1624 B
+decisions-uica-skl-l0.0003: 1.022 x O3 time [0.992, 1.054]  .text 1624 B
+decisions-uica-skl-l0.001: 1.022 x O3 time [0.991, 1.053]  .text 1624 B
+decisions-uica-skl-l0.003: 1.022 x O3 time [0.986, 1.052]  .text 1624 B
+decisions-uica-skl-l0.01: 1.022 x O3 time [0.991, 1.054]  .text 1624 B
+decisions-uica-skl-l0.03: 1.022 x O3 time [0.986, 1.053]  .text 1624 B
+ decisions-uica-skl-l0.1: 1.022 x O3 time [0.991, 1.054]  .text 1624 B
+ decisions-uica-skl-l0.3: 1.022 x O3 time [0.986, 1.053]  .text 1624 B
+   decisions-uica-skl-l0: 1.022 x O3 time [0.989, 1.053]  .text 1624 B
+/tmp/rmurra04/proj-lambda/advisor/out/seidel-2d/oracle/summary-lambda.csv
+TIMED OK [seidel-2d]
++ [symm] ua oracle time out/symm --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~3 min left
+round 2/10 done, ~3 min left
+round 3/10 done, ~2 min left
+round 4/10 done, ~2 min left
+round 5/10 done, ~2 min left
+round 6/10 done, ~1 min left
+round 7/10 done, ~1 min left
+round 8/10 done, ~1 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/symm/oracle/runs-lambda.csv
++ [symm] ua oracle report out/symm --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/symm/oracle/summary-lambda.csv
+O3 median 2.0420 s over 10 runs
+                nounroll: 1.205 x O3 time [0.909, 1.457]  .text 2872 B
+decisions-ithemal-147-l0.0001: 1.045 x O3 time [0.819, 1.264]  .text 3080 B
+decisions-ithemal-147-l0.0003: 1.045 x O3 time [0.797, 1.262]  .text 3080 B
+decisions-ithemal-147-l0.001: 1.045 x O3 time [0.796, 1.262]  .text 3080 B
+decisions-ithemal-147-l0.003: 1.045 x O3 time [0.797, 1.264]  .text 3080 B
+decisions-ithemal-147-l0.01: 1.045 x O3 time [0.807, 1.262]  .text 3080 B
+decisions-ithemal-147-l0.03: 1.045 x O3 time [0.813, 1.267]  .text 3080 B
+decisions-ithemal-147-l0.1: 1.045 x O3 time [0.808, 1.283]  .text 3080 B
+decisions-ithemal-147-l0.3: 1.045 x O3 time [0.797, 1.267]  .text 3080 B
+decisions-ithemal-147-l0: 1.045 x O3 time [0.799, 1.262]  .text 3080 B
+decisions-ithemal-l0.0001: 1.070 x O3 time [0.820, 1.265]  .text 3960 B
+decisions-ithemal-l0.0003: 1.070 x O3 time [0.808, 1.267]  .text 3960 B
+decisions-ithemal-l0.001: 1.070 x O3 time [0.820, 1.268]  .text 3960 B
+decisions-ithemal-l0.003: 1.070 x O3 time [0.821, 1.260]  .text 3960 B
+ decisions-ithemal-l0.01: 1.428 x O3 time [0.987, 1.649]  .text 3544 B
+ decisions-ithemal-l0.03: 1.045 x O3 time [0.808, 1.283]  .text 3080 B
+  decisions-ithemal-l0.1: 1.045 x O3 time [0.808, 1.262]  .text 3080 B
+  decisions-ithemal-l0.3: 1.045 x O3 time [0.808, 1.283]  .text 3080 B
+    decisions-ithemal-l0: 1.070 x O3 time [0.818, 1.258]  .text 3960 B
+   decisions-mca-l0.0001: 1.159 x O3 time [0.864, 1.389]  .text 3144 B
+   decisions-mca-l0.0003: 1.159 x O3 time [0.871, 1.393]  .text 3144 B
+    decisions-mca-l0.001: 0.991 x O3 time [0.769, 1.101]  .text 2968 B
+    decisions-mca-l0.003: 0.991 x O3 time [0.769, 1.103]  .text 2968 B
+     decisions-mca-l0.01: 0.991 x O3 time [0.767, 1.101]  .text 2968 B
+     decisions-mca-l0.03: 0.991 x O3 time [0.766, 1.103]  .text 2968 B
+      decisions-mca-l0.1: 1.038 x O3 time [0.796, 1.243]  .text 2920 B
+      decisions-mca-l0.3: 1.205 x O3 time [0.904, 1.444]  .text 2872 B
+        decisions-mca-l0: 1.159 x O3 time [0.871, 1.380]  .text 3144 B
+  decisions-uica-l0.0001: 1.045 x O3 time [0.812, 1.277]  .text 3080 B
+  decisions-uica-l0.0003: 1.045 x O3 time [0.800, 1.264]  .text 3080 B
+   decisions-uica-l0.001: 1.045 x O3 time [0.797, 1.264]  .text 3080 B
+   decisions-uica-l0.003: 1.045 x O3 time [0.808, 1.283]  .text 3080 B
+    decisions-uica-l0.01: 1.045 x O3 time [0.802, 1.236]  .text 3080 B
+    decisions-uica-l0.03: 1.045 x O3 time [0.807, 1.264]  .text 3080 B
+     decisions-uica-l0.1: 1.045 x O3 time [0.797, 1.290]  .text 3080 B
+     decisions-uica-l0.3: 1.045 x O3 time [0.807, 1.262]  .text 3080 B
+       decisions-uica-l0: 1.045 x O3 time [0.808, 1.262]  .text 3080 B
+decisions-uica-skl-l0.0001: 1.045 x O3 time [0.807, 1.262]  .text 3080 B
+decisions-uica-skl-l0.0003: 1.045 x O3 time [0.797, 1.224]  .text 3080 B
+decisions-uica-skl-l0.001: 1.045 x O3 time [0.807, 1.283]  .text 3080 B
+decisions-uica-skl-l0.003: 1.045 x O3 time [0.808, 1.264]  .text 3080 B
+decisions-uica-skl-l0.01: 1.045 x O3 time [0.797, 1.240]  .text 3080 B
+decisions-uica-skl-l0.03: 1.045 x O3 time [0.810, 1.262]  .text 3080 B
+ decisions-uica-skl-l0.1: 1.045 x O3 time [0.812, 1.262]  .text 3080 B
+ decisions-uica-skl-l0.3: 1.045 x O3 time [0.812, 1.241]  .text 3080 B
+   decisions-uica-skl-l0: 1.045 x O3 time [0.812, 1.283]  .text 3080 B
+/tmp/rmurra04/proj-lambda/advisor/out/symm/oracle/summary-lambda.csv
+TIMED OK [symm]
++ [syr2k] ua oracle time out/syr2k --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~9 min left
+round 2/10 done, ~8 min left
+round 3/10 done, ~7 min left
+round 4/10 done, ~6 min left
+round 5/10 done, ~5 min left
+round 6/10 done, ~4 min left
+round 7/10 done, ~3 min left
+round 8/10 done, ~2 min left
+round 9/10 done, ~1 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/syr2k/oracle/runs-lambda.csv
++ [syr2k] ua oracle report out/syr2k --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/syr2k/oracle/summary-lambda.csv
+O3 median 5.5849 s over 10 runs
+                nounroll: 0.972 x O3 time [0.867, 1.182]  .text 2984 B
+decisions-ithemal-147-l0.0001: 1.000 x O3 time [0.836, 1.205]  .text 3224 B
+decisions-ithemal-147-l0.0003: 1.000 x O3 time [0.818, 1.222]  .text 3224 B
+decisions-ithemal-147-l0.001: 1.000 x O3 time [0.818, 1.223]  .text 3224 B
+decisions-ithemal-147-l0.003: 1.000 x O3 time [0.838, 1.196]  .text 3224 B
+decisions-ithemal-147-l0.01: 1.000 x O3 time [0.818, 1.205]  .text 3224 B
+decisions-ithemal-147-l0.03: 1.000 x O3 time [0.830, 1.205]  .text 3224 B
+decisions-ithemal-147-l0.1: 1.000 x O3 time [0.830, 1.190]  .text 3224 B
+decisions-ithemal-147-l0.3: 1.000 x O3 time [0.810, 1.205]  .text 3224 B
+decisions-ithemal-147-l0: 1.000 x O3 time [0.830, 1.232]  .text 3224 B
+decisions-ithemal-l0.0001: 0.958 x O3 time [0.819, 1.137]  .text 4472 B
+decisions-ithemal-l0.0003: 1.000 x O3 time [0.811, 1.228]  .text 3224 B
+decisions-ithemal-l0.001: 1.000 x O3 time [0.837, 1.223]  .text 3224 B
+decisions-ithemal-l0.003: 1.000 x O3 time [0.830, 1.229]  .text 3224 B
+ decisions-ithemal-l0.01: 1.000 x O3 time [0.840, 1.190]  .text 3224 B
+ decisions-ithemal-l0.03: 1.000 x O3 time [0.839, 1.205]  .text 3224 B
+  decisions-ithemal-l0.1: 1.000 x O3 time [0.830, 1.214]  .text 3224 B
+  decisions-ithemal-l0.3: 1.000 x O3 time [0.830, 1.204]  .text 3224 B
+    decisions-ithemal-l0: 0.958 x O3 time [0.817, 1.146]  .text 4472 B
+   decisions-mca-l0.0001: 1.014 x O3 time [0.918, 1.212]  .text 3688 B
+   decisions-mca-l0.0003: 1.014 x O3 time [0.916, 1.212]  .text 3688 B
+    decisions-mca-l0.001: 1.092 x O3 time [0.951, 1.290]  .text 3320 B
+    decisions-mca-l0.003: 0.908 x O3 time [0.811, 1.090]  .text 3080 B
+     decisions-mca-l0.01: 0.908 x O3 time [0.808, 1.079]  .text 3080 B
+     decisions-mca-l0.03: 0.908 x O3 time [0.807, 1.108]  .text 3080 B
+      decisions-mca-l0.1: 0.947 x O3 time [0.846, 1.139]  .text 3032 B
+      decisions-mca-l0.3: 0.972 x O3 time [0.868, 1.194]  .text 2984 B
+        decisions-mca-l0: 1.040 x O3 time [0.945, 1.218]  .text 4664 B
+  decisions-uica-l0.0001: 1.058 x O3 time [0.903, 1.281]  .text 4648 B
+  decisions-uica-l0.0003: 1.031 x O3 time [0.893, 1.233]  .text 3672 B
+   decisions-uica-l0.001: 0.997 x O3 time [0.901, 1.207]  .text 3480 B
+   decisions-uica-l0.003: 1.000 x O3 time [0.830, 1.205]  .text 3224 B
+    decisions-uica-l0.01: 1.000 x O3 time [0.830, 1.205]  .text 3224 B
+    decisions-uica-l0.03: 1.000 x O3 time [0.824, 1.223]  .text 3224 B
+     decisions-uica-l0.1: 1.000 x O3 time [0.830, 1.211]  .text 3224 B
+     decisions-uica-l0.3: 1.000 x O3 time [0.818, 1.205]  .text 3224 B
+       decisions-uica-l0: 1.058 x O3 time [0.908, 1.280]  .text 4648 B
+decisions-uica-skl-l0.0001: 1.000 x O3 time [0.818, 1.196]  .text 3224 B
+decisions-uica-skl-l0.0003: 1.000 x O3 time [0.824, 1.223]  .text 3224 B
+decisions-uica-skl-l0.001: 1.000 x O3 time [0.840, 1.205]  .text 3224 B
+decisions-uica-skl-l0.003: 1.000 x O3 time [0.813, 1.196]  .text 3224 B
+decisions-uica-skl-l0.01: 1.000 x O3 time [0.838, 1.186]  .text 3224 B
+decisions-uica-skl-l0.03: 1.000 x O3 time [0.838, 1.223]  .text 3224 B
+ decisions-uica-skl-l0.1: 1.000 x O3 time [0.836, 1.193]  .text 3224 B
+ decisions-uica-skl-l0.3: 1.000 x O3 time [0.818, 1.189]  .text 3224 B
+   decisions-uica-skl-l0: 1.000 x O3 time [0.842, 1.205]  .text 3224 B
+/tmp/rmurra04/proj-lambda/advisor/out/syr2k/oracle/summary-lambda.csv
+TIMED OK [syr2k]
++ [syrk] ua oracle time out/syrk --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~1 min left
+round 2/10 done, ~1 min left
+round 3/10 done, ~1 min left
+round 4/10 done, ~1 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/syrk/oracle/runs-lambda.csv
++ [syrk] ua oracle report out/syrk --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/syrk/oracle/summary-lambda.csv
+O3 median 0.4726 s over 10 runs
+                nounroll: 1.006 x O3 time [0.904, 1.444]  .text 2792 B
+decisions-ithemal-147-l0.0001: 1.000 x O3 time [0.867, 1.154]  .text 2808 B
+decisions-ithemal-147-l0.0003: 1.000 x O3 time [0.867, 1.153]  .text 2808 B
+decisions-ithemal-147-l0.001: 1.000 x O3 time [0.869, 1.133]  .text 2808 B
+decisions-ithemal-147-l0.003: 1.000 x O3 time [0.938, 1.151]  .text 2808 B
+decisions-ithemal-147-l0.01: 1.000 x O3 time [0.857, 1.153]  .text 2808 B
+decisions-ithemal-147-l0.03: 1.000 x O3 time [0.867, 1.115]  .text 2808 B
+decisions-ithemal-147-l0.1: 1.000 x O3 time [0.883, 1.136]  .text 2808 B
+decisions-ithemal-147-l0.3: 1.000 x O3 time [0.856, 1.117]  .text 2808 B
+decisions-ithemal-147-l0: 1.000 x O3 time [0.867, 1.151]  .text 2808 B
+decisions-ithemal-l0.0001: 1.012 x O3 time [0.870, 1.203]  .text 4072 B
+decisions-ithemal-l0.0003: 1.000 x O3 time [0.867, 1.079]  .text 2808 B
+decisions-ithemal-l0.001: 1.000 x O3 time [0.857, 1.159]  .text 2808 B
+decisions-ithemal-l0.003: 1.000 x O3 time [0.871, 1.151]  .text 2808 B
+ decisions-ithemal-l0.01: 1.000 x O3 time [0.931, 1.153]  .text 2808 B
+ decisions-ithemal-l0.03: 1.000 x O3 time [0.880, 1.135]  .text 2808 B
+  decisions-ithemal-l0.1: 1.000 x O3 time [0.869, 1.153]  .text 2808 B
+  decisions-ithemal-l0.3: 1.000 x O3 time [0.870, 1.151]  .text 2808 B
+    decisions-ithemal-l0: 1.012 x O3 time [0.878, 1.203]  .text 4072 B
+   decisions-mca-l0.0001: 0.995 x O3 time [0.852, 1.031]  .text 3384 B
+   decisions-mca-l0.0003: 0.994 x O3 time [0.845, 1.017]  .text 2984 B
+    decisions-mca-l0.001: 1.000 x O3 time [0.871, 1.385]  .text 2888 B
+    decisions-mca-l0.003: 1.000 x O3 time [0.867, 1.394]  .text 2888 B
+     decisions-mca-l0.01: 1.000 x O3 time [0.854, 1.396]  .text 2888 B
+     decisions-mca-l0.03: 1.000 x O3 time [0.877, 1.381]  .text 2888 B
+      decisions-mca-l0.1: 1.022 x O3 time [0.921, 1.945]  .text 2840 B
+      decisions-mca-l0.3: 1.006 x O3 time [0.880, 1.452]  .text 2792 B
+        decisions-mca-l0: 0.972 x O3 time [0.836, 0.996]  .text 3768 B
+  decisions-uica-l0.0001: 1.000 x O3 time [0.867, 1.153]  .text 2808 B
+  decisions-uica-l0.0003: 1.000 x O3 time [0.869, 1.065]  .text 2808 B
+   decisions-uica-l0.001: 1.000 x O3 time [0.864, 1.151]  .text 2808 B
+   decisions-uica-l0.003: 1.000 x O3 time [0.867, 1.154]  .text 2808 B
+    decisions-uica-l0.01: 1.000 x O3 time [0.867, 1.117]  .text 2808 B
+    decisions-uica-l0.03: 1.000 x O3 time [0.857, 1.153]  .text 2808 B
+     decisions-uica-l0.1: 1.000 x O3 time [0.869, 1.167]  .text 2808 B
+     decisions-uica-l0.3: 1.000 x O3 time [0.857, 1.145]  .text 2808 B
+       decisions-uica-l0: 1.020 x O3 time [0.887, 1.250]  .text 3192 B
+decisions-uica-skl-l0.0001: 1.000 x O3 time [0.871, 1.151]  .text 2808 B
+decisions-uica-skl-l0.0003: 1.000 x O3 time [0.935, 1.151]  .text 2808 B
+decisions-uica-skl-l0.001: 1.000 x O3 time [0.871, 1.149]  .text 2808 B
+decisions-uica-skl-l0.003: 1.000 x O3 time [0.867, 1.133]  .text 2808 B
+decisions-uica-skl-l0.01: 1.000 x O3 time [0.879, 1.167]  .text 2808 B
+decisions-uica-skl-l0.03: 1.000 x O3 time [0.857, 1.154]  .text 2808 B
+ decisions-uica-skl-l0.1: 1.000 x O3 time [0.869, 1.162]  .text 2808 B
+ decisions-uica-skl-l0.3: 1.000 x O3 time [0.869, 1.070]  .text 2808 B
+   decisions-uica-skl-l0: 1.000 x O3 time [0.920, 1.153]  .text 2808 B
+/tmp/rmurra04/proj-lambda/advisor/out/syrk/oracle/summary-lambda.csv
+TIMED OK [syrk]
++ [trisolv] ua oracle time out/trisolv --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~0 min left
+round 2/10 done, ~0 min left
+round 3/10 done, ~0 min left
+round 4/10 done, ~0 min left
+round 5/10 done, ~0 min left
+round 6/10 done, ~0 min left
+round 7/10 done, ~0 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/trisolv/oracle/runs-lambda.csv
++ [trisolv] ua oracle report out/trisolv --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/trisolv/oracle/summary-lambda.csv
+O3 median 0.0033 s over 10 runs
+                nounroll: 1.020 x O3 time [0.981, 1.058]  .text 1752 B
+decisions-ithemal-147-l0.0001: 0.995 x O3 time [0.967, 1.018]  .text 1736 B
+decisions-ithemal-147-l0.0003: 0.995 x O3 time [0.969, 1.020]  .text 1736 B
+decisions-ithemal-147-l0.001: 0.995 x O3 time [0.966, 1.022]  .text 1736 B
+decisions-ithemal-147-l0.003: 0.995 x O3 time [0.967, 1.018]  .text 1736 B
+decisions-ithemal-147-l0.01: 0.995 x O3 time [0.968, 1.020]  .text 1736 B
+decisions-ithemal-147-l0.03: 1.020 x O3 time [0.981, 1.058]  .text 1752 B
+decisions-ithemal-147-l0.1: 1.020 x O3 time [0.979, 1.060]  .text 1752 B
+decisions-ithemal-147-l0.3: 1.020 x O3 time [0.981, 1.056]  .text 1752 B
+decisions-ithemal-147-l0: 0.995 x O3 time [0.969, 1.019]  .text 1736 B
+decisions-ithemal-l0.0001: 1.005 x O3 time [0.972, 1.035]  .text 2056 B
+decisions-ithemal-l0.0003: 1.005 x O3 time [0.975, 1.034]  .text 2056 B
+decisions-ithemal-l0.001: 1.005 x O3 time [0.973, 1.033]  .text 2056 B
+decisions-ithemal-l0.003: 0.995 x O3 time [0.969, 1.020]  .text 1736 B
+ decisions-ithemal-l0.01: 0.995 x O3 time [0.969, 1.020]  .text 1736 B
+ decisions-ithemal-l0.03: 1.020 x O3 time [0.980, 1.056]  .text 1752 B
+  decisions-ithemal-l0.1: 1.020 x O3 time [0.980, 1.060]  .text 1752 B
+  decisions-ithemal-l0.3: 1.020 x O3 time [0.984, 1.060]  .text 1752 B
+    decisions-ithemal-l0: 1.005 x O3 time [0.974, 1.033]  .text 2056 B
+   decisions-mca-l0.0001: 0.999 x O3 time [0.980, 1.022]  .text 1848 B
+   decisions-mca-l0.0003: 0.999 x O3 time [0.978, 1.020]  .text 1848 B
+    decisions-mca-l0.001: 0.999 x O3 time [0.980, 1.023]  .text 1848 B
+    decisions-mca-l0.003: 0.999 x O3 time [0.977, 1.022]  .text 1848 B
+     decisions-mca-l0.01: 0.999 x O3 time [0.978, 1.021]  .text 1848 B
+     decisions-mca-l0.03: 0.999 x O3 time [0.979, 1.021]  .text 1848 B
+      decisions-mca-l0.1: 1.020 x O3 time [0.982, 1.056]  .text 1752 B
+      decisions-mca-l0.3: 1.020 x O3 time [0.983, 1.060]  .text 1752 B
+        decisions-mca-l0: 0.999 x O3 time [0.975, 1.021]  .text 1848 B
+  decisions-uica-l0.0001: 1.020 x O3 time [0.984, 1.058]  .text 1752 B
+  decisions-uica-l0.0003: 1.020 x O3 time [0.982, 1.058]  .text 1752 B
+   decisions-uica-l0.001: 1.020 x O3 time [0.983, 1.056]  .text 1752 B
+   decisions-uica-l0.003: 1.020 x O3 time [0.983, 1.058]  .text 1752 B
+    decisions-uica-l0.01: 1.020 x O3 time [0.980, 1.058]  .text 1752 B
+    decisions-uica-l0.03: 1.020 x O3 time [0.982, 1.056]  .text 1752 B
+     decisions-uica-l0.1: 1.020 x O3 time [0.980, 1.058]  .text 1752 B
+     decisions-uica-l0.3: 1.020 x O3 time [0.983, 1.060]  .text 1752 B
+       decisions-uica-l0: 1.020 x O3 time [0.982, 1.056]  .text 1752 B
+decisions-uica-skl-l0.0001: 1.020 x O3 time [0.980, 1.058]  .text 1752 B
+decisions-uica-skl-l0.0003: 1.020 x O3 time [0.984, 1.058]  .text 1752 B
+decisions-uica-skl-l0.001: 1.020 x O3 time [0.981, 1.060]  .text 1752 B
+decisions-uica-skl-l0.003: 1.020 x O3 time [0.982, 1.058]  .text 1752 B
+decisions-uica-skl-l0.01: 1.020 x O3 time [0.981, 1.060]  .text 1752 B
+decisions-uica-skl-l0.03: 1.020 x O3 time [0.980, 1.060]  .text 1752 B
+ decisions-uica-skl-l0.1: 1.020 x O3 time [0.981, 1.056]  .text 1752 B
+ decisions-uica-skl-l0.3: 1.020 x O3 time [0.981, 1.057]  .text 1752 B
+   decisions-uica-skl-l0: 1.020 x O3 time [0.980, 1.058]  .text 1752 B
+/tmp/rmurra04/proj-lambda/advisor/out/trisolv/oracle/summary-lambda.csv
+TIMED OK [trisolv]
++ [trmm] ua oracle time out/trmm --rounds 10 --cpu 3 --runs runs-lambda.csv
+round 1/10 done, ~2 min left
+round 2/10 done, ~2 min left
+round 3/10 done, ~2 min left
+round 4/10 done, ~1 min left
+round 5/10 done, ~1 min left
+round 6/10 done, ~1 min left
+round 7/10 done, ~1 min left
+round 8/10 done, ~0 min left
+round 9/10 done, ~0 min left
+round 10/10 done, ~0 min left
+/tmp/rmurra04/proj-lambda/advisor/out/trmm/oracle/runs-lambda.csv
++ [trmm] ua oracle report out/trmm --runs runs-lambda.csv
+/tmp/rmurra04/proj-lambda/advisor/out/trmm/oracle/summary-lambda.csv
+O3 median 2.1059 s over 10 runs
+                nounroll: 0.807 x O3 time [0.708, 1.034]  .text 2184 B
+decisions-ithemal-147-l0.0001: 0.838 x O3 time [0.731, 1.249]  .text 2456 B
+decisions-ithemal-147-l0.0003: 0.838 x O3 time [0.731, 1.249]  .text 2456 B
+decisions-ithemal-147-l0.001: 0.838 x O3 time [0.730, 1.259]  .text 2456 B
+decisions-ithemal-147-l0.003: 0.838 x O3 time [0.733, 1.249]  .text 2456 B
+decisions-ithemal-147-l0.01: 0.838 x O3 time [0.733, 1.264]  .text 2456 B
+decisions-ithemal-147-l0.03: 0.838 x O3 time [0.737, 1.249]  .text 2456 B
+decisions-ithemal-147-l0.1: 0.838 x O3 time [0.732, 1.259]  .text 2456 B
+decisions-ithemal-147-l0.3: 0.838 x O3 time [0.733, 1.268]  .text 2456 B
+decisions-ithemal-147-l0: 0.838 x O3 time [0.731, 1.248]  .text 2456 B
+decisions-ithemal-l0.0001: 0.817 x O3 time [0.727, 1.149]  .text 2808 B
+decisions-ithemal-l0.0003: 0.817 x O3 time [0.722, 1.157]  .text 2808 B
+decisions-ithemal-l0.001: 0.817 x O3 time [0.719, 1.153]  .text 2808 B
+decisions-ithemal-l0.003: 0.817 x O3 time [0.715, 1.156]  .text 2808 B
+ decisions-ithemal-l0.01: 0.838 x O3 time [0.733, 1.249]  .text 2456 B
+ decisions-ithemal-l0.03: 0.838 x O3 time [0.731, 1.249]  .text 2456 B
+  decisions-ithemal-l0.1: 0.838 x O3 time [0.733, 1.221]  .text 2456 B
+  decisions-ithemal-l0.3: 0.838 x O3 time [0.730, 1.237]  .text 2456 B
+    decisions-ithemal-l0: 0.817 x O3 time [0.722, 1.139]  .text 2808 B
+   decisions-mca-l0.0001: 0.821 x O3 time [0.718, 1.306]  .text 2456 B
+   decisions-mca-l0.0003: 0.821 x O3 time [0.728, 1.271]  .text 2456 B
+    decisions-mca-l0.001: 0.839 x O3 time [0.727, 1.028]  .text 2280 B
+    decisions-mca-l0.003: 0.839 x O3 time [0.732, 1.033]  .text 2280 B
+     decisions-mca-l0.01: 0.839 x O3 time [0.727, 1.037]  .text 2280 B
+     decisions-mca-l0.03: 0.839 x O3 time [0.719, 1.034]  .text 2280 B
+      decisions-mca-l0.1: 1.069 x O3 time [0.770, 1.349]  .text 2232 B
+      decisions-mca-l0.3: 0.807 x O3 time [0.713, 1.016]  .text 2184 B
+        decisions-mca-l0: 0.821 x O3 time [0.728, 1.285]  .text 2456 B
+  decisions-uica-l0.0001: 0.838 x O3 time [0.732, 1.254]  .text 2456 B
+  decisions-uica-l0.0003: 0.838 x O3 time [0.729, 1.264]  .text 2456 B
+   decisions-uica-l0.001: 0.838 x O3 time [0.731, 1.259]  .text 2456 B
+   decisions-uica-l0.003: 0.838 x O3 time [0.739, 1.249]  .text 2456 B
+    decisions-uica-l0.01: 0.838 x O3 time [0.733, 1.248]  .text 2456 B
+    decisions-uica-l0.03: 0.838 x O3 time [0.731, 1.259]  .text 2456 B
+     decisions-uica-l0.1: 0.838 x O3 time [0.732, 1.264]  .text 2456 B
+     decisions-uica-l0.3: 0.838 x O3 time [0.729, 1.248]  .text 2456 B
+       decisions-uica-l0: 0.838 x O3 time [0.732, 1.249]  .text 2456 B
+decisions-uica-skl-l0.0001: 0.838 x O3 time [0.744, 1.249]  .text 2456 B
+decisions-uica-skl-l0.0003: 0.838 x O3 time [0.730, 1.237]  .text 2456 B
+decisions-uica-skl-l0.001: 0.838 x O3 time [0.731, 1.227]  .text 2456 B
+decisions-uica-skl-l0.003: 0.838 x O3 time [0.739, 1.249]  .text 2456 B
+decisions-uica-skl-l0.01: 0.838 x O3 time [0.733, 1.249]  .text 2456 B
+decisions-uica-skl-l0.03: 0.838 x O3 time [0.730, 1.218]  .text 2456 B
+ decisions-uica-skl-l0.1: 0.838 x O3 time [0.732, 1.226]  .text 2456 B
+ decisions-uica-skl-l0.3: 0.838 x O3 time [0.744, 1.238]  .text 2456 B
+   decisions-uica-skl-l0: 0.838 x O3 time [0.731, 1.249]  .text 2456 B
+/tmp/rmurra04/proj-lambda/advisor/out/trmm/oracle/summary-lambda.csv
+TIMED OK [trmm]
+DONE
