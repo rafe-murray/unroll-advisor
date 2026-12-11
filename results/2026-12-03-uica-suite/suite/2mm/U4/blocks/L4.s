@@ -1,0 +1,16 @@
+vmulsd	-24(%rax,%r8,8), %xmm0, %xmm2
+vfmadd231sd	(%rdi), %xmm2, %xmm1
+vmovsd	%xmm1, (%rcx,%rsi,8)
+vmulsd	-16(%rax,%r8,8), %xmm0, %xmm2
+vfmadd132sd	7200(%rdi), %xmm1, %xmm2
+vmovsd	%xmm2, (%rcx,%rsi,8)
+vmulsd	-8(%rax,%r8,8), %xmm0, %xmm3
+vfmadd132sd	14400(%rdi), %xmm2, %xmm3
+vmovsd	%xmm3, (%rcx,%rsi,8)
+vmulsd	(%rax,%r8,8), %xmm0, %xmm1
+vfmadd132sd	21600(%rdi), %xmm3, %xmm1
+vmovsd	%xmm1, (%rcx,%rsi,8)
+addq	$4, %r8
+addq	$28800, %rdi
+cmpq	$1100, %r8
+jne	LBB0_21

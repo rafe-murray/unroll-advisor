@@ -1,0 +1,29 @@
+[
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "third_party/polybench-c-4.2.1-beta/linear-algebra/blas/gesummv/gesummv.c",
+      "line": 40
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_gesummv",
+    "id": 1,
+    "loc": {
+      "file": "third_party/polybench-c-4.2.1-beta/linear-algebra/blas/gesummv/gesummv.c",
+      "line": 87
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 2,
+    "loc": {
+      "file": "third_party/polybench-c-4.2.1-beta/linear-algebra/blas/gesummv/gesummv.c",
+      "line": 59
+    }
+  }
+]
