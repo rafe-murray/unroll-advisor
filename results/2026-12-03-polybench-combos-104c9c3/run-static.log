@@ -1,0 +1,1105 @@
++ [2mm] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel 2mm --models mca -o out/2mm
+2mm: 7 innermost loops tagged
+out/2mm/predictions.csv
++ [2mm] ua decide out/2mm --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               2.000
+   1     3    1               2.000
+   2     3    1               2.000
+   3     3    1               2.000
+   4     5    1               4.000
+   5     6    1               4.000
+   6     1    8               5.879
+out/2mm/decisions-mca.txt
++ [2mm] ua oracle build out/2mm
+2mm: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/O3: .text=2920 B  opt=0.03s llc=0.08s link=0.74s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/nounroll: .text=2920 B  opt=0.08s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1: .text=3016 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2: .text=2984 B  opt=0.03s llc=0.10s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4: .text=2888 B  opt=0.53s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8: .text=3000 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16: .text=3160 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U1: .text=2984 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U2: .text=2984 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U4: .text=2888 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U8: .text=2984 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L5-U16: .text=3144 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U1: .text=3064 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U2: .text=3048 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U4: .text=2968 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U8: .text=3064 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U1+L5-U16: .text=3224 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U1: .text=3032 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U2: .text=3016 B  opt=0.06s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U4: .text=2936 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U8: .text=3032 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U2+L5-U16: .text=3192 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U1: .text=2968 B  opt=0.05s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U2: .text=2968 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U4: .text=2856 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U8: .text=2952 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U4+L5-U16: .text=3112 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U1: .text=3064 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U2: .text=3064 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U4: .text=2968 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U8: .text=3064 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U8+L5-U16: .text=3224 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U1: .text=3224 B  opt=0.04s llc=0.03s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U2: .text=3224 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U4: .text=3128 B  opt=0.06s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U8: .text=3224 B  opt=0.04s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/bin/L4-U16+L5-U16: .text=3384 B  opt=0.04s llc=0.04s link=0.06s
+37 configs, 37 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/configs.csv
++ [2mm] ua oracle check out/2mm
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/O3: .text=2744 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/nounroll: .text=2600 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U1: .text=2744 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U2: .text=2792 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U4: .text=2712 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U8: .text=2792 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U16: .text=2968 B  opt=0.06s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L5-U1: .text=2776 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L5-U2: .text=2824 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L5-U4: .text=2728 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L5-U8: .text=2808 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L5-U16: .text=2984 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U1+L5-U1: .text=2760 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U1+L5-U2: .text=2808 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U1+L5-U4: .text=2728 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U1+L5-U8: .text=2824 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U1+L5-U16: .text=2984 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U2+L5-U1: .text=2808 B  opt=0.03s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U2+L5-U2: .text=2856 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U2+L5-U4: .text=2776 B  opt=0.13s llc=0.12s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U2+L5-U8: .text=2872 B  opt=0.06s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U2+L5-U16: .text=3032 B  opt=0.05s llc=0.76s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U4+L5-U1: .text=2744 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U4+L5-U2: .text=2792 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U4+L5-U4: .text=2696 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U4+L5-U8: .text=2776 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U4+L5-U16: .text=2952 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U8+L5-U1: .text=2824 B  opt=0.04s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U8+L5-U2: .text=2888 B  opt=0.03s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U8+L5-U4: .text=2776 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U8+L5-U8: .text=2856 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U8+L5-U16: .text=3032 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U16+L5-U1: .text=3000 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U16+L5-U2: .text=3048 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U16+L5-U4: .text=2952 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U16+L5-U8: .text=3032 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check/bin/L4-U16+L5-U16: .text=3208 B  opt=0.04s llc=0.04s link=0.05s
+check: 37/37 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/2mm/oracle/check.csv
+STATIC OK [2mm]
++ [atax] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel atax --models mca -o out/atax
+atax: 6 innermost loops tagged
+out/atax/predictions.csv
++ [atax] ua decide out/atax --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    1               2.000
+   1     3    1               2.000
+   3     7    1               4.000
+   4     2    1               0.250
+   5     1    4               5.747
+out/atax/decisions-mca.txt
++ [atax] ua oracle build out/atax
+atax: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/O3: .text=2456 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/nounroll: .text=1976 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1: .text=2328 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2: .text=2344 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4: .text=2392 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8: .text=2472 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16: .text=2648 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U1: .text=2344 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U2: .text=2456 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U4: .text=2696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U8: .text=3160 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L4-U16: .text=4088 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U1: .text=2200 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U2: .text=2328 B  opt=0.03s llc=0.02s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U4: .text=2568 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U8: .text=3032 B  opt=0.02s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U1+L4-U16: .text=3960 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U1: .text=2232 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U2: .text=2344 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U4: .text=2584 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U8: .text=3048 B  opt=0.06s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U2+L4-U16: .text=3976 B  opt=0.04s llc=0.22s link=0.10s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U1: .text=2280 B  opt=0.06s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U2: .text=2392 B  opt=0.43s llc=0.05s link=0.09s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U4: .text=2632 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U8: .text=3096 B  opt=0.04s llc=0.03s link=0.32s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U4+L4-U16: .text=4024 B  opt=0.32s llc=0.07s link=0.10s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U1: .text=2360 B  opt=0.04s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U2: .text=2472 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U4: .text=2712 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U8: .text=3176 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U8+L4-U16: .text=4104 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U1: .text=2536 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U2: .text=2648 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U4: .text=2888 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U8: .text=3352 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/bin/L3-U16+L4-U16: .text=4280 B  opt=0.03s llc=0.04s link=0.04s
+37 configs, 31 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/configs.csv
++ [atax] ua oracle check out/atax
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/O3: .text=2408 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/nounroll: .text=1880 B  opt=0.02s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U1: .text=2312 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U2: .text=2360 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U4: .text=2408 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U8: .text=2488 B  opt=0.02s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U16: .text=2632 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L4-U1: .text=2280 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L4-U4: .text=2648 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L4-U8: .text=3112 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L4-U16: .text=4040 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U1+L4-U1: .text=2184 B  opt=0.04s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U1+L4-U4: .text=2552 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U1+L4-U8: .text=3016 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U1+L4-U16: .text=3944 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U2+L4-U1: .text=2232 B  opt=0.04s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U2+L4-U4: .text=2600 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U2+L4-U8: .text=3064 B  opt=0.06s llc=0.05s link=0.09s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U2+L4-U16: .text=3992 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U4+L4-U1: .text=2280 B  opt=0.02s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U4+L4-U4: .text=2648 B  opt=0.05s llc=0.12s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U4+L4-U8: .text=3112 B  opt=0.18s llc=0.08s link=0.72s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U4+L4-U16: .text=4040 B  opt=0.04s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U8+L4-U1: .text=2360 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U8+L4-U4: .text=2728 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U8+L4-U8: .text=3192 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U8+L4-U16: .text=4120 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U16+L4-U1: .text=2504 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U16+L4-U4: .text=2872 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U16+L4-U8: .text=3336 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check/bin/L3-U16+L4-U16: .text=4264 B  opt=0.03s llc=0.06s link=0.05s
+check: 31/31 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/atax/oracle/check.csv
+STATIC OK [atax]
++ [cholesky] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel cholesky --models mca -o out/cholesky
+cholesky: 8 innermost loops tagged
+out/cholesky/predictions.csv
++ [cholesky] ua decide out/cholesky --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     1    1               2.000
+   3     1    4               0.625
+   4     4    1               0.250
+   5     4    1               4.000
+   6     8    1               4.000
+   7     1   16               5.891
+out/cholesky/decisions-mca.txt
++ [cholesky] ua oracle build out/cholesky
+cholesky: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/O3: .text=3464 B  opt=0.06s llc=0.05s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/nounroll: .text=3016 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1: .text=3464 B  opt=0.05s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2: .text=3400 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4: .text=3464 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8: .text=3544 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16: .text=3704 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U1: .text=3272 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U2: .text=3304 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U4: .text=3384 B  opt=0.06s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U8: .text=3464 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L6-U16: .text=3608 B  opt=0.06s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U1: .text=3256 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U2: .text=3320 B  opt=0.07s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U4: .text=3384 B  opt=0.05s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U8: .text=3464 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U1+L6-U16: .text=3608 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U1: .text=3176 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U2: .text=3240 B  opt=0.06s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U4: .text=3304 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U8: .text=3400 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U2+L6-U16: .text=3544 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U1: .text=3272 B  opt=0.06s llc=0.04s link=0.10s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U2: .text=3304 B  opt=0.07s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U4: .text=3384 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U8: .text=3464 B  opt=0.20s llc=0.13s link=0.43s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U4+L6-U16: .text=3608 B  opt=0.06s llc=0.08s link=0.15s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U1: .text=3336 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U2: .text=3384 B  opt=0.06s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U4: .text=3464 B  opt=0.18s llc=0.71s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U8: .text=3544 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U8+L6-U16: .text=3688 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U1: .text=3480 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U2: .text=3528 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U4: .text=3624 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U8: .text=3704 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/bin/L5-U16+L6-U16: .text=3848 B  opt=0.04s llc=0.05s link=0.05s
+37 configs, 26 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/configs.csv
++ [cholesky] ua oracle check out/cholesky
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/O3: .text=4632 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/nounroll: .text=2824 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U1: .text=4600 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U2: .text=4552 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U8: .text=4712 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U16: .text=4872 B  opt=0.07s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L6-U1: .text=4408 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L6-U2: .text=4456 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L6-U4: .text=4536 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L6-U16: .text=4776 B  opt=0.04s llc=0.84s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U1+L6-U1: .text=4392 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U1+L6-U2: .text=4472 B  opt=0.27s llc=0.07s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U1+L6-U4: .text=4536 B  opt=0.06s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U1+L6-U16: .text=4744 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U2+L6-U1: .text=4344 B  opt=0.06s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U2+L6-U2: .text=4392 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U2+L6-U4: .text=4472 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U2+L6-U16: .text=4696 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U8+L6-U1: .text=4488 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U8+L6-U2: .text=4536 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U8+L6-U4: .text=4616 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U8+L6-U16: .text=4856 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U16+L6-U1: .text=4648 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U16+L6-U2: .text=4696 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U16+L6-U4: .text=4776 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check/bin/L5-U16+L6-U16: .text=5016 B  opt=0.04s llc=0.04s link=0.06s
+check: 26/26 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/cholesky/oracle/check.csv
+STATIC OK [cholesky]
++ [doitgen] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel doitgen --models mca -o out/doitgen
+doitgen: 5 innermost loops tagged
+out/doitgen/predictions.csv
++ [doitgen] ua decide out/doitgen --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     1    1               0.250
+   2     4    1               2.000
+   3     4    1               2.000
+   4     1    8               5.879
+out/doitgen/decisions-mca.txt
++ [doitgen] ua oracle build out/doitgen
+doitgen: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/O3: .text=4216 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/nounroll: .text=3160 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1: .text=4120 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2: .text=4232 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4: .text=4184 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8: .text=4376 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16: .text=4712 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U1: .text=3592 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U2: .text=3880 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U4: .text=4312 B  opt=0.05s llc=0.04s link=0.39s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U8: .text=4952 B  opt=0.16s llc=0.17s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L1-U16: .text=5544 B  opt=0.05s llc=0.08s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U1: .text=3464 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U2: .text=3784 B  opt=0.38s llc=0.12s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U4: .text=4120 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U8: .text=4744 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U1+L1-U16: .text=5560 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U1: .text=3592 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U2: .text=3848 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U4: .text=4328 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U8: .text=4952 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U2+L1-U16: .text=5592 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U1: .text=3560 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U2: .text=3848 B  opt=0.05s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U4: .text=4280 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U8: .text=4920 B  opt=0.05s llc=0.06s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U4+L1-U16: .text=5512 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U1: .text=3752 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U2: .text=4040 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U4: .text=4488 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U8: .text=5112 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U8+L1-U16: .text=5800 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U1: .text=4072 B  opt=0.06s llc=0.04s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U2: .text=4376 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U4: .text=4824 B  opt=0.06s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U8: .text=5448 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/bin/L0-U16+L1-U16: .text=6072 B  opt=0.05s llc=0.05s link=0.07s
+37 configs, 37 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/configs.csv
++ [doitgen] ua oracle check out/doitgen
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/O3: .text=6232 B  opt=0.04s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/nounroll: .text=3976 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U1: .text=6296 B  opt=0.04s llc=0.06s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U2: .text=6216 B  opt=0.09s llc=0.23s link=0.20s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U4: .text=6184 B  opt=0.04s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U8: .text=6376 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U16: .text=6696 B  opt=0.06s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L1-U1: .text=6168 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L1-U2: .text=6504 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L1-U4: .text=6664 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L1-U8: .text=6968 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L1-U16: .text=7544 B  opt=0.04s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U1+L1-U1: .text=6168 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U1+L1-U2: .text=6488 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U1+L1-U4: .text=6696 B  opt=0.04s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U1+L1-U8: .text=7000 B  opt=0.05s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U1+L1-U16: .text=7720 B  opt=0.06s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U2+L1-U1: .text=6104 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U2+L1-U2: .text=6392 B  opt=0.07s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U2+L1-U4: .text=6648 B  opt=0.05s llc=0.04s link=0.73s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U2+L1-U8: .text=6952 B  opt=0.16s llc=0.07s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U2+L1-U16: .text=7576 B  opt=0.05s llc=0.07s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U4+L1-U1: .text=6120 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U4+L1-U2: .text=6456 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U4+L1-U4: .text=6616 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U4+L1-U8: .text=6920 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U4+L1-U16: .text=7496 B  opt=0.04s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U8+L1-U1: .text=6328 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U8+L1-U2: .text=6664 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U8+L1-U4: .text=6824 B  opt=0.06s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U8+L1-U8: .text=7128 B  opt=0.07s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U8+L1-U16: .text=7800 B  opt=0.06s llc=0.08s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U16+L1-U1: .text=6648 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U16+L1-U2: .text=7000 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U16+L1-U4: .text=7160 B  opt=0.46s llc=0.39s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U16+L1-U8: .text=7464 B  opt=0.06s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check/bin/L0-U16+L1-U16: .text=8056 B  opt=0.07s llc=0.16s link=0.09s
+check: 37/37 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/doitgen/oracle/check.csv
+STATIC OK [doitgen]
++ [durbin] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel durbin --models mca -o out/durbin
+durbin: 5 innermost loops tagged
+out/durbin/predictions.csv
++ [durbin] ua decide out/durbin --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     2   16               0.251
+   1     8    1               4.000
+   2     1    4               0.276
+   4     1    4               5.747
+out/durbin/decisions-mca.txt
++ [durbin] ua oracle build out/durbin
+durbin: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/O3: .text=2168 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/nounroll: .text=1672 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1: .text=1768 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2: .text=1896 B  opt=0.04s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4: .text=2008 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8: .text=2152 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16: .text=2504 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U1: .text=2168 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U2: .text=2488 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U4: .text=2872 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U8: .text=3320 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L2-U16: .text=4312 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U1: .text=1768 B  opt=0.03s llc=0.02s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U2: .text=2104 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U4: .text=2472 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U8: .text=2936 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U1+L2-U16: .text=3944 B  opt=0.55s llc=0.73s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U1: .text=1896 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U2: .text=2200 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U4: .text=2552 B  opt=0.05s llc=0.04s link=0.13s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U8: .text=3064 B  opt=0.04s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U2+L2-U16: .text=4056 B  opt=0.03s llc=0.35s link=0.56s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U1: .text=2008 B  opt=0.03s llc=0.04s link=0.09s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U2: .text=2280 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U4: .text=2696 B  opt=0.06s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U8: .text=3192 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U4+L2-U16: .text=4152 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U1: .text=2152 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U2: .text=2536 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U4: .text=2872 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U8: .text=3352 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U8+L2-U16: .text=4376 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U1: .text=2504 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U2: .text=2824 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U4: .text=3160 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U8: .text=3656 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/bin/L1-U16+L2-U16: .text=4696 B  opt=0.03s llc=0.04s link=0.04s
+37 configs, 31 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/configs.csv
++ [durbin] ua oracle check out/durbin
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/O3: .text=1976 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/nounroll: .text=1464 B  opt=0.03s llc=0.03s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U1: .text=1608 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U2: .text=1720 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U4: .text=1800 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U8: .text=1976 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U16: .text=2280 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L2-U2: .text=2296 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L2-U4: .text=2648 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L2-U8: .text=3144 B  opt=0.03s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L2-U16: .text=4136 B  opt=0.03s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U1+L2-U2: .text=1928 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U1+L2-U4: .text=2264 B  opt=0.03s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U1+L2-U8: .text=2760 B  opt=0.08s llc=0.16s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U1+L2-U16: .text=3768 B  opt=0.05s llc=0.06s link=0.16s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U2+L2-U2: .text=2024 B  opt=0.18s llc=0.08s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U2+L2-U4: .text=2344 B  opt=0.05s llc=0.06s link=0.19s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U2+L2-U8: .text=2856 B  opt=0.15s llc=0.46s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U2+L2-U16: .text=3864 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U4+L2-U2: .text=2104 B  opt=0.02s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U4+L2-U4: .text=2472 B  opt=0.03s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U4+L2-U8: .text=3000 B  opt=0.03s llc=0.08s link=0.32s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U4+L2-U16: .text=3928 B  opt=0.05s llc=0.09s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U8+L2-U2: .text=2280 B  opt=0.07s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U8+L2-U4: .text=2680 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U8+L2-U8: .text=3192 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U8+L2-U16: .text=4216 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U16+L2-U2: .text=2552 B  opt=0.02s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U16+L2-U4: .text=2984 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U16+L2-U8: .text=3496 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check/bin/L1-U16+L2-U16: .text=4472 B  opt=0.03s llc=0.04s link=0.04s
+check: 31/31 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/durbin/oracle/check.csv
+STATIC OK [durbin]
++ [gemm] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel gemm --models mca -o out/gemm
+gemm: 6 innermost loops tagged
+out/gemm/predictions.csv
++ [gemm] ua decide out/gemm --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               2.000
+   1     3    1               2.000
+   2     2    1               2.000
+   3     2    1               0.250
+   4     2    1               0.250
+   5     1    8               5.707
+out/gemm/decisions-mca.txt
++ [gemm] ua oracle build out/gemm
+gemm: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/O3: .text=2904 B  opt=0.31s llc=0.06s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/nounroll: .text=2664 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1: .text=2840 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2: .text=2904 B  opt=0.06s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4: .text=3080 B  opt=0.21s llc=0.30s link=0.39s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8: .text=3416 B  opt=0.04s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16: .text=3912 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U1: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U2: .text=2904 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U4: .text=3160 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U8: .text=3640 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L4-U16: .text=4616 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U1: .text=2696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U2: .text=2840 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U4: .text=3080 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U8: .text=3560 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U1+L4-U16: .text=4536 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U1: .text=2808 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U2: .text=2904 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U4: .text=3160 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U8: .text=3640 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U2+L4-U16: .text=4616 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U1: .text=2968 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U2: .text=3080 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U4: .text=3304 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U8: .text=3800 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U4+L4-U16: .text=4776 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U1: .text=3304 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U2: .text=3416 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U4: .text=3656 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U8: .text=4104 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U8+L4-U16: .text=5112 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U1: .text=3800 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U2: .text=3912 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U4: .text=4152 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U8: .text=4776 B  opt=0.04s llc=0.04s link=0.96s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/bin/L3-U16+L4-U16: .text=5720 B  opt=0.05s llc=0.05s link=0.06s
+37 configs, 26 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/configs.csv
++ [gemm] ua oracle check out/gemm
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/O3: .text=4696 B  opt=0.04s llc=0.66s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/nounroll: .text=2504 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U1: .text=3768 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U4: .text=4024 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U8: .text=4344 B  opt=0.05s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U16: .text=4696 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L4-U1: .text=3464 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L4-U4: .text=3816 B  opt=0.04s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L4-U8: .text=4168 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L4-U16: .text=4696 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U1+L4-U1: .text=2520 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U1+L4-U4: .text=2904 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U1+L4-U8: .text=3384 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U1+L4-U16: .text=3768 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U4+L4-U1: .text=2792 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U4+L4-U4: .text=3112 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U4+L4-U8: .text=3640 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U4+L4-U16: .text=4024 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U8+L4-U1: .text=3112 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U8+L4-U4: .text=3480 B  opt=0.05s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U8+L4-U8: .text=3896 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U8+L4-U16: .text=4344 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U16+L4-U1: .text=3464 B  opt=0.04s llc=0.03s link=0.84s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U16+L4-U4: .text=3816 B  opt=0.05s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U16+L4-U8: .text=4168 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check/bin/L3-U16+L4-U16: .text=4696 B  opt=0.05s llc=0.05s link=0.05s
+check: 26/26 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/gemm/oracle/check.csv
+STATIC OK [gemm]
++ [heat-3d] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel heat-3d --models mca -o out/heat-3d
+heat-3d: 4 innermost loops tagged
+out/heat-3d/predictions.csv
++ [heat-3d] ua decide out/heat-3d --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               2.000
+   1     2    1               1.250
+   2     2    1               1.250
+   3     1    8               5.879
+out/heat-3d/decisions-mca.txt
++ [heat-3d] ua oracle build out/heat-3d
+heat-3d: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/O3: .text=4392 B  opt=0.04s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/nounroll: .text=3112 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1: .text=4216 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2: .text=4392 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4: .text=4568 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8: .text=5096 B  opt=0.08s llc=0.09s link=0.39s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16: .text=6008 B  opt=0.06s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U1: .text=4184 B  opt=0.04s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U2: .text=4392 B  opt=0.04s llc=0.05s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U4: .text=4600 B  opt=0.40s llc=0.09s link=0.23s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U8: .text=5048 B  opt=0.26s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L2-U16: .text=5960 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U1: .text=3944 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U2: .text=4216 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U4: .text=4424 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U8: .text=4872 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U1+L2-U16: .text=5784 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U1: .text=4184 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U2: .text=4392 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U4: .text=4600 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U8: .text=5048 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U2+L2-U16: .text=5960 B  opt=0.06s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U1: .text=4392 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U2: .text=4568 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U4: .text=4808 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U8: .text=5256 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U4+L2-U16: .text=6152 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U1: .text=4904 B  opt=0.05s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U2: .text=5096 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U4: .text=5320 B  opt=0.05s llc=0.08s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U8: .text=5768 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U8+L2-U16: .text=6600 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U1: .text=5816 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U2: .text=6008 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U4: .text=6200 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U8: .text=6648 B  opt=0.05s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/bin/L1-U16+L2-U16: .text=7592 B  opt=0.04s llc=0.06s link=0.04s
+37 configs, 26 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/configs.csv
++ [heat-3d] ua oracle check out/heat-3d
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/O3: .text=4472 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/nounroll: .text=2920 B  opt=0.06s llc=0.04s link=0.30s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U1: .text=3800 B  opt=0.22s llc=0.06s link=0.53s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U4: .text=4136 B  opt=0.03s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U8: .text=4568 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U16: .text=4472 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L2-U1: .text=3816 B  opt=0.04s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L2-U4: .text=4200 B  opt=0.05s llc=0.04s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L2-U8: .text=4632 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L2-U16: .text=4472 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U1+L2-U1: .text=2968 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U1+L2-U4: .text=3432 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U1+L2-U8: .text=3880 B  opt=0.04s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U1+L2-U16: .text=3800 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U4+L2-U1: .text=3432 B  opt=0.05s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U4+L2-U4: .text=3832 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U4+L2-U8: .text=4264 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U4+L2-U16: .text=4136 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U8+L2-U1: .text=3880 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U8+L2-U4: .text=4280 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U8+L2-U8: .text=4728 B  opt=0.06s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U8+L2-U16: .text=4568 B  opt=0.11s llc=0.66s link=0.10s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U16+L2-U1: .text=3816 B  opt=0.05s llc=0.06s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U16+L2-U4: .text=4200 B  opt=0.07s llc=0.10s link=0.15s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U16+L2-U8: .text=4632 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check/bin/L1-U16+L2-U16: .text=4472 B  opt=0.03s llc=0.04s link=0.05s
+check: 26/26 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/heat-3d/oracle/check.csv
+STATIC OK [heat-3d]
++ [jacobi-1d] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel jacobi-1d --models mca -o out/jacobi-1d
+jacobi-1d: 4 innermost loops tagged
+out/jacobi-1d/predictions.csv
++ [jacobi-1d] ua decide out/jacobi-1d --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     1    1               0.375
+   2     1    1               0.375
+   3     1    4               5.747
+out/jacobi-1d/decisions-mca.txt
++ [jacobi-1d] ua oracle build out/jacobi-1d
+jacobi-1d: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/O3: .text=2472 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/nounroll: .text=2280 B  opt=0.03s llc=0.34s link=0.12s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1: .text=2472 B  opt=0.04s llc=0.07s link=0.13s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2: .text=2648 B  opt=0.05s llc=0.34s link=0.36s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4: .text=3016 B  opt=0.03s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8: .text=3736 B  opt=0.02s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16: .text=4952 B  opt=0.04s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U1: .text=2472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U2: .text=2648 B  opt=0.02s llc=0.15s link=0.76s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U4: .text=2984 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U8: .text=3688 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L2-U16: .text=5064 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U1: .text=2472 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U2: .text=2648 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U4: .text=2984 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U8: .text=3688 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U1+L2-U16: .text=5064 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U1: .text=2648 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U2: .text=2824 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U4: .text=3160 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U8: .text=3864 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U2+L2-U16: .text=5240 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U1: .text=3016 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U2: .text=3192 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U4: .text=3544 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U8: .text=4248 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U4+L2-U16: .text=5608 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U1: .text=3736 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U2: .text=3912 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U4: .text=4264 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U8: .text=4968 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U8+L2-U16: .text=6328 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U1: .text=4952 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U2: .text=5128 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U4: .text=5464 B  opt=0.04s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U8: .text=6168 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/bin/L1-U16+L2-U16: .text=7544 B  opt=0.03s llc=0.05s link=0.05s
+37 configs, 26 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/configs.csv
++ [jacobi-1d] ua oracle check out/jacobi-1d
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/O3: .text=2280 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/nounroll: .text=2088 B  opt=0.03s llc=0.15s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U2: .text=2456 B  opt=0.04s llc=0.05s link=0.19s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U4: .text=2824 B  opt=0.03s llc=0.07s link=0.39s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U8: .text=3528 B  opt=0.15s llc=0.31s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U16: .text=4760 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L2-U2: .text=2456 B  opt=0.03s llc=0.04s link=1.44s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L2-U4: .text=2744 B  opt=0.03s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L2-U8: .text=3384 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L2-U16: .text=4872 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U2+L2-U2: .text=2632 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U2+L2-U4: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U2+L2-U8: .text=3560 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U2+L2-U16: .text=5048 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U4+L2-U2: .text=3000 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U4+L2-U4: .text=3304 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U4+L2-U8: .text=3944 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U4+L2-U16: .text=5416 B  opt=0.03s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U8+L2-U2: .text=3704 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U8+L2-U4: .text=4008 B  opt=0.02s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U8+L2-U8: .text=4648 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U8+L2-U16: .text=6120 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U16+L2-U2: .text=4936 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U16+L2-U4: .text=5224 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U16+L2-U8: .text=5864 B  opt=0.06s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check/bin/L1-U16+L2-U16: .text=7352 B  opt=0.05s llc=0.05s link=0.05s
+check: 26/26 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-1d/oracle/check.csv
+STATIC OK [jacobi-1d]
++ [jacobi-2d] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel jacobi-2d --models mca -o out/jacobi-2d
+jacobi-2d: 4 innermost loops tagged
+out/jacobi-2d/predictions.csv
++ [jacobi-2d] ua decide out/jacobi-2d --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    1               4.000
+   1     1    1               0.625
+   2     1    1               0.625
+   3     1    8               5.707
+out/jacobi-2d/decisions-mca.txt
++ [jacobi-2d] ua oracle build out/jacobi-2d
+jacobi-2d: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/O3: .text=2632 B  opt=0.04s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/nounroll: .text=2520 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1: .text=2632 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2: .text=2872 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4: .text=3384 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8: .text=4408 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16: .text=6472 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U1: .text=2632 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U2: .text=2888 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U4: .text=3400 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U8: .text=4424 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L2-U16: .text=6488 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U1: .text=2632 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U2: .text=2888 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U4: .text=3400 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U8: .text=4424 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U1+L2-U16: .text=6488 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U1: .text=2872 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U2: .text=3128 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U4: .text=3640 B  opt=0.03s llc=0.03s link=0.29s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U8: .text=4664 B  opt=0.04s llc=0.42s link=0.59s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U2+L2-U16: .text=6728 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U1: .text=3384 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U2: .text=3640 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U4: .text=4152 B  opt=0.05s llc=0.09s link=0.57s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U8: .text=5176 B  opt=0.07s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U4+L2-U16: .text=7240 B  opt=0.04s llc=0.07s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U1: .text=4408 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U2: .text=4664 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U4: .text=5176 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U8: .text=6200 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U8+L2-U16: .text=8264 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U1: .text=6472 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U2: .text=6728 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U4: .text=7240 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U8: .text=8264 B  opt=0.03s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/bin/L1-U16+L2-U16: .text=10328 B  opt=0.05s llc=0.06s link=0.06s
+37 configs, 26 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/configs.csv
++ [jacobi-2d] ua oracle check out/jacobi-2d
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/O3: .text=2552 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/nounroll: .text=2488 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U2: .text=2792 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U4: .text=3304 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U8: .text=4328 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U16: .text=5720 B  opt=0.04s llc=0.04s link=0.09s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L2-U2: .text=2808 B  opt=0.06s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L2-U4: .text=3320 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L2-U8: .text=4344 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L2-U16: .text=5720 B  opt=0.04s llc=0.04s link=0.10s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U2+L2-U2: .text=3048 B  opt=0.25s llc=0.07s link=0.54s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U2+L2-U4: .text=3560 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U2+L2-U8: .text=4584 B  opt=0.04s llc=0.05s link=0.66s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U2+L2-U16: .text=5960 B  opt=0.05s llc=0.08s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U4+L2-U2: .text=3560 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U4+L2-U4: .text=4072 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U4+L2-U8: .text=5096 B  opt=0.04s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U4+L2-U16: .text=6472 B  opt=0.06s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U8+L2-U2: .text=4584 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U8+L2-U4: .text=5096 B  opt=0.03s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U8+L2-U8: .text=6120 B  opt=0.06s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U8+L2-U16: .text=7496 B  opt=0.03s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U16+L2-U2: .text=5976 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U16+L2-U4: .text=6488 B  opt=0.06s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U16+L2-U8: .text=7512 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check/bin/L1-U16+L2-U16: .text=8888 B  opt=0.03s llc=0.07s link=0.06s
+check: 26/26 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/jacobi-2d/oracle/check.csv
+STATIC OK [jacobi-2d]
++ [lu] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel lu --models mca -o out/lu
+lu: 8 innermost loops tagged
+out/lu/predictions.csv
++ [lu] ua decide out/lu --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     1    1               2.000
+   3     1    4               0.625
+   4     4    1               0.250
+   5     4    1               4.000
+   6     4    1               4.000
+   7     1    8               5.879
+out/lu/decisions-mca.txt
++ [lu] ua oracle build out/lu
+lu: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/O3: .text=3432 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/nounroll: .text=3144 B  opt=0.03s llc=0.04s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1: .text=3400 B  opt=0.05s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2: .text=3352 B  opt=0.04s llc=0.03s link=0.17s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4: .text=3432 B  opt=0.05s llc=0.07s link=0.09s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8: .text=3512 B  opt=0.04s llc=0.05s link=0.09s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16: .text=3688 B  opt=0.34s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U1: .text=3368 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U2: .text=3320 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U4: .text=3432 B  opt=0.83s llc=0.07s link=0.36s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U8: .text=3528 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L6-U16: .text=3704 B  opt=0.06s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U1: .text=3384 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U2: .text=3320 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U4: .text=3400 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U8: .text=3496 B  opt=0.04s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U1+L6-U16: .text=3672 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U1: .text=3304 B  opt=0.05s llc=0.04s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U2: .text=3256 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U4: .text=3352 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U8: .text=3448 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U2+L6-U16: .text=3608 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U1: .text=3368 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U2: .text=3320 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U4: .text=3432 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U8: .text=3528 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U4+L6-U16: .text=3704 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U1: .text=3480 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U2: .text=3432 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U4: .text=3512 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U8: .text=3608 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U8+L6-U16: .text=3784 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U1: .text=3656 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U2: .text=3608 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U4: .text=3688 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U8: .text=3784 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/bin/L5-U16+L6-U16: .text=3960 B  opt=0.04s llc=0.04s link=0.07s
+37 configs, 26 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/configs.csv
++ [lu] ua oracle check out/lu
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/O3: .text=4568 B  opt=0.04s llc=0.10s link=0.62s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/nounroll: .text=3000 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U1: .text=4600 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U2: .text=4520 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U8: .text=4664 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U16: .text=4840 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L6-U1: .text=4536 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L6-U2: .text=4488 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L6-U8: .text=4664 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L6-U16: .text=4824 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U1+L6-U1: .text=4568 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U1+L6-U2: .text=4504 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U1+L6-U8: .text=4696 B  opt=0.03s llc=0.04s link=0.59s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U1+L6-U16: .text=4856 B  opt=0.06s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U2+L6-U1: .text=4472 B  opt=0.04s llc=0.12s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U2+L6-U2: .text=4408 B  opt=0.05s llc=0.05s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U2+L6-U8: .text=4616 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U2+L6-U16: .text=4792 B  opt=0.04s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U8+L6-U1: .text=4616 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U8+L6-U2: .text=4568 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U8+L6-U8: .text=4760 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U8+L6-U16: .text=4920 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U16+L6-U1: .text=4792 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U16+L6-U2: .text=4744 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U16+L6-U8: .text=4936 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check/bin/L5-U16+L6-U16: .text=5096 B  opt=0.05s llc=0.04s link=0.04s
+check: 26/26 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/lu/oracle/check.csv
+STATIC OK [lu]
++ [mvt] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel mvt --models mca -o out/mvt
+mvt: 5 innermost loops tagged
+out/mvt/predictions.csv
++ [mvt] ua decide out/mvt --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               2.000
+   1     8    1               4.000
+   2     5    1               4.000
+   3     1    4               5.747
+   4     1    4               5.747
+out/mvt/decisions-mca.txt
++ [mvt] ua oracle build out/mvt
+mvt: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/O3: .text=2168 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/nounroll: .text=2040 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1: .text=2168 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2: .text=2120 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4: .text=2072 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8: .text=2168 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16: .text=2312 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U1: .text=2296 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U2: .text=2184 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U4: .text=2136 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U8: .text=2232 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L2-U16: .text=2392 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U1: .text=2296 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U2: .text=2200 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U4: .text=2136 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U8: .text=2232 B  opt=0.04s llc=0.02s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U1+L2-U16: .text=2392 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U1: .text=2248 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U2: .text=2136 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U4: .text=2088 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U8: .text=2184 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U2+L2-U16: .text=2344 B  opt=0.04s llc=0.02s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U1: .text=2200 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U2: .text=2104 B  opt=0.04s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U4: .text=2040 B  opt=0.05s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U8: .text=2136 B  opt=0.04s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U4+L2-U16: .text=2296 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U1: .text=2296 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U2: .text=2184 B  opt=0.17s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U4: .text=2136 B  opt=0.02s llc=0.37s link=0.18s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U8: .text=2232 B  opt=0.03s llc=0.34s link=0.09s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U8+L2-U16: .text=2392 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U1: .text=2440 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U2: .text=2344 B  opt=0.02s llc=0.03s link=0.68s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U4: .text=2280 B  opt=0.13s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U8: .text=2376 B  opt=0.14s llc=0.22s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/bin/L1-U16+L2-U16: .text=2536 B  opt=0.04s llc=0.04s link=0.05s
+37 configs, 31 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/configs.csv
++ [mvt] ua oracle check out/mvt
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/O3: .text=1960 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/nounroll: .text=1848 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U1: .text=1960 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U2: .text=1912 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U4: .text=1864 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U16: .text=2104 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L2-U1: .text=2104 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L2-U2: .text=1992 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L2-U4: .text=1944 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L2-U8: .text=2040 B  opt=0.03s llc=0.02s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L2-U16: .text=2200 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U1+L2-U1: .text=2104 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U1+L2-U2: .text=2008 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U1+L2-U4: .text=1944 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U1+L2-U8: .text=2040 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U1+L2-U16: .text=2200 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U2+L2-U1: .text=2056 B  opt=0.05s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U2+L2-U2: .text=1944 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U2+L2-U4: .text=1896 B  opt=0.03s llc=0.03s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U2+L2-U8: .text=1992 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U2+L2-U16: .text=2152 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U4+L2-U1: .text=2008 B  opt=0.03s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U4+L2-U2: .text=1912 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U4+L2-U4: .text=1848 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U4+L2-U8: .text=1944 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U4+L2-U16: .text=2104 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U16+L2-U1: .text=2248 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U16+L2-U2: .text=2152 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U16+L2-U4: .text=2088 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U16+L2-U8: .text=2184 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check/bin/L1-U16+L2-U16: .text=2344 B  opt=0.03s llc=0.04s link=0.73s
+check: 31/31 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/mvt/oracle/check.csv
+STATIC OK [mvt]
++ [syr2k] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel syr2k --models mca -o out/syr2k
+syr2k: 5 innermost loops tagged
+out/syr2k/predictions.csv
++ [syr2k] ua decide out/syr2k --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    1               4.000
+   1     3    2               2.000
+   2     1    1               0.250
+   3     1   16               1.387
+   4     1    8               5.879
+out/syr2k/decisions-mca.txt
++ [syr2k] ua oracle build out/syr2k
+syr2k: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/O3: .text=3224 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/nounroll: .text=2984 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1: .text=3224 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2: .text=3368 B  opt=0.06s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4: .text=3608 B  opt=0.03s llc=0.04s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8: .text=3896 B  opt=0.06s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16: .text=4472 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U1: .text=3224 B  opt=0.06s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U2: .text=3480 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U4: .text=3672 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U8: .text=4008 B  opt=0.05s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L3-U16: .text=4648 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U1: .text=3224 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U2: .text=3480 B  opt=0.05s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U4: .text=3672 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U8: .text=4008 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U1+L3-U16: .text=4648 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U1: .text=3368 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U2: .text=3640 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U4: .text=3848 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U8: .text=4168 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U2+L3-U16: .text=4824 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U1: .text=3608 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U2: .text=3864 B  opt=0.06s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U4: .text=4056 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U8: .text=4392 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U4+L3-U16: .text=5032 B  opt=0.07s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U1: .text=3896 B  opt=0.07s llc=0.06s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U2: .text=4152 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U4: .text=4344 B  opt=0.06s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U8: .text=4680 B  opt=0.05s llc=0.07s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U8+L3-U16: .text=5320 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U1: .text=4472 B  opt=0.04s llc=0.04s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U2: .text=4728 B  opt=0.04s llc=0.05s link=0.42s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U4: .text=4920 B  opt=0.05s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U8: .text=5256 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/bin/L2-U16+L3-U16: .text=5896 B  opt=0.04s llc=0.04s link=0.05s
+37 configs, 26 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/configs.csv
++ [syr2k] ua oracle check out/syr2k
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/O3: .text=3096 B  opt=0.05s llc=0.07s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/nounroll: .text=2824 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U2: .text=3256 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U4: .text=3480 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U8: .text=3768 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U16: .text=4344 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L3-U2: .text=3352 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L3-U4: .text=3560 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L3-U8: .text=3880 B  opt=0.04s llc=0.04s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L3-U16: .text=4520 B  opt=0.04s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U2+L3-U2: .text=3496 B  opt=0.06s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U2+L3-U4: .text=3704 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U2+L3-U8: .text=4024 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U2+L3-U16: .text=4680 B  opt=0.05s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U4+L3-U2: .text=3720 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U4+L3-U4: .text=3944 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U4+L3-U8: .text=4264 B  opt=0.04s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U4+L3-U16: .text=4920 B  opt=0.04s llc=0.05s link=0.60s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U8+L3-U2: .text=4008 B  opt=0.49s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U8+L3-U4: .text=4232 B  opt=0.05s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U8+L3-U8: .text=4552 B  opt=0.69s llc=0.11s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U8+L3-U16: .text=5208 B  opt=0.06s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U16+L3-U2: .text=4584 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U16+L3-U4: .text=4808 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U16+L3-U8: .text=5128 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check/bin/L2-U16+L3-U16: .text=5784 B  opt=0.04s llc=0.05s link=0.04s
+check: 26/26 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syr2k/oracle/check.csv
+STATIC OK [syr2k]
++ [syrk] ua sweep --polybench /tmp/rmurra04/polybench-c-4.2.1-beta --kernel syrk --models mca -o out/syrk
+syrk: 5 innermost loops tagged
+out/syrk/predictions.csv
++ [syrk] ua decide out/syrk --model mca --lambda 0
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               2.000
+   1     3    2               2.000
+   2     1    1               0.250
+   3     1    4               0.625
+   4     1    8               5.879
+out/syrk/decisions-mca.txt
++ [syrk] ua oracle build out/syrk
+syrk: 2 loops, 10 (loop, U) configs, 25 combinations
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/O3: .text=2808 B  opt=0.06s llc=0.54s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/nounroll: .text=2792 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1: .text=2808 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2: .text=2936 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4: .text=3208 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8: .text=3496 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16: .text=4072 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U1: .text=2808 B  opt=0.04s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U2: .text=3192 B  opt=0.05s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U4: .text=3576 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U8: .text=4216 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L3-U16: .text=5496 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U1: .text=2808 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U2: .text=3192 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U4: .text=3576 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U8: .text=4216 B  opt=0.03s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U1+L3-U16: .text=5496 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U1: .text=2936 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U2: .text=3320 B  opt=0.04s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U4: .text=3720 B  opt=0.06s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U8: .text=4360 B  opt=0.05s llc=0.05s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U2+L3-U16: .text=5640 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U1: .text=3208 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U2: .text=3560 B  opt=0.03s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U4: .text=3880 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U8: .text=4552 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U4+L3-U16: .text=5848 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U1: .text=3496 B  opt=0.05s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U2: .text=3848 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U4: .text=4200 B  opt=0.55s llc=0.37s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U8: .text=4792 B  opt=0.05s llc=0.04s link=0.08s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U8+L3-U16: .text=6136 B  opt=0.05s llc=0.06s link=0.90s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U1: .text=4072 B  opt=0.04s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U2: .text=4424 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U4: .text=4776 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U8: .text=5416 B  opt=0.05s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/bin/L2-U16+L3-U16: .text=6632 B  opt=0.05s llc=0.06s link=0.04s
+37 configs, 26 distinct executables
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/configs.csv
++ [syrk] ua oracle check out/syrk
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/O3: .text=2632 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/nounroll: .text=2616 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U2: .text=2792 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U4: .text=3016 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U8: .text=3304 B  opt=0.05s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U16: .text=3880 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L3-U2: .text=3032 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L3-U4: .text=3416 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L3-U8: .text=4056 B  opt=0.05s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L3-U16: .text=5336 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U2+L3-U2: .text=3160 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U2+L3-U4: .text=3560 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U2+L3-U8: .text=4200 B  opt=0.05s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U2+L3-U16: .text=5480 B  opt=0.03s llc=0.06s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U4+L3-U2: .text=3384 B  opt=0.05s llc=0.04s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U4+L3-U4: .text=3704 B  opt=0.04s llc=0.21s link=0.62s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U4+L3-U8: .text=4376 B  opt=0.04s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U4+L3-U16: .text=5656 B  opt=0.03s llc=0.06s link=0.33s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U8+L3-U2: .text=3672 B  opt=0.12s llc=0.27s link=0.07s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U8+L3-U4: .text=4024 B  opt=0.07s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U8+L3-U8: .text=4632 B  opt=0.06s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U8+L3-U16: .text=5944 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U16+L3-U2: .text=4248 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U16+L3-U4: .text=4600 B  opt=0.05s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U16+L3-U8: .text=5240 B  opt=0.03s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check/bin/L2-U16+L3-U16: .text=6504 B  opt=0.05s llc=0.05s link=0.06s
+check: 26/26 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-104c9c3-combos/advisor/out/syrk/oracle/check.csv
+STATIC OK [syrk]
+DONE
