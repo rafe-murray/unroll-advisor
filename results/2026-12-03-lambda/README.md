@@ -11,7 +11,7 @@ each model, as the size penalty λ in
   `-march=cascadelake`. `mca` comes from the 9c0cc32 suite sweep on linux2
   (`../2026-11-30-polybench-9c0cc32`). `ithemal` and `ithemal-147` come from
   `../2026-11-30-ithemal-in-range`, and `uica` and `uica-skl` from
-  `2026-12-03-uica-suite` (branch `worktree-uica-suite`, 66102ab). Those are
+  `../2026-12-03-uica-suite`. Those are
   Mac sweeps, but their `loops.json` match linux2's for every kernel (file
   basename, line, function, ID). `decide` is origin/main 104c9c3. Loops a
   model cannot score at some U keep `-O3`'s choice. ithemal-147 has no
