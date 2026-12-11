@@ -134,6 +134,16 @@ Files written to the output directory:
 outside {1, 2, 4, 8, 16}, such as ×5 for gemm's scalar remainder, which
 divides that remainder's trip count.
 
+`agree` turns those into the confusion matrix, pooled over any number of sweep
+directories: rows are `-O3`'s factor, columns the U* in `decisions-<model>.txt`.
+Row `absent` holds loops `-O3` left with no main body, and column `kept` holds
+loops with no line in the decisions file, which keep `-O3`'s choice.
+
+```sh
+python3 -m unroll_advisor agree ../results/2026-11-30-polybench-9c0cc32/*/ \
+    --model mca [--lambda 0.01] [--functions '^kernel_'] [--csv agree.csv]
+```
+
 ## Ithemal
 
 `--models mca,ithemal` also scores every body with Ithemal's BHive-trained

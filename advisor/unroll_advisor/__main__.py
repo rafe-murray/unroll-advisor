@@ -1,11 +1,11 @@
-"""Command line: python3 -m unroll_advisor {sweep,decide,build,run,coverage,oracle,tau} ..."""
+"""Command line: python3 -m unroll_advisor {sweep,decide,build,run,coverage,oracle,tau,agree} ..."""
 
 from __future__ import annotations
 
 import argparse
 from pathlib import Path
 
-from . import advisor, coverage, kendall, oracle
+from . import advisor, agreement, coverage, kendall, oracle
 from .pipeline import Benchmark, Config
 from .toolchain import DEFAULT_PLUGIN, Toolchain, default_llvm_bin
 
@@ -82,6 +82,11 @@ def main() -> None:
     t.add_argument("--model", action="append", dest="models",
                    help="repeatable (default: every model in predictions.csv)")
     t.add_argument("--csv", type=Path, help="also write the per-loop rows here")
+    a = sub.add_parser("agree", help="confusion matrix of U* against -O3's choice")
+    a.add_argument("outs", type=Path, nargs="+", help="sweep directories, pooled")
+    add_decide_args(a, out_positional=False)
+    a.add_argument("--functions", default="", help="regex for the loops' functions (default: all)")
+    a.add_argument("--csv", type=Path, help="also write one row per loop here")
     args = p.parse_args()
 
     def toolchain(target: str, mcpu: str) -> Toolchain:
@@ -129,6 +134,8 @@ def main() -> None:
         print(coverage.coverage(args.outs, args.csv or args.outs[0] / "coverage.csv"))
     elif args.cmd == "tau":
         kendall.report(args.outs, args.models, args.csv)
+    elif args.cmd == "agree":
+        print(agreement.agreement(args.outs, args.model, args.lam, args.functions, args.csv))
     elif args.cmd == "decide":
         print(advisor.decide(args.out, args.model, args.lam))
     elif args.cmd == "build":

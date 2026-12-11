@@ -228,6 +228,10 @@ def _write_csv(path: Path, fields: list, rows: list) -> None:
         w.writerows(rows)
 
 
+def decisions_name(model: str, lam: float) -> str:
+    return f"decisions-{model}" + (f"-l{lam:g}" if lam else "") + ".txt"
+
+
 def scored_rows(out: Path, model: str) -> tuple:
     """The model's main-body rows per loop, one per candidate U; -O3's applied
     factor per loop; the loops the model could not score at some U; and, per
@@ -289,8 +293,7 @@ def decide(out: Path, model: str, lam: float) -> Path:
     if not best:
         sys.exit(f"no usable '{model}' predictions in {out / 'predictions.csv'}")
 
-    suffix = f"-l{lam:g}" if lam else ""
-    path = out / f"decisions-{model}{suffix}.txt"
+    path = out / decisions_name(model, lam)
     lines = [f"# model={model} lambda={lam:g}; '<loop id> <U>', read by unroll-advisor-apply"]
     print(f"{'loop':>4} {'O3 U':>5} {'U*':>4} {'pred cyc/orig iter':>19}", file=sys.stderr)
     for loop in sorted(best):
