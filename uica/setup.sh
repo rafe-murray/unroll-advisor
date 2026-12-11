@@ -1,14 +1,11 @@
 #!/bin/bash
-# Fetch uiCA at the pinned commit, build its XED Python module and its instruction
-# tables. Runs natively on the development machine (the M2) and on the UBC servers.
+# Fetch uiCA (a submodule, pinned at 6ebeeab), build its XED Python module and its
+# instruction tables. Runs natively on the development machine (the M2) and on the UBC servers.
 set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
-TP=$ROOT/third_party; mkdir -p "$TP"
-U=$TP/uiCA
-[ -d "$U" ] || git clone -q https://github.com/andreas-abel/uiCA.git "$U"
-git -C "$U" checkout -q 6ebeeab
+U=$ROOT/third_party/uiCA
+git -C "$ROOT" submodule update --init --recursive -q third_party/uiCA
 if ! ls "$U"/xed.*.so >/dev/null 2>&1; then
-  git -C "$U" submodule update --init -q
   # The system cc: on the Mac, a Homebrew $CC cannot find the SDK that python3 was built with.
   (cd "$U/XED-to-XML" && CC=cc python3 ./mfile.py --opt=2 --no-encoder pymodule && cp xed.*.so ..)
 fi

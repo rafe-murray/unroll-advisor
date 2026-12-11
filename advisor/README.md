@@ -141,7 +141,9 @@ Skylake model through `../ithemal/predict.sh`, which needs the `ithemal:skl`
 Docker image and the weights from `../ithemal/setup.sh`. The UBC servers have
 no Docker, so sweep on the Mac and copy the output directory to the server for
 `build` and the oracle runs. Sweeping, deciding and scoring are static; only
-the executables need the server.
+the executables need the server. On the Mac, PolyBench is the
+`../third_party/polybench-c-4.2.1-beta` submodule, a git mirror identical to
+the release tarball (`git submodule update --init third_party/polybench-c-4.2.1-beta`).
 
 ```sh
 # Mac: blocks are scored as ELF whatever --target says.
