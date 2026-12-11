@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,121078,fde029c1c376b986b1e18f8e4c36c757ac608a2e268c4acd1aaa00a2e1e27237,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/decisions/U1.txt,oracle/bin/U1,120918,24b022287c1062be0d66a5fa3426ba24aa68ab711258afad1caf893250b2b5ba,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/decisions/U2.txt,oracle/bin/U2,121462,1ced6c01a490165cd27e6f7d5cea6ed7904b3053ec82dc20144df1a3675e4663,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/decisions/U4.txt,oracle/bin/U4,122486,b2636dae47f2850b9d4b9a1ef8aac6fe1ac2060752b19be71fa400a935aae9fa,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/decisions/U8.txt,oracle/bin/U8,124438,8b9bc075a7731b8f2ff82b7a11fd6fd5e0e588094e856ad3cfa90e012d27ef8f,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/decisions/U16.txt,oracle/bin/U16,128374,a82b815887ce24af1b89de9880e011729d560d5480e8aecd19c65a3fe863e775,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,121558,a77ddb5934fcdd6db68ab48de9f8bcb5a2fa48b5581cd8c24588ec0e632f0345,
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/decisions-mca.txt,oracle/bin/decisions-mca,71702,0a640b39af93b832d892e1c43151a7405742e23e4d9678e15063af0ca9df2466,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,93846,986d90a8bb7def3e4b7c28ff4fbdc66d1a537124db5a5a3a7cb620f352d730ed,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,86166,39c056b7c7f662ce97602005ff6c655ea7cb479cfd1c57a3b8c771a4ca028d8a,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/decisions-uica.txt,oracle/bin/decisions-uica,83702,37a66fc27aa70ec71041d52c505ce23c5c77df768e53b5eb5fa2fb879de5a1a3,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,96934,bb65f85ac09b2769afe03e354e8fbee269d0af603a1b1fdfd6cc8cd3c68be28d,

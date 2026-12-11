@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,125430,dfcfd6636826f3a6fd08d3f85a18ec37daae95b3597bf35c8eb61271eca747bd,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/decisions/U1.txt,oracle/bin/U1,124566,595b77deecc07fad7befe9a7d5095a2345b1ffd465750a32495825a914a42ad7,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/decisions/U2.txt,oracle/bin/U2,125654,965f1410f3fc6d6f173c9c4013fd8f189fda4d7274f0ae29139461fc59395af7,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/decisions/U4.txt,oracle/bin/U4,128278,8a1215220a58eb0a9403b4b16164c193f15d30b2cb25a6f210964a3b9f6da334,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/decisions/U8.txt,oracle/bin/U8,133526,22f2c6e9a761a22ef5dc4ad69e77f57ff8ea5be77b4eef7d4ce7bf678fa0da2f,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/decisions/U16.txt,oracle/bin/U16,143942,bf59a072579a40d5545f9496a0f24875ea34a3545ba9449c6817cee324bbedcb,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,128454,e526a0f7344f98eea40dcc8b59dbc8c9ca48807906455f68b8416a502a4397a3,
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/decisions-mca.txt,oracle/bin/decisions-mca,77222,257101410c0bb8229a3f5377230495b9faa6896bfdb7ae3df80603145246d6d8,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,95958,44a0b6dbadf236069aef544c40754eb324547220a83e6de6917d535dcb5efe10,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,90246,64b25f1ba5571c895f1b16a1f8919c8f7e8fdccbb1914e04b46822d3582971ba,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/decisions-uica.txt,oracle/bin/decisions-uica,97782,cd1c798ef05f5911c54ee583d8242e588c7295d6cf1969bef063e806b2a2ce62,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,102838,504dbb2a96651cd0d4ac0e55ea62fd63cc5ab72a057ca34dbf482302466be604,

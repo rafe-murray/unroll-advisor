@@ -1,0 +1,2 @@
+runs.csv: 6480 program runs, 2.9 h of runs, 12-08 12:20 to 12-10 18:58; load1 median 2.16, p5-p95 1.45-4.57, max 7.36
+runs-final.csv: 7320 program runs, 3.3 h of runs, 12-10 19:20 to 12-10 22:41; load1 median 2.84, p5-p95 1.43-4.64, max 6.33

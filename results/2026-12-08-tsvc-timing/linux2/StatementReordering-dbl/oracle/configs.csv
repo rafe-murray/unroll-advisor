@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,128374,c34af3f601eeae32b4dd388d49801ab993c66ae28dc11070c27f21ff2a571037,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/decisions/U1.txt,oracle/bin/U1,128006,4fadf1e6bc9abb1450a1f7a61749e3af6fa84269d3c1b54283703645c036c32c,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/decisions/U2.txt,oracle/bin/U2,128166,1b999f547043d373c1c35f721203b827605c4fba6b9cd840bca7c41a694582dc,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/decisions/U4.txt,oracle/bin/U4,128470,ac53a6e456caa9b739d2b141d40e2a9829a7a61666a49ed4430f4323f011cfc1,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/decisions/U8.txt,oracle/bin/U8,129014,204c4e6d7f6df7ddecc5f365cdb28a40c436e58564c42be1c0ca6a83dde1eddc,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/decisions/U16.txt,oracle/bin/U16,130166,a813707136c3d48197fd0986f3bfd79145252804192ba5f9dbd593b85d2a9a3d,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/decisions-oracle.txt,,128374,c34af3f601eeae32b4dd388d49801ab993c66ae28dc11070c27f21ff2a571037,O3
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/decisions-mca.txt,oracle/bin/decisions-mca,64230,9bf7b9744f259027a3cc416e7aeb4c60f4e610b030f950d9f65bee0c5d8fdf3d,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,86102,b111539c0f9e00665dd6ecac238a3bab3878a6879314e57d28e4075cbe6c9846,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,79990,051a6d5290e8e8427953f34f227f66dc824a5f85fe5b0acb9cdbcfead8317a5b,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/decisions-uica.txt,oracle/bin/decisions-uica,76438,9c8d044b28eed55502bc605893415b27e3ba49b30ba987e6a06b6d82adaeebc4,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,89478,d977b1fa35736c6abb16ab545ab8228b404eafdad7fc4a6de92ce4b354bf30a7,

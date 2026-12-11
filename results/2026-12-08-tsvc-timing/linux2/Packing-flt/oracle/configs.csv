@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,118774,504bfcabfc63419e8ad6b0a865bfc93bab2cc7ebb73e6fe95ee42b583e530824,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/decisions/U1.txt,oracle/bin/U1,118342,bae366346021a747b89ff46287b07063a678d7d8e89be3f7a3114e59376e52e5,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/decisions/U2.txt,oracle/bin/U2,118438,3e62ab9ffc9d4784d7988955cca44db78535cd9879571fc363a6888cfcf89b22,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/decisions/U4.txt,oracle/bin/U4,118726,065e2aa6771616a4356d6e2ca181559292ffbc28fc6e85609572615c66d0e2ce,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/decisions/U8.txt,oracle/bin/U8,119446,139f495beae7b67c57178b552e31789234045e66435c91c7f38d8a35b4d39d22,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/decisions/U16.txt,oracle/bin/U16,120742,e6c499a397da34c374e888ca755dcb5d8330ee50258fdd465056c032df749e6f,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/decisions-oracle.txt,,118774,504bfcabfc63419e8ad6b0a865bfc93bab2cc7ebb73e6fe95ee42b583e530824,O3
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/decisions-mca.txt,oracle/bin/decisions-mca,69414,72350ff95213950d474013ac3514e0ccbf25e88fb89c6099899ddd3f66027811,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,86134,5ebd0c3d3bad585bdda318ae7e93ffe81254de58d6880812f4fab90c5a343a84,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,83446,f7a9bd9053596e2be568abd2b9cf30cc3f1c979b3d2fd417341d2da3e652ec9f,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/decisions-uica.txt,oracle/bin/decisions-uica,78950,95d2b4b46ec9cd821e01cd9061aea7ff708a1085d9a3b81c079456c9e50578c2,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,91782,53e28020949daa1e7767632d757ed1aa14f6e959bebde4cf6abdbe7d3e065178,

@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,124982,8badccbf23bb6afa6c96d3854222ff96796a8687d4233e4b654a94a762d37496,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/decisions/U1.txt,oracle/bin/U1,123238,5066effb6890ad2d5bd6f4a90cd0308ddedf8a16957453d8593d1c9f8dda5ca6,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/decisions/U2.txt,oracle/bin/U2,123910,a661d8f2cb5ad4afeda5552a00a7324930ec3356c49bfdfaa968834f0ed35a3b,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/decisions/U4.txt,oracle/bin/U4,124902,caa9dea104ca81bbcc7a9879076a6d11c5b0b081ba83bd8da0a180870213fc47,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/decisions/U8.txt,oracle/bin/U8,127110,a4eb526b3c2d814b748b964eefa4b95e26e6f1130e51ecb93087a71b334a3fb8,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/decisions/U16.txt,oracle/bin/U16,130614,118af090817b58782110492a3dec106db685c6169223e25e653faed5f83c65de,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/decisions-oracle.txt,,124982,8badccbf23bb6afa6c96d3854222ff96796a8687d4233e4b654a94a762d37496,O3
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/decisions-mca.txt,oracle/bin/decisions-mca,74374,2ef7eedaf2b65ae23d243818c597c11576b639d33b02f10faae022c3808d2666,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,92470,a2ff1b418a2bd8b86a901318927da8119f2b793f67724d1dbc06c6582767986f,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,88918,5866161bb581984584b2b75f779fe87b56e008b4bf874449394f9e93cefadaa5,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/decisions-uica.txt,oracle/bin/decisions-uica,88502,3003035127bfbe6ed6e17d4bd6d2a113aa2d5f4964fc529f408669eedad49990,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,98342,7d252b75079839c95deffd3e4c3e2ea885e6366d571b693c4dd9870d735be808,

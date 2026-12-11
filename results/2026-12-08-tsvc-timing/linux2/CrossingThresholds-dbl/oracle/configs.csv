@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,133446,8a813ef47df691415c5a68a2040d0dcd70a2604060626613c129ce95f0826882,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/decisions/U1.txt,oracle/bin/U1,131142,a320136ec28d507f71aff0f3033e78f83c1b0d2b603410a59d5b446aa275f82f,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/decisions/U2.txt,oracle/bin/U2,131590,e00f425f1f08a6b255b348d6fcac905ce965b2a49ebf60e0e928af2cf75bee9c,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/decisions/U4.txt,oracle/bin/U4,132470,c27b8feb20cd504c2f6e039a40835708ef1dbe3b6243db7ef6406cd99c9b9451,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/decisions/U8.txt,oracle/bin/U8,134582,ac7e6bc72ec9f2038efe8708a69986783cbf9aa95a19d09f62007cb042543aa5,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/decisions/U16.txt,oracle/bin/U16,139446,6e2b246e007226ffea0dad4bf6e70fc852735d3f37f09d914143c9b914405d31,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,134134,fde5eae8eec304f28b0429392cf9cb3d84510e0ce9847ef37f4bc26a934f336e,
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/decisions-mca.txt,oracle/bin/decisions-mca,67622,3dfb03fa89d4f6673bd9e733cade00d5146dc693f1f7f0ae64f663df2d9495eb,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,91686,22fc8d8e1bab5c5682e3a52b80deea711edc4b7ba41d9d09d52ddd8513a49d85,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,84950,c96c863461a0ea3a598672644b836e4de997d06d3e1f8eb467670dbe09d5288c,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/decisions-uica.txt,oracle/bin/decisions-uica,79990,608c632415b0dce9f4ced2fad61079f0ade4c938ca5feca7c6e74f52999b4753,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,93798,4d043b5251cc58ff9f5afa10b6a581fe3d13982f3d4b8a1616071fabcd5683ad,
