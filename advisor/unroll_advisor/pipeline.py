@@ -44,6 +44,24 @@ class Benchmark:
         )
 
     @classmethod
+    def tsvc(cls, root: Path, program: str) -> "Benchmark":
+        """A TSVC program from llvm-test-suite's MultiSource/Benchmarks/TSVC,
+        built as the suite builds it (tsc.c and dummy.c as separate TUs, C99,
+        -lm), plus the per-test timer from harness/tsvc_clock.c."""
+        pdir = root.resolve() / program
+        if not (pdir / "tsc.c").exists():
+            raise SystemExit(f"no {program}/tsc.c under {root}")
+        clock = Path(__file__).resolve().parent.parent / "harness" / "tsvc_clock.c"
+        return cls(
+            name=program,
+            srcs=[str(pdir / "tsc.c")],
+            extra=[str(pdir / "dummy.c"), str(clock)],
+            # Same flags for sweep and build: the timer calls are in the tests.
+            cflags=["-std=c99", "-DUSE_CLOCK", "-Dclock=ua_tsvc_clock"],
+            ldflags=["-lm"],
+        )
+
+    @classmethod
     def from_args(cls, srcs, extra, cflags, ldflags) -> "Benchmark":
         return cls(name=Path(srcs[0]).stem, srcs=[str(Path(s).resolve()) for s in srcs],
                    extra=[str(Path(s).resolve()) for s in extra],

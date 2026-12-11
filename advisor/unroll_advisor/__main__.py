@@ -1,11 +1,11 @@
-"""Command line: python3 -m unroll_advisor {sweep,decide,build,run,coverage,oracle,tau,agree} ..."""
+"""Command line: python3 -m unroll_advisor {sweep,decide,build,run,coverage,oracle,tau,agree,tsvc} ..."""
 
 from __future__ import annotations
 
 import argparse
 from pathlib import Path
 
-from . import advisor, agreement, coverage, kendall, oracle
+from . import advisor, agreement, coverage, kendall, oracle, tsvc
 from .pipeline import Benchmark, Config
 from .toolchain import DEFAULT_PLUGIN, Toolchain, default_llvm_bin
 
@@ -22,10 +22,13 @@ def main() -> None:
         sp.add_argument("--polybench", type=Path, help="PolyBench/C root")
         sp.add_argument("--kernel", help="PolyBench kernel, e.g. gemm")
         sp.add_argument("--dataset", default="LARGE")
+        sp.add_argument("--tsvc", type=Path, help="llvm-test-suite's MultiSource/Benchmarks/TSVC")
+        sp.add_argument("--program", help="TSVC program, e.g. Searching-dbl")
         sp.add_argument("--src", nargs="+", help="advised sources (instead of --polybench)")
         sp.add_argument("--extra", nargs="*", default=[], help="support sources, plain -O3")
         sp.add_argument("--cflags", default="")
         sp.add_argument("--ldflags", default="")
+        sp.add_argument("--name", help="benchmark name (default: --kernel, or the first --src's stem)")
         sp.add_argument("--target", default="x86_64-unknown-linux-gnu")
         sp.add_argument("--mcpu", default="cascadelake")
         sp.add_argument("--factors", default="1,2,4,8,16")
@@ -87,6 +90,23 @@ def main() -> None:
     add_decide_args(a, out_positional=False)
     a.add_argument("--functions", default="", help="regex for the loops' functions (default: all)")
     a.add_argument("--csv", type=Path, help="also write one row per loop here")
+    t = sub.add_parser("tsvc", help="time each TSVC test at each U (after a --tsvc sweep)")
+    tsub = t.add_subparsers(dest="tcmd", required=True)
+    tb = tsub.add_parser("build", help="O3 and U1..U16 (every kernel loop at U)")
+    tb.add_argument("--decisions", nargs="*", default=[], type=Path,
+                    help="also build these decisions files (e.g. an advisor's) as configs")
+    tsub.add_parser("check", help="compare every config's output with the reference output")
+    tt = tsub.add_parser("time", help="interleaved, pinned timing runs; resumable")
+    tt.add_argument("--rounds", type=int, default=30)
+    tt.add_argument("--cpu", type=int, default=3, help="taskset core; -1 to not pin")
+    tt.add_argument("--only", help="regex: time only matching configs")
+    tr = tsub.add_parser("report", help="per-test medians and CIs, decisions-oracle.txt")
+    tr.add_argument("--max-load", type=float, help="drop runs taken above this load average")
+    for sp in (tb, tsub.choices["check"], tt, tr):
+        sp.add_argument("out", type=Path)
+    for sp in (tt, tr):
+        sp.add_argument("--runs", default="runs.csv", help="runs file in <out>/oracle/")
+        sp.add_argument("--seed", type=int, default=578)
     args = p.parse_args()
 
     def toolchain(target: str, mcpu: str) -> Toolchain:
@@ -100,10 +120,16 @@ def main() -> None:
             if not args.kernel:
                 p.error("--polybench needs --kernel")
             bench = Benchmark.polybench(args.polybench, args.kernel, args.dataset)
+        elif args.tsvc:
+            if not args.program:
+                p.error("--tsvc needs --program")
+            bench = Benchmark.tsvc(args.tsvc, args.program)
         elif args.src:
             bench = Benchmark.from_args(args.src, args.extra, args.cflags, args.ldflags)
         else:
-            p.error("give --polybench/--kernel or --src")
+            p.error("give --polybench/--kernel, --tsvc/--program or --src")
+        if args.name:
+            bench.name = args.name
         cfg = Config(bench, args.target, args.mcpu,
                      [int(u) for u in args.factors.split(",")])
         tc = toolchain(cfg.target, cfg.mcpu)
@@ -128,6 +154,18 @@ def main() -> None:
                                    args.max_combos))
             else:
                 print(oracle.check(tc, cfg, out))
+    elif args.cmd == "tsvc":
+        out = args.out.resolve()
+        cfg = Config.load(out)
+        if args.tcmd == "time":
+            print(tsvc.time_configs(cfg, out, args.rounds, None if args.cpu < 0 else args.cpu,
+                                    args.seed, args.only, args.runs))
+        elif args.tcmd == "report":
+            print(tsvc.report(cfg, out, args.runs, args.max_load, args.seed))
+        elif args.tcmd == "check":
+            print(tsvc.check(cfg, out))
+        else:
+            print(tsvc.build(toolchain(cfg.target, cfg.mcpu), cfg, out, args.decisions))
     elif args.cmd == "coverage":
         if not args.csv and len(args.outs) > 1:
             p.error("give --csv for several sweeps")

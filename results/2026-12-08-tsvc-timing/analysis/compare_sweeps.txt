@@ -1,0 +1,6 @@
+programs with the same loops.json: 36; rows in one run only: 0
+mca          rows  5318  status changed    0  cycles changed   15  bytes changed  422  decisions changed   2 of 900
+ithemal      rows  5318  status changed    0  cycles changed  543  bytes changed  422  decisions changed   6 of 490
+ithemal-147  rows  5318  status changed    5  cycles changed  334  bytes changed  422  decisions changed  14 of 486
+uica         rows  5318  status changed    0  cycles changed  203  bytes changed  422  decisions changed   8 of 846
+uica-skl     rows  5318  status changed    0  cycles changed  178  bytes changed  422  decisions changed   6 of 478

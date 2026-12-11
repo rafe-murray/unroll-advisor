@@ -1,0 +1,16 @@
+model,scope,decided,same_as_O3,U1,U2,U4,U8,U16
+mca,kernel,322,68,225,39,16,14,28
+mca,harness,578,108,488,18,0,18,54
+mca,all,900,176,713,57,16,32,82
+ithemal,kernel,236,3,3,0,9,12,212
+ithemal,harness,254,50,18,90,36,36,74
+ithemal,all,490,53,21,90,45,48,286
+ithemal-147,kernel,233,46,118,45,37,21,12
+ithemal-147,harness,254,58,20,90,108,0,36
+ithemal-147,all,487,104,138,135,145,21,48
+uica,kernel,304,44,135,39,29,31,70
+uica,harness,542,36,362,90,54,0,36
+uica,all,846,80,497,129,83,31,106
+uica-skl,kernel,224,25,118,26,12,18,50
+uica-skl,harness,254,0,182,36,36,0,0
+uica-skl,all,478,25,300,62,48,18,50

@@ -105,7 +105,7 @@ python3 -m unroll_advisor run --polybench /tmp/rmurra04/polybench-c-4.2.1-beta \
     --kernel gemm -o out/gemm -e out/gemm/gemm_mca
 python3 -m unroll_advisor build out/gemm -e out/gemm/gemm_o3   # driver's own -O3
 
-# The same steps one at a time; any C sources work.
+# The same steps one at a time; any C sources work (--name sets the benchmark name).
 python3 -m unroll_advisor sweep --src tests/loops.c -o out/loops
 python3 -m unroll_advisor decide out/loops --model mca --lambda 0.01
 python3 -m unroll_advisor build out/loops --decisions out/loops/decisions-mca-l0.01.txt -e out/loops/exe
@@ -127,6 +127,7 @@ Files written to the output directory:
 | `predictions.csv` | per loop, variant, instance and model: role, applied factor, pre-unroll step, source iterations and trips, cycles per iteration and per source iteration, the weighted cost and coverage (main rows), instructions, bytes, block count, the instructions and bytes with jumps stripped (`bhive_insts`, `bhive_bytes`: the block as BHive measures it), EVEX-encoded instructions (`evex`), cross-checks, status (`ok`, `absent` = no main instance left, `fully-unrolled`, `not-in-asm`, `unscored` = outside the model's coverage, `out-of-range` = left out by design) |
 | `coverage.csv` | from `coverage`: per model and BHive size class, bodies scored, unscored with and without EVEX, out of range, and saturated |
 | `timings.csv` | `opt`/`llc` time per variant |
+| `model_timings.csv` | seconds each model took to score the sweep's bodies (`ithemal-147` reuses `ithemal`'s cache) |
 | `decisions-*.txt` | the advisor's U* per loop |
 
 `applied_U` is the factor retag measured, so the `O3` variant's main rows give
@@ -313,6 +314,52 @@ python3 -m unroll_advisor tau ../results/2026-11-30-polybench-9c0cc32/*/   # com
   `decide`'s U* (λ = 0) is the U that measured fastest.
 - With 5 factors, each loop has only 10 pairs, so a loop's τ can only take a
   few values and is noisy where the timing CIs overlap.
+
+## TSVC
+
+`--tsvc <llvm-test-suite>/MultiSource/Benchmarks/TSVC --program <name>` sweeps
+one of TSVC's 36 programs (18 categories × `-dbl`/`-flt`) as `llvm-test-suite`
+builds it: `tsc.c` advised, `dummy.c` compiled separately, C99, `-lm`.
+
+- **Timer.** `llvm-test-suite` disables TSVC's timer (`clock()` is 0 unless
+  `USE_CLOCK`), and with `USE_CLOCK` each test's time prints as `%.2f` of
+  `clock() / 1e6`, 10 ms resolution. `--tsvc` adds `-DUSE_CLOCK
+  -Dclock=ua_tsvc_clock` and `harness/tsvc_clock.c`, which returns
+  `CLOCK_MONOTONIC` nanoseconds, so the same `printf` gives each test's wall
+  time in ms with 10 µs resolution. `tsc.inc` is not modified. The sweep uses
+  the same flags, so the advisors see the code that is timed.
+- **Per-test timing.** A program runs its category's tests in turn and prints
+  one time per test, and each test function holds its loop(s). So one
+  executable with every kernel loop at U gives every test's time at U, and
+  the per-loop oracle needs O3 plus U1…U16 per program, not one executable
+  per (loop, U). A test with several innermost loops has them all at the same
+  U. Kernel loops are the ones in test functions; the harness (`set1d`,
+  `check`, `init`, `main`, …) runs outside the timed region and keeps `-O3`'s
+  choice.
+
+```sh
+TS=<llvm-test-suite>/MultiSource/Benchmarks/TSVC
+python3 -m unroll_advisor sweep --tsvc $TS --program Searching-dbl -o out/Searching-dbl
+python3 -m unroll_advisor tsvc build  out/Searching-dbl   # O3, U1..U16 (+ --decisions ...)
+python3 -m unroll_advisor tsvc check  out/Searching-dbl   # RUN_OPTIONS vs .reference_output
+python3 -m unroll_advisor tsvc time   out/Searching-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+python3 -m unroll_advisor tsvc report out/Searching-dbl   # -> decisions-oracle.txt
+```
+
+- **`check`** runs each distinct executable with the program's `RUN_OPTIONS`
+  (from its `CMakeLists.txt`) and compares the output, with the time column
+  zeroed and `exit <code>` appended, with its `.reference_output`: token by
+  token, numbers by value, as `llvm-test-suite`'s `fpcmp` does at TSVC's
+  tolerance of 0 (glibc prints `%G` as `7.4503E+07`, the reference
+  `7.4503e+07`).
+- **`time`** runs at `RUN_OPTIONS` too, interleaved and resumable like
+  `oracle time`, with one row per (round, config, test).
+- **`report`** gives each (config, test) its median and ratio to O3 with a
+  95% bootstrap CI. Each config's `total` row is the program's total over
+  its tests, run by run, with a CI, plus the geometric mean of the per-test
+  ratios. From `runs.csv`, each test's fastest U goes into
+  `decisions-oracle.txt` for all of the test's loops when its whole CI is
+  below 1. Other sessions (`--runs runs-final.csv`) only compare configs.
 
 ## Adding a model
 
