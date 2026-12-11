@@ -145,6 +145,12 @@ python3 -m unroll_advisor agree ../results/2026-11-30-polybench-9c0cc32/*/ \
     --model mca [--lambda 0.01] [--functions '^kernel_'] [--csv agree.csv]
 ```
 
+`--o3-from <root>` takes `-O3`'s factors from `<root>/<bench>/predictions.csv`
+instead, e.g. from the linux2 sweep whose executables were timed when the
+decisions came from a Mac sweep. `tau --timings <root>` likewise reads
+`<root>/<bench>/summary.csv`. Both exit unless the two `loops.json` name the
+same loops.
+
 ## Ithemal
 
 `--models mca,ithemal` also scores every body with Ithemal's BHive-trained
@@ -305,6 +311,8 @@ the measurement is the median time of `L<loop>-U<U>` in `summary.csv`.
 ```sh
 python3 -m unroll_advisor tau out/gemm [--model mca] [--csv tau.csv]
 python3 -m unroll_advisor tau ../results/2026-11-30-polybench-9c0cc32/*/   # committed results work too
+python3 -m unroll_advisor tau ../results/2026-12-03-uica-suite/suite/*/ --model uica \
+    --timings ../results/2026-11-30-polybench-9c0cc32   # Mac predictions, linux2 timings
 ```
 
 - **τ-b.** It corrects for ties. When a model predicts the same cost at every

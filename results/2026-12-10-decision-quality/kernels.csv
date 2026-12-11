@@ -1,0 +1,269 @@
+session,kernel,model,r_adv,ci_lo,ci_hi,r_oracle,oracle_ci_hi,oracle_config,oracle_dir,headroom,headroom_status
+lambda,2mm,mca,1.2751,0.8807,1.5529,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,2mm,ithemal,0.8501,0.6280,1.2372,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,2mm,ithemal-147,0.8214,0.6031,1.4761,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,2mm,uica,0.8214,0.6218,1.4629,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,2mm,uica-skl,0.8214,0.6054,1.4761,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,3mm,mca,1.0114,0.7747,1.2006,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,3mm,ithemal,0.9606,0.7403,1.1414,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,3mm,ithemal-147,0.9196,0.7304,1.1098,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,3mm,uica,0.9196,0.7375,1.1151,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,3mm,uica-skl,0.9196,0.7304,1.1156,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,adi,mca,1.0333,0.9413,1.1059,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,adi,ithemal,1.1101,0.9822,1.1894,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,adi,ithemal-147,1.0358,0.9367,1.1442,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,adi,uica,1.0296,0.9329,1.1462,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,adi,uica-skl,1.0296,0.9341,1.1576,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,atax,mca,1.0169,0.9442,1.0993,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,atax,ithemal,1.0025,0.9201,1.1075,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,atax,ithemal-147,0.9895,0.9036,1.0487,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,atax,uica,0.9895,0.9162,1.0457,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,atax,uica-skl,1.0134,0.9381,1.0693,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,bicg,mca,0.9972,0.9612,1.0098,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,bicg,ithemal,0.9992,0.9675,1.0436,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,bicg,ithemal-147,1.0132,0.9715,1.0419,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,bicg,uica,1.0072,0.9799,1.0670,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,bicg,uica-skl,1.0127,0.9777,1.0323,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,cholesky,mca,1.0393,0.6498,1.6250,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,-0.805,defined
+lambda,cholesky,ithemal,1.0186,0.6192,1.6234,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,-0.381,defined
+lambda,cholesky,ithemal-147,1.0015,0.6354,1.5126,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,-0.031,defined
+lambda,cholesky,uica,1.0079,0.6111,1.4734,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,-0.162,defined
+lambda,cholesky,uica-skl,0.9851,0.6160,1.7339,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,0.305,defined
+lambda,correlation,mca,0.9765,0.9280,1.0156,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,correlation,ithemal,1.0159,0.9549,1.0763,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,correlation,ithemal-147,1.0137,0.9574,1.0840,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,correlation,uica,1.0637,0.9743,1.1864,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,correlation,uica-skl,1.0637,0.9755,1.1883,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,covariance,mca,1.0106,0.8942,1.0603,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,covariance,ithemal,0.9555,0.8882,1.0148,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,covariance,ithemal-147,1.0598,0.9152,1.1888,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,covariance,uica,1.0057,0.9092,1.0594,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,covariance,uica-skl,1.0057,0.9160,1.0608,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,deriche,mca,0.9973,0.9421,1.0309,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,0.062,defined
+lambda,deriche,ithemal,0.9968,0.9351,2.1723,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,0.074,defined
+lambda,deriche,ithemal-147,0.9860,0.9345,3.1026,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,0.323,defined
+lambda,deriche,uica,0.9504,0.8954,2.5424,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,1.145,defined
+lambda,deriche,uica-skl,0.9571,0.8979,0.9906,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,0.991,defined
+lambda,doitgen,mca,1.0203,0.9351,1.7447,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,-1.586,defined
+lambda,doitgen,ithemal,1.6048,0.9756,2.4989,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,-47.250,defined
+lambda,doitgen,ithemal-147,0.9962,0.9075,1.0443,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,0.297,defined
+lambda,doitgen,uica,1.0154,0.9287,1.0461,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,-1.203,defined
+lambda,doitgen,uica-skl,1.0154,0.9244,1.0456,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,-1.203,defined
+lambda,durbin,mca,1.0034,0.8980,1.2010,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,durbin,ithemal,0.9830,0.8849,1.1752,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,durbin,ithemal-147,1.0119,0.9130,1.5196,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,durbin,uica,0.9745,0.8780,1.1842,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,durbin,uica-skl,0.9782,0.8889,1.2885,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,fdtd-2d,mca,1.0475,0.7494,1.7547,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,fdtd-2d,ithemal,1.6682,0.9848,1.8248,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,fdtd-2d,ithemal-147,1.0447,0.7223,1.4625,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,fdtd-2d,uica,1.0298,0.7064,1.0648,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,fdtd-2d,uica-skl,1.0281,0.7121,1.4417,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,floyd-warshall,mca,0.9601,0.9063,1.0534,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+lambda,floyd-warshall,ithemal,0.9823,0.9214,1.0644,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+lambda,floyd-warshall,ithemal-147,0.9877,0.9165,1.0617,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+lambda,floyd-warshall,uica,0.9877,0.9165,1.0609,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+lambda,floyd-warshall,uica-skl,0.9877,0.9187,1.0572,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+lambda,gemm,mca,1.0202,0.5231,1.6605,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,-1.255,defined
+lambda,gemm,ithemal,1.0217,0.5249,1.0441,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,-1.348,defined
+lambda,gemm,ithemal-147,1.0111,0.9515,3.2655,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,-0.689,defined
+lambda,gemm,uica,1.0111,0.7357,3.2746,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,-0.689,defined
+lambda,gemm,uica-skl,1.0111,0.5172,3.2786,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,-0.689,defined
+lambda,gemver,mca,0.9666,0.9193,1.0795,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gemver,ithemal,0.9730,0.9222,1.0432,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gemver,ithemal-147,0.9668,0.9185,1.0411,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gemver,uica,0.9425,0.8910,1.0460,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gemver,uica-skl,0.9425,0.8948,1.0409,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gesummv,mca,1.0035,0.8711,1.0531,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gesummv,ithemal,1.0075,0.8503,1.0793,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gesummv,ithemal-147,1.0000,0.8613,1.1517,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gesummv,uica,1.0291,0.8811,1.0596,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gesummv,uica-skl,1.0291,0.8907,1.0560,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,gramschmidt,mca,0.9863,0.8791,1.0951,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,0.457,defined
+lambda,gramschmidt,ithemal,0.9897,0.8994,1.1110,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,0.343,defined
+lambda,gramschmidt,ithemal-147,0.9999,0.8881,1.1941,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,0.003,defined
+lambda,gramschmidt,uica,0.9593,0.8665,1.0631,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,1.357,defined
+lambda,gramschmidt,uica-skl,0.9691,0.8763,1.0755,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,1.030,defined
+lambda,heat-3d,mca,0.9843,0.6404,1.6215,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,heat-3d,ithemal,0.8851,0.6280,1.6002,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,heat-3d,ithemal-147,0.8540,0.6174,1.4002,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,heat-3d,uica,0.8865,0.6241,1.3529,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,heat-3d,uica-skl,0.8865,0.6273,1.3524,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,jacobi-1d,mca,1.1882,0.8488,1.3611,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,-3.485,defined
+lambda,jacobi-1d,ithemal,1.0440,0.7750,1.3957,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,-0.815,defined
+lambda,jacobi-1d,ithemal-147,1.1745,0.8320,1.2445,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,-3.231,defined
+lambda,jacobi-1d,uica,1.0334,0.7694,1.1019,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,-0.619,defined
+lambda,jacobi-1d,uica-skl,1.0000,0.7762,1.3043,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,0.000,defined
+lambda,jacobi-2d,mca,0.7921,0.5190,1.5051,0.9472,1.0344,L2-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,jacobi-2d,ithemal,0.6323,0.4705,1.2294,0.9472,1.0344,L2-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,jacobi-2d,uica,0.7151,0.5213,1.4298,0.9472,1.0344,L2-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,jacobi-2d,uica-skl,1.0000,0.5690,1.7575,0.9472,1.0344,L2-U4,2026-11-30-polybench-9c0cc32,,within noise
+lambda,lu,mca,0.9301,0.8270,1.1235,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,0.780,defined
+lambda,lu,ithemal,0.9052,0.7998,1.0875,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,1.058,defined
+lambda,lu,ithemal-147,0.9472,0.8699,1.1389,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,0.589,defined
+lambda,lu,uica,0.8791,0.7839,1.0751,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,1.349,defined
+lambda,lu,uica-skl,0.9283,0.8234,1.0861,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,0.800,defined
+lambda,ludcmp,mca,1.0336,0.9533,1.0849,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,ludcmp,ithemal,1.0923,0.9966,1.1725,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,ludcmp,ithemal-147,1.0971,0.9623,1.1589,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,ludcmp,uica,1.0676,0.9476,1.1469,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,ludcmp,uica-skl,1.0491,0.9371,1.1373,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,mvt,mca,0.9679,0.9383,1.0083,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,mvt,ithemal,0.9741,0.9390,1.0106,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,mvt,ithemal-147,0.9800,0.9304,1.0138,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,mvt,uica,0.9332,0.9154,0.9713,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,mvt,uica-skl,0.9332,0.9143,0.9679,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,nussinov,mca,0.8862,0.7366,1.1062,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,0.681,defined
+lambda,nussinov,ithemal,0.7284,0.6454,0.9711,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,1.625,defined
+lambda,nussinov,ithemal-147,1.0000,0.8525,1.1735,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,0.000,defined
+lambda,nussinov,uica,0.8956,0.7662,1.0805,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,0.625,defined
+lambda,nussinov,uica-skl,0.8769,0.7598,1.0573,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,0.737,defined
+lambda,seidel-2d,mca,1.0072,0.9697,1.0275,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+lambda,seidel-2d,ithemal,1.0008,0.9713,1.0549,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+lambda,seidel-2d,ithemal-147,1.0085,0.9681,1.0335,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+lambda,seidel-2d,uica,1.0114,0.9819,1.0338,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+lambda,seidel-2d,uica-skl,1.0215,0.9890,1.0534,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+lambda,symm,mca,1.1590,0.8705,1.3797,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,symm,ithemal,1.0703,0.8181,1.2585,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,symm,ithemal-147,1.0452,0.7994,1.2623,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,symm,uica,1.0452,0.8083,1.2623,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,symm,uica-skl,1.0452,0.8120,1.2833,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+lambda,syr2k,mca,1.0398,0.9449,1.2182,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,syr2k,ithemal,0.9580,0.8173,1.1458,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,syr2k,ithemal-147,1.0000,0.8298,1.2319,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,syr2k,uica,1.0581,0.9078,1.2802,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,syr2k,uica-skl,1.0000,0.8423,1.2051,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+lambda,syrk,mca,0.9715,0.8361,0.9960,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,syrk,ithemal,1.0120,0.8782,1.2031,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,syrk,ithemal-147,1.0000,0.8671,1.1509,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,syrk,uica,1.0196,0.8868,1.2497,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,syrk,uica-skl,1.0000,0.9204,1.1533,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trisolv,mca,0.9992,0.9749,1.0213,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trisolv,ithemal,1.0052,0.9741,1.0327,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trisolv,ithemal-147,0.9945,0.9687,1.0191,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trisolv,uica,1.0196,0.9820,1.0557,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trisolv,uica-skl,1.0196,0.9804,1.0581,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trmm,mca,0.8213,0.7275,1.2853,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trmm,ithemal,0.8166,0.7216,1.1395,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trmm,ithemal-147,0.8377,0.7308,1.2477,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trmm,uica,0.8377,0.7323,1.2494,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise
+lambda,trmm,uica-skl,0.8377,0.7312,1.2494,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,2mm,mca,0.9632,0.6544,1.2327,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,2mm,ithemal,1.0453,0.6654,1.2309,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,2mm,ithemal-147,0.8379,0.6403,1.1852,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,2mm,oracle,1.0000,0.6904,1.4433,0.9103,1.0482,L4-U2+L5-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,3mm,mca,1.0432,0.8295,1.1728,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,3mm,ithemal,1.0859,0.9605,1.2033,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,3mm,ithemal-147,1.1061,0.9796,1.2277,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,3mm,oracle,1.0000,0.8759,1.1438,0.9456,1.1423,L6-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,adi,mca,0.9730,0.9417,1.0103,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,adi,ithemal,0.9731,0.9451,1.0071,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,adi,ithemal-147,0.9369,0.9120,0.9739,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,adi,oracle,1.0000,0.9704,1.0320,0.9654,1.0119,L2-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,atax,mca,1.0016,0.9815,1.0132,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,atax,ithemal,1.0065,0.9813,1.0245,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,atax,ithemal-147,1.0058,0.9790,1.0271,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,atax,oracle,1.0000,0.9771,1.0223,0.9842,1.0050,L3-U8+L4-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,bicg,mca,0.9981,0.9703,1.0136,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,bicg,ithemal,1.0027,0.9665,1.0455,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,bicg,ithemal-147,0.9916,0.9619,1.0082,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,bicg,oracle,1.0000,0.9685,1.0319,0.9964,1.0134,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,cholesky,mca,1.0003,0.9279,1.0985,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,-0.006,defined
+ithemal,cholesky,ithemal,1.0132,0.9448,1.2823,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,-0.270,defined
+ithemal,cholesky,ithemal-147,1.0168,0.9505,1.1598,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,-0.344,defined
+ithemal,cholesky,oracle,1.0000,0.9324,1.0739,0.9512,0.9975,L5-U2+L6-U2,2026-12-03-polybench-combos-104c9c3,0.000,defined
+ithemal,correlation,mca,0.9639,0.9221,1.0289,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,correlation,ithemal,0.9491,0.9144,1.0052,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,correlation,ithemal-147,0.9491,0.9210,0.9959,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,correlation,oracle,1.0000,0.9586,1.0444,0.9765,1.0165,L4-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,covariance,mca,0.9747,0.9564,1.0184,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,covariance,ithemal,1.0151,0.9800,1.1025,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,covariance,ithemal-147,1.0028,0.9701,1.0463,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,covariance,oracle,1.0000,0.9722,1.0311,0.9829,1.0267,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,deriche,mca,0.9989,0.9813,1.0190,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,0.025,defined
+ithemal,deriche,ithemal,0.9953,0.9794,1.0084,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,0.109,defined
+ithemal,deriche,ithemal-147,0.9841,0.9674,1.0016,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,0.367,defined
+ithemal,deriche,oracle,0.9761,0.9611,0.9863,0.9567,0.9815,L4-U1,2026-11-30-polybench-9c0cc32,0.552,defined
+ithemal,doitgen,mca,1.0132,0.9932,1.0279,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,-1.031,defined
+ithemal,doitgen,ithemal,0.9929,0.9766,1.0075,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,0.555,defined
+ithemal,doitgen,ithemal-147,0.9987,0.9780,1.0281,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,0.102,defined
+ithemal,doitgen,oracle,1.0000,0.9835,1.0177,0.9872,0.9967,L0-U2+L1-U4,2026-12-03-polybench-combos-104c9c3,0.000,defined
+ithemal,durbin,mca,0.9952,0.9744,1.0243,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,durbin,ithemal,1.0237,0.9899,1.0418,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,durbin,ithemal-147,1.0132,0.9934,1.0223,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,durbin,oracle,1.0000,0.9899,1.0111,0.9792,1.0084,L1-U2,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,fdtd-2d,mca,1.0131,0.8612,1.1783,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,fdtd-2d,ithemal,0.9299,0.7900,1.0423,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,fdtd-2d,ithemal-147,0.9692,0.8310,1.1275,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,fdtd-2d,oracle,1.0000,0.8461,1.1820,0.9472,1.0469,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,floyd-warshall,mca,0.9878,0.9707,1.0021,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+ithemal,floyd-warshall,ithemal,0.9802,0.9586,1.0020,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+ithemal,floyd-warshall,ithemal-147,0.9998,0.9842,1.0333,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+ithemal,floyd-warshall,oracle,1.0000,0.9838,1.0168,1.0000,1.0368,L1-U2,2026-11-30-polybench-9c0cc32,,O3 fastest
+ithemal,gemm,mca,1.0036,0.9895,1.0177,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,-0.224,defined
+ithemal,gemm,ithemal,0.9854,0.9715,0.9996,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,0.907,defined
+ithemal,gemm,ithemal-147,0.9970,0.9865,1.0176,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,0.186,defined
+ithemal,gemm,oracle,1.0000,0.9864,1.0127,0.9839,0.9996,L3-U16+L4-U16,2026-12-03-polybench-combos-104c9c3,0.000,defined
+ithemal,gemver,mca,0.9707,0.9496,0.9992,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,gemver,ithemal,0.9697,0.9518,1.0002,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,gemver,ithemal-147,0.9860,0.9606,1.0368,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,gemver,oracle,1.0000,0.9793,1.0209,0.9835,1.0269,L1-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,gesummv,mca,0.9920,0.9820,1.0055,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,gesummv,ithemal,0.9927,0.9800,1.0081,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,gesummv,ithemal-147,1.0000,0.9848,1.0152,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,gesummv,oracle,1.0000,0.9849,1.0159,0.9947,1.0058,L1-U4,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,gramschmidt,mca,1.0076,0.9862,1.0358,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,-0.253,defined
+ithemal,gramschmidt,ithemal,0.9774,0.9495,1.0109,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,0.753,defined
+ithemal,gramschmidt,ithemal-147,0.9905,0.9571,1.0224,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,0.317,defined
+ithemal,gramschmidt,oracle,0.9750,0.9497,1.0043,0.9700,0.9983,L2-U16,2026-11-30-polybench-9c0cc32,0.833,defined
+ithemal,heat-3d,mca,0.9936,0.8726,1.1723,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,heat-3d,ithemal,0.9772,0.8485,1.1337,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,heat-3d,ithemal-147,0.9928,0.8643,1.1628,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,heat-3d,oracle,1.0000,0.8811,1.1401,0.9232,1.0272,L1-U16+L2-U16,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,jacobi-1d,mca,0.9969,0.9508,1.0418,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,0.057,defined
+ithemal,jacobi-1d,ithemal,0.9550,0.9091,0.9984,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,0.833,defined
+ithemal,jacobi-1d,ithemal-147,1.0171,0.9663,1.0481,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,-0.317,defined
+ithemal,jacobi-1d,oracle,0.9814,0.9300,1.0200,0.9460,0.9970,L2-U8,2026-11-30-polybench-9c0cc32,0.344,defined
+ithemal,jacobi-2d,mca,0.9798,0.9457,1.0162,0.9472,1.0344,L2-U4,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,jacobi-2d,ithemal,0.9975,0.9566,1.1830,0.9472,1.0344,L2-U4,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,jacobi-2d,oracle,1.0000,0.9636,1.0374,0.9472,1.0344,L2-U4,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,lu,mca,0.9309,0.8950,0.9690,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,0.771,defined
+ithemal,lu,ithemal,0.9635,0.9144,0.9888,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,0.407,defined
+ithemal,lu,ithemal-147,0.9345,0.8903,0.9570,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,0.731,defined
+ithemal,lu,oracle,0.9211,0.8895,0.9512,0.9104,0.9977,L5-U16+L6-U2,2026-12-03-polybench-combos-104c9c3,0.881,defined
+ithemal,ludcmp,mca,0.9935,0.9233,1.0239,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,ludcmp,ithemal,1.0482,0.9699,1.0836,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,ludcmp,ithemal-147,1.0644,0.9898,1.0917,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,ludcmp,oracle,1.0000,0.9318,1.0729,0.9659,1.0170,L9-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,mvt,mca,0.9873,0.9579,1.0204,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,mvt,ithemal,1.0064,0.9946,1.0384,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,mvt,ithemal-147,0.9882,0.9692,1.0306,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,mvt,oracle,1.0000,0.9753,1.0260,0.9789,1.0156,L1-U2+L2-U1,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,nussinov,mca,0.9863,0.8909,1.0736,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,0.082,defined
+ithemal,nussinov,ithemal,0.9314,0.8431,1.0144,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,0.411,defined
+ithemal,nussinov,ithemal-147,1.0000,0.9166,1.0904,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,0.000,defined
+ithemal,nussinov,oracle,0.9314,0.8479,1.0119,0.8329,0.9120,L2-U16,2026-11-30-polybench-9c0cc32,0.411,defined
+ithemal,seidel-2d,mca,1.0033,0.9252,1.0581,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,seidel-2d,ithemal,0.9997,0.9225,1.0830,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,seidel-2d,ithemal-147,0.9967,0.9181,1.0848,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,seidel-2d,oracle,1.0000,0.9207,1.0857,0.9953,1.0120,L1-U8,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,symm,mca,0.9911,0.8452,1.0592,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,symm,ithemal,1.0296,0.8788,1.2685,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,symm,ithemal-147,1.0165,0.8526,1.1367,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,symm,oracle,1.0000,0.8606,1.1411,0.9723,1.0411,L3-U1,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,syr2k,mca,0.9860,0.9252,1.0437,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,syr2k,ithemal,1.0115,0.9607,1.0696,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,syr2k,ithemal-147,1.0000,0.9329,1.0690,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,syr2k,oracle,1.0000,0.9288,1.0760,0.9482,1.0230,L2-U8+L3-U8,2026-12-03-polybench-combos-104c9c3,,within noise
+ithemal,syrk,mca,0.9919,0.9601,1.0139,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,syrk,ithemal,1.0046,0.9654,1.0333,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,syrk,ithemal-147,1.0000,0.9639,1.0367,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,syrk,oracle,1.0000,0.9646,1.0382,0.9750,1.0037,L3-U16,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,trisolv,mca,1.0178,0.9927,1.0398,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,trisolv,ithemal,1.0135,0.9907,1.0492,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,trisolv,ithemal-147,1.0040,0.9793,1.0286,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,trisolv,oracle,1.0000,0.9785,1.0212,0.9998,1.0136,L1-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,trmm,mca,1.0603,0.9565,1.2305,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,trmm,ithemal,1.0098,0.9511,1.1441,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,trmm,ithemal-147,1.0560,0.9373,1.1850,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise
+ithemal,trmm,oracle,1.0000,0.9388,1.0679,0.9519,1.1547,L2-U2,2026-11-30-polybench-9c0cc32,,within noise

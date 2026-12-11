@@ -13,6 +13,10 @@ one measurement (same_as). With every prediction tied, tau is undefined.
 Over many loops, the pooled tau-b sums concordant and discordant pairs within
 each loop (never across loops, whose times are not comparable) before
 dividing. A loop with n U values contributes n(n-1)/2 pairs.
+
+The predictions and the timings can come from different sweeps of the same
+benchmark (--timings): e.g. a model that only runs on one host, scored there,
+against the oracle timed on another. Their loops.json must match.
 """
 
 from __future__ import annotations
@@ -69,11 +73,12 @@ def models_in(out: Path) -> list:
         return sorted({r["model"] for r in csv.DictReader(f) if r["model"]})
 
 
-def loop_taus(out: Path, model: str) -> list:
-    """One row per loop with both predictions and timings at two or more U."""
+def loop_taus(out: Path, model: str, timings: Path | None = None) -> list:
+    """One row per loop with both predictions and timings at two or more U.
+    The timings are read from <timings>/<bench> if given, else from out."""
     kernel = json.loads((out / "config.json").read_text())["bench"]["name"]
     measured: dict = {}
-    with _summary(out).open() as f:
+    with _summary(advisor.paired(out, timings)).open() as f:
         for r in csv.DictReader(f):
             if r["loop"] and r.get("median_s"):
                 measured[(int(r["loop"]), int(r["U"]))] = float(r["median_s"])
@@ -105,11 +110,12 @@ def pooled(rows: list) -> float | None:
     return tau_b(sum((r["counts"] for r in rows), Counter()))
 
 
-def report(outs: list, models: list | None, csv_path: Path | None) -> list:
+def report(outs: list, models: list | None, csv_path: Path | None,
+           timings: Path | None = None) -> list:
     rows = []
     for out in outs:
         for model in models or models_in(out):
-            rows.extend(loop_taus(out, model))
+            rows.extend(loop_taus(out, model, timings))
     if csv_path:
         with csv_path.open("w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")

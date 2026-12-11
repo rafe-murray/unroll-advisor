@@ -11,6 +11,10 @@ Two extra labels keep every loop in the count:
           choice: no main body was left to score, the model could not score
           every U, or (decisions-oracle) no U beat -O3.
 
+-O3's factors can come from another sweep of the same benchmark (--o3-from),
+e.g. the host whose executables were timed, when the decisions were made on a
+host whose LLVM differs. Their loops.json must match.
+
 Output: a Markdown table on stdout, and with --csv one row per loop.
 """
 
@@ -23,7 +27,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from .advisor import decisions_name
+from .advisor import decisions_name, paired
 
 ABSENT, KEPT = "absent", "kept"
 LOOP_FIELDS = ["bench", "loop", "function", "o3_U", "U_star"]
@@ -55,13 +59,15 @@ def read_decisions(path: Path) -> dict:
     return decisions
 
 
-def loop_pairs(out: Path, decisions_name: str, functions: str) -> list:
-    """One row per loop in <out>/loops.json whose function matches."""
+def loop_pairs(out: Path, decisions_name: str, functions: str,
+               o3_from: Path | None = None) -> list:
+    """One row per loop in <out>/loops.json whose function matches, with -O3's
+    factor from <o3_from>/<bench> if given, else from out."""
     path = out / decisions_name
     if not path.exists():
         sys.exit(f"{path} not found; run decide (or oracle report) first")
     decisions = read_decisions(path)
-    o3 = o3_factors(out)
+    o3 = o3_factors(paired(out, o3_from))
     bench = json.loads((out / "config.json").read_text())["bench"]["name"]
     rows = []
     for l in json.loads((out / "loops.json").read_text()):
@@ -108,8 +114,9 @@ def matrix(rows: list) -> str:
 
 
 def agreement(outs: list, model: str, lam: float, functions: str,
-              csv_path: Path | None) -> str:
-    rows = [r for out in outs for r in loop_pairs(out, decisions_name(model, lam), functions)]
+              csv_path: Path | None, o3_from: Path | None = None) -> str:
+    rows = [r for out in outs
+            for r in loop_pairs(out, decisions_name(model, lam), functions, o3_from)]
     if not rows:
         sys.exit("no loops matched; check --functions")
     if csv_path:

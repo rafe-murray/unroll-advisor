@@ -240,6 +240,27 @@ def decisions_name(model: str, lam: float) -> str:
     return f"decisions-{model}" + (f"-l{lam:g}" if lam else "") + ".txt"
 
 
+def _loop_keys(out: Path) -> list:
+    # Source paths differ between hosts, so compare the basename only.
+    return [(l["id"], l["function"], Path(l["loc"]["file"]).name, l["loc"]["line"], l["blocks"])
+            for l in json.loads((out / "loops.json").read_text())]
+
+
+def paired(out: Path, root: Path | None) -> Path:
+    """<root>/<bench of out>, the same benchmark swept elsewhere (another host's
+    sweep, or its oracle timings), or out itself if root is None. Exits unless
+    both loops.json name the same loops, so loop IDs mean the same in both."""
+    if root is None:
+        return out
+    bench = json.loads((out / "config.json").read_text())["bench"]["name"]
+    other = root / bench
+    if not (other / "loops.json").exists():
+        sys.exit(f"{other}/loops.json not found")
+    if _loop_keys(out) != _loop_keys(other):
+        sys.exit(f"{out} and {other} have different loops.json")
+    return other
+
+
 def scored_rows(out: Path, model: str) -> tuple:
     """The model's main-body rows per loop, one per candidate U; -O3's applied
     factor per loop; the loops the model could not score at some U; and, per
