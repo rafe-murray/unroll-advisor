@@ -1,0 +1,12 @@
+config,loop,U,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,oracle/bin/O3,3208,7fafda5c6e249eb9661d1b98ddf4900b46c35569a864a00b427b5ee0e53856a9,
+nounroll,,,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/decisions/nounroll.txt,oracle/bin/nounroll,2872,6e3b7236c1e65004572661e902e8657170d8d1d7bd3527a1410ae4b3402bf049,
+L3-U1,3,1,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/decisions/L3-U1.txt,oracle/bin/L3-U1,3080,2e6074d64295cd1c0c885749b0997d8afae9736d4662818d6a5d4d9e4f6fe790,
+L3-U2,3,2,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/decisions/L3-U2.txt,,3208,7fafda5c6e249eb9661d1b98ddf4900b46c35569a864a00b427b5ee0e53856a9,O3
+L3-U4,3,4,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/decisions/L3-U4.txt,oracle/bin/L3-U4,3352,d9c24a516f6f83d2686eb83188953e522c4efb7f9d3ae023e39c9869cfb3034d,
+L3-U8,3,8,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/decisions/L3-U8.txt,oracle/bin/L3-U8,3544,e55299677d1f0650599e1dac12f5dbc4da02efa84dc4b39a96324ef53d75d0c9,
+L3-U16,3,16,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/oracle/decisions/L3-U16.txt,oracle/bin/L3-U16,3960,3f494dd77931987fb2e4099924f665d0f19f51bc6ddc81f9d79d874139823221,
+decisions-mca,,,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/decisions-mca.txt,oracle/bin/decisions-mca,3144,43df876f6596c0bbf9cf21854d127586df118df6f17198c5aef3bef38ae519de,
+decisions-oracle,,,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/decisions-oracle.txt,,3208,7fafda5c6e249eb9661d1b98ddf4900b46c35569a864a00b427b5ee0e53856a9,O3
+decisions-ithemal,,,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/decisions-ithemal.txt,,3960,3f494dd77931987fb2e4099924f665d0f19f51bc6ddc81f9d79d874139823221,L3-U16
+decisions-ithemal-147,,,/tmp/rmurra04/proj-ithemal-suite/advisor/out/symm/decisions-ithemal-147.txt,,3080,2e6074d64295cd1c0c885749b0997d8afae9736d4662818d6a5d4d9e4f6fe790,L3-U1
