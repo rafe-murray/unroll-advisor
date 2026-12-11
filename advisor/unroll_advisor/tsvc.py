@@ -223,7 +223,9 @@ def report(cfg: Config, out: Path, runs_name: str, max_load: float | None, seed:
 
     def ratio_row(base: dict, test: str, xs: list, o3: list) -> dict:
         row = {**base, "test": test, "n": len(xs)}
-        if xs and o3:
+        # A test can do no work at RUN_OPTIONS: s176 runs 4*(ntimes/LEN) = 0
+        # outer iterations at Symbolics' ntimes of 9090, and prints 0.00.
+        if xs and o3 and min(o3) > 0:
             lo, hi = _bootstrap_ratio(xs, o3, rng)
             med = statistics.median(xs)
             row.update(median_s=f"{med:.6f}", ratio_to_O3=f"{med / statistics.median(o3):.4f}",
