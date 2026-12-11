@@ -66,6 +66,8 @@ def main() -> None:
     ob.add_argument("--max-combos", type=int, default=64,
                     help="time every combination of U across a function's loops when there "
                     "are at most this many (default 64); 0 for the per-loop oracle only")
+    ob.add_argument("--no-sweep", action="store_true",
+                    help="build only O3, nounroll and the --decisions files (e.g. a lambda sweep)")
     osub.add_parser("check", help="compare every config's output with -O0 (PolyBench, MEDIUM)")
     ot = osub.add_parser("time", help="interleaved, pinned timing runs; resumable")
     ot.add_argument("--rounds", type=int, default=30)
@@ -151,7 +153,7 @@ def main() -> None:
             tc = toolchain(cfg.target, cfg.mcpu)
             if args.ocmd == "build":
                 print(oracle.build(tc, cfg, out, args.functions, args.decisions,
-                                   args.max_combos))
+                                   args.max_combos, not args.no_sweep))
             else:
                 print(oracle.check(tc, cfg, out))
     elif args.cmd == "tsvc":
