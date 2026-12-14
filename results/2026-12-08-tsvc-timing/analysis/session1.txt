@@ -1,0 +1,13 @@
+300 timed tests in 36 programs; untimed: ['Symbolics-dbl/S176', 'Symbolics-flt/S176']
+  U  geomean  faster*  slower*  (of 300 tests; * = whole CI past 1)
+  1    1.026       15       74
+  2    1.000       31       41
+  4    0.989       44       26
+  8    0.989       54       34
+ 16    0.986       60       31
+
+oracle: 93 of 300 tests have a U beating -O3 with the whole CI below 1
+  their best ratio: min 0.616, median 0.955, max 0.995; best U: U1: 8, U2: 11, U4: 11, U8: 23, U16: 40
+  geomean over all tests, taking the oracle's ratio where significant and 1 elsewhere: 0.973
+  largest wins: InductionVariable-flt/S122 U2 0.616, ControlFlow-dbl/S277 U16 0.629, InductionVariable-dbl/S122 U16 0.676, ControlFlow-flt/S482 U8 0.685, Reductions-dbl/S318 U2 0.713, Symbolics-dbl/S172 U2 0.737, IndirectAddressing-flt/S4114 U8 0.787, ControlFlow-flt/S1161 U16 0.806
+decisions-oracle.txt lines (loops) over the suite: 100

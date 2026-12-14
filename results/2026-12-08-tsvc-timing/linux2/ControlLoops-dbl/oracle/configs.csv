@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,133862,70eb37fdadbecef284e755c71b5d46e044761f999b291fe08c6892ac96bce60f,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/decisions/U1.txt,oracle/bin/U1,132630,f77d0c798ab77af45f39de334bc350019ce3a824a2a012d42d3d33495a84149e,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/decisions/U2.txt,oracle/bin/U2,133814,3d55ae09c53af35f8eb9fe967fb4771e4c7935a6d66bb5ad02b835a1d68ed983,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/decisions/U4.txt,oracle/bin/U4,136150,527dd57240a1af77909fcc8b9cac08803b5392eb21a4b425a2df998ac1670859,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/decisions/U8.txt,oracle/bin/U8,140758,7c61155f68a38a2986c25d90f91cc1ae11a8d9b9d5bf28534df7d3a1bfe47f67,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/decisions/U16.txt,oracle/bin/U16,150054,f4fd1c68d17057cbc195f4207463863149bbf17d18b5c29920f6f8b92a15c39a,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,136694,40d3e9eca7d99d7f067023bacd9e1f9b9959fb3dca42590492d084b15ce4a62c,
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/decisions-mca.txt,oracle/bin/decisions-mca,68198,8f41939aaa7aab38c2de99a018359acd0982b1273a2895edf61f1ab31267542d,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,104486,bcf29ddd52b2e21ac5ed2ef187a43595fa4eae5bd6f97abf846a99366379dffd,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,84918,d0fc3f840d3187dbf1ae24b8fca359e41dbf111e7055fa2fcbe9b992f2f4d27d,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/decisions-uica.txt,oracle/bin/decisions-uica,81734,71fb801cb9c48c5c614c8f77c5e71d208c4e2df187bb9131218d51a312836ca5,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,95142,376468410a72ae3d8cb809fb6dc174d5fc8e2a6e181e614d459eb3a06e7352fe,

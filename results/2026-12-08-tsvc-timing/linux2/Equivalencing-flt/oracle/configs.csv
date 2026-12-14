@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,123238,ff1692fde74426bfae6bbdc55987adb7f2cd03e13a5c7a599e58d4441d998f16,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/decisions/U1.txt,oracle/bin/U1,121974,a9a90ac1c5743917b4098d34e7f30251ecd37695529f922ed10a0e51593317b9,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/decisions/U2.txt,oracle/bin/U2,122646,da2c0cdb4f885f778271741664af1fdee348b304aac0bdad6c2bf92574055420,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/decisions/U4.txt,oracle/bin/U4,123926,c684ded737573867f9fad2c65d5cfe967b7a5713f5bd7735ff805527925b100f,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/decisions/U8.txt,oracle/bin/U8,126550,ca1a4c62aba3e51bf4d8353e9afa0bc9d5eb677e2a13ecbab2f719b828ba96c0,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/decisions/U16.txt,oracle/bin/U16,131670,22061ec02f9592294bb51b08983ecfae3e669b3e6e814fbb6e423fcda4911836,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,127942,e6afa883e000fe66324f92d9fc311491fee24b53ad6743a8f55cb4a1e517f319,
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/decisions-mca.txt,oracle/bin/decisions-mca,72534,6e8d83d42101c831e63fefcb3353bc125eb1ab61d108f7a27d48e8b8be394f24,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,96470,502fd1eb3d1bd41791b7c1ab061b226d31b6c43a4f2311493cafb81aaa634748,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,86998,759359359fe9aee1d8eb0e50226e4a91e0871dedfd78feac34ee3d2662da04e3,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/decisions-uica.txt,oracle/bin/decisions-uica,82406,137a0bcf05657415fb83e4936fdb3502aa6822f08ed55f947fbf61103df2db66,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,95046,9d4e3911cb67caad620790d7b53a7a2ba787cb374a0514b55bf20ccf897c2308,

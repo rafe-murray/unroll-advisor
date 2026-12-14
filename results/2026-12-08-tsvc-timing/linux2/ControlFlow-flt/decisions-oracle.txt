@@ -1,0 +1,14 @@
+# measured oracle: best U per TSVC test (all of its loops) where it beats -O3 (95% bootstrap CI)
+15 16
+16 16
+17 8
+22 16
+24 16
+25 16
+26 16
+27 16
+28 16
+30 8
+31 16
+33 4
+35 8

@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,125494,77a56c0fe52ba102d92498576163b370eac95545463c01f5076dfc296c11cd9e,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/decisions/U1.txt,oracle/bin/U1,124038,398ae9421205f74c6e7b5d9afd059de53a332cf561b0dff7dfc30de22c4c665e,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/decisions/U2.txt,oracle/bin/U2,125590,6d9e91d8e82eff13104b49361acdaf0e6d7fc50901a271fcf053af795eab9e9c,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/decisions/U4.txt,oracle/bin/U4,128822,6f45cc813a8cc23036272870f97aa896b5bb59a06106a5462cf36056e6ebf892,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/decisions/U8.txt,oracle/bin/U8,134630,013f348619d20190b57588f48f5cde548a152aff1afcc694a76e476195b9719e,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/decisions/U16.txt,oracle/bin/U16,145638,9b1fe4327f07f971f001c57a36ce6667c558fe3811caf57444fbe32860957ccf,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,129430,83c92a224a1380124b521239c376a2a34b1c590a8caeb5da154b49f5c3f51bd8,
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/decisions-mca.txt,oracle/bin/decisions-mca,76710,af465bb1f565d179ef10d1ff5cf800105d02e4275bef1038efbd9db633ba8992,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,102726,a37b4f84499afdb6c3fe03b3a9b5b327adfc73084f5e321c2e466438871531fa,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,89206,495e3004d2bb2f185a80db49bfb4ece7d3fbd69cfd5f4ed16574a77cf28253b6,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/decisions-uica.txt,oracle/bin/decisions-uica,87878,999b7cf40d3e662c04c1fac3b1c12bd633ea8f5a5fa00dbe843e7ecc61997f91,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,99846,60dbe5c900a8992a51c4eec504a12cf5d202975ad73ff50e009c57c102c6f957,

@@ -1,0 +1,2546 @@
+++ dirname results/2026-12-08-tsvc-timing/run-linux2.sh
++ cd results/2026-12-08-tsvc-timing/../../advisor
++ export LLVM_BIN=/tmp/rmurra04/LLVM-23.1.4-Linux-X64/bin
++ LLVM_BIN=/tmp/rmurra04/LLVM-23.1.4-Linux-X64/bin
++ TS=../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC
++ DEC=../results/2026-12-08-tsvc-timing/decisions
+++ cd ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC
+++ ls -d ControlFlow-dbl ControlLoops-dbl CrossingThresholds-dbl Equivalencing-dbl Expansion-dbl GlobalDataFlow-dbl IndirectAddressing-dbl InductionVariable-dbl LinearDependence-dbl LoopRerolling-dbl LoopRestructuring-dbl NodeSplitting-dbl Packing-dbl Recurrences-dbl Reductions-dbl Searching-dbl StatementReordering-dbl Symbolics-dbl ControlFlow-flt ControlLoops-flt CrossingThresholds-flt Equivalencing-flt Expansion-flt GlobalDataFlow-flt IndirectAddressing-flt InductionVariable-flt LinearDependence-flt LoopRerolling-flt LoopRestructuring-flt NodeSplitting-flt Packing-flt Recurrences-flt Reductions-flt Searching-flt StatementReordering-flt Symbolics-flt
++ PROGRAMS='ControlFlow-dbl
+ControlFlow-flt
+ControlLoops-dbl
+ControlLoops-flt
+CrossingThresholds-dbl
+CrossingThresholds-flt
+Equivalencing-dbl
+Equivalencing-flt
+Expansion-dbl
+Expansion-flt
+GlobalDataFlow-dbl
+GlobalDataFlow-flt
+IndirectAddressing-dbl
+IndirectAddressing-flt
+InductionVariable-dbl
+InductionVariable-flt
+LinearDependence-dbl
+LinearDependence-flt
+LoopRerolling-dbl
+LoopRerolling-flt
+LoopRestructuring-dbl
+LoopRestructuring-flt
+NodeSplitting-dbl
+NodeSplitting-flt
+Packing-dbl
+Packing-flt
+Recurrences-dbl
+Recurrences-flt
+Reductions-dbl
+Reductions-flt
+Searching-dbl
+Searching-flt
+StatementReordering-dbl
+StatementReordering-flt
+Symbolics-dbl
+Symbolics-flt'
++ MODELS='mca ithemal ithemal-147 uica uica-skl'
++ case $1 in
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlFlow-dbl --models mca -o out/tsvc/ControlFlow-dbl
+ControlFlow-dbl: 38 innermost loops tagged
+out/tsvc/ControlFlow-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/ControlFlow-dbl
+ControlFlow-dbl: 22 kernel loops in 22 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/bin/O3: .text=141558 B  opt=0.60s llc=0.97s link=0.33s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/bin/U1: .text=139782 B  opt=0.63s llc=0.62s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/bin/U2: .text=142422 B  opt=0.58s llc=0.64s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/bin/U4: .text=148166 B  opt=0.57s llc=0.61s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/bin/U8: .text=159782 B  opt=0.63s llc=0.64s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/bin/U16: .text=182870 B  opt=1.31s llc=0.82s link=0.09s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/ControlFlow-dbl
+check: 6/6 configs match ControlFlow-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlFlow-flt --models mca -o out/tsvc/ControlFlow-flt
+ControlFlow-flt: 38 innermost loops tagged
+out/tsvc/ControlFlow-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/ControlFlow-flt
+ControlFlow-flt: 22 kernel loops in 22 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/bin/O3: .text=132406 B  opt=0.59s llc=0.55s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/bin/U1: .text=130518 B  opt=0.60s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/bin/U2: .text=133430 B  opt=0.60s llc=0.59s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/bin/U4: .text=139350 B  opt=0.59s llc=0.62s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/bin/U8: .text=151350 B  opt=0.98s llc=0.94s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/bin/U16: .text=175222 B  opt=0.67s llc=0.71s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/ControlFlow-flt
+check: 6/6 configs match ControlFlow-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlLoops-dbl --models mca -o out/tsvc/ControlLoops-dbl
+ControlLoops-dbl: 30 innermost loops tagged
+out/tsvc/ControlLoops-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/ControlLoops-dbl
+ControlLoops-dbl: 14 kernel loops in 13 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/bin/O3: .text=133862 B  opt=0.57s llc=0.63s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/bin/U1: .text=132630 B  opt=0.52s llc=0.58s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/bin/U2: .text=133814 B  opt=0.56s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/bin/U4: .text=136150 B  opt=0.60s llc=0.91s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/bin/U8: .text=140758 B  opt=0.62s llc=0.70s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/bin/U16: .text=150054 B  opt=0.62s llc=0.63s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/ControlLoops-dbl
+check: 6/6 configs match ControlLoops-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlLoops-flt --models mca -o out/tsvc/ControlLoops-flt
+ControlLoops-flt: 30 innermost loops tagged
+out/tsvc/ControlLoops-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/ControlLoops-flt
+ControlLoops-flt: 14 kernel loops in 13 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/bin/O3: .text=124342 B  opt=0.65s llc=0.60s link=0.47s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/bin/U1: .text=123110 B  opt=0.92s llc=0.66s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/bin/U2: .text=124278 B  opt=0.55s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/bin/U4: .text=126614 B  opt=0.55s llc=0.52s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/bin/U8: .text=131270 B  opt=0.64s llc=0.58s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/bin/U16: .text=140230 B  opt=0.63s llc=0.58s link=0.21s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/ControlLoops-flt
+check: 6/6 configs match ControlLoops-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program CrossingThresholds-dbl --models mca -o out/tsvc/CrossingThresholds-dbl
+CrossingThresholds-dbl: 25 innermost loops tagged
+out/tsvc/CrossingThresholds-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/CrossingThresholds-dbl
+CrossingThresholds-dbl: 9 kernel loops in 8 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/bin/O3: .text=133446 B  opt=0.52s llc=0.55s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/bin/U1: .text=131142 B  opt=0.83s llc=0.84s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/bin/U2: .text=131590 B  opt=0.54s llc=0.58s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/bin/U4: .text=132470 B  opt=0.51s llc=0.54s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/bin/U8: .text=134582 B  opt=0.52s llc=0.56s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/bin/U16: .text=139446 B  opt=0.46s llc=0.61s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/CrossingThresholds-dbl
+check: 6/6 configs match CrossingThresholds-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program CrossingThresholds-flt --models mca -o out/tsvc/CrossingThresholds-flt
+CrossingThresholds-flt: 25 innermost loops tagged
+out/tsvc/CrossingThresholds-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/CrossingThresholds-flt
+CrossingThresholds-flt: 9 kernel loops in 8 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/bin/O3: .text=123302 B  opt=0.54s llc=0.59s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/bin/U1: .text=121686 B  opt=0.50s llc=0.52s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/bin/U2: .text=122502 B  opt=0.55s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/bin/U4: .text=123766 B  opt=0.48s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/bin/U8: .text=126550 B  opt=0.77s llc=0.79s link=0.10s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/bin/U16: .text=131606 B  opt=0.57s llc=0.53s link=0.06s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/CrossingThresholds-flt
+check: 6/6 configs match CrossingThresholds-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Equivalencing-dbl --models mca -o out/tsvc/Equivalencing-dbl
+Equivalencing-dbl: 26 innermost loops tagged
+out/tsvc/Equivalencing-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Equivalencing-dbl
+Equivalencing-dbl: 10 kernel loops in 5 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/bin/O3: .text=132614 B  opt=0.83s llc=0.61s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/bin/U1: .text=131350 B  opt=0.55s llc=0.59s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/bin/U2: .text=132070 B  opt=0.51s llc=0.51s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/bin/U4: .text=133334 B  opt=0.54s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/bin/U8: .text=135878 B  opt=0.52s llc=0.62s link=0.39s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/bin/U16: .text=141094 B  opt=0.83s llc=0.64s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Equivalencing-dbl
+check: 6/6 configs match Equivalencing-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Equivalencing-flt --models mca -o out/tsvc/Equivalencing-flt
+Equivalencing-flt: 26 innermost loops tagged
+out/tsvc/Equivalencing-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Equivalencing-flt
+Equivalencing-flt: 10 kernel loops in 5 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/bin/O3: .text=123238 B  opt=0.61s llc=0.87s link=0.31s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/bin/U1: .text=121974 B  opt=0.51s llc=0.58s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/bin/U2: .text=122646 B  opt=0.50s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/bin/U4: .text=123926 B  opt=0.52s llc=0.58s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/bin/U8: .text=126550 B  opt=0.53s llc=0.54s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/bin/U16: .text=131670 B  opt=0.55s llc=0.93s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Equivalencing-flt
+check: 6/6 configs match Equivalencing-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Expansion-dbl --models mca -o out/tsvc/Expansion-dbl
+Expansion-dbl: 28 innermost loops tagged
+out/tsvc/Expansion-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Expansion-dbl
+Expansion-dbl: 12 kernel loops in 12 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/bin/O3: .text=134694 B  opt=0.58s llc=0.57s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/bin/U1: .text=133734 B  opt=0.50s llc=0.57s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/bin/U2: .text=134838 B  opt=0.55s llc=0.53s link=0.40s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/bin/U4: .text=137238 B  opt=0.95s llc=0.74s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/bin/U8: .text=142054 B  opt=0.57s llc=0.60s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/bin/U16: .text=151670 B  opt=0.55s llc=0.63s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Expansion-dbl
+check: 6/6 configs match Expansion-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Expansion-flt --models mca -o out/tsvc/Expansion-flt
+Expansion-flt: 28 innermost loops tagged
+out/tsvc/Expansion-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Expansion-flt
+Expansion-flt: 12 kernel loops in 12 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/bin/O3: .text=125430 B  opt=0.60s llc=0.65s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/bin/U1: .text=124566 B  opt=0.61s llc=0.55s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/bin/U2: .text=125654 B  opt=0.60s llc=1.02s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/bin/U4: .text=128278 B  opt=0.63s llc=0.57s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/bin/U8: .text=133526 B  opt=0.54s llc=0.70s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/bin/U16: .text=143942 B  opt=0.69s llc=0.62s link=0.06s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Expansion-flt
+check: 6/6 configs match Expansion-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program GlobalDataFlow-dbl --models mca -o out/tsvc/GlobalDataFlow-dbl
+GlobalDataFlow-dbl: 28 innermost loops tagged
+out/tsvc/GlobalDataFlow-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/GlobalDataFlow-dbl
+GlobalDataFlow-dbl: 11 kernel loops in 10 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/bin/O3: .text=135462 B  opt=0.54s llc=0.55s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/bin/U1: .text=133190 B  opt=0.52s llc=0.63s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/bin/U2: .text=134646 B  opt=0.57s llc=0.66s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/bin/U4: .text=137686 B  opt=0.86s llc=0.93s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/bin/U8: .text=143446 B  opt=0.56s llc=0.62s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/bin/U16: .text=154230 B  opt=0.55s llc=0.71s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/GlobalDataFlow-dbl
+check: 6/6 configs match GlobalDataFlow-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program GlobalDataFlow-flt --models mca -o out/tsvc/GlobalDataFlow-flt
+GlobalDataFlow-flt: 28 innermost loops tagged
+out/tsvc/GlobalDataFlow-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/GlobalDataFlow-flt
+GlobalDataFlow-flt: 11 kernel loops in 10 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/bin/O3: .text=125494 B  opt=0.86s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/bin/U1: .text=124038 B  opt=0.60s llc=0.60s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/bin/U2: .text=125590 B  opt=0.60s llc=0.57s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/bin/U4: .text=128822 B  opt=0.60s llc=0.60s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/bin/U8: .text=134630 B  opt=0.57s llc=0.94s link=0.10s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/bin/U16: .text=145638 B  opt=1.10s llc=0.63s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/GlobalDataFlow-flt
+check: 6/6 configs match GlobalDataFlow-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program IndirectAddressing-dbl --models mca -o out/tsvc/IndirectAddressing-dbl
+IndirectAddressing-dbl: 23 innermost loops tagged
+out/tsvc/IndirectAddressing-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/IndirectAddressing-dbl
+IndirectAddressing-dbl: 7 kernel loops in 7 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/bin/O3: .text=130342 B  opt=0.86s llc=0.91s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/bin/U1: .text=129526 B  opt=0.54s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/bin/U2: .text=129846 B  opt=0.53s llc=0.52s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/bin/U4: .text=130358 B  opt=0.52s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/bin/U8: .text=131286 B  opt=0.54s llc=0.59s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/bin/U16: .text=133126 B  opt=0.96s llc=0.94s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/IndirectAddressing-dbl
+check: 6/6 configs match IndirectAddressing-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program IndirectAddressing-flt --models mca -o out/tsvc/IndirectAddressing-flt
+IndirectAddressing-flt: 23 innermost loops tagged
+out/tsvc/IndirectAddressing-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/IndirectAddressing-flt
+IndirectAddressing-flt: 7 kernel loops in 7 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/bin/O3: .text=120710 B  opt=0.52s llc=0.51s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/bin/U1: .text=119910 B  opt=0.52s llc=0.84s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/bin/U2: .text=120230 B  opt=0.79s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/bin/U4: .text=120726 B  opt=0.51s llc=0.51s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/bin/U8: .text=121654 B  opt=0.50s llc=0.50s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/bin/U16: .text=123446 B  opt=0.49s llc=0.54s link=0.06s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/IndirectAddressing-flt
+check: 6/6 configs match IndirectAddressing-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program InductionVariable-dbl --models mca -o out/tsvc/InductionVariable-dbl
+InductionVariable-dbl: 25 innermost loops tagged
+out/tsvc/InductionVariable-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/InductionVariable-dbl
+InductionVariable-dbl: 9 kernel loops in 9 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/bin/O3: .text=132582 B  opt=0.86s llc=0.90s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/bin/U1: .text=131862 B  opt=0.51s llc=0.61s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/bin/U2: .text=132374 B  opt=0.51s llc=0.62s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/bin/U4: .text=134070 B  opt=0.50s llc=0.60s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/bin/U8: .text=137014 B  opt=0.54s llc=0.63s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/bin/U16: .text=143158 B  opt=0.89s llc=0.94s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/InductionVariable-dbl
+check: 6/6 configs match InductionVariable-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program InductionVariable-flt --models mca -o out/tsvc/InductionVariable-flt
+InductionVariable-flt: 25 innermost loops tagged
+out/tsvc/InductionVariable-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/InductionVariable-flt
+InductionVariable-flt: 9 kernel loops in 9 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/bin/O3: .text=124102 B  opt=0.61s llc=0.56s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/bin/U1: .text=122566 B  opt=0.62s llc=0.88s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/bin/U2: .text=123094 B  opt=0.86s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/bin/U4: .text=124806 B  opt=0.65s llc=0.92s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/bin/U8: .text=127894 B  opt=0.56s llc=0.54s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/bin/U16: .text=134230 B  opt=0.56s llc=0.60s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/InductionVariable-flt
+check: 6/6 configs match InductionVariable-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LinearDependence-dbl --models mca -o out/tsvc/LinearDependence-dbl
+LinearDependence-dbl: 30 innermost loops tagged
+out/tsvc/LinearDependence-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/LinearDependence-dbl
+LinearDependence-dbl: 14 kernel loops in 14 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/bin/O3: .text=140022 B  opt=0.52s llc=0.63s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/bin/U1: .text=135574 B  opt=0.54s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/bin/U2: .text=137142 B  opt=0.65s llc=0.72s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/bin/U4: .text=140278 B  opt=0.66s llc=1.46s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/bin/U8: .text=146438 B  opt=0.60s llc=0.66s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/bin/U16: .text=159686 B  opt=0.58s llc=0.69s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/LinearDependence-dbl
+check: 6/6 configs match LinearDependence-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LinearDependence-flt --models mca -o out/tsvc/LinearDependence-flt
+LinearDependence-flt: 30 innermost loops tagged
+out/tsvc/LinearDependence-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/LinearDependence-flt
+LinearDependence-flt: 14 kernel loops in 14 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/bin/O3: .text=128790 B  opt=0.85s llc=0.87s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/bin/U1: .text=125910 B  opt=0.58s llc=0.53s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/bin/U2: .text=127222 B  opt=0.51s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/bin/U4: .text=129910 B  opt=0.54s llc=0.63s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/bin/U8: .text=134646 B  opt=0.55s llc=0.59s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/bin/U16: .text=140790 B  opt=0.84s llc=0.94s link=0.09s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/LinearDependence-flt
+check: 6/6 configs match LinearDependence-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LoopRerolling-dbl --models mca -o out/tsvc/LoopRerolling-dbl
+LoopRerolling-dbl: 20 innermost loops tagged
+out/tsvc/LoopRerolling-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/LoopRerolling-dbl
+LoopRerolling-dbl: 4 kernel loops in 4 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/bin/O3: .text=128966 B  opt=0.59s llc=0.53s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/bin/U1: .text=128758 B  opt=0.57s llc=0.56s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/bin/U2: .text=129382 B  opt=0.45s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/bin/U4: .text=130742 B  opt=0.82s llc=0.86s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/bin/U8: .text=133302 B  opt=0.53s llc=0.56s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/bin/U16: .text=138630 B  opt=0.53s llc=0.63s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/LoopRerolling-dbl
+check: 6/6 configs match LoopRerolling-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LoopRerolling-flt --models mca -o out/tsvc/LoopRerolling-flt
+LoopRerolling-flt: 20 innermost loops tagged
+out/tsvc/LoopRerolling-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/LoopRerolling-flt
+LoopRerolling-flt: 4 kernel loops in 4 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/bin/O3: .text=119878 B  opt=0.55s llc=0.53s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/bin/U1: .text=119222 B  opt=0.51s llc=0.51s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/bin/U2: .text=120006 B  opt=0.50s llc=0.51s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/bin/U4: .text=121702 B  opt=0.49s llc=0.61s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/bin/U8: .text=125110 B  opt=0.52s llc=0.92s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/bin/U16: .text=131606 B  opt=0.93s llc=0.68s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/LoopRerolling-flt
+check: 6/6 configs match LoopRerolling-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LoopRestructuring-dbl --models mca -o out/tsvc/LoopRestructuring-dbl
+LoopRestructuring-dbl: 27 innermost loops tagged
+out/tsvc/LoopRestructuring-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/LoopRestructuring-dbl
+LoopRestructuring-dbl: 11 kernel loops in 9 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/bin/O3: .text=134934 B  opt=0.55s llc=0.63s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/bin/U1: .text=132502 B  opt=0.53s llc=0.59s link=0.39s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/bin/U2: .text=132950 B  opt=0.85s llc=0.60s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/bin/U4: .text=133782 B  opt=0.57s llc=0.60s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/bin/U8: .text=135510 B  opt=0.55s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/bin/U16: .text=139030 B  opt=0.54s llc=0.61s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/LoopRestructuring-dbl
+check: 6/6 configs match LoopRestructuring-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LoopRestructuring-flt --models mca -o out/tsvc/LoopRestructuring-flt
+LoopRestructuring-flt: 27 innermost loops tagged
+out/tsvc/LoopRestructuring-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/LoopRestructuring-flt
+LoopRestructuring-flt: 11 kernel loops in 9 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/bin/O3: .text=124982 B  opt=0.82s llc=0.56s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/bin/U1: .text=123238 B  opt=0.52s llc=0.54s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/bin/U2: .text=123910 B  opt=0.57s llc=0.56s link=0.10s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/bin/U4: .text=124902 B  opt=0.70s llc=0.62s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/bin/U8: .text=127110 B  opt=0.57s llc=0.85s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/bin/U16: .text=130614 B  opt=1.01s llc=0.55s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/LoopRestructuring-flt
+check: 6/6 configs match LoopRestructuring-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program NodeSplitting-dbl --models mca -o out/tsvc/NodeSplitting-dbl
+NodeSplitting-dbl: 22 innermost loops tagged
+out/tsvc/NodeSplitting-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/NodeSplitting-dbl
+NodeSplitting-dbl: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/bin/O3: .text=130630 B  opt=0.53s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/bin/U1: .text=129926 B  opt=0.54s llc=0.62s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/bin/U2: .text=130326 B  opt=0.54s llc=1.14s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/bin/U4: .text=131046 B  opt=0.98s llc=0.62s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/bin/U8: .text=132550 B  opt=0.58s llc=0.59s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/bin/U16: .text=135622 B  opt=0.52s llc=0.66s link=0.06s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/NodeSplitting-dbl
+check: 6/6 configs match NodeSplitting-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program NodeSplitting-flt --models mca -o out/tsvc/NodeSplitting-flt
+NodeSplitting-flt: 22 innermost loops tagged
+out/tsvc/NodeSplitting-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/NodeSplitting-flt
+NodeSplitting-flt: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/bin/O3: .text=121318 B  opt=0.87s llc=0.54s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/bin/U1: .text=120662 B  opt=0.53s llc=0.54s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/bin/U2: .text=121062 B  opt=0.51s llc=0.54s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/bin/U4: .text=121782 B  opt=0.58s llc=0.57s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/bin/U8: .text=123286 B  opt=0.50s llc=0.92s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/bin/U16: .text=126358 B  opt=0.90s llc=0.56s link=0.09s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/NodeSplitting-flt
+check: 6/6 configs match NodeSplitting-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Packing-dbl --models mca -o out/tsvc/Packing-dbl
+Packing-dbl: 19 innermost loops tagged
+out/tsvc/Packing-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Packing-dbl
+Packing-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/bin/O3: .text=128470 B  opt=0.53s llc=0.52s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/bin/U1: .text=128038 B  opt=0.55s llc=0.55s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/bin/U2: .text=128134 B  opt=0.50s llc=0.86s link=0.09s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/bin/U4: .text=128422 B  opt=0.55s llc=0.58s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/bin/U8: .text=129142 B  opt=0.47s llc=0.55s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/bin/U16: .text=130438 B  opt=0.49s llc=0.57s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Packing-dbl
+check: 6/6 configs match Packing-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Packing-flt --models mca -o out/tsvc/Packing-flt
+Packing-flt: 19 innermost loops tagged
+out/tsvc/Packing-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Packing-flt
+Packing-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/bin/O3: .text=118774 B  opt=0.85s llc=0.53s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/bin/U1: .text=118342 B  opt=0.47s llc=0.49s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/bin/U2: .text=118438 B  opt=0.46s llc=0.55s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/bin/U4: .text=118726 B  opt=0.48s llc=0.49s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/bin/U8: .text=119446 B  opt=0.49s llc=0.47s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/bin/U16: .text=120742 B  opt=0.87s llc=0.86s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Packing-flt
+check: 6/6 configs match Packing-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Recurrences-dbl --models mca -o out/tsvc/Recurrences-dbl
+Recurrences-dbl: 19 innermost loops tagged
+out/tsvc/Recurrences-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Recurrences-dbl
+Recurrences-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/bin/O3: .text=128326 B  opt=0.52s llc=0.97s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/bin/U1: .text=127910 B  opt=0.77s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/bin/U2: .text=128054 B  opt=0.53s llc=0.64s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/bin/U4: .text=128278 B  opt=0.54s llc=0.63s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/bin/U8: .text=128694 B  opt=0.50s llc=0.53s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/bin/U16: .text=129510 B  opt=0.53s llc=0.86s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Recurrences-dbl
+check: 6/6 configs match Recurrences-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Recurrences-flt --models mca -o out/tsvc/Recurrences-flt
+Recurrences-flt: 19 innermost loops tagged
+out/tsvc/Recurrences-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Recurrences-flt
+Recurrences-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/bin/O3: .text=118662 B  opt=0.45s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/bin/U1: .text=118246 B  opt=0.49s llc=0.93s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/bin/U2: .text=118374 B  opt=0.83s llc=0.51s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/bin/U4: .text=118614 B  opt=0.49s llc=0.53s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/bin/U8: .text=119014 B  opt=0.52s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/bin/U16: .text=119782 B  opt=0.49s llc=0.49s link=0.06s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Recurrences-flt
+check: 6/6 configs match Recurrences-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Reductions-dbl --models mca -o out/tsvc/Reductions-dbl
+Reductions-dbl: 33 innermost loops tagged
+out/tsvc/Reductions-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Reductions-dbl
+Reductions-dbl: 16 kernel loops in 15 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/bin/O3: .text=134582 B  opt=0.90s llc=0.57s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/bin/U1: .text=133046 B  opt=0.52s llc=0.58s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/bin/U2: .text=133878 B  opt=0.57s llc=0.58s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/bin/U4: .text=135814 B  opt=0.52s llc=0.60s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/bin/U8: .text=139222 B  opt=0.55s llc=1.01s link=0.38s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/bin/U16: .text=146918 B  opt=0.58s llc=0.66s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Reductions-dbl
+check: 6/6 configs match Reductions-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Reductions-flt --models mca -o out/tsvc/Reductions-flt
+Reductions-flt: 33 innermost loops tagged
+out/tsvc/Reductions-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Reductions-flt
+Reductions-flt: 16 kernel loops in 15 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/bin/O3: .text=124966 B  opt=0.52s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/bin/U1: .text=123462 B  opt=0.55s llc=0.50s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/bin/U2: .text=124406 B  opt=0.94s llc=0.81s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/bin/U4: .text=126422 B  opt=0.54s llc=0.53s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/bin/U8: .text=130198 B  opt=0.54s llc=0.53s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/bin/U16: .text=138486 B  opt=0.52s llc=0.57s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Reductions-flt
+check: 6/6 configs match Reductions-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Searching-dbl --models mca -o out/tsvc/Searching-dbl
+Searching-dbl: 18 innermost loops tagged
+out/tsvc/Searching-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Searching-dbl
+Searching-dbl: 2 kernel loops in 2 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/bin/O3: .text=127974 B  opt=0.53s llc=0.57s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/bin/U1: .text=127606 B  opt=0.50s llc=0.53s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/bin/U2: .text=127766 B  opt=0.50s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/bin/U4: .text=128118 B  opt=0.50s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/bin/U8: .text=128710 B  opt=0.79s llc=0.82s link=0.10s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/bin/U16: .text=129574 B  opt=0.54s llc=0.58s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Searching-dbl
+check: 6/6 configs match Searching-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Searching-flt --models mca -o out/tsvc/Searching-flt
+Searching-flt: 18 innermost loops tagged
+out/tsvc/Searching-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Searching-flt
+Searching-flt: 2 kernel loops in 2 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/bin/O3: .text=118262 B  opt=0.51s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/bin/U1: .text=117894 B  opt=0.52s llc=0.50s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/bin/U2: .text=118038 B  opt=0.46s llc=0.51s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/bin/U4: .text=118390 B  opt=0.51s llc=0.48s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/bin/U8: .text=118998 B  opt=0.85s llc=0.84s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/bin/U16: .text=119878 B  opt=0.50s llc=0.51s link=0.07s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Searching-flt
+check: 6/6 configs match Searching-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program StatementReordering-dbl --models mca -o out/tsvc/StatementReordering-dbl
+StatementReordering-dbl: 19 innermost loops tagged
+out/tsvc/StatementReordering-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/StatementReordering-dbl
+StatementReordering-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/bin/O3: .text=128374 B  opt=0.55s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/bin/U1: .text=128006 B  opt=0.48s llc=0.55s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/bin/U2: .text=128166 B  opt=0.90s llc=0.85s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/bin/U4: .text=128470 B  opt=0.50s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/bin/U8: .text=129014 B  opt=0.50s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/bin/U16: .text=130166 B  opt=0.49s llc=0.52s link=0.06s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/StatementReordering-dbl
+check: 6/6 configs match StatementReordering-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program StatementReordering-flt --models mca -o out/tsvc/StatementReordering-flt
+StatementReordering-flt: 19 innermost loops tagged
+out/tsvc/StatementReordering-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/StatementReordering-flt
+StatementReordering-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/bin/O3: .text=118726 B  opt=0.94s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/bin/U1: .text=118390 B  opt=0.56s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/bin/U2: .text=118518 B  opt=0.55s llc=0.54s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/bin/U4: .text=118854 B  opt=0.52s llc=0.50s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/bin/U8: .text=119366 B  opt=0.50s llc=0.50s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/bin/U16: .text=120518 B  opt=0.89s llc=0.57s link=0.09s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/StatementReordering-flt
+check: 6/6 configs match StatementReordering-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Symbolics-dbl --models mca -o out/tsvc/Symbolics-dbl
+Symbolics-dbl: 22 innermost loops tagged
+out/tsvc/Symbolics-dbl/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Symbolics-dbl
+Symbolics-dbl: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/bin/O3: .text=130742 B  opt=0.57s llc=0.99s link=0.36s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/bin/U1: .text=130582 B  opt=0.59s llc=0.64s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/bin/U2: .text=131126 B  opt=0.53s llc=0.63s link=0.06s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/bin/U4: .text=132166 B  opt=0.51s llc=0.58s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/bin/U8: .text=134086 B  opt=0.57s llc=0.59s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/bin/U16: .text=138118 B  opt=1.00s llc=0.96s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Symbolics-dbl
+check: 6/6 configs match Symbolics-dbl.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/check.csv
++ for p in $PROGRAMS
++ python3 -m unroll_advisor sweep --tsvc ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Symbolics-flt --models mca -o out/tsvc/Symbolics-flt
+Symbolics-flt: 22 innermost loops tagged
+out/tsvc/Symbolics-flt/predictions.csv
++ python3 -m unroll_advisor tsvc build out/tsvc/Symbolics-flt
+Symbolics-flt: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/bin/O3: .text=121078 B  opt=0.86s llc=0.61s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/bin/U1: .text=120918 B  opt=0.55s llc=0.53s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/bin/U2: .text=121462 B  opt=0.54s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/bin/U4: .text=122486 B  opt=0.57s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/bin/U8: .text=124438 B  opt=0.57s llc=0.88s link=0.08s
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/bin/U16: .text=128374 B  opt=0.90s llc=0.55s link=0.08s
+6 configs, 6 distinct executables
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/configs.csv
++ python3 -m unroll_advisor tsvc check out/tsvc/Symbolics-flt
+check: 6/6 configs match Symbolics-flt.reference_output
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-flt/oracle/check.csv
+++ dirname results/2026-12-08-tsvc-timing/run-linux2.sh
++ cd results/2026-12-08-tsvc-timing/../../advisor
++ export LLVM_BIN=/tmp/rmurra04/LLVM-23.1.4-Linux-X64/bin
++ LLVM_BIN=/tmp/rmurra04/LLVM-23.1.4-Linux-X64/bin
++ TS=../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC
++ DEC=../results/2026-12-08-tsvc-timing/decisions
+++ cd ../third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC
+++ ls -d ControlFlow-dbl ControlLoops-dbl CrossingThresholds-dbl Equivalencing-dbl Expansion-dbl GlobalDataFlow-dbl IndirectAddressing-dbl InductionVariable-dbl LinearDependence-dbl LoopRerolling-dbl LoopRestructuring-dbl NodeSplitting-dbl Packing-dbl Recurrences-dbl Reductions-dbl Searching-dbl StatementReordering-dbl Symbolics-dbl ControlFlow-flt ControlLoops-flt CrossingThresholds-flt Equivalencing-flt Expansion-flt GlobalDataFlow-flt IndirectAddressing-flt InductionVariable-flt LinearDependence-flt LoopRerolling-flt LoopRestructuring-flt NodeSplitting-flt Packing-flt Recurrences-flt Reductions-flt Searching-flt StatementReordering-flt Symbolics-flt
++ PROGRAMS='ControlFlow-dbl
+ControlFlow-flt
+ControlLoops-dbl
+ControlLoops-flt
+CrossingThresholds-dbl
+CrossingThresholds-flt
+Equivalencing-dbl
+Equivalencing-flt
+Expansion-dbl
+Expansion-flt
+GlobalDataFlow-dbl
+GlobalDataFlow-flt
+IndirectAddressing-dbl
+IndirectAddressing-flt
+InductionVariable-dbl
+InductionVariable-flt
+LinearDependence-dbl
+LinearDependence-flt
+LoopRerolling-dbl
+LoopRerolling-flt
+LoopRestructuring-dbl
+LoopRestructuring-flt
+NodeSplitting-dbl
+NodeSplitting-flt
+Packing-dbl
+Packing-flt
+Recurrences-dbl
+Recurrences-flt
+Reductions-dbl
+Reductions-flt
+Searching-dbl
+Searching-flt
+StatementReordering-dbl
+StatementReordering-flt
+Symbolics-dbl
+Symbolics-flt'
++ MODELS='mca ithemal ithemal-147 uica uica-skl'
++ case $1 in
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/ControlFlow-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+ControlFlow-dbl: round 1/30 done, ~4 min left
+ControlFlow-dbl: round 2/30 done, ~4 min left
+ControlFlow-dbl: round 3/30 done, ~3 min left
+ControlFlow-dbl: round 4/30 done, ~3 min left
+ControlFlow-dbl: round 5/30 done, ~3 min left
+ControlFlow-dbl: round 6/30 done, ~3 min left
+ControlFlow-dbl: round 7/30 done, ~3 min left
+ControlFlow-dbl: round 8/30 done, ~3 min left
+ControlFlow-dbl: round 9/30 done, ~3 min left
+ControlFlow-dbl: round 10/30 done, ~2 min left
+ControlFlow-dbl: round 11/30 done, ~2 min left
+ControlFlow-dbl: round 12/30 done, ~2 min left
+ControlFlow-dbl: round 13/30 done, ~2 min left
+ControlFlow-dbl: round 14/30 done, ~2 min left
+ControlFlow-dbl: round 15/30 done, ~2 min left
+ControlFlow-dbl: round 16/30 done, ~2 min left
+ControlFlow-dbl: round 17/30 done, ~2 min left
+ControlFlow-dbl: round 18/30 done, ~2 min left
+ControlFlow-dbl: round 19/30 done, ~1 min left
+ControlFlow-dbl: round 20/30 done, ~1 min left
+ControlFlow-dbl: round 21/30 done, ~1 min left
+ControlFlow-dbl: round 22/30 done, ~1 min left
+ControlFlow-dbl: round 23/30 done, ~1 min left
+ControlFlow-dbl: round 24/30 done, ~1 min left
+ControlFlow-dbl: round 25/30 done, ~1 min left
+ControlFlow-dbl: round 26/30 done, ~0 min left
+ControlFlow-dbl: round 27/30 done, ~0 min left
+ControlFlow-dbl: round 28/30 done, ~0 min left
+ControlFlow-dbl: round 29/30 done, ~0 min left
+ControlFlow-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/ControlFlow-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/oracle/summary.csv
+ControlFlow-dbl: 22 tests; O3 total median 1.1320 s over 30 runs
+                    U1: total 1.019 x O3 [0.897, 1.051]  geomean over tests 1.0288  .text 139782 B
+                    U2: total 0.977 x O3 [0.861, 1.008]  geomean over tests 0.9929  .text 142422 B
+                    U4: total 0.951 x O3 [0.845, 1.003]  geomean over tests 0.9564  .text 148166 B
+                    U8: total 0.968 x O3 [0.852, 1.020]  geomean over tests 0.9622  .text 159782 B
+                   U16: total 0.948 x O3 [0.839, 1.028]  geomean over tests 0.9408  .text 182870 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1161   U16      0.838 [0.793, 0.901]* U1=1.050  U2=1.005  U4=0.860  U8=0.873  U16=0.838
+   S1279   U16      0.957 [0.930, 0.999]* U1=1.034  U2=0.995  U4=0.962  U8=0.990  U16=0.957
+    S161   U16      0.906 [0.879, 0.942]* U1=1.063  U2=1.020  U4=0.947  U8=0.985  U16=0.906
+    S162    U8      0.965 [0.955, 0.981]* U1=0.997  U2=0.989  U4=0.984  U8=0.965  U16=0.978
+   S2275    U8      0.979 [0.962, 1.002]  U1=0.997  U2=0.995  U4=0.993  U8=0.979  U16=0.995
+    S271   U16      1.005 [0.985, 1.028]  U1=1.025  U2=1.019  U4=1.018  U8=1.006  U16=1.005
+   S2710    U4      0.974 [0.935, 1.011]  U1=0.996  U2=1.013  U4=0.974  U8=0.984  U16=0.981
+   S2711   U16      0.972 [0.952, 1.015]  U1=0.980  U2=0.976  U4=0.985  U8=0.979  U16=0.972
+   S2712    U2      0.972 [0.946, 0.995]* U1=0.984  U2=0.972  U4=0.989  U8=0.988  U16=0.977
+    S272    U4      0.996 [0.971, 1.015]  U1=1.001  U2=1.009  U4=0.996  U8=1.002  U16=1.007
+    S273    U8      0.980 [0.950, 1.034]  U1=0.999  U2=1.019  U4=0.990  U8=0.980  U16=1.000
+    S274    U4      0.971 [0.945, 1.020]  U1=0.992  U2=1.006  U4=0.971  U8=0.973  U16=0.991
+    S275    U8      0.986 [0.972, 1.007]  U1=1.014  U2=1.029  U4=1.007  U8=0.986  U16=1.006
+    S276    U4      1.049 [0.987, 1.108]  U1=1.173  U2=1.081  U4=1.049  U8=1.096  U16=1.122
+    S277   U16      0.629 [0.585, 0.668]* U1=1.132  U2=0.766  U4=0.693  U8=0.666  U16=0.629
+    S278   U16      0.958 [0.918, 0.996]* U1=1.023  U2=1.000  U4=0.994  U8=0.975  U16=0.958
+    S279   U16      0.940 [0.898, 0.964]* U1=1.004  U2=1.031  U4=0.996  U8=0.982  U16=0.940
+    S441   U16      0.881 [0.860, 0.910]* U1=0.986  U2=0.979  U4=0.984  U8=0.920  U16=0.881
+    S442    U4      0.931 [0.873, 1.014]  U1=1.056  U2=0.978  U4=0.931  U8=0.959  U16=0.931
+    S443   U16      0.958 [0.907, 0.999]* U1=0.965  U2=0.964  U4=0.967  U8=0.969  U16=0.958
+    S481   U16      0.966 [0.922, 1.032]  U1=1.224  U2=1.153  U4=0.990  U8=1.102  U16=0.966
+    S482   U16      0.816 [0.721, 0.846]* U1=0.979  U2=0.899  U4=0.834  U8=0.896  U16=0.816
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/ControlFlow-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+ControlFlow-flt: round 1/30 done, ~3 min left
+ControlFlow-flt: round 2/30 done, ~3 min left
+ControlFlow-flt: round 3/30 done, ~2 min left
+ControlFlow-flt: round 4/30 done, ~2 min left
+ControlFlow-flt: round 5/30 done, ~2 min left
+ControlFlow-flt: round 6/30 done, ~2 min left
+ControlFlow-flt: round 7/30 done, ~2 min left
+ControlFlow-flt: round 8/30 done, ~2 min left
+ControlFlow-flt: round 9/30 done, ~2 min left
+ControlFlow-flt: round 10/30 done, ~2 min left
+ControlFlow-flt: round 11/30 done, ~2 min left
+ControlFlow-flt: round 12/30 done, ~2 min left
+ControlFlow-flt: round 13/30 done, ~2 min left
+ControlFlow-flt: round 14/30 done, ~2 min left
+ControlFlow-flt: round 15/30 done, ~1 min left
+ControlFlow-flt: round 16/30 done, ~1 min left
+ControlFlow-flt: round 17/30 done, ~1 min left
+ControlFlow-flt: round 18/30 done, ~1 min left
+ControlFlow-flt: round 19/30 done, ~1 min left
+ControlFlow-flt: round 20/30 done, ~1 min left
+ControlFlow-flt: round 21/30 done, ~1 min left
+ControlFlow-flt: round 22/30 done, ~1 min left
+ControlFlow-flt: round 23/30 done, ~1 min left
+ControlFlow-flt: round 24/30 done, ~1 min left
+ControlFlow-flt: round 25/30 done, ~0 min left
+ControlFlow-flt: round 26/30 done, ~0 min left
+ControlFlow-flt: round 27/30 done, ~0 min left
+ControlFlow-flt: round 28/30 done, ~0 min left
+ControlFlow-flt: round 29/30 done, ~0 min left
+ControlFlow-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/ControlFlow-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/oracle/summary.csv
+ControlFlow-flt: 22 tests; O3 total median 0.8223 s over 30 runs
+                    U1: total 1.103 x O3 [1.060, 1.147]  geomean over tests 1.0578  .text 130518 B
+                    U2: total 1.044 x O3 [0.998, 1.230]  geomean over tests 1.0129  .text 133430 B
+                    U4: total 1.012 x O3 [0.959, 1.053]  geomean over tests 0.9754  .text 139350 B
+                    U8: total 0.982 x O3 [0.952, 1.001]  geomean over tests 0.9557  .text 151350 B
+                   U16: total 0.983 x O3 [0.902, 1.006]  geomean over tests 0.9582  .text 175222 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1161   U16      0.806 [0.753, 0.840]* U1=1.048  U2=1.017  U4=0.945  U8=0.806  U16=0.806
+   S1279   U16      0.901 [0.888, 0.917]* U1=1.014  U2=0.958  U4=0.917  U8=0.917  U16=0.901
+    S161    U8      0.975 [0.943, 1.005]  U1=1.121  U2=1.027  U4=1.038  U8=0.975  U16=1.014
+    S162   U16      0.978 [0.923, 0.994]* U1=0.998  U2=0.992  U4=0.992  U8=0.988  U16=0.978
+   S2275   U16      0.979 [0.966, 0.990]* U1=1.004  U2=0.997  U4=0.983  U8=0.987  U16=0.979
+    S271    U8      0.978 [0.963, 0.997]* U1=0.996  U2=1.002  U4=0.989  U8=0.978  U16=0.980
+   S2710   U16      0.960 [0.934, 0.979]* U1=1.006  U2=1.017  U4=1.009  U8=0.973  U16=0.960
+   S2711    U8      0.983 [0.959, 1.009]  U1=1.000  U2=1.006  U4=1.005  U8=0.983  U16=0.989
+   S2712    U8      0.983 [0.964, 0.999]* U1=0.996  U2=0.996  U4=0.992  U8=0.983  U16=0.986
+    S272   U16      0.995 [0.973, 1.005]  U1=1.004  U2=1.006  U4=1.013  U8=0.997  U16=0.995
+    S273   U16      0.993 [0.979, 1.050]  U1=1.003  U2=1.009  U4=1.010  U8=1.011  U16=0.993
+    S274    U2      1.001 [0.984, 1.019]  U1=1.028  U2=1.001  U4=1.024  U8=1.001  U16=1.015
+    S275    U8      1.009 [1.001, 1.020]  U1=1.069  U2=1.056  U4=1.013  U8=1.009  U16=1.020
+    S276    U2      1.108 [1.066, 1.189]  U1=1.320  U2=1.108  U4=1.122  U8=1.173  U16=1.213
+    S277   U16      0.820 [0.784, 0.838]* U1=1.178  U2=1.104  U4=0.906  U8=0.832  U16=0.820
+    S278   U16      0.924 [0.905, 0.939]* U1=1.023  U2=1.009  U4=0.981  U8=0.957  U16=0.924
+    S279   U16      0.926 [0.907, 0.954]* U1=0.996  U2=1.010  U4=0.988  U8=0.950  U16=0.926
+    S441   U16      0.909 [0.876, 0.920]* U1=1.001  U2=1.001  U4=0.953  U8=0.916  U16=0.909
+    S442    U4      0.976 [0.937, 1.052]  U1=1.302  U2=1.169  U4=0.976  U8=0.999  U16=1.040
+    S443    U4      0.973 [0.959, 0.992]* U1=0.996  U2=0.992  U4=0.973  U8=1.000  U16=0.974
+    S481    U4      1.001 [0.929, 1.041]  U1=1.278  U2=1.045  U4=1.001  U8=1.008  U16=1.024
+    S482    U8      0.685 [0.666, 0.734]* U1=0.995  U2=0.809  U4=0.700  U8=0.685  U16=0.737
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlFlow-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/ControlLoops-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+ControlLoops-dbl: round 1/30 done, ~5 min left
+ControlLoops-dbl: round 2/30 done, ~5 min left
+ControlLoops-dbl: round 3/30 done, ~4 min left
+ControlLoops-dbl: round 4/30 done, ~4 min left
+ControlLoops-dbl: round 5/30 done, ~4 min left
+ControlLoops-dbl: round 6/30 done, ~4 min left
+ControlLoops-dbl: round 7/30 done, ~4 min left
+ControlLoops-dbl: round 8/30 done, ~4 min left
+ControlLoops-dbl: round 9/30 done, ~3 min left
+ControlLoops-dbl: round 10/30 done, ~3 min left
+ControlLoops-dbl: round 11/30 done, ~3 min left
+ControlLoops-dbl: round 12/30 done, ~3 min left
+ControlLoops-dbl: round 13/30 done, ~3 min left
+ControlLoops-dbl: round 14/30 done, ~3 min left
+ControlLoops-dbl: round 15/30 done, ~2 min left
+ControlLoops-dbl: round 16/30 done, ~2 min left
+ControlLoops-dbl: round 17/30 done, ~2 min left
+ControlLoops-dbl: round 18/30 done, ~2 min left
+ControlLoops-dbl: round 19/30 done, ~2 min left
+ControlLoops-dbl: round 20/30 done, ~2 min left
+ControlLoops-dbl: round 21/30 done, ~1 min left
+ControlLoops-dbl: round 22/30 done, ~1 min left
+ControlLoops-dbl: round 23/30 done, ~1 min left
+ControlLoops-dbl: round 24/30 done, ~1 min left
+ControlLoops-dbl: round 25/30 done, ~1 min left
+ControlLoops-dbl: round 26/30 done, ~1 min left
+ControlLoops-dbl: round 27/30 done, ~0 min left
+ControlLoops-dbl: round 28/30 done, ~0 min left
+ControlLoops-dbl: round 29/30 done, ~0 min left
+ControlLoops-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/ControlLoops-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/oracle/summary.csv
+ControlLoops-dbl: 13 tests; O3 total median 1.4973 s over 30 runs
+                    U1: total 1.014 x O3 [0.936, 1.031]  geomean over tests 1.0415  .text 132630 B
+                    U2: total 1.001 x O3 [0.921, 1.016]  geomean over tests 1.0088  .text 133814 B
+                    U4: total 1.022 x O3 [0.948, 1.158]  geomean over tests 1.0101  .text 136150 B
+                    U8: total 1.003 x O3 [0.930, 1.159]  geomean over tests 1.0039  .text 140758 B
+                   U16: total 1.002 x O3 [0.927, 1.127]  geomean over tests 1.0035  .text 150054 B
+    test  best  time / O3            95% CI  per-U time / O3
+      va   U16      0.995 [0.983, 1.000]* U1=1.006  U2=0.999  U4=1.010  U8=1.000  U16=0.995
+     vag    U8      1.023 [0.998, 1.058]  U1=1.484  U2=1.075  U4=1.055  U8=1.023  U16=1.026
+     vas    U4      1.028 [0.984, 1.070]  U1=1.086  U2=1.074  U4=1.028  U8=1.053  U16=1.030
+    vbor   U16      1.001 [0.987, 1.011]  U1=1.020  U2=1.025  U4=1.010  U8=1.005  U16=1.001
+   vdotr    U2      0.999 [0.991, 1.006]  U1=1.000  U2=0.999  U4=1.002  U8=1.000  U16=1.001
+     vif    U1      0.991 [0.987, 1.007]  U1=0.991  U2=1.006  U4=1.014  U8=1.027  U16=1.037
+     vpv    U1      0.995 [0.983, 1.010]  U1=0.995  U2=1.002  U4=0.999  U8=1.009  U16=1.008
+   vpvpv    U2      0.982 [0.947, 1.009]  U1=1.012  U2=0.982  U4=1.003  U8=0.995  U16=0.989
+   vpvts    U8      0.983 [0.973, 0.998]* U1=1.009  U2=0.990  U4=1.008  U8=0.983  U16=1.001
+   vpvtv    U2      0.986 [0.977, 0.995]* U1=0.990  U2=0.986  U4=1.000  U8=0.991  U16=0.993
+   vsumr    U2      1.000 [0.997, 1.003]  U1=1.003  U2=1.000  U4=1.002  U8=1.003  U16=1.001
+     vtv    U8      0.989 [0.976, 1.001]  U1=1.013  U2=0.991  U4=0.999  U8=0.989  U16=1.005
+   vtvtv   U16      0.962 [0.941, 0.993]* U1=1.014  U2=0.991  U4=1.002  U8=0.976  U16=0.962
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/ControlLoops-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+ControlLoops-flt: round 1/30 done, ~5 min left
+ControlLoops-flt: round 2/30 done, ~4 min left
+ControlLoops-flt: round 3/30 done, ~4 min left
+ControlLoops-flt: round 4/30 done, ~4 min left
+ControlLoops-flt: round 5/30 done, ~4 min left
+ControlLoops-flt: round 6/30 done, ~4 min left
+ControlLoops-flt: round 7/30 done, ~4 min left
+ControlLoops-flt: round 8/30 done, ~3 min left
+ControlLoops-flt: round 9/30 done, ~3 min left
+ControlLoops-flt: round 10/30 done, ~3 min left
+ControlLoops-flt: round 11/30 done, ~3 min left
+ControlLoops-flt: round 12/30 done, ~3 min left
+ControlLoops-flt: round 13/30 done, ~3 min left
+ControlLoops-flt: round 14/30 done, ~2 min left
+ControlLoops-flt: round 15/30 done, ~2 min left
+ControlLoops-flt: round 16/30 done, ~2 min left
+ControlLoops-flt: round 17/30 done, ~2 min left
+ControlLoops-flt: round 18/30 done, ~2 min left
+ControlLoops-flt: round 19/30 done, ~2 min left
+ControlLoops-flt: round 20/30 done, ~2 min left
+ControlLoops-flt: round 21/30 done, ~1 min left
+ControlLoops-flt: round 22/30 done, ~1 min left
+ControlLoops-flt: round 23/30 done, ~1 min left
+ControlLoops-flt: round 24/30 done, ~1 min left
+ControlLoops-flt: round 25/30 done, ~1 min left
+ControlLoops-flt: round 26/30 done, ~1 min left
+ControlLoops-flt: round 27/30 done, ~0 min left
+ControlLoops-flt: round 28/30 done, ~0 min left
+ControlLoops-flt: round 29/30 done, ~0 min left
+ControlLoops-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/ControlLoops-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/oracle/summary.csv
+ControlLoops-flt: 13 tests; O3 total median 1.4858 s over 30 runs
+                    U1: total 0.987 x O3 [0.887, 1.029]  geomean over tests 1.0192  .text 123110 B
+                    U2: total 1.042 x O3 [0.901, 1.181]  geomean over tests 1.0103  .text 124278 B
+                    U4: total 0.980 x O3 [0.878, 1.073]  geomean over tests 0.9967  .text 126614 B
+                    U8: total 0.982 x O3 [0.881, 1.012]  geomean over tests 0.9962  .text 131270 B
+                   U16: total 0.982 x O3 [0.881, 1.012]  geomean over tests 0.9917  .text 140230 B
+    test  best  time / O3            95% CI  per-U time / O3
+      va    U4      0.998 [0.988, 1.008]  U1=0.998  U2=0.999  U4=0.998  U8=1.006  U16=1.002
+     vag    U8      1.006 [0.972, 1.038]  U1=1.107  U2=1.105  U4=1.044  U8=1.006  U16=1.030
+     vas   U16      0.988 [0.954, 1.030]  U1=1.113  U2=1.034  U4=1.028  U8=1.018  U16=0.988
+    vbor    U4      0.988 [0.980, 1.008]  U1=0.991  U2=1.008  U4=0.988  U8=0.990  U16=1.000
+   vdotr    U4      1.001 [0.985, 1.007]  U1=1.004  U2=1.010  U4=1.001  U8=1.004  U16=1.003
+     vif   U16      0.972 [0.960, 0.986]* U1=0.997  U2=0.996  U4=0.983  U8=0.981  U16=0.972
+     vpv    U2      0.980 [0.969, 1.000]  U1=0.990  U2=0.980  U4=0.991  U8=1.000  U16=1.005
+   vpvpv   U16      0.963 [0.948, 0.980]* U1=1.025  U2=0.995  U4=0.979  U8=0.986  U16=0.963
+   vpvts   U16      0.976 [0.965, 0.987]* U1=0.999  U2=0.995  U4=0.986  U8=0.984  U16=0.976
+   vpvtv   U16      0.979 [0.962, 1.000]  U1=1.011  U2=1.005  U4=0.980  U8=0.991  U16=0.979
+   vsumr    U8      0.995 [0.984, 1.008]  U1=0.999  U2=0.997  U4=0.997  U8=0.995  U16=0.997
+     vtv    U8      0.979 [0.946, 0.997]* U1=1.007  U2=1.006  U4=0.989  U8=0.979  U16=0.985
+   vtvtv   U16      0.992 [0.972, 1.009]  U1=1.017  U2=1.008  U4=0.996  U8=1.012  U16=0.992
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/ControlLoops-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/CrossingThresholds-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+CrossingThresholds-dbl: round 1/30 done, ~4 min left
+CrossingThresholds-dbl: round 2/30 done, ~4 min left
+CrossingThresholds-dbl: round 3/30 done, ~4 min left
+CrossingThresholds-dbl: round 4/30 done, ~4 min left
+CrossingThresholds-dbl: round 5/30 done, ~3 min left
+CrossingThresholds-dbl: round 6/30 done, ~3 min left
+CrossingThresholds-dbl: round 7/30 done, ~3 min left
+CrossingThresholds-dbl: round 8/30 done, ~3 min left
+CrossingThresholds-dbl: round 9/30 done, ~3 min left
+CrossingThresholds-dbl: round 10/30 done, ~3 min left
+CrossingThresholds-dbl: round 11/30 done, ~3 min left
+CrossingThresholds-dbl: round 12/30 done, ~3 min left
+CrossingThresholds-dbl: round 13/30 done, ~2 min left
+CrossingThresholds-dbl: round 14/30 done, ~2 min left
+CrossingThresholds-dbl: round 15/30 done, ~2 min left
+CrossingThresholds-dbl: round 16/30 done, ~2 min left
+CrossingThresholds-dbl: round 17/30 done, ~2 min left
+CrossingThresholds-dbl: round 18/30 done, ~2 min left
+CrossingThresholds-dbl: round 19/30 done, ~2 min left
+CrossingThresholds-dbl: round 20/30 done, ~1 min left
+CrossingThresholds-dbl: round 21/30 done, ~1 min left
+CrossingThresholds-dbl: round 22/30 done, ~1 min left
+CrossingThresholds-dbl: round 23/30 done, ~1 min left
+CrossingThresholds-dbl: round 24/30 done, ~1 min left
+CrossingThresholds-dbl: round 25/30 done, ~1 min left
+CrossingThresholds-dbl: round 26/30 done, ~1 min left
+CrossingThresholds-dbl: round 27/30 done, ~0 min left
+CrossingThresholds-dbl: round 28/30 done, ~0 min left
+CrossingThresholds-dbl: round 29/30 done, ~0 min left
+CrossingThresholds-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/CrossingThresholds-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/oracle/summary.csv
+CrossingThresholds-dbl: 8 tests; O3 total median 1.2735 s over 30 runs
+                    U1: total 1.048 x O3 [0.996, 1.137]  geomean over tests 1.0831  .text 131142 B
+                    U2: total 1.020 x O3 [0.976, 1.158]  geomean over tests 1.0341  .text 131590 B
+                    U4: total 0.994 x O3 [0.954, 1.010]  geomean over tests 1.0017  .text 132470 B
+                    U8: total 0.997 x O3 [0.947, 1.013]  geomean over tests 0.9978  .text 134582 B
+                   U16: total 0.992 x O3 [0.950, 1.146]  geomean over tests 0.9989  .text 139446 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1281   U16      0.973 [0.952, 0.991]* U1=1.014  U2=1.000  U4=0.976  U8=0.983  U16=0.973
+   S2101   U16      0.980 [0.957, 1.008]  U1=1.097  U2=1.012  U4=1.010  U8=0.997  U16=0.980
+   S2102    U1      1.000 [0.996, 1.004]  U1=1.000  U2=1.001  U4=1.002  U8=1.002  U16=1.000
+   S2111    U4      1.002 [0.993, 1.009]  U1=1.072  U2=1.009  U4=1.002  U8=1.004  U16=1.002
+    S281    U4      0.990 [0.969, 1.033]  U1=1.001  U2=0.994  U4=0.990  U8=0.995  U16=1.016
+    S291    U1      1.002 [0.987, 1.017]  U1=1.002  U2=1.006  U4=1.015  U8=1.026  U16=1.041
+    S292    U8      0.980 [0.958, 1.012]  U1=1.622  U2=1.300  U4=1.026  U8=0.980  U16=0.993
+    S293    U1      0.977 [0.972, 0.984]* U1=0.977  U2=0.984  U4=0.994  U8=0.997  U16=0.989
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/CrossingThresholds-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+CrossingThresholds-flt: round 1/30 done, ~3 min left
+CrossingThresholds-flt: round 2/30 done, ~3 min left
+CrossingThresholds-flt: round 3/30 done, ~3 min left
+CrossingThresholds-flt: round 4/30 done, ~3 min left
+CrossingThresholds-flt: round 5/30 done, ~3 min left
+CrossingThresholds-flt: round 6/30 done, ~3 min left
+CrossingThresholds-flt: round 7/30 done, ~2 min left
+CrossingThresholds-flt: round 8/30 done, ~2 min left
+CrossingThresholds-flt: round 9/30 done, ~2 min left
+CrossingThresholds-flt: round 10/30 done, ~2 min left
+CrossingThresholds-flt: round 11/30 done, ~2 min left
+CrossingThresholds-flt: round 12/30 done, ~2 min left
+CrossingThresholds-flt: round 13/30 done, ~2 min left
+CrossingThresholds-flt: round 14/30 done, ~2 min left
+CrossingThresholds-flt: round 15/30 done, ~2 min left
+CrossingThresholds-flt: round 16/30 done, ~2 min left
+CrossingThresholds-flt: round 17/30 done, ~1 min left
+CrossingThresholds-flt: round 18/30 done, ~1 min left
+CrossingThresholds-flt: round 19/30 done, ~1 min left
+CrossingThresholds-flt: round 20/30 done, ~1 min left
+CrossingThresholds-flt: round 21/30 done, ~1 min left
+CrossingThresholds-flt: round 22/30 done, ~1 min left
+CrossingThresholds-flt: round 23/30 done, ~1 min left
+CrossingThresholds-flt: round 24/30 done, ~1 min left
+CrossingThresholds-flt: round 25/30 done, ~1 min left
+CrossingThresholds-flt: round 26/30 done, ~0 min left
+CrossingThresholds-flt: round 27/30 done, ~0 min left
+CrossingThresholds-flt: round 28/30 done, ~0 min left
+CrossingThresholds-flt: round 29/30 done, ~0 min left
+CrossingThresholds-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/CrossingThresholds-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/oracle/summary.csv
+CrossingThresholds-flt: 8 tests; O3 total median 0.9844 s over 30 runs
+                    U1: total 1.069 x O3 [1.042, 1.104]  geomean over tests 1.0846  .text 121686 B
+                    U2: total 1.025 x O3 [1.009, 1.039]  geomean over tests 1.0384  .text 122502 B
+                    U4: total 1.011 x O3 [0.987, 1.173]  geomean over tests 1.0044  .text 123766 B
+                    U8: total 0.990 x O3 [0.973, 1.103]  geomean over tests 1.0034  .text 126550 B
+                   U16: total 1.000 x O3 [0.984, 1.018]  geomean over tests 1.0083  .text 131606 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1281    U8      0.982 [0.957, 1.007]  U1=1.009  U2=0.991  U4=0.985  U8=0.982  U16=0.984
+   S2101    U2      0.987 [0.942, 1.042]  U1=1.007  U2=0.987  U4=1.012  U8=1.164  U16=1.066
+   S2102    U8      1.001 [0.995, 1.010]  U1=1.002  U2=1.001  U4=1.004  U8=1.001  U16=1.010
+   S2111    U2      1.000 [0.982, 1.009]  U1=1.097  U2=1.000  U4=1.006  U8=1.004  U16=1.015
+    S281    U2      1.002 [0.986, 1.039]  U1=1.038  U2=1.002  U4=1.008  U8=1.021  U16=1.032
+    S291   U16      0.976 [0.964, 1.001]  U1=0.995  U2=1.000  U4=0.980  U8=0.987  U16=0.976
+    S292    U8      0.899 [0.868, 0.924]* U1=1.717  U2=1.391  U4=1.054  U8=0.899  U16=0.993
+    S293    U1      0.967 [0.955, 1.002]  U1=0.967  U2=0.991  U4=0.988  U8=0.987  U16=0.994
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/CrossingThresholds-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Equivalencing-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Equivalencing-dbl: round 1/30 done, ~1 min left
+Equivalencing-dbl: round 2/30 done, ~1 min left
+Equivalencing-dbl: round 3/30 done, ~1 min left
+Equivalencing-dbl: round 4/30 done, ~1 min left
+Equivalencing-dbl: round 5/30 done, ~1 min left
+Equivalencing-dbl: round 6/30 done, ~1 min left
+Equivalencing-dbl: round 7/30 done, ~1 min left
+Equivalencing-dbl: round 8/30 done, ~1 min left
+Equivalencing-dbl: round 9/30 done, ~1 min left
+Equivalencing-dbl: round 10/30 done, ~1 min left
+Equivalencing-dbl: round 11/30 done, ~1 min left
+Equivalencing-dbl: round 12/30 done, ~1 min left
+Equivalencing-dbl: round 13/30 done, ~1 min left
+Equivalencing-dbl: round 14/30 done, ~1 min left
+Equivalencing-dbl: round 15/30 done, ~1 min left
+Equivalencing-dbl: round 16/30 done, ~1 min left
+Equivalencing-dbl: round 17/30 done, ~1 min left
+Equivalencing-dbl: round 18/30 done, ~1 min left
+Equivalencing-dbl: round 19/30 done, ~1 min left
+Equivalencing-dbl: round 20/30 done, ~0 min left
+Equivalencing-dbl: round 21/30 done, ~0 min left
+Equivalencing-dbl: round 22/30 done, ~0 min left
+Equivalencing-dbl: round 23/30 done, ~0 min left
+Equivalencing-dbl: round 24/30 done, ~0 min left
+Equivalencing-dbl: round 25/30 done, ~0 min left
+Equivalencing-dbl: round 26/30 done, ~0 min left
+Equivalencing-dbl: round 27/30 done, ~0 min left
+Equivalencing-dbl: round 28/30 done, ~0 min left
+Equivalencing-dbl: round 29/30 done, ~0 min left
+Equivalencing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Equivalencing-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/oracle/summary.csv
+Equivalencing-dbl: 5 tests; O3 total median 0.4460 s over 30 runs
+                    U1: total 1.000 x O3 [0.992, 1.011]  geomean over tests 1.0027  .text 131350 B
+                    U2: total 0.995 x O3 [0.986, 1.007]  geomean over tests 1.0010  .text 132070 B
+                    U4: total 0.987 x O3 [0.980, 0.998]  geomean over tests 0.9921  .text 133334 B
+                    U8: total 0.994 x O3 [0.986, 1.012]  geomean over tests 0.9945  .text 135878 B
+                   U16: total 0.985 x O3 [0.977, 0.999]  geomean over tests 0.9858  .text 141094 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1421    U4      0.993 [0.986, 1.003]  U1=1.005  U2=1.001  U4=0.993  U8=1.000  U16=0.993
+    S421    U8      0.988 [0.968, 1.009]  U1=1.011  U2=1.003  U4=0.998  U8=0.988  U16=0.992
+    S422    U2      0.996 [0.976, 1.011]  U1=0.999  U2=0.996  U4=0.997  U8=1.014  U16=1.000
+    S423    U4      0.988 [0.972, 1.005]  U1=0.995  U2=1.003  U4=0.988  U8=0.994  U16=0.994
+    S424   U16      0.951 [0.945, 0.958]* U1=1.004  U2=1.002  U4=0.986  U8=0.977  U16=0.951
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Equivalencing-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Equivalencing-flt: round 1/30 done, ~1 min left
+Equivalencing-flt: round 2/30 done, ~1 min left
+Equivalencing-flt: round 3/30 done, ~1 min left
+Equivalencing-flt: round 4/30 done, ~1 min left
+Equivalencing-flt: round 5/30 done, ~1 min left
+Equivalencing-flt: round 6/30 done, ~1 min left
+Equivalencing-flt: round 7/30 done, ~1 min left
+Equivalencing-flt: round 8/30 done, ~1 min left
+Equivalencing-flt: round 9/30 done, ~1 min left
+Equivalencing-flt: round 10/30 done, ~1 min left
+Equivalencing-flt: round 11/30 done, ~0 min left
+Equivalencing-flt: round 12/30 done, ~0 min left
+Equivalencing-flt: round 13/30 done, ~0 min left
+Equivalencing-flt: round 14/30 done, ~0 min left
+Equivalencing-flt: round 15/30 done, ~0 min left
+Equivalencing-flt: round 16/30 done, ~0 min left
+Equivalencing-flt: round 17/30 done, ~0 min left
+Equivalencing-flt: round 18/30 done, ~0 min left
+Equivalencing-flt: round 19/30 done, ~0 min left
+Equivalencing-flt: round 20/30 done, ~0 min left
+Equivalencing-flt: round 21/30 done, ~0 min left
+Equivalencing-flt: round 22/30 done, ~0 min left
+Equivalencing-flt: round 23/30 done, ~0 min left
+Equivalencing-flt: round 24/30 done, ~0 min left
+Equivalencing-flt: round 25/30 done, ~0 min left
+Equivalencing-flt: round 26/30 done, ~0 min left
+Equivalencing-flt: round 27/30 done, ~0 min left
+Equivalencing-flt: round 28/30 done, ~0 min left
+Equivalencing-flt: round 29/30 done, ~0 min left
+Equivalencing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Equivalencing-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/oracle/summary.csv
+Equivalencing-flt: 5 tests; O3 total median 0.2494 s over 30 runs
+                    U1: total 1.012 x O3 [1.004, 1.029]  geomean over tests 1.0197  .text 121974 B
+                    U2: total 1.002 x O3 [0.992, 1.024]  geomean over tests 1.0077  .text 122646 B
+                    U4: total 0.948 x O3 [0.938, 0.964]  geomean over tests 0.9644  .text 123926 B
+                    U8: total 0.920 x O3 [0.910, 0.935]  geomean over tests 0.9324  .text 126550 B
+                   U16: total 0.919 x O3 [0.904, 0.938]  geomean over tests 0.9325  .text 131670 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1421    U8      0.995 [0.986, 1.007]  U1=1.001  U2=1.009  U4=1.003  U8=0.995  U16=0.996
+    S421   U16      0.871 [0.845, 0.884]* U1=1.046  U2=1.003  U4=0.922  U8=0.875  U16=0.871
+    S422   U16      0.874 [0.863, 0.889]* U1=1.046  U2=1.015  U4=0.923  U8=0.876  U16=0.874
+    S423    U8      0.937 [0.909, 0.949]* U1=1.009  U2=1.008  U4=0.981  U8=0.937  U16=0.939
+    S424    U8      0.986 [0.972, 0.999]* U1=0.998  U2=1.005  U4=0.996  U8=0.986  U16=0.990
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Equivalencing-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Expansion-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Expansion-dbl: round 1/30 done, ~3 min left
+Expansion-dbl: round 2/30 done, ~3 min left
+Expansion-dbl: round 3/30 done, ~3 min left
+Expansion-dbl: round 4/30 done, ~3 min left
+Expansion-dbl: round 5/30 done, ~3 min left
+Expansion-dbl: round 6/30 done, ~3 min left
+Expansion-dbl: round 7/30 done, ~3 min left
+Expansion-dbl: round 8/30 done, ~2 min left
+Expansion-dbl: round 9/30 done, ~2 min left
+Expansion-dbl: round 10/30 done, ~2 min left
+Expansion-dbl: round 11/30 done, ~2 min left
+Expansion-dbl: round 12/30 done, ~2 min left
+Expansion-dbl: round 13/30 done, ~2 min left
+Expansion-dbl: round 14/30 done, ~2 min left
+Expansion-dbl: round 15/30 done, ~2 min left
+Expansion-dbl: round 16/30 done, ~2 min left
+Expansion-dbl: round 17/30 done, ~1 min left
+Expansion-dbl: round 18/30 done, ~1 min left
+Expansion-dbl: round 19/30 done, ~1 min left
+Expansion-dbl: round 20/30 done, ~1 min left
+Expansion-dbl: round 21/30 done, ~1 min left
+Expansion-dbl: round 22/30 done, ~1 min left
+Expansion-dbl: round 23/30 done, ~1 min left
+Expansion-dbl: round 24/30 done, ~1 min left
+Expansion-dbl: round 25/30 done, ~1 min left
+Expansion-dbl: round 26/30 done, ~0 min left
+Expansion-dbl: round 27/30 done, ~0 min left
+Expansion-dbl: round 28/30 done, ~0 min left
+Expansion-dbl: round 29/30 done, ~0 min left
+Expansion-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Expansion-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/oracle/summary.csv
+Expansion-dbl: 12 tests; O3 total median 1.0305 s over 30 runs
+                    U1: total 1.024 x O3 [0.982, 1.069]  geomean over tests 1.0117  .text 133734 B
+                    U2: total 1.013 x O3 [0.983, 1.152]  geomean over tests 1.0102  .text 134838 B
+                    U4: total 1.003 x O3 [0.970, 1.028]  geomean over tests 1.0035  .text 137238 B
+                    U8: total 0.999 x O3 [0.967, 1.044]  geomean over tests 1.0061  .text 142054 B
+                   U16: total 0.985 x O3 [0.955, 1.015]  geomean over tests 0.9991  .text 151670 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1251   U16      0.949 [0.933, 0.994]* U1=0.973  U2=0.982  U4=0.967  U8=0.967  U16=0.949
+   S2251   U16      1.000 [0.967, 1.023]  U1=1.057  U2=1.045  U4=1.017  U8=1.021  U16=1.000
+    S251    U2      0.991 [0.954, 1.005]  U1=1.005  U2=0.991  U4=1.009  U8=1.002  U16=1.004
+    S252   U16      1.002 [0.990, 1.013]  U1=1.005  U2=1.014  U4=1.010  U8=1.028  U16=1.002
+    S253    U8      0.995 [0.970, 1.015]  U1=1.000  U2=1.008  U4=1.009  U8=0.995  U16=0.998
+    S254    U2      1.002 [0.993, 1.008]  U1=1.007  U2=1.002  U4=1.011  U8=1.028  U16=1.037
+    S255    U1      0.989 [0.970, 1.011]  U1=0.989  U2=0.998  U4=1.005  U8=1.008  U16=1.032
+    S256    U2      1.002 [0.994, 1.009]  U1=1.003  U2=1.002  U4=1.005  U8=1.006  U16=1.004
+    S257   U16      0.988 [0.981, 1.003]  U1=1.002  U2=1.009  U4=0.998  U8=0.993  U16=0.988
+    S258   U16      0.994 [0.969, 1.015]  U1=1.014  U2=1.005  U4=1.009  U8=1.020  U16=0.994
+    S261    U8      0.992 [0.980, 1.015]  U1=1.053  U2=1.058  U4=0.996  U8=0.992  U16=1.002
+   S3251   U16      0.982 [0.943, 1.006]  U1=1.034  U2=1.012  U4=1.008  U8=1.014  U16=0.982
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Expansion-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Expansion-flt: round 1/30 done, ~2 min left
+Expansion-flt: round 2/30 done, ~2 min left
+Expansion-flt: round 3/30 done, ~2 min left
+Expansion-flt: round 4/30 done, ~2 min left
+Expansion-flt: round 5/30 done, ~2 min left
+Expansion-flt: round 6/30 done, ~2 min left
+Expansion-flt: round 7/30 done, ~2 min left
+Expansion-flt: round 8/30 done, ~2 min left
+Expansion-flt: round 9/30 done, ~2 min left
+Expansion-flt: round 10/30 done, ~1 min left
+Expansion-flt: round 11/30 done, ~1 min left
+Expansion-flt: round 12/30 done, ~1 min left
+Expansion-flt: round 13/30 done, ~1 min left
+Expansion-flt: round 14/30 done, ~1 min left
+Expansion-flt: round 15/30 done, ~1 min left
+Expansion-flt: round 16/30 done, ~1 min left
+Expansion-flt: round 17/30 done, ~1 min left
+Expansion-flt: round 18/30 done, ~1 min left
+Expansion-flt: round 19/30 done, ~1 min left
+Expansion-flt: round 20/30 done, ~1 min left
+Expansion-flt: round 21/30 done, ~1 min left
+Expansion-flt: round 22/30 done, ~1 min left
+Expansion-flt: round 23/30 done, ~1 min left
+Expansion-flt: round 24/30 done, ~0 min left
+Expansion-flt: round 25/30 done, ~0 min left
+Expansion-flt: round 26/30 done, ~0 min left
+Expansion-flt: round 27/30 done, ~0 min left
+Expansion-flt: round 28/30 done, ~0 min left
+Expansion-flt: round 29/30 done, ~0 min left
+Expansion-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Expansion-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/oracle/summary.csv
+Expansion-flt: 12 tests; O3 total median 0.6755 s over 30 runs
+                    U1: total 0.992 x O3 [0.971, 1.010]  geomean over tests 0.9974  .text 124566 B
+                    U2: total 1.001 x O3 [0.980, 1.123]  geomean over tests 0.9958  .text 125654 B
+                    U4: total 0.989 x O3 [0.969, 1.009]  geomean over tests 0.9928  .text 128278 B
+                    U8: total 0.990 x O3 [0.970, 1.007]  geomean over tests 0.9886  .text 133526 B
+                   U16: total 0.985 x O3 [0.964, 1.000]  geomean over tests 0.9928  .text 143942 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1251   U16      0.945 [0.919, 0.963]* U1=0.976  U2=1.013  U4=0.980  U8=0.967  U16=0.945
+   S2251   U16      0.978 [0.964, 1.015]  U1=0.988  U2=1.002  U4=1.006  U8=1.007  U16=0.978
+    S251   U16      0.983 [0.967, 1.007]  U1=0.994  U2=0.985  U4=0.999  U8=0.989  U16=0.983
+    S252    U4      0.981 [0.960, 0.992]* U1=1.015  U2=0.983  U4=0.981  U8=0.991  U16=0.981
+    S253    U4      0.994 [0.983, 1.007]  U1=1.005  U2=0.998  U4=0.994  U8=1.004  U16=1.009
+    S254   U16      0.976 [0.960, 1.022]  U1=0.997  U2=0.997  U4=0.987  U8=0.986  U16=0.976
+    S255    U8      0.974 [0.952, 0.993]* U1=0.986  U2=0.985  U4=1.000  U8=0.974  U16=1.072
+    S256   U16      0.994 [0.957, 1.036]  U1=1.006  U2=0.994  U4=1.008  U8=0.999  U16=0.994
+    S257    U4      0.972 [0.961, 0.986]* U1=0.992  U2=0.994  U4=0.972  U8=0.978  U16=0.983
+    S258    U8      0.981 [0.947, 1.003]  U1=1.024  U2=1.006  U4=0.996  U8=0.981  U16=1.007
+    S261    U2      0.992 [0.976, 1.073]  U1=0.992  U2=0.992  U4=0.999  U8=0.993  U16=0.997
+   S3251    U4      0.993 [0.980, 1.006]  U1=0.994  U2=1.002  U4=0.993  U8=0.996  U16=0.995
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Expansion-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/GlobalDataFlow-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+GlobalDataFlow-dbl: round 1/30 done, ~3 min left
+GlobalDataFlow-dbl: round 2/30 done, ~3 min left
+GlobalDataFlow-dbl: round 3/30 done, ~3 min left
+GlobalDataFlow-dbl: round 4/30 done, ~3 min left
+GlobalDataFlow-dbl: round 5/30 done, ~3 min left
+GlobalDataFlow-dbl: round 6/30 done, ~2 min left
+GlobalDataFlow-dbl: round 7/30 done, ~2 min left
+GlobalDataFlow-dbl: round 8/30 done, ~2 min left
+GlobalDataFlow-dbl: round 9/30 done, ~2 min left
+GlobalDataFlow-dbl: round 10/30 done, ~2 min left
+GlobalDataFlow-dbl: round 11/30 done, ~2 min left
+GlobalDataFlow-dbl: round 12/30 done, ~2 min left
+GlobalDataFlow-dbl: round 13/30 done, ~2 min left
+GlobalDataFlow-dbl: round 14/30 done, ~2 min left
+GlobalDataFlow-dbl: round 15/30 done, ~2 min left
+GlobalDataFlow-dbl: round 16/30 done, ~1 min left
+GlobalDataFlow-dbl: round 17/30 done, ~1 min left
+GlobalDataFlow-dbl: round 18/30 done, ~1 min left
+GlobalDataFlow-dbl: round 19/30 done, ~1 min left
+GlobalDataFlow-dbl: round 20/30 done, ~1 min left
+GlobalDataFlow-dbl: round 21/30 done, ~1 min left
+GlobalDataFlow-dbl: round 22/30 done, ~1 min left
+GlobalDataFlow-dbl: round 23/30 done, ~1 min left
+GlobalDataFlow-dbl: round 24/30 done, ~1 min left
+GlobalDataFlow-dbl: round 25/30 done, ~1 min left
+GlobalDataFlow-dbl: round 26/30 done, ~0 min left
+GlobalDataFlow-dbl: round 27/30 done, ~0 min left
+GlobalDataFlow-dbl: round 28/30 done, ~0 min left
+GlobalDataFlow-dbl: round 29/30 done, ~0 min left
+GlobalDataFlow-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/GlobalDataFlow-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/oracle/summary.csv
+GlobalDataFlow-dbl: 10 tests; O3 total median 0.9100 s over 30 runs
+                    U1: total 1.008 x O3 [0.994, 1.033]  geomean over tests 1.0029  .text 133190 B
+                    U2: total 1.019 x O3 [0.992, 1.037]  geomean over tests 0.9961  .text 134646 B
+                    U4: total 1.001 x O3 [0.993, 1.024]  geomean over tests 0.9954  .text 137686 B
+                    U8: total 1.029 x O3 [1.008, 1.284]  geomean over tests 1.0060  .text 143446 B
+                   U16: total 1.016 x O3 [0.999, 1.025]  geomean over tests 1.0089  .text 154230 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S131    U4      0.985 [0.958, 1.000]  U1=1.001  U2=0.991  U4=0.985  U8=1.005  U16=1.010
+    S132    U4      0.997 [0.975, 1.013]  U1=1.004  U2=1.012  U4=0.997  U8=1.018  U16=1.004
+    S141    U1      0.984 [0.974, 1.009]  U1=0.984  U2=0.988  U4=1.002  U8=1.018  U16=0.991
+    S151    U2      0.996 [0.980, 1.027]  U1=1.005  U2=0.996  U4=1.011  U8=1.001  U16=1.011
+    S152    U4      0.980 [0.938, 1.021]  U1=1.012  U2=0.988  U4=0.980  U8=1.000  U16=0.994
+   S4121    U8      0.964 [0.938, 1.002]  U1=1.001  U2=1.006  U4=0.969  U8=0.964  U16=0.980
+    S431    U2      1.002 [0.993, 1.017]  U1=1.004  U2=1.002  U4=1.006  U8=1.009  U16=1.026
+    S451    U1      0.992 [0.953, 1.018]  U1=0.992  U2=0.999  U4=1.029  U8=1.009  U16=1.022
+    S452    U2      1.004 [0.992, 1.032]  U1=1.006  U2=1.004  U4=1.004  U8=1.029  U16=1.017
+    S471    U4      0.973 [0.931, 1.015]  U1=1.021  U2=0.975  U4=0.973  U8=1.009  U16=1.038
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/GlobalDataFlow-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+GlobalDataFlow-flt: round 1/30 done, ~2 min left
+GlobalDataFlow-flt: round 2/30 done, ~2 min left
+GlobalDataFlow-flt: round 3/30 done, ~2 min left
+GlobalDataFlow-flt: round 4/30 done, ~2 min left
+GlobalDataFlow-flt: round 5/30 done, ~2 min left
+GlobalDataFlow-flt: round 6/30 done, ~1 min left
+GlobalDataFlow-flt: round 7/30 done, ~1 min left
+GlobalDataFlow-flt: round 8/30 done, ~1 min left
+GlobalDataFlow-flt: round 9/30 done, ~1 min left
+GlobalDataFlow-flt: round 10/30 done, ~1 min left
+GlobalDataFlow-flt: round 11/30 done, ~1 min left
+GlobalDataFlow-flt: round 12/30 done, ~1 min left
+GlobalDataFlow-flt: round 13/30 done, ~1 min left
+GlobalDataFlow-flt: round 14/30 done, ~1 min left
+GlobalDataFlow-flt: round 15/30 done, ~1 min left
+GlobalDataFlow-flt: round 16/30 done, ~1 min left
+GlobalDataFlow-flt: round 17/30 done, ~1 min left
+GlobalDataFlow-flt: round 18/30 done, ~1 min left
+GlobalDataFlow-flt: round 19/30 done, ~1 min left
+GlobalDataFlow-flt: round 20/30 done, ~1 min left
+GlobalDataFlow-flt: round 21/30 done, ~1 min left
+GlobalDataFlow-flt: round 22/30 done, ~0 min left
+GlobalDataFlow-flt: round 23/30 done, ~0 min left
+GlobalDataFlow-flt: round 24/30 done, ~0 min left
+GlobalDataFlow-flt: round 25/30 done, ~0 min left
+GlobalDataFlow-flt: round 26/30 done, ~0 min left
+GlobalDataFlow-flt: round 27/30 done, ~0 min left
+GlobalDataFlow-flt: round 28/30 done, ~0 min left
+GlobalDataFlow-flt: round 29/30 done, ~0 min left
+GlobalDataFlow-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/GlobalDataFlow-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/oracle/summary.csv
+GlobalDataFlow-flt: 10 tests; O3 total median 0.5627 s over 30 runs
+                    U1: total 1.002 x O3 [0.989, 1.080]  geomean over tests 0.9973  .text 124038 B
+                    U2: total 0.999 x O3 [0.991, 1.007]  geomean over tests 0.9961  .text 125590 B
+                    U4: total 0.990 x O3 [0.984, 1.002]  geomean over tests 0.9789  .text 128822 B
+                    U8: total 0.983 x O3 [0.977, 0.998]  geomean over tests 0.9709  .text 134630 B
+                   U16: total 0.985 x O3 [0.975, 0.994]  geomean over tests 0.9698  .text 145638 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S131    U8      0.870 [0.861, 0.879]* U1=1.036  U2=0.997  U4=0.915  U8=0.870  U16=0.881
+    S132    U8      0.993 [0.950, 1.027]  U1=1.002  U2=0.998  U4=0.996  U8=0.993  U16=0.997
+    S141    U1      0.967 [0.959, 0.976]* U1=0.967  U2=0.979  U4=1.001  U8=1.020  U16=1.031
+    S151    U1      1.002 [0.990, 1.008]  U1=1.002  U2=1.013  U4=1.007  U8=1.016  U16=1.003
+    S152   U16      0.986 [0.977, 1.004]  U1=1.005  U2=1.003  U4=1.005  U8=1.007  U16=0.986
+   S4121   U16      0.871 [0.859, 0.893]* U1=0.999  U2=0.950  U4=0.886  U8=0.890  U16=0.871
+    S431    U8      1.004 [0.983, 1.014]  U1=1.018  U2=1.013  U4=1.016  U8=1.004  U16=1.009
+    S451    U1      0.957 [0.940, 0.975]* U1=0.957  U2=1.020  U4=1.017  U8=1.002  U16=1.006
+    S452    U8      0.919 [0.903, 0.935]* U1=0.991  U2=0.982  U4=0.945  U8=0.919  U16=0.929
+    S471    U1      0.998 [0.979, 1.014]  U1=0.998  U2=1.009  U4=1.012  U8=1.005  U16=1.002
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/GlobalDataFlow-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/IndirectAddressing-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+IndirectAddressing-dbl: round 1/30 done, ~6 min left
+IndirectAddressing-dbl: round 2/30 done, ~6 min left
+IndirectAddressing-dbl: round 3/30 done, ~6 min left
+IndirectAddressing-dbl: round 4/30 done, ~6 min left
+IndirectAddressing-dbl: round 5/30 done, ~5 min left
+IndirectAddressing-dbl: round 6/30 done, ~5 min left
+IndirectAddressing-dbl: round 7/30 done, ~5 min left
+IndirectAddressing-dbl: round 8/30 done, ~5 min left
+IndirectAddressing-dbl: round 9/30 done, ~4 min left
+IndirectAddressing-dbl: round 10/30 done, ~4 min left
+IndirectAddressing-dbl: round 11/30 done, ~4 min left
+IndirectAddressing-dbl: round 12/30 done, ~4 min left
+IndirectAddressing-dbl: round 13/30 done, ~4 min left
+IndirectAddressing-dbl: round 14/30 done, ~3 min left
+IndirectAddressing-dbl: round 15/30 done, ~3 min left
+IndirectAddressing-dbl: round 16/30 done, ~3 min left
+IndirectAddressing-dbl: round 17/30 done, ~3 min left
+IndirectAddressing-dbl: round 18/30 done, ~3 min left
+IndirectAddressing-dbl: round 19/30 done, ~2 min left
+IndirectAddressing-dbl: round 20/30 done, ~2 min left
+IndirectAddressing-dbl: round 21/30 done, ~2 min left
+IndirectAddressing-dbl: round 22/30 done, ~2 min left
+IndirectAddressing-dbl: round 23/30 done, ~1 min left
+IndirectAddressing-dbl: round 24/30 done, ~1 min left
+IndirectAddressing-dbl: round 25/30 done, ~1 min left
+IndirectAddressing-dbl: round 26/30 done, ~1 min left
+IndirectAddressing-dbl: round 27/30 done, ~1 min left
+IndirectAddressing-dbl: round 28/30 done, ~0 min left
+IndirectAddressing-dbl: round 29/30 done, ~0 min left
+IndirectAddressing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/IndirectAddressing-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/oracle/summary.csv
+IndirectAddressing-dbl: 7 tests; O3 total median 1.9511 s over 30 runs
+                    U1: total 1.114 x O3 [1.036, 1.171]  geomean over tests 1.0863  .text 129526 B
+                    U2: total 1.014 x O3 [0.961, 1.090]  geomean over tests 1.0322  .text 129846 B
+                    U4: total 1.011 x O3 [0.939, 1.092]  geomean over tests 0.9866  .text 130358 B
+                    U8: total 1.018 x O3 [0.959, 1.086]  geomean over tests 1.0240  .text 131286 B
+                   U16: total 0.992 x O3 [0.937, 1.106]  geomean over tests 0.9876  .text 133126 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S4112   U16      0.999 [0.981, 1.032]  U1=1.173  U2=1.105  U4=1.009  U8=1.117  U16=0.999
+   S4113   U16      1.045 [1.006, 1.083]  U1=1.092  U2=1.086  U4=1.063  U8=1.073  U16=1.045
+   S4114   U16      0.858 [0.828, 0.888]* U1=0.993  U2=0.935  U4=0.862  U8=0.905  U16=0.858
+   S4115    U4      0.997 [0.992, 1.002]  U1=0.998  U2=0.998  U4=0.997  U8=1.002  U16=1.001
+   S4116   U16      0.988 [0.967, 1.016]  U1=1.016  U2=1.004  U4=1.014  U8=0.989  U16=0.988
+   S4117    U4      0.955 [0.929, 0.997]* U1=1.253  U2=1.005  U4=0.955  U8=1.051  U16=1.031
+    S491   U16      1.005 [0.972, 1.026]  U1=1.104  U2=1.103  U4=1.020  U8=1.044  U16=1.005
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/IndirectAddressing-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+IndirectAddressing-flt: round 1/30 done, ~5 min left
+IndirectAddressing-flt: round 2/30 done, ~5 min left
+IndirectAddressing-flt: round 3/30 done, ~5 min left
+IndirectAddressing-flt: round 4/30 done, ~5 min left
+IndirectAddressing-flt: round 5/30 done, ~5 min left
+IndirectAddressing-flt: round 6/30 done, ~4 min left
+IndirectAddressing-flt: round 7/30 done, ~4 min left
+IndirectAddressing-flt: round 8/30 done, ~4 min left
+IndirectAddressing-flt: round 9/30 done, ~4 min left
+IndirectAddressing-flt: round 10/30 done, ~4 min left
+IndirectAddressing-flt: round 11/30 done, ~3 min left
+IndirectAddressing-flt: round 12/30 done, ~3 min left
+IndirectAddressing-flt: round 13/30 done, ~3 min left
+IndirectAddressing-flt: round 14/30 done, ~3 min left
+IndirectAddressing-flt: round 15/30 done, ~3 min left
+IndirectAddressing-flt: round 16/30 done, ~3 min left
+IndirectAddressing-flt: round 17/30 done, ~2 min left
+IndirectAddressing-flt: round 18/30 done, ~2 min left
+IndirectAddressing-flt: round 19/30 done, ~2 min left
+IndirectAddressing-flt: round 20/30 done, ~2 min left
+IndirectAddressing-flt: round 21/30 done, ~2 min left
+IndirectAddressing-flt: round 22/30 done, ~1 min left
+IndirectAddressing-flt: round 23/30 done, ~1 min left
+IndirectAddressing-flt: round 24/30 done, ~1 min left
+IndirectAddressing-flt: round 25/30 done, ~1 min left
+IndirectAddressing-flt: round 26/30 done, ~1 min left
+IndirectAddressing-flt: round 27/30 done, ~1 min left
+IndirectAddressing-flt: round 28/30 done, ~0 min left
+IndirectAddressing-flt: round 29/30 done, ~0 min left
+IndirectAddressing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/IndirectAddressing-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/oracle/summary.csv
+IndirectAddressing-flt: 7 tests; O3 total median 1.8950 s over 30 runs
+                    U1: total 1.030 x O3 [0.938, 1.180]  geomean over tests 1.1414  .text 119910 B
+                    U2: total 0.900 x O3 [0.816, 0.992]  geomean over tests 0.9784  .text 120230 B
+                    U4: total 0.889 x O3 [0.811, 0.974]  geomean over tests 0.9581  .text 120726 B
+                    U8: total 0.877 x O3 [0.798, 0.971]  geomean over tests 0.9397  .text 121654 B
+                   U16: total 0.906 x O3 [0.818, 0.984]  geomean over tests 0.9804  .text 123446 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S4112    U8      0.981 [0.944, 1.007]  U1=1.313  U2=1.079  U4=1.019  U8=0.981  U16=1.070
+   S4113    U8      0.994 [0.969, 1.034]  U1=1.134  U2=1.038  U4=1.010  U8=0.994  U16=1.079
+   S4114    U8      0.787 [0.719, 0.824]* U1=1.010  U2=0.840  U4=0.814  U8=0.787  U16=0.796
+   S4115    U2      0.995 [0.982, 1.000]* U1=1.002  U2=0.995  U4=1.000  U8=1.003  U16=0.999
+   S4116   U16      0.995 [0.965, 1.020]  U1=1.040  U2=1.009  U4=1.019  U8=1.002  U16=0.995
+   S4117    U4      0.856 [0.823, 0.892]* U1=1.454  U2=0.881  U4=0.856  U8=0.870  U16=0.933
+    S491    U8      0.964 [0.937, 0.992]* U1=1.107  U2=1.032  U4=1.015  U8=0.964  U16=1.022
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/IndirectAddressing-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/InductionVariable-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+InductionVariable-dbl: round 1/30 done, ~5 min left
+InductionVariable-dbl: round 2/30 done, ~5 min left
+InductionVariable-dbl: round 3/30 done, ~4 min left
+InductionVariable-dbl: round 4/30 done, ~4 min left
+InductionVariable-dbl: round 5/30 done, ~4 min left
+InductionVariable-dbl: round 6/30 done, ~4 min left
+InductionVariable-dbl: round 7/30 done, ~4 min left
+InductionVariable-dbl: round 8/30 done, ~4 min left
+InductionVariable-dbl: round 9/30 done, ~4 min left
+InductionVariable-dbl: round 10/30 done, ~3 min left
+InductionVariable-dbl: round 11/30 done, ~3 min left
+InductionVariable-dbl: round 12/30 done, ~3 min left
+InductionVariable-dbl: round 13/30 done, ~3 min left
+InductionVariable-dbl: round 14/30 done, ~3 min left
+InductionVariable-dbl: round 15/30 done, ~3 min left
+InductionVariable-dbl: round 16/30 done, ~2 min left
+InductionVariable-dbl: round 17/30 done, ~2 min left
+InductionVariable-dbl: round 18/30 done, ~2 min left
+InductionVariable-dbl: round 19/30 done, ~2 min left
+InductionVariable-dbl: round 20/30 done, ~2 min left
+InductionVariable-dbl: round 21/30 done, ~1 min left
+InductionVariable-dbl: round 22/30 done, ~1 min left
+InductionVariable-dbl: round 23/30 done, ~1 min left
+InductionVariable-dbl: round 24/30 done, ~1 min left
+InductionVariable-dbl: round 25/30 done, ~1 min left
+InductionVariable-dbl: round 26/30 done, ~1 min left
+InductionVariable-dbl: round 27/30 done, ~0 min left
+InductionVariable-dbl: round 28/30 done, ~0 min left
+InductionVariable-dbl: round 29/30 done, ~0 min left
+InductionVariable-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/InductionVariable-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/summary.csv
+InductionVariable-dbl: 9 tests; O3 total median 1.5228 s over 30 runs
+                    U1: total 1.029 x O3 [0.847, 1.169]  geomean over tests 1.0087  .text 131862 B
+                    U2: total 0.966 x O3 [0.802, 0.988]  geomean over tests 0.9683  .text 132374 B
+                    U4: total 0.954 x O3 [0.792, 0.985]  geomean over tests 0.9632  .text 134070 B
+                    U8: total 0.967 x O3 [0.814, 1.055]  geomean over tests 0.9607  .text 137014 B
+                   U16: total 0.938 x O3 [0.781, 1.022]  geomean over tests 0.9494  .text 143158 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S121    U8      0.991 [0.972, 1.014]  U1=1.007  U2=1.005  U4=1.007  U8=0.991  U16=1.007
+    S122   U16      0.676 [0.637, 0.723]* U1=1.038  U2=0.684  U4=0.684  U8=0.692  U16=0.676
+    S123   U16      0.987 [0.936, 1.045]  U1=1.033  U2=1.008  U4=1.001  U8=1.016  U16=0.987
+    S124    U1      0.979 [0.955, 1.037]  U1=0.979  U2=1.022  U4=1.025  U8=0.994  U16=0.984
+    S125   U16      0.983 [0.937, 1.026]  U1=0.999  U2=1.012  U4=1.008  U8=0.991  U16=0.983
+    S126   U16      0.993 [0.973, 1.003]  U1=1.028  U2=1.030  U4=0.996  U8=1.001  U16=0.993
+    S127    U4      0.992 [0.977, 1.013]  U1=0.997  U2=1.005  U4=0.992  U8=1.003  U16=0.992
+    S128   U16      0.982 [0.958, 1.001]  U1=1.002  U2=1.013  U4=1.015  U8=1.012  U16=0.982
+    S453    U2      0.996 [0.985, 1.003]  U1=0.996  U2=0.996  U4=1.000  U8=0.999  U16=0.997
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/InductionVariable-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+InductionVariable-flt: round 1/30 done, ~4 min left
+InductionVariable-flt: round 2/30 done, ~4 min left
+InductionVariable-flt: round 3/30 done, ~4 min left
+InductionVariable-flt: round 4/30 done, ~3 min left
+InductionVariable-flt: round 5/30 done, ~3 min left
+InductionVariable-flt: round 6/30 done, ~3 min left
+InductionVariable-flt: round 7/30 done, ~3 min left
+InductionVariable-flt: round 8/30 done, ~3 min left
+InductionVariable-flt: round 9/30 done, ~3 min left
+InductionVariable-flt: round 10/30 done, ~3 min left
+InductionVariable-flt: round 11/30 done, ~3 min left
+InductionVariable-flt: round 12/30 done, ~2 min left
+InductionVariable-flt: round 13/30 done, ~2 min left
+InductionVariable-flt: round 14/30 done, ~2 min left
+InductionVariable-flt: round 15/30 done, ~2 min left
+InductionVariable-flt: round 16/30 done, ~2 min left
+InductionVariable-flt: round 17/30 done, ~2 min left
+InductionVariable-flt: round 18/30 done, ~2 min left
+InductionVariable-flt: round 19/30 done, ~1 min left
+InductionVariable-flt: round 20/30 done, ~1 min left
+InductionVariable-flt: round 21/30 done, ~1 min left
+InductionVariable-flt: round 22/30 done, ~1 min left
+InductionVariable-flt: round 23/30 done, ~1 min left
+InductionVariable-flt: round 24/30 done, ~1 min left
+InductionVariable-flt: round 25/30 done, ~1 min left
+InductionVariable-flt: round 26/30 done, ~1 min left
+InductionVariable-flt: round 27/30 done, ~0 min left
+InductionVariable-flt: round 28/30 done, ~0 min left
+InductionVariable-flt: round 29/30 done, ~0 min left
+InductionVariable-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/InductionVariable-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/oracle/summary.csv
+InductionVariable-flt: 9 tests; O3 total median 1.2206 s over 30 runs
+                    U1: total 1.022 x O3 [0.990, 1.036]  geomean over tests 1.0214  .text 122566 B
+                    U2: total 0.951 x O3 [0.932, 0.961]  geomean over tests 0.9619  .text 123094 B
+                    U4: total 0.962 x O3 [0.944, 1.087]  geomean over tests 0.9670  .text 124806 B
+                    U8: total 0.962 x O3 [0.938, 1.074]  geomean over tests 0.9669  .text 127894 B
+                   U16: total 0.966 x O3 [0.941, 1.084]  geomean over tests 0.9669  .text 134230 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S121    U2      0.993 [0.963, 1.016]  U1=1.009  U2=0.993  U4=0.998  U8=1.007  U16=1.007
+    S122    U2      0.616 [0.583, 0.629]* U1=1.057  U2=0.616  U4=0.701  U8=0.667  U16=0.655
+    S123    U4      0.990 [0.957, 1.054]  U1=1.008  U2=0.992  U4=0.990  U8=1.020  U16=1.009
+    S124    U1      1.001 [0.975, 1.020]  U1=1.001  U2=1.012  U4=1.012  U8=1.002  U16=1.020
+    S125   U16      1.013 [0.969, 1.034]  U1=1.030  U2=1.018  U4=1.024  U8=1.021  U16=1.013
+    S126    U4      1.018 [1.006, 1.022]  U1=1.108  U2=1.107  U4=1.018  U8=1.019  U16=1.048
+    S127    U1      0.958 [0.947, 0.975]* U1=0.958  U2=1.000  U4=0.994  U8=0.990  U16=0.984
+    S128    U4      1.015 [0.966, 1.039]  U1=1.024  U2=1.018  U4=1.015  U8=1.034  U16=1.041
+    S453    U2      0.999 [0.996, 1.004]  U1=1.004  U2=0.999  U4=1.004  U8=1.009  U16=1.001
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/LinearDependence-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+LinearDependence-dbl: round 1/30 done, ~3 min left
+LinearDependence-dbl: round 2/30 done, ~3 min left
+LinearDependence-dbl: round 3/30 done, ~3 min left
+LinearDependence-dbl: round 4/30 done, ~3 min left
+LinearDependence-dbl: round 5/30 done, ~3 min left
+LinearDependence-dbl: round 6/30 done, ~3 min left
+LinearDependence-dbl: round 7/30 done, ~3 min left
+LinearDependence-dbl: round 8/30 done, ~3 min left
+LinearDependence-dbl: round 9/30 done, ~3 min left
+LinearDependence-dbl: round 10/30 done, ~2 min left
+LinearDependence-dbl: round 11/30 done, ~2 min left
+LinearDependence-dbl: round 12/30 done, ~2 min left
+LinearDependence-dbl: round 13/30 done, ~2 min left
+LinearDependence-dbl: round 14/30 done, ~2 min left
+LinearDependence-dbl: round 15/30 done, ~2 min left
+LinearDependence-dbl: round 16/30 done, ~2 min left
+LinearDependence-dbl: round 17/30 done, ~2 min left
+LinearDependence-dbl: round 18/30 done, ~1 min left
+LinearDependence-dbl: round 19/30 done, ~1 min left
+LinearDependence-dbl: round 20/30 done, ~1 min left
+LinearDependence-dbl: round 21/30 done, ~1 min left
+LinearDependence-dbl: round 22/30 done, ~1 min left
+LinearDependence-dbl: round 23/30 done, ~1 min left
+LinearDependence-dbl: round 24/30 done, ~1 min left
+LinearDependence-dbl: round 25/30 done, ~1 min left
+LinearDependence-dbl: round 26/30 done, ~0 min left
+LinearDependence-dbl: round 27/30 done, ~0 min left
+LinearDependence-dbl: round 28/30 done, ~0 min left
+LinearDependence-dbl: round 29/30 done, ~0 min left
+LinearDependence-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/LinearDependence-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/oracle/summary.csv
+LinearDependence-dbl: 14 tests; O3 total median 1.0969 s over 30 runs
+                    U1: total 1.003 x O3 [0.959, 1.038]  geomean over tests 0.9913  .text 135574 B
+                    U2: total 0.984 x O3 [0.940, 0.997]  geomean over tests 0.9789  .text 137142 B
+                    U4: total 0.982 x O3 [0.939, 0.996]  geomean over tests 0.9797  .text 140278 B
+                    U8: total 0.981 x O3 [0.936, 0.996]  geomean over tests 0.9809  .text 146438 B
+                   U16: total 0.987 x O3 [0.946, 1.035]  geomean over tests 0.9838  .text 159686 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S000    U2      0.990 [0.968, 1.005]  U1=0.995  U2=0.990  U4=1.004  U8=1.003  U16=1.014
+    S111    U8      0.923 [0.902, 0.953]* U1=0.941  U2=0.951  U4=0.939  U8=0.923  U16=0.924
+   S1111    U8      0.969 [0.938, 1.010]  U1=1.036  U2=1.028  U4=1.045  U8=0.969  U16=0.986
+   S1112    U1      0.985 [0.969, 1.000]* U1=0.985  U2=0.991  U4=1.007  U8=1.012  U16=1.024
+   S1113    U4      0.955 [0.897, 1.050]  U1=1.093  U2=0.996  U4=0.955  U8=0.991  U16=0.971
+   S1115    U2      0.985 [0.959, 1.003]  U1=0.994  U2=0.985  U4=0.989  U8=0.992  U16=1.012
+   S1119    U2      0.975 [0.940, 1.002]  U1=0.994  U2=0.975  U4=1.005  U8=1.026  U16=1.021
+    S112   U16      0.873 [0.853, 0.896]* U1=1.030  U2=0.992  U4=0.935  U8=0.882  U16=0.873
+    S113    U2      0.990 [0.966, 1.024]  U1=0.990  U2=0.990  U4=1.005  U8=0.993  U16=1.028
+    S114   U16      0.974 [0.958, 0.996]* U1=0.974  U2=0.982  U4=0.985  U8=0.984  U16=0.974
+    S115    U2      0.989 [0.959, 1.020]  U1=0.989  U2=0.989  U4=0.996  U8=1.049  U16=1.024
+    S116   U16      0.947 [0.919, 1.017]  U1=0.995  U2=0.960  U4=0.953  U8=0.981  U16=0.947
+    S118    U1      0.984 [0.966, 1.000]  U1=0.984  U2=0.996  U4=0.996  U8=0.990  U16=0.999
+    S119    U2      0.887 [0.849, 0.925]* U1=0.890  U2=0.887  U4=0.911  U8=0.951  U16=0.991
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/LinearDependence-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+LinearDependence-flt: round 1/30 done, ~3 min left
+LinearDependence-flt: round 2/30 done, ~3 min left
+LinearDependence-flt: round 3/30 done, ~3 min left
+LinearDependence-flt: round 4/30 done, ~3 min left
+LinearDependence-flt: round 5/30 done, ~2 min left
+LinearDependence-flt: round 6/30 done, ~2 min left
+LinearDependence-flt: round 7/30 done, ~2 min left
+LinearDependence-flt: round 8/30 done, ~2 min left
+LinearDependence-flt: round 9/30 done, ~2 min left
+LinearDependence-flt: round 10/30 done, ~2 min left
+LinearDependence-flt: round 11/30 done, ~2 min left
+LinearDependence-flt: round 12/30 done, ~2 min left
+LinearDependence-flt: round 13/30 done, ~2 min left
+LinearDependence-flt: round 14/30 done, ~2 min left
+LinearDependence-flt: round 15/30 done, ~2 min left
+LinearDependence-flt: round 16/30 done, ~1 min left
+LinearDependence-flt: round 17/30 done, ~1 min left
+LinearDependence-flt: round 18/30 done, ~1 min left
+LinearDependence-flt: round 19/30 done, ~1 min left
+LinearDependence-flt: round 20/30 done, ~1 min left
+LinearDependence-flt: round 21/30 done, ~1 min left
+LinearDependence-flt: round 22/30 done, ~1 min left
+LinearDependence-flt: round 23/30 done, ~1 min left
+LinearDependence-flt: round 24/30 done, ~1 min left
+LinearDependence-flt: round 25/30 done, ~0 min left
+LinearDependence-flt: round 26/30 done, ~0 min left
+LinearDependence-flt: round 27/30 done, ~0 min left
+LinearDependence-flt: round 28/30 done, ~0 min left
+LinearDependence-flt: round 29/30 done, ~0 min left
+LinearDependence-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/LinearDependence-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/oracle/summary.csv
+LinearDependence-flt: 14 tests; O3 total median 0.8976 s over 30 runs
+                    U1: total 1.027 x O3 [1.014, 1.054]  geomean over tests 1.0175  .text 125910 B
+                    U2: total 0.999 x O3 [0.986, 1.027]  geomean over tests 0.9999  .text 127222 B
+                    U4: total 1.019 x O3 [0.995, 1.279]  geomean over tests 0.9987  .text 129910 B
+                    U8: total 1.003 x O3 [0.985, 1.026]  geomean over tests 0.9979  .text 134646 B
+                   U16: total 0.982 x O3 [0.969, 1.005]  geomean over tests 0.9920  .text 140790 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S000    U8      0.993 [0.984, 1.006]  U1=1.011  U2=1.003  U4=0.998  U8=0.993  U16=1.007
+    S111    U8      0.990 [0.959, 1.026]  U1=1.069  U2=1.029  U4=1.022  U8=0.990  U16=0.990
+   S1111   U16      0.955 [0.927, 1.024]  U1=1.017  U2=0.996  U4=0.982  U8=0.980  U16=0.955
+   S1112    U1      0.996 [0.982, 1.008]  U1=0.996  U2=1.004  U4=1.004  U8=1.012  U16=1.002
+   S1113    U4      1.001 [0.972, 1.044]  U1=1.081  U2=1.030  U4=1.001  U8=1.031  U16=1.008
+   S1115    U8      0.999 [0.996, 1.006]  U1=1.000  U2=1.000  U4=1.007  U8=0.999  U16=1.006
+   S1119    U2      0.948 [0.927, 0.987]* U1=0.977  U2=0.948  U4=0.968  U8=1.002  U16=1.005
+    S112   U16      0.939 [0.917, 0.974]* U1=1.009  U2=0.983  U4=0.978  U8=0.955  U16=0.939
+    S113   U16      0.975 [0.955, 0.999]* U1=0.987  U2=0.993  U4=0.987  U8=0.983  U16=0.975
+    S114    U1      0.979 [0.971, 0.985]* U1=0.979  U2=0.989  U4=1.008  U8=1.016  U16=1.034
+    S115    U2      1.004 [0.989, 1.028]  U1=1.018  U2=1.004  U4=1.007  U8=1.030  U16=1.046
+    S116   U16      0.920 [0.897, 0.954]* U1=1.087  U2=1.009  U4=1.019  U8=0.976  U16=0.920
+    S118    U2      1.000 [0.995, 1.007]  U1=1.004  U2=1.000  U4=1.002  U8=1.002  U16=1.004
+    S119    U4      1.002 [0.962, 1.076]  U1=1.019  U2=1.014  U4=1.002  U8=1.005  U16=1.006
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LinearDependence-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/LoopRerolling-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+LoopRerolling-dbl: round 1/30 done, ~9 min left
+LoopRerolling-dbl: round 2/30 done, ~9 min left
+LoopRerolling-dbl: round 3/30 done, ~9 min left
+LoopRerolling-dbl: round 4/30 done, ~8 min left
+LoopRerolling-dbl: round 5/30 done, ~8 min left
+LoopRerolling-dbl: round 6/30 done, ~8 min left
+LoopRerolling-dbl: round 7/30 done, ~7 min left
+LoopRerolling-dbl: round 8/30 done, ~7 min left
+LoopRerolling-dbl: round 9/30 done, ~7 min left
+LoopRerolling-dbl: round 10/30 done, ~6 min left
+LoopRerolling-dbl: round 11/30 done, ~6 min left
+LoopRerolling-dbl: round 12/30 done, ~6 min left
+LoopRerolling-dbl: round 13/30 done, ~5 min left
+LoopRerolling-dbl: round 14/30 done, ~5 min left
+LoopRerolling-dbl: round 15/30 done, ~5 min left
+LoopRerolling-dbl: round 16/30 done, ~4 min left
+LoopRerolling-dbl: round 17/30 done, ~4 min left
+LoopRerolling-dbl: round 18/30 done, ~4 min left
+LoopRerolling-dbl: round 19/30 done, ~4 min left
+LoopRerolling-dbl: round 20/30 done, ~3 min left
+LoopRerolling-dbl: round 21/30 done, ~3 min left
+LoopRerolling-dbl: round 22/30 done, ~3 min left
+LoopRerolling-dbl: round 23/30 done, ~2 min left
+LoopRerolling-dbl: round 24/30 done, ~2 min left
+LoopRerolling-dbl: round 25/30 done, ~2 min left
+LoopRerolling-dbl: round 26/30 done, ~1 min left
+LoopRerolling-dbl: round 27/30 done, ~1 min left
+LoopRerolling-dbl: round 28/30 done, ~1 min left
+LoopRerolling-dbl: round 29/30 done, ~0 min left
+LoopRerolling-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/LoopRerolling-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/oracle/summary.csv
+LoopRerolling-dbl: 4 tests; O3 total median 2.7826 s over 30 runs
+                    U1: total 1.044 x O3 [0.976, 1.140]  geomean over tests 0.9910  .text 128758 B
+                    U2: total 1.163 x O3 [1.073, 1.208]  geomean over tests 1.0570  .text 129382 B
+                    U4: total 1.154 x O3 [1.029, 1.198]  geomean over tests 1.0279  .text 130742 B
+                    U8: total 1.229 x O3 [1.143, 1.271]  geomean over tests 1.0369  .text 133302 B
+                   U16: total 1.154 x O3 [1.033, 1.234]  geomean over tests 1.0250  .text 138630 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1351    U1      0.998 [0.982, 1.010]  U1=0.998  U2=1.010  U4=1.002  U8=1.025  U16=1.003
+    S351    U1      0.998 [0.948, 1.077]  U1=0.998  U2=1.139  U4=1.123  U8=1.161  U16=1.139
+    S352    U1      1.002 [0.990, 1.013]  U1=1.002  U2=1.017  U4=1.014  U8=1.055  U16=1.014
+    S353    U8      0.921 [0.900, 0.961]* U1=0.967  U2=1.068  U4=0.978  U8=0.921  U16=0.953
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/LoopRerolling-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+LoopRerolling-flt: round 1/30 done, ~6 min left
+LoopRerolling-flt: round 2/30 done, ~6 min left
+LoopRerolling-flt: round 3/30 done, ~6 min left
+LoopRerolling-flt: round 4/30 done, ~6 min left
+LoopRerolling-flt: round 5/30 done, ~5 min left
+LoopRerolling-flt: round 6/30 done, ~5 min left
+LoopRerolling-flt: round 7/30 done, ~5 min left
+LoopRerolling-flt: round 8/30 done, ~5 min left
+LoopRerolling-flt: round 9/30 done, ~5 min left
+LoopRerolling-flt: round 10/30 done, ~4 min left
+LoopRerolling-flt: round 11/30 done, ~4 min left
+LoopRerolling-flt: round 12/30 done, ~4 min left
+LoopRerolling-flt: round 13/30 done, ~4 min left
+LoopRerolling-flt: round 14/30 done, ~3 min left
+LoopRerolling-flt: round 15/30 done, ~3 min left
+LoopRerolling-flt: round 16/30 done, ~3 min left
+LoopRerolling-flt: round 17/30 done, ~3 min left
+LoopRerolling-flt: round 18/30 done, ~3 min left
+LoopRerolling-flt: round 19/30 done, ~2 min left
+LoopRerolling-flt: round 20/30 done, ~2 min left
+LoopRerolling-flt: round 21/30 done, ~2 min left
+LoopRerolling-flt: round 22/30 done, ~2 min left
+LoopRerolling-flt: round 23/30 done, ~1 min left
+LoopRerolling-flt: round 24/30 done, ~1 min left
+LoopRerolling-flt: round 25/30 done, ~1 min left
+LoopRerolling-flt: round 26/30 done, ~1 min left
+LoopRerolling-flt: round 27/30 done, ~1 min left
+LoopRerolling-flt: round 28/30 done, ~0 min left
+LoopRerolling-flt: round 29/30 done, ~0 min left
+LoopRerolling-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/LoopRerolling-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/oracle/summary.csv
+LoopRerolling-flt: 4 tests; O3 total median 1.9650 s over 30 runs
+                    U1: total 0.995 x O3 [0.867, 1.065]  geomean over tests 1.0068  .text 119222 B
+                    U2: total 0.992 x O3 [0.863, 1.032]  geomean over tests 1.0006  .text 120006 B
+                    U4: total 1.010 x O3 [0.873, 1.130]  geomean over tests 1.0176  .text 121702 B
+                    U8: total 0.995 x O3 [0.868, 1.100]  geomean over tests 0.9902  .text 125110 B
+                   U16: total 1.041 x O3 [0.872, 1.167]  geomean over tests 1.0023  .text 131606 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1351   U16      0.977 [0.968, 1.000]* U1=1.015  U2=1.001  U4=0.994  U8=0.984  U16=0.977
+    S351    U8      0.976 [0.961, 0.991]* U1=1.005  U2=1.001  U4=0.995  U8=0.976  U16=0.985
+    S352    U2      0.999 [0.867, 1.005]  U1=1.003  U2=0.999  U4=1.007  U8=1.006  U16=1.003
+    S353    U8      0.996 [0.972, 1.026]  U1=1.004  U2=1.002  U4=1.077  U8=0.996  U16=1.045
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRerolling-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/LoopRestructuring-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+LoopRestructuring-dbl: round 1/30 done, ~7 min left
+LoopRestructuring-dbl: round 2/30 done, ~7 min left
+LoopRestructuring-dbl: round 3/30 done, ~7 min left
+LoopRestructuring-dbl: round 4/30 done, ~6 min left
+LoopRestructuring-dbl: round 5/30 done, ~6 min left
+LoopRestructuring-dbl: round 6/30 done, ~6 min left
+LoopRestructuring-dbl: round 7/30 done, ~6 min left
+LoopRestructuring-dbl: round 8/30 done, ~5 min left
+LoopRestructuring-dbl: round 9/30 done, ~5 min left
+LoopRestructuring-dbl: round 10/30 done, ~5 min left
+LoopRestructuring-dbl: round 11/30 done, ~5 min left
+LoopRestructuring-dbl: round 12/30 done, ~4 min left
+LoopRestructuring-dbl: round 13/30 done, ~4 min left
+LoopRestructuring-dbl: round 14/30 done, ~4 min left
+LoopRestructuring-dbl: round 15/30 done, ~4 min left
+LoopRestructuring-dbl: round 16/30 done, ~3 min left
+LoopRestructuring-dbl: round 17/30 done, ~3 min left
+LoopRestructuring-dbl: round 18/30 done, ~3 min left
+LoopRestructuring-dbl: round 19/30 done, ~3 min left
+LoopRestructuring-dbl: round 20/30 done, ~2 min left
+LoopRestructuring-dbl: round 21/30 done, ~2 min left
+LoopRestructuring-dbl: round 22/30 done, ~2 min left
+LoopRestructuring-dbl: round 23/30 done, ~2 min left
+LoopRestructuring-dbl: round 24/30 done, ~1 min left
+LoopRestructuring-dbl: round 25/30 done, ~1 min left
+LoopRestructuring-dbl: round 26/30 done, ~1 min left
+LoopRestructuring-dbl: round 27/30 done, ~1 min left
+LoopRestructuring-dbl: round 28/30 done, ~0 min left
+LoopRestructuring-dbl: round 29/30 done, ~0 min left
+LoopRestructuring-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/LoopRestructuring-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/oracle/summary.csv
+LoopRestructuring-dbl: 9 tests; O3 total median 2.2367 s over 30 runs
+                    U1: total 0.998 x O3 [0.812, 1.170]  geomean over tests 1.0078  .text 132502 B
+                    U2: total 1.006 x O3 [0.828, 1.177]  geomean over tests 1.0085  .text 132950 B
+                    U4: total 0.986 x O3 [0.811, 1.074]  geomean over tests 0.9992  .text 133782 B
+                    U8: total 0.985 x O3 [0.804, 1.100]  geomean over tests 0.9956  .text 135510 B
+                   U16: total 1.000 x O3 [0.810, 1.138]  geomean over tests 1.0040  .text 139030 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1221    U2      0.986 [0.979, 0.995]* U1=0.994  U2=0.986  U4=1.029  U8=0.999  U16=1.009
+   S1232    U2      0.999 [0.994, 1.004]  U1=1.003  U2=0.999  U4=1.007  U8=1.005  U16=1.004
+    S221    U8      0.998 [0.987, 1.005]  U1=1.001  U2=1.001  U4=1.000  U8=0.998  U16=1.012
+    S222    U4      1.002 [0.995, 1.008]  U1=1.014  U2=1.009  U4=1.002  U8=1.007  U16=1.006
+   S2233    U4      0.979 [0.963, 0.992]* U1=1.003  U2=1.007  U4=0.979  U8=0.984  U16=0.992
+    S231    U8      0.991 [0.985, 0.998]* U1=1.022  U2=1.028  U4=0.997  U8=0.991  U16=1.001
+    S232    U8      0.997 [0.985, 1.003]  U1=1.018  U2=1.026  U4=1.000  U8=0.997  U16=1.010
+    S233    U8      0.988 [0.859, 0.995]* U1=1.000  U2=0.996  U4=0.989  U8=0.988  U16=0.995
+    S235    U4      0.991 [0.984, 0.999]* U1=1.016  U2=1.024  U4=0.991  U8=0.993  U16=1.008
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/LoopRestructuring-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+LoopRestructuring-flt: round 1/30 done, ~6 min left
+LoopRestructuring-flt: round 2/30 done, ~6 min left
+LoopRestructuring-flt: round 3/30 done, ~6 min left
+LoopRestructuring-flt: round 4/30 done, ~6 min left
+LoopRestructuring-flt: round 5/30 done, ~5 min left
+LoopRestructuring-flt: round 6/30 done, ~5 min left
+LoopRestructuring-flt: round 7/30 done, ~5 min left
+LoopRestructuring-flt: round 8/30 done, ~5 min left
+LoopRestructuring-flt: round 9/30 done, ~4 min left
+LoopRestructuring-flt: round 10/30 done, ~4 min left
+LoopRestructuring-flt: round 11/30 done, ~4 min left
+LoopRestructuring-flt: round 12/30 done, ~4 min left
+LoopRestructuring-flt: round 13/30 done, ~4 min left
+LoopRestructuring-flt: round 14/30 done, ~3 min left
+LoopRestructuring-flt: round 15/30 done, ~3 min left
+LoopRestructuring-flt: round 16/30 done, ~3 min left
+LoopRestructuring-flt: round 17/30 done, ~3 min left
+LoopRestructuring-flt: round 18/30 done, ~3 min left
+LoopRestructuring-flt: round 19/30 done, ~2 min left
+LoopRestructuring-flt: round 20/30 done, ~2 min left
+LoopRestructuring-flt: round 21/30 done, ~2 min left
+LoopRestructuring-flt: round 22/30 done, ~2 min left
+LoopRestructuring-flt: round 23/30 done, ~2 min left
+LoopRestructuring-flt: round 24/30 done, ~1 min left
+LoopRestructuring-flt: round 25/30 done, ~1 min left
+LoopRestructuring-flt: round 26/30 done, ~1 min left
+LoopRestructuring-flt: round 27/30 done, ~1 min left
+LoopRestructuring-flt: round 28/30 done, ~0 min left
+LoopRestructuring-flt: round 29/30 done, ~0 min left
+LoopRestructuring-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/LoopRestructuring-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/oracle/summary.csv
+LoopRestructuring-flt: 9 tests; O3 total median 1.9636 s over 30 runs
+                    U1: total 1.076 x O3 [0.970, 1.196]  geomean over tests 1.0121  .text 123238 B
+                    U2: total 1.004 x O3 [0.942, 1.021]  geomean over tests 1.0093  .text 123910 B
+                    U4: total 0.995 x O3 [0.924, 1.024]  geomean over tests 1.0001  .text 124902 B
+                    U8: total 1.126 x O3 [0.986, 1.175]  geomean over tests 0.9996  .text 127110 B
+                   U16: total 1.053 x O3 [0.964, 1.141]  geomean over tests 1.0021  .text 130614 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1221    U8      0.996 [0.991, 1.006]  U1=1.040  U2=0.999  U4=0.999  U8=0.996  U16=1.002
+   S1232   U16      1.000 [0.994, 1.010]  U1=1.007  U2=1.007  U4=1.005  U8=1.008  U16=1.000
+    S221    U1      0.999 [0.983, 1.014]  U1=0.999  U2=1.000  U4=1.001  U8=1.001  U16=1.002
+    S222    U1      0.999 [0.993, 1.004]  U1=0.999  U2=0.999  U4=1.001  U8=1.002  U16=1.001
+   S2233    U4      1.005 [0.991, 1.014]  U1=1.017  U2=1.025  U4=1.005  U8=1.010  U16=1.010
+    S231    U8      0.993 [0.984, 1.002]  U1=1.015  U2=1.019  U4=0.994  U8=0.993  U16=1.016
+    S232   U16      0.985 [0.970, 1.003]  U1=1.017  U2=1.029  U4=1.003  U8=0.998  U16=0.985
+    S233    U8      0.990 [0.978, 1.008]  U1=1.004  U2=0.999  U4=0.993  U8=0.990  U16=0.995
+    S235    U8      1.000 [0.984, 1.020]  U1=1.012  U2=1.009  U4=1.001  U8=1.000  U16=1.009
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/LoopRestructuring-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/NodeSplitting-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+NodeSplitting-dbl: round 1/30 done, ~5 min left
+NodeSplitting-dbl: round 2/30 done, ~5 min left
+NodeSplitting-dbl: round 3/30 done, ~5 min left
+NodeSplitting-dbl: round 4/30 done, ~5 min left
+NodeSplitting-dbl: round 5/30 done, ~5 min left
+NodeSplitting-dbl: round 6/30 done, ~4 min left
+NodeSplitting-dbl: round 7/30 done, ~4 min left
+NodeSplitting-dbl: round 8/30 done, ~4 min left
+NodeSplitting-dbl: round 9/30 done, ~4 min left
+NodeSplitting-dbl: round 10/30 done, ~4 min left
+NodeSplitting-dbl: round 11/30 done, ~4 min left
+NodeSplitting-dbl: round 12/30 done, ~3 min left
+NodeSplitting-dbl: round 13/30 done, ~3 min left
+NodeSplitting-dbl: round 14/30 done, ~3 min left
+NodeSplitting-dbl: round 15/30 done, ~3 min left
+NodeSplitting-dbl: round 16/30 done, ~3 min left
+NodeSplitting-dbl: round 17/30 done, ~2 min left
+NodeSplitting-dbl: round 18/30 done, ~2 min left
+NodeSplitting-dbl: round 19/30 done, ~2 min left
+NodeSplitting-dbl: round 20/30 done, ~2 min left
+NodeSplitting-dbl: round 21/30 done, ~2 min left
+NodeSplitting-dbl: round 22/30 done, ~1 min left
+NodeSplitting-dbl: round 23/30 done, ~1 min left
+NodeSplitting-dbl: round 24/30 done, ~1 min left
+NodeSplitting-dbl: round 25/30 done, ~1 min left
+NodeSplitting-dbl: round 26/30 done, ~1 min left
+NodeSplitting-dbl: round 27/30 done, ~1 min left
+NodeSplitting-dbl: round 28/30 done, ~0 min left
+NodeSplitting-dbl: round 29/30 done, ~0 min left
+NodeSplitting-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/NodeSplitting-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/oracle/summary.csv
+NodeSplitting-dbl: 6 tests; O3 total median 1.9100 s over 30 runs
+                    U1: total 0.901 x O3 [0.866, 1.039]  geomean over tests 1.0188  .text 129926 B
+                    U2: total 0.918 x O3 [0.872, 1.087]  geomean over tests 1.0129  .text 130326 B
+                    U4: total 0.863 x O3 [0.825, 0.986]  geomean over tests 0.9707  .text 131046 B
+                    U8: total 0.882 x O3 [0.850, 1.143]  geomean over tests 0.9940  .text 132550 B
+                   U16: total 0.881 x O3 [0.847, 1.114]  geomean over tests 0.9951  .text 135622 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1244    U4      0.991 [0.957, 1.040]  U1=1.014  U2=1.038  U4=0.991  U8=1.011  U16=1.011
+   S2244   U16      0.991 [0.958, 1.012]  U1=1.012  U2=1.016  U4=1.002  U8=1.022  U16=0.991
+    S241    U4      0.969 [0.944, 1.015]  U1=1.032  U2=1.006  U4=0.969  U8=0.980  U16=0.986
+    S242   U16      0.998 [0.991, 1.004]  U1=1.001  U2=0.999  U4=1.002  U8=0.999  U16=0.998
+    S243    U4      0.997 [0.971, 1.030]  U1=1.025  U2=1.023  U4=0.997  U8=1.022  U16=0.999
+    S244    U4      0.870 [0.834, 0.903]* U1=1.030  U2=0.995  U4=0.870  U8=0.934  U16=0.985
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/NodeSplitting-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+NodeSplitting-flt: round 1/30 done, ~5 min left
+NodeSplitting-flt: round 2/30 done, ~4 min left
+NodeSplitting-flt: round 3/30 done, ~4 min left
+NodeSplitting-flt: round 4/30 done, ~4 min left
+NodeSplitting-flt: round 5/30 done, ~4 min left
+NodeSplitting-flt: round 6/30 done, ~4 min left
+NodeSplitting-flt: round 7/30 done, ~4 min left
+NodeSplitting-flt: round 8/30 done, ~3 min left
+NodeSplitting-flt: round 9/30 done, ~3 min left
+NodeSplitting-flt: round 10/30 done, ~3 min left
+NodeSplitting-flt: round 11/30 done, ~3 min left
+NodeSplitting-flt: round 12/30 done, ~3 min left
+NodeSplitting-flt: round 13/30 done, ~3 min left
+NodeSplitting-flt: round 14/30 done, ~2 min left
+NodeSplitting-flt: round 15/30 done, ~2 min left
+NodeSplitting-flt: round 16/30 done, ~2 min left
+NodeSplitting-flt: round 17/30 done, ~2 min left
+NodeSplitting-flt: round 18/30 done, ~2 min left
+NodeSplitting-flt: round 19/30 done, ~2 min left
+NodeSplitting-flt: round 20/30 done, ~2 min left
+NodeSplitting-flt: round 21/30 done, ~1 min left
+NodeSplitting-flt: round 22/30 done, ~1 min left
+NodeSplitting-flt: round 23/30 done, ~1 min left
+NodeSplitting-flt: round 24/30 done, ~1 min left
+NodeSplitting-flt: round 25/30 done, ~1 min left
+NodeSplitting-flt: round 26/30 done, ~1 min left
+NodeSplitting-flt: round 27/30 done, ~0 min left
+NodeSplitting-flt: round 28/30 done, ~0 min left
+NodeSplitting-flt: round 29/30 done, ~0 min left
+NodeSplitting-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/NodeSplitting-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/oracle/summary.csv
+NodeSplitting-flt: 6 tests; O3 total median 1.3708 s over 30 runs
+                    U1: total 1.045 x O3 [1.002, 1.109]  geomean over tests 1.0219  .text 120662 B
+                    U2: total 1.018 x O3 [0.974, 1.048]  geomean over tests 1.0115  .text 121062 B
+                    U4: total 1.007 x O3 [0.966, 1.215]  geomean over tests 0.9986  .text 121782 B
+                    U8: total 1.004 x O3 [0.966, 1.139]  geomean over tests 1.0042  .text 123286 B
+                   U16: total 1.022 x O3 [0.981, 1.222]  geomean over tests 1.0071  .text 126358 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1244   U16      1.000 [0.963, 1.041]  U1=1.018  U2=1.025  U4=1.019  U8=1.011  U16=1.000
+   S2244   U16      1.009 [0.971, 1.053]  U1=1.020  U2=1.024  U4=1.018  U8=1.036  U16=1.009
+    S241    U4      1.001 [0.972, 1.044]  U1=1.060  U2=1.013  U4=1.001  U8=1.018  U16=1.014
+    S242    U1      0.999 [0.995, 1.002]  U1=0.999  U2=1.001  U4=1.005  U8=0.999  U16=1.002
+    S243   U16      0.980 [0.952, 1.008]  U1=0.986  U2=1.000  U4=1.004  U8=0.993  U16=0.980
+    S244    U4      0.946 [0.910, 0.987]* U1=1.050  U2=1.005  U4=0.946  U8=0.970  U16=1.040
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/NodeSplitting-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Packing-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Packing-dbl: round 1/30 done, ~6 min left
+Packing-dbl: round 2/30 done, ~6 min left
+Packing-dbl: round 3/30 done, ~6 min left
+Packing-dbl: round 4/30 done, ~6 min left
+Packing-dbl: round 5/30 done, ~5 min left
+Packing-dbl: round 6/30 done, ~5 min left
+Packing-dbl: round 7/30 done, ~5 min left
+Packing-dbl: round 8/30 done, ~5 min left
+Packing-dbl: round 9/30 done, ~5 min left
+Packing-dbl: round 10/30 done, ~4 min left
+Packing-dbl: round 11/30 done, ~4 min left
+Packing-dbl: round 12/30 done, ~4 min left
+Packing-dbl: round 13/30 done, ~4 min left
+Packing-dbl: round 14/30 done, ~3 min left
+Packing-dbl: round 15/30 done, ~3 min left
+Packing-dbl: round 16/30 done, ~3 min left
+Packing-dbl: round 17/30 done, ~3 min left
+Packing-dbl: round 18/30 done, ~3 min left
+Packing-dbl: round 19/30 done, ~2 min left
+Packing-dbl: round 20/30 done, ~2 min left
+Packing-dbl: round 21/30 done, ~2 min left
+Packing-dbl: round 22/30 done, ~2 min left
+Packing-dbl: round 23/30 done, ~2 min left
+Packing-dbl: round 24/30 done, ~1 min left
+Packing-dbl: round 25/30 done, ~1 min left
+Packing-dbl: round 26/30 done, ~1 min left
+Packing-dbl: round 27/30 done, ~1 min left
+Packing-dbl: round 28/30 done, ~0 min left
+Packing-dbl: round 29/30 done, ~0 min left
+Packing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Packing-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/oracle/summary.csv
+Packing-dbl: 3 tests; O3 total median 1.8382 s over 30 runs
+                    U1: total 1.248 x O3 [1.111, 1.383]  geomean over tests 1.1922  .text 128038 B
+                    U2: total 1.038 x O3 [0.937, 1.133]  geomean over tests 1.0276  .text 128134 B
+                    U4: total 1.022 x O3 [0.915, 1.159]  geomean over tests 1.0096  .text 128422 B
+                    U8: total 1.099 x O3 [0.986, 1.217]  geomean over tests 1.0673  .text 129142 B
+                   U16: total 1.102 x O3 [0.970, 1.156]  geomean over tests 1.0023  .text 130438 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S341    U2      1.009 [0.981, 1.111]  U1=1.262  U2=1.009  U4=1.020  U8=1.091  U16=1.010
+    S342    U4      1.008 [0.981, 1.146]  U1=1.246  U2=1.065  U4=1.008  U8=1.114  U16=1.011
+    S343   U16      0.986 [0.952, 1.007]  U1=1.078  U2=1.010  U4=1.000  U8=1.000  U16=0.986
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Packing-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Packing-flt: round 1/30 done, ~6 min left
+Packing-flt: round 2/30 done, ~6 min left
+Packing-flt: round 3/30 done, ~6 min left
+Packing-flt: round 4/30 done, ~5 min left
+Packing-flt: round 5/30 done, ~5 min left
+Packing-flt: round 6/30 done, ~5 min left
+Packing-flt: round 7/30 done, ~5 min left
+Packing-flt: round 8/30 done, ~4 min left
+Packing-flt: round 9/30 done, ~4 min left
+Packing-flt: round 10/30 done, ~4 min left
+Packing-flt: round 11/30 done, ~4 min left
+Packing-flt: round 12/30 done, ~4 min left
+Packing-flt: round 13/30 done, ~3 min left
+Packing-flt: round 14/30 done, ~3 min left
+Packing-flt: round 15/30 done, ~3 min left
+Packing-flt: round 16/30 done, ~3 min left
+Packing-flt: round 17/30 done, ~3 min left
+Packing-flt: round 18/30 done, ~2 min left
+Packing-flt: round 19/30 done, ~2 min left
+Packing-flt: round 20/30 done, ~2 min left
+Packing-flt: round 21/30 done, ~2 min left
+Packing-flt: round 22/30 done, ~2 min left
+Packing-flt: round 23/30 done, ~1 min left
+Packing-flt: round 24/30 done, ~1 min left
+Packing-flt: round 25/30 done, ~1 min left
+Packing-flt: round 26/30 done, ~1 min left
+Packing-flt: round 27/30 done, ~1 min left
+Packing-flt: round 28/30 done, ~0 min left
+Packing-flt: round 29/30 done, ~0 min left
+Packing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Packing-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/oracle/summary.csv
+Packing-flt: 3 tests; O3 total median 1.7602 s over 30 runs
+                    U1: total 1.295 x O3 [1.177, 1.398]  geomean over tests 1.2203  .text 118342 B
+                    U2: total 1.042 x O3 [0.948, 1.124]  geomean over tests 1.0151  .text 118438 B
+                    U4: total 1.120 x O3 [0.983, 1.221]  geomean over tests 1.0160  .text 118726 B
+                    U8: total 0.998 x O3 [0.921, 1.019]  geomean over tests 1.0015  .text 119446 B
+                   U16: total 0.993 x O3 [0.918, 1.060]  geomean over tests 0.9996  .text 120742 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S341   U16      0.997 [0.978, 1.017]  U1=1.280  U2=1.062  U4=1.037  U8=0.999  U16=0.997
+    S342    U2      0.966 [0.938, 1.014]  U1=1.269  U2=0.966  U4=1.021  U8=0.996  U16=0.988
+    S343    U4      0.990 [0.974, 1.009]  U1=1.118  U2=1.020  U4=0.990  U8=1.009  U16=1.014
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Packing-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Recurrences-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Recurrences-dbl: round 1/30 done, ~7 min left
+Recurrences-dbl: round 2/30 done, ~7 min left
+Recurrences-dbl: round 3/30 done, ~7 min left
+Recurrences-dbl: round 4/30 done, ~6 min left
+Recurrences-dbl: round 5/30 done, ~6 min left
+Recurrences-dbl: round 6/30 done, ~6 min left
+Recurrences-dbl: round 7/30 done, ~6 min left
+Recurrences-dbl: round 8/30 done, ~5 min left
+Recurrences-dbl: round 9/30 done, ~5 min left
+Recurrences-dbl: round 10/30 done, ~5 min left
+Recurrences-dbl: round 11/30 done, ~5 min left
+Recurrences-dbl: round 12/30 done, ~4 min left
+Recurrences-dbl: round 13/30 done, ~4 min left
+Recurrences-dbl: round 14/30 done, ~4 min left
+Recurrences-dbl: round 15/30 done, ~4 min left
+Recurrences-dbl: round 16/30 done, ~3 min left
+Recurrences-dbl: round 17/30 done, ~3 min left
+Recurrences-dbl: round 18/30 done, ~3 min left
+Recurrences-dbl: round 19/30 done, ~3 min left
+Recurrences-dbl: round 20/30 done, ~2 min left
+Recurrences-dbl: round 21/30 done, ~2 min left
+Recurrences-dbl: round 22/30 done, ~2 min left
+Recurrences-dbl: round 23/30 done, ~2 min left
+Recurrences-dbl: round 24/30 done, ~1 min left
+Recurrences-dbl: round 25/30 done, ~1 min left
+Recurrences-dbl: round 26/30 done, ~1 min left
+Recurrences-dbl: round 27/30 done, ~1 min left
+Recurrences-dbl: round 28/30 done, ~0 min left
+Recurrences-dbl: round 29/30 done, ~0 min left
+Recurrences-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Recurrences-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/oracle/summary.csv
+Recurrences-dbl: 3 tests; O3 total median 2.4900 s over 30 runs
+                    U1: total 0.906 x O3 [0.861, 1.004]  geomean over tests 1.0026  .text 127910 B
+                    U2: total 0.905 x O3 [0.862, 1.020]  geomean over tests 0.9997  .text 128054 B
+                    U4: total 0.965 x O3 [0.874, 1.109]  geomean over tests 1.0035  .text 128278 B
+                    U8: total 0.917 x O3 [0.875, 1.065]  geomean over tests 1.0034  .text 128694 B
+                   U16: total 0.906 x O3 [0.862, 1.051]  geomean over tests 0.9984  .text 129510 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S321    U2      0.996 [0.787, 1.004]  U1=1.001  U2=0.996  U4=1.000  U8=1.000  U16=0.997
+    S322   U16      0.997 [0.987, 1.003]  U1=1.002  U2=1.001  U4=1.005  U8=1.005  U16=0.997
+    S323   U16      1.001 [0.996, 1.007]  U1=1.005  U2=1.002  U4=1.005  U8=1.005  U16=1.001
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Recurrences-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Recurrences-flt: round 1/30 done, ~7 min left
+Recurrences-flt: round 2/30 done, ~7 min left
+Recurrences-flt: round 3/30 done, ~7 min left
+Recurrences-flt: round 4/30 done, ~6 min left
+Recurrences-flt: round 5/30 done, ~6 min left
+Recurrences-flt: round 6/30 done, ~6 min left
+Recurrences-flt: round 7/30 done, ~6 min left
+Recurrences-flt: round 8/30 done, ~5 min left
+Recurrences-flt: round 9/30 done, ~5 min left
+Recurrences-flt: round 10/30 done, ~5 min left
+Recurrences-flt: round 11/30 done, ~5 min left
+Recurrences-flt: round 12/30 done, ~4 min left
+Recurrences-flt: round 13/30 done, ~4 min left
+Recurrences-flt: round 14/30 done, ~4 min left
+Recurrences-flt: round 15/30 done, ~4 min left
+Recurrences-flt: round 16/30 done, ~3 min left
+Recurrences-flt: round 17/30 done, ~3 min left
+Recurrences-flt: round 18/30 done, ~3 min left
+Recurrences-flt: round 19/30 done, ~3 min left
+Recurrences-flt: round 20/30 done, ~2 min left
+Recurrences-flt: round 21/30 done, ~2 min left
+Recurrences-flt: round 22/30 done, ~2 min left
+Recurrences-flt: round 23/30 done, ~2 min left
+Recurrences-flt: round 24/30 done, ~1 min left
+Recurrences-flt: round 25/30 done, ~1 min left
+Recurrences-flt: round 26/30 done, ~1 min left
+Recurrences-flt: round 27/30 done, ~1 min left
+Recurrences-flt: round 28/30 done, ~0 min left
+Recurrences-flt: round 29/30 done, ~0 min left
+Recurrences-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Recurrences-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/oracle/summary.csv
+Recurrences-flt: 3 tests; O3 total median 2.2493 s over 30 runs
+                    U1: total 1.061 x O3 [0.999, 1.182]  geomean over tests 1.0012  .text 118246 B
+                    U2: total 1.048 x O3 [0.997, 1.138]  geomean over tests 1.0016  .text 118374 B
+                    U4: total 1.002 x O3 [0.993, 1.097]  geomean over tests 1.0004  .text 118614 B
+                    U8: total 1.000 x O3 [0.992, 1.063]  geomean over tests 1.0003  .text 119014 B
+                   U16: total 1.011 x O3 [0.994, 1.115]  geomean over tests 0.9998  .text 119782 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S321   U16      1.001 [0.998, 1.014]  U1=1.004  U2=1.002  U4=1.003  U8=1.003  U16=1.001
+    S322    U4      1.000 [0.996, 1.008]  U1=1.003  U2=1.001  U4=1.000  U8=1.001  U16=1.000
+    S323    U1      0.997 [0.992, 1.003]  U1=0.997  U2=1.001  U4=0.998  U8=0.997  U16=0.998
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Recurrences-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Reductions-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Reductions-dbl: round 1/30 done, ~8 min left
+Reductions-dbl: round 2/30 done, ~8 min left
+Reductions-dbl: round 3/30 done, ~8 min left
+Reductions-dbl: round 4/30 done, ~8 min left
+Reductions-dbl: round 5/30 done, ~7 min left
+Reductions-dbl: round 6/30 done, ~7 min left
+Reductions-dbl: round 7/30 done, ~7 min left
+Reductions-dbl: round 8/30 done, ~6 min left
+Reductions-dbl: round 9/30 done, ~6 min left
+Reductions-dbl: round 10/30 done, ~6 min left
+Reductions-dbl: round 11/30 done, ~5 min left
+Reductions-dbl: round 12/30 done, ~5 min left
+Reductions-dbl: round 13/30 done, ~5 min left
+Reductions-dbl: round 14/30 done, ~5 min left
+Reductions-dbl: round 15/30 done, ~4 min left
+Reductions-dbl: round 16/30 done, ~4 min left
+Reductions-dbl: round 17/30 done, ~4 min left
+Reductions-dbl: round 18/30 done, ~3 min left
+Reductions-dbl: round 19/30 done, ~3 min left
+Reductions-dbl: round 20/30 done, ~3 min left
+Reductions-dbl: round 21/30 done, ~3 min left
+Reductions-dbl: round 22/30 done, ~2 min left
+Reductions-dbl: round 23/30 done, ~2 min left
+Reductions-dbl: round 24/30 done, ~2 min left
+Reductions-dbl: round 25/30 done, ~1 min left
+Reductions-dbl: round 26/30 done, ~1 min left
+Reductions-dbl: round 27/30 done, ~1 min left
+Reductions-dbl: round 28/30 done, ~1 min left
+Reductions-dbl: round 29/30 done, ~0 min left
+Reductions-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Reductions-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/oracle/summary.csv
+Reductions-dbl: 15 tests; O3 total median 2.9211 s over 30 runs
+                    U1: total 1.003 x O3 [0.939, 1.079]  geomean over tests 0.9784  .text 133046 B
+                    U2: total 0.918 x O3 [0.888, 0.984]  geomean over tests 0.9747  .text 133878 B
+                    U4: total 1.005 x O3 [0.908, 1.073]  geomean over tests 0.9984  .text 135814 B
+                    U8: total 0.956 x O3 [0.907, 1.044]  geomean over tests 1.0112  .text 139222 B
+                   U16: total 0.956 x O3 [0.912, 1.039]  geomean over tests 1.0137  .text 146918 B
+    test  best  time / O3            95% CI  per-U time / O3
+  S13110   U16      0.996 [0.991, 1.003]  U1=0.997  U2=0.996  U4=0.998  U8=0.998  U16=0.996
+    S311    U2      1.001 [0.996, 1.004]  U1=1.003  U2=1.001  U4=1.002  U8=1.004  U16=1.004
+   S3110    U2      0.990 [0.975, 0.997]* U1=0.995  U2=0.990  U4=0.993  U8=1.003  U16=0.997
+   S3111    U4      0.991 [0.986, 0.995]* U1=1.010  U2=0.991  U4=0.991  U8=1.004  U16=1.002
+  S31111    U2      0.988 [0.970, 1.013]  U1=0.992  U2=0.988  U4=0.999  U8=1.004  U16=1.000
+   S3112    U2      0.998 [0.992, 1.003]  U1=1.021  U2=0.998  U4=0.999  U8=1.004  U16=0.999
+   S3113    U1      0.999 [0.994, 1.007]  U1=0.999  U2=1.004  U4=0.999  U8=1.005  U16=1.006
+    S312    U1      0.993 [0.771, 1.032]  U1=0.993  U2=0.993  U4=0.996  U8=0.993  U16=0.997
+    S313    U4      1.000 [0.995, 1.003]  U1=1.005  U2=1.001  U4=1.000  U8=1.005  U16=1.002
+    S314    U1      0.996 [0.986, 1.005]  U1=0.996  U2=0.998  U4=1.001  U8=1.003  U16=1.001
+    S315    U2      0.998 [0.995, 1.003]  U1=0.999  U2=0.998  U4=1.002  U8=1.001  U16=1.004
+    S316    U8      0.999 [0.994, 1.005]  U1=1.001  U2=1.001  U4=1.001  U8=0.999  U16=1.003
+    S317    U1      0.997 [0.990, 1.002]  U1=0.997  U2=1.000  U4=1.002  U8=1.005  U16=1.002
+    S318    U2      0.713 [0.712, 0.717]* U1=0.715  U2=0.713  U4=1.002  U8=1.139  U16=1.206
+    S319    U4      0.991 [0.980, 1.009]  U1=1.002  U2=0.994  U4=0.991  U8=1.009  U16=1.005
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Reductions-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Reductions-flt: round 1/30 done, ~15 min left
+Reductions-flt: round 2/30 done, ~14 min left
+Reductions-flt: round 3/30 done, ~14 min left
+Reductions-flt: round 4/30 done, ~13 min left
+Reductions-flt: round 5/30 done, ~13 min left
+Reductions-flt: round 6/30 done, ~12 min left
+Reductions-flt: round 7/30 done, ~12 min left
+Reductions-flt: round 8/30 done, ~11 min left
+Reductions-flt: round 9/30 done, ~11 min left
+Reductions-flt: round 10/30 done, ~10 min left
+Reductions-flt: round 11/30 done, ~10 min left
+Reductions-flt: round 12/30 done, ~9 min left
+Reductions-flt: round 13/30 done, ~9 min left
+Reductions-flt: round 14/30 done, ~8 min left
+Reductions-flt: round 15/30 done, ~8 min left
+Reductions-flt: round 16/30 done, ~7 min left
+Reductions-flt: round 17/30 done, ~7 min left
+Reductions-flt: round 18/30 done, ~6 min left
+Reductions-flt: round 19/30 done, ~6 min left
+Reductions-flt: round 20/30 done, ~5 min left
+Reductions-flt: round 21/30 done, ~5 min left
+Reductions-flt: round 22/30 done, ~4 min left
+Reductions-flt: round 23/30 done, ~4 min left
+Reductions-flt: round 24/30 done, ~3 min left
+Reductions-flt: round 25/30 done, ~3 min left
+Reductions-flt: round 26/30 done, ~2 min left
+Reductions-flt: round 27/30 done, ~2 min left
+Reductions-flt: round 28/30 done, ~1 min left
+Reductions-flt: round 29/30 done, ~1 min left
+Reductions-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Reductions-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/oracle/summary.csv
+Reductions-flt: 15 tests; O3 total median 5.1457 s over 30 runs
+                    U1: total 1.009 x O3 [0.999, 1.025]  geomean over tests 0.9893  .text 123462 B
+                    U2: total 1.000 x O3 [0.971, 1.025]  geomean over tests 0.9883  .text 124406 B
+                    U4: total 1.011 x O3 [0.993, 1.026]  geomean over tests 1.0011  .text 126422 B
+                    U8: total 1.005 x O3 [0.994, 1.022]  geomean over tests 1.0225  .text 130198 B
+                   U16: total 1.002 x O3 [0.977, 1.020]  geomean over tests 1.0204  .text 138486 B
+    test  best  time / O3            95% CI  per-U time / O3
+  S13110   U16      0.998 [0.994, 1.002]  U1=1.003  U2=1.003  U4=1.003  U8=1.000  U16=0.998
+    S311   U16      1.000 [0.995, 1.003]  U1=1.045  U2=1.006  U4=1.003  U8=1.007  U16=1.000
+   S3110    U1      1.000 [0.981, 1.006]  U1=1.000  U2=1.002  U4=1.005  U8=1.002  U16=1.006
+   S3111    U2      0.992 [0.986, 0.997]* U1=1.008  U2=0.992  U4=0.992  U8=1.000  U16=0.998
+  S31111    U1      1.000 [0.981, 1.022]  U1=1.000  U2=1.021  U4=1.002  U8=1.008  U16=1.012
+   S3112   U16      0.998 [0.992, 1.005]  U1=0.998  U2=1.000  U4=1.004  U8=0.999  U16=0.998
+   S3113    U1      0.994 [0.985, 1.005]  U1=0.994  U2=1.001  U4=1.002  U8=1.005  U16=1.003
+    S312   U16      1.003 [0.997, 1.017]  U1=1.004  U2=1.006  U4=1.008  U8=1.004  U16=1.003
+    S313   U16      1.001 [0.997, 1.003]  U1=1.006  U2=1.005  U4=1.008  U8=1.004  U16=1.001
+    S314   U16      1.001 [0.997, 1.006]  U1=1.004  U2=1.001  U4=1.007  U8=1.004  U16=1.001
+    S315   U16      0.995 [0.989, 1.004]  U1=0.998  U2=1.002  U4=1.001  U8=0.997  U16=0.995
+    S316   U16      1.002 [0.996, 1.007]  U1=1.004  U2=1.005  U4=1.004  U8=1.002  U16=1.002
+    S317   U16      0.950 [0.875, 1.018]  U1=0.956  U2=0.963  U4=0.981  U8=1.022  U16=0.950
+    S318    U1      0.833 [0.828, 0.838]* U1=0.833  U2=0.834  U4=0.997  U8=1.324  U16=1.401
+    S319   U16      1.000 [0.993, 1.012]  U1=1.002  U2=1.001  U4=1.000  U8=1.000  U16=1.000
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Reductions-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Searching-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Searching-dbl: round 1/30 done, ~1 min left
+Searching-dbl: round 2/30 done, ~1 min left
+Searching-dbl: round 3/30 done, ~1 min left
+Searching-dbl: round 4/30 done, ~1 min left
+Searching-dbl: round 5/30 done, ~1 min left
+Searching-dbl: round 6/30 done, ~1 min left
+Searching-dbl: round 7/30 done, ~1 min left
+Searching-dbl: round 8/30 done, ~1 min left
+Searching-dbl: round 9/30 done, ~1 min left
+Searching-dbl: round 10/30 done, ~1 min left
+Searching-dbl: round 11/30 done, ~1 min left
+Searching-dbl: round 12/30 done, ~1 min left
+Searching-dbl: round 13/30 done, ~1 min left
+Searching-dbl: round 14/30 done, ~1 min left
+Searching-dbl: round 15/30 done, ~1 min left
+Searching-dbl: round 16/30 done, ~1 min left
+Searching-dbl: round 17/30 done, ~1 min left
+Searching-dbl: round 18/30 done, ~1 min left
+Searching-dbl: round 19/30 done, ~1 min left
+Searching-dbl: round 20/30 done, ~0 min left
+Searching-dbl: round 21/30 done, ~0 min left
+Searching-dbl: round 22/30 done, ~0 min left
+Searching-dbl: round 23/30 done, ~0 min left
+Searching-dbl: round 24/30 done, ~0 min left
+Searching-dbl: round 25/30 done, ~0 min left
+Searching-dbl: round 26/30 done, ~0 min left
+Searching-dbl: round 27/30 done, ~0 min left
+Searching-dbl: round 28/30 done, ~0 min left
+Searching-dbl: round 29/30 done, ~0 min left
+Searching-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Searching-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/oracle/summary.csv
+Searching-dbl: 2 tests; O3 total median 0.4214 s over 30 runs
+                    U1: total 1.449 x O3 [1.423, 1.481]  geomean over tests 1.3886  .text 127606 B
+                    U2: total 1.074 x O3 [1.050, 1.117]  geomean over tests 1.0708  .text 127766 B
+                    U4: total 1.040 x O3 [1.020, 1.067]  geomean over tests 1.0429  .text 128118 B
+                    U8: total 0.995 x O3 [0.978, 1.019]  geomean over tests 0.9990  .text 128710 B
+                   U16: total 0.958 x O3 [0.943, 0.977]  geomean over tests 0.9641  .text 129574 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S331    U8      0.979 [0.963, 0.995]* U1=1.067  U2=1.004  U4=1.004  U8=0.979  U16=0.988
+    S332   U16      0.941 [0.914, 0.954]* U1=1.807  U2=1.142  U4=1.083  U8=1.019  U16=0.941
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Searching-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Searching-flt: round 1/30 done, ~1 min left
+Searching-flt: round 2/30 done, ~1 min left
+Searching-flt: round 3/30 done, ~1 min left
+Searching-flt: round 4/30 done, ~1 min left
+Searching-flt: round 5/30 done, ~1 min left
+Searching-flt: round 6/30 done, ~1 min left
+Searching-flt: round 7/30 done, ~1 min left
+Searching-flt: round 8/30 done, ~1 min left
+Searching-flt: round 9/30 done, ~1 min left
+Searching-flt: round 10/30 done, ~1 min left
+Searching-flt: round 11/30 done, ~1 min left
+Searching-flt: round 12/30 done, ~1 min left
+Searching-flt: round 13/30 done, ~1 min left
+Searching-flt: round 14/30 done, ~0 min left
+Searching-flt: round 15/30 done, ~0 min left
+Searching-flt: round 16/30 done, ~0 min left
+Searching-flt: round 17/30 done, ~0 min left
+Searching-flt: round 18/30 done, ~0 min left
+Searching-flt: round 19/30 done, ~0 min left
+Searching-flt: round 20/30 done, ~0 min left
+Searching-flt: round 21/30 done, ~0 min left
+Searching-flt: round 22/30 done, ~0 min left
+Searching-flt: round 23/30 done, ~0 min left
+Searching-flt: round 24/30 done, ~0 min left
+Searching-flt: round 25/30 done, ~0 min left
+Searching-flt: round 26/30 done, ~0 min left
+Searching-flt: round 27/30 done, ~0 min left
+Searching-flt: round 28/30 done, ~0 min left
+Searching-flt: round 29/30 done, ~0 min left
+Searching-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Searching-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/oracle/summary.csv
+Searching-flt: 2 tests; O3 total median 0.2903 s over 30 runs
+                    U1: total 1.108 x O3 [1.090, 1.128]  geomean over tests 1.1058  .text 117894 B
+                    U2: total 1.048 x O3 [1.036, 1.067]  geomean over tests 1.0527  .text 118038 B
+                    U4: total 0.995 x O3 [0.978, 1.002]  geomean over tests 0.9899  .text 118390 B
+                    U8: total 0.918 x O3 [0.906, 0.931]  geomean over tests 0.9178  .text 118998 B
+                   U16: total 0.894 x O3 [0.876, 0.905]  geomean over tests 0.8862  .text 119878 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S331    U8      0.845 [0.840, 0.852]* U1=1.021  U2=1.000  U4=0.922  U8=0.845  U16=0.867
+    S332   U16      0.906 [0.897, 0.919]* U1=1.198  U2=1.108  U4=1.063  U8=0.997  U16=0.906
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Searching-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/StatementReordering-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+StatementReordering-dbl: round 1/30 done, ~6 min left
+StatementReordering-dbl: round 2/30 done, ~6 min left
+StatementReordering-dbl: round 3/30 done, ~5 min left
+StatementReordering-dbl: round 4/30 done, ~5 min left
+StatementReordering-dbl: round 5/30 done, ~5 min left
+StatementReordering-dbl: round 6/30 done, ~5 min left
+StatementReordering-dbl: round 7/30 done, ~5 min left
+StatementReordering-dbl: round 8/30 done, ~4 min left
+StatementReordering-dbl: round 9/30 done, ~4 min left
+StatementReordering-dbl: round 10/30 done, ~4 min left
+StatementReordering-dbl: round 11/30 done, ~4 min left
+StatementReordering-dbl: round 12/30 done, ~4 min left
+StatementReordering-dbl: round 13/30 done, ~3 min left
+StatementReordering-dbl: round 14/30 done, ~3 min left
+StatementReordering-dbl: round 15/30 done, ~3 min left
+StatementReordering-dbl: round 16/30 done, ~3 min left
+StatementReordering-dbl: round 17/30 done, ~3 min left
+StatementReordering-dbl: round 18/30 done, ~2 min left
+StatementReordering-dbl: round 19/30 done, ~2 min left
+StatementReordering-dbl: round 20/30 done, ~2 min left
+StatementReordering-dbl: round 21/30 done, ~2 min left
+StatementReordering-dbl: round 22/30 done, ~2 min left
+StatementReordering-dbl: round 23/30 done, ~1 min left
+StatementReordering-dbl: round 24/30 done, ~1 min left
+StatementReordering-dbl: round 25/30 done, ~1 min left
+StatementReordering-dbl: round 26/30 done, ~1 min left
+StatementReordering-dbl: round 27/30 done, ~1 min left
+StatementReordering-dbl: round 28/30 done, ~0 min left
+StatementReordering-dbl: round 29/30 done, ~0 min left
+StatementReordering-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/StatementReordering-dbl
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/oracle/summary.csv
+StatementReordering-dbl: 3 tests; O3 total median 1.8327 s over 30 runs
+                    U1: total 1.145 x O3 [1.024, 1.209]  geomean over tests 1.0388  .text 128006 B
+                    U2: total 1.026 x O3 [0.975, 1.092]  geomean over tests 1.0103  .text 128166 B
+                    U4: total 1.014 x O3 [0.960, 1.043]  geomean over tests 0.9936  .text 128470 B
+                    U8: total 1.033 x O3 [0.976, 1.154]  geomean over tests 1.0098  .text 129014 B
+                   U16: total 1.026 x O3 [0.969, 1.068]  geomean over tests 0.9961  .text 130166 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1213    U2      0.995 [0.963, 1.015]  U1=1.003  U2=0.995  U4=0.996  U8=0.995  U16=1.001
+    S211    U4      0.982 [0.940, 1.005]  U1=1.038  U2=1.016  U4=0.982  U8=1.012  U16=0.983
+    S212    U4      1.003 [0.979, 1.037]  U1=1.077  U2=1.020  U4=1.003  U8=1.023  U16=1.005
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-dbl/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/StatementReordering-flt --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+StatementReordering-flt: round 1/30 done, ~5 min left
+StatementReordering-flt: round 2/30 done, ~5 min left
+StatementReordering-flt: round 3/30 done, ~4 min left
+StatementReordering-flt: round 4/30 done, ~4 min left
+StatementReordering-flt: round 5/30 done, ~4 min left
+StatementReordering-flt: round 6/30 done, ~4 min left
+StatementReordering-flt: round 7/30 done, ~4 min left
+StatementReordering-flt: round 8/30 done, ~4 min left
+StatementReordering-flt: round 9/30 done, ~3 min left
+StatementReordering-flt: round 10/30 done, ~3 min left
+StatementReordering-flt: round 11/30 done, ~3 min left
+StatementReordering-flt: round 12/30 done, ~3 min left
+StatementReordering-flt: round 13/30 done, ~3 min left
+StatementReordering-flt: round 14/30 done, ~3 min left
+StatementReordering-flt: round 15/30 done, ~2 min left
+StatementReordering-flt: round 16/30 done, ~2 min left
+StatementReordering-flt: round 17/30 done, ~2 min left
+StatementReordering-flt: round 18/30 done, ~2 min left
+StatementReordering-flt: round 19/30 done, ~2 min left
+StatementReordering-flt: round 20/30 done, ~2 min left
+StatementReordering-flt: round 21/30 done, ~1 min left
+StatementReordering-flt: round 22/30 done, ~1 min left
+StatementReordering-flt: round 23/30 done, ~1 min left
+StatementReordering-flt: round 24/30 done, ~1 min left
+StatementReordering-flt: round 25/30 done, ~1 min left
+StatementReordering-flt: round 26/30 done, ~1 min left
+StatementReordering-flt: round 27/30 done, ~0 min left
+StatementReordering-flt: round 28/30 done, ~0 min left
+StatementReordering-flt: round 29/30 done, ~0 min left
+StatementReordering-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/StatementReordering-flt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/oracle/summary.csv
+StatementReordering-flt: 3 tests; O3 total median 1.5282 s over 30 runs
+                    U1: total 1.014 x O3 [0.999, 1.029]  geomean over tests 1.0183  .text 118390 B
+                    U2: total 1.003 x O3 [0.983, 1.056]  geomean over tests 0.9976  .text 118518 B
+                    U4: total 0.998 x O3 [0.982, 1.165]  geomean over tests 1.0046  .text 118854 B
+                    U8: total 0.999 x O3 [0.972, 1.124]  geomean over tests 0.9885  .text 119366 B
+                   U16: total 0.995 x O3 [0.976, 1.128]  geomean over tests 0.9960  .text 120518 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1213   U16      0.993 [0.980, 1.175]  U1=1.008  U2=0.999  U4=1.018  U8=0.995  U16=0.993
+    S211    U8      0.981 [0.973, 1.014]  U1=1.007  U2=1.001  U4=0.987  U8=0.981  U16=0.998
+    S212    U8      0.990 [0.969, 1.018]  U1=1.040  U2=0.992  U4=1.009  U8=0.990  U16=0.997
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/StatementReordering-flt/decisions-oracle.txt
++ for p in $PROGRAMS
++ python3 -m unroll_advisor tsvc time out/tsvc/Symbolics-dbl --rounds 30 --cpu 3 --only '^(O3|U[0-9]+)$'
+Symbolics-dbl: round 1/30 done, ~3 min left
+Symbolics-dbl: round 2/30 done, ~3 min left
+Symbolics-dbl: round 3/30 done, ~3 min left
+Symbolics-dbl: round 4/30 done, ~3 min left
+Symbolics-dbl: round 5/30 done, ~3 min left
+Symbolics-dbl: round 6/30 done, ~2 min left
+Symbolics-dbl: round 7/30 done, ~2 min left
+Symbolics-dbl: round 8/30 done, ~2 min left
+Symbolics-dbl: round 9/30 done, ~2 min left
+Symbolics-dbl: round 10/30 done, ~2 min left
+Symbolics-dbl: round 11/30 done, ~2 min left
+Symbolics-dbl: round 12/30 done, ~2 min left
+Symbolics-dbl: round 13/30 done, ~2 min left
+Symbolics-dbl: round 14/30 done, ~2 min left
+Symbolics-dbl: round 15/30 done, ~2 min left
+Symbolics-dbl: round 16/30 done, ~1 min left
+Symbolics-dbl: round 17/30 done, ~1 min left
+Symbolics-dbl: round 18/30 done, ~1 min left
+Symbolics-dbl: round 19/30 done, ~1 min left
+Symbolics-dbl: round 20/30 done, ~1 min left
+Symbolics-dbl: round 21/30 done, ~1 min left
+Symbolics-dbl: round 22/30 done, ~1 min left
+Symbolics-dbl: round 23/30 done, ~1 min left
+Symbolics-dbl: round 24/30 done, ~1 min left
+Symbolics-dbl: round 25/30 done, ~1 min left
+Symbolics-dbl: round 26/30 done, ~0 min left
+Symbolics-dbl: round 27/30 done, ~0 min left
+Symbolics-dbl: round 28/30 done, ~0 min left
+Symbolics-dbl: round 29/30 done, ~0 min left
+Symbolics-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/Symbolics-dbl/oracle/runs.csv
++ python3 -m unroll_advisor tsvc report out/tsvc/Symbolics-dbl
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/rmurra04/proj-tsvc/advisor/unroll_advisor/__main__.py", line 170, in <module>
+    main()
+  File "/tmp/rmurra04/proj-tsvc/advisor/unroll_advisor/__main__.py", line 152, in main
+    print(tsvc.report(cfg, out, args.runs, args.max_load, args.seed))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/rmurra04/proj-tsvc/advisor/unroll_advisor/tsvc.py", line 239, in report
+    row = ratio_row(base, t, times[src].get(t, []), times["O3"][t])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/rmurra04/proj-tsvc/advisor/unroll_advisor/tsvc.py", line 227, in ratio_row
+    lo, hi = _bootstrap_ratio(xs, o3, rng)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/rmurra04/proj-tsvc/advisor/unroll_advisor/oracle.py", line 278, in _bootstrap_ratio
+    ratios = sorted(statistics.median(rng.choices(xs, k=len(xs)))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/rmurra04/proj-tsvc/advisor/unroll_advisor/oracle.py", line 278, in <genexpr>
+    ratios = sorted(statistics.median(rng.choices(xs, k=len(xs)))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: float division by zero
+EXIT 1

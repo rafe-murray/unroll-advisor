@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,132582,efd011324e42dc59e83cb896ac8f0fb6fc27d50f0ab956bc63a7ebfad802c321,
+U1,,1,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/decisions/U1.txt,oracle/bin/U1,131862,58ea01e3e45d2a4d25eb8e87cd85af8fff420818b9857bc4258442ca050c0ca9,
+U2,,2,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/decisions/U2.txt,oracle/bin/U2,132374,ada6931fea9fb2518623c9f3a1d0bfb273b78372859ffed3b919b13dcdfc955c,
+U4,,4,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/decisions/U4.txt,oracle/bin/U4,134070,a83bc47b90d958caa43c29e1defea06de44f5c52419c69a22215d49407cb37bf,
+U8,,8,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/decisions/U8.txt,oracle/bin/U8,137014,503266e78db7b4dbdcdde5193022f5317172860a32d3b2b74d546f6fec885980,
+U16,,16,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/oracle/decisions/U16.txt,oracle/bin/U16,143158,fbd97f4cd6cdaba924c9523a24eae69d78cb6d478385dbaf08a76b04fdab482a,
+decisions-oracle,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,133142,00cd09e2e991df6e268727b8dc90a104663d81911afa39c72ea51ce7a35623b2,
+decisions-mca,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/decisions-mca.txt,oracle/bin/decisions-mca,70342,19dbf9aef4c3d0fe36ac235e287782f60b8aa3e9f80447d0c1d4f37596b11325,
+decisions-ithemal,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,93238,75e0779945f047b050f584311a27f970b208674a98d4ccb2d4dd5fec214366be,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,84038,7eb88b29e6e32b511704f8be45f1bed6a2cdbb32d7a5e53f84c13fcd15a4fc37,
+decisions-uica,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/decisions-uica.txt,oracle/bin/decisions-uica,81494,3deb91f1d9eceff3c04e165c5c4e29a11e8eadd6f201193014ccbcb2c32a8fd7,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-tsvc/advisor/out/tsvc/InductionVariable-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,93510,3d2b86d04f377f446972b388fe8c63b23365887c5b7620859d03c91ab8463254,
