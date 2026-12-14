@@ -87,11 +87,15 @@ def main() -> None:
     t.add_argument("--model", action="append", dest="models",
                    help="repeatable (default: every model in predictions.csv)")
     t.add_argument("--csv", type=Path, help="also write the per-loop rows here")
+    t.add_argument("--timings", type=Path, help="read each benchmark's summary.csv from "
+                   "<TIMINGS>/<bench>/ (another sweep with the same loops.json)")
     a = sub.add_parser("agree", help="confusion matrix of U* against -O3's choice")
     a.add_argument("outs", type=Path, nargs="+", help="sweep directories, pooled")
     add_decide_args(a, out_positional=False)
     a.add_argument("--functions", default="", help="regex for the loops' functions (default: all)")
     a.add_argument("--csv", type=Path, help="also write one row per loop here")
+    a.add_argument("--o3-from", type=Path, help="take -O3's factors from "
+                   "<O3_FROM>/<bench>/predictions.csv (another sweep with the same loops.json)")
     t = sub.add_parser("tsvc", help="time each TSVC test at each U (after a --tsvc sweep)")
     tsub = t.add_subparsers(dest="tcmd", required=True)
     tb = tsub.add_parser("build", help="O3 and U1..U16 (every kernel loop at U)")
@@ -173,9 +177,10 @@ def main() -> None:
             p.error("give --csv for several sweeps")
         print(coverage.coverage(args.outs, args.csv or args.outs[0] / "coverage.csv"))
     elif args.cmd == "tau":
-        kendall.report(args.outs, args.models, args.csv)
+        kendall.report(args.outs, args.models, args.csv, args.timings)
     elif args.cmd == "agree":
-        print(agreement.agreement(args.outs, args.model, args.lam, args.functions, args.csv))
+        print(agreement.agreement(args.outs, args.model, args.lam, args.functions, args.csv,
+                                        args.o3_from))
     elif args.cmd == "decide":
         print(advisor.decide(args.out, args.model, args.lam))
     elif args.cmd == "build":
