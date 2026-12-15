@@ -103,7 +103,7 @@ def sweep(tc: Toolchain, cfg: Config, out: Path, models: list) -> Path:
     pre, tagged, loops_json = out / "pre.bc", out / "tagged.bc", out / "loops.json"
     pipeline.frontend(tc, cfg.bench, pre)
     pipeline.tag(tc, pre, tagged, loops_json)
-    passes = pipeline.advised_pipeline(tc, tagged)
+    passes = pipeline.advised_pipeline(tc, tagged, cfg.bench)
     loops = json.loads(loops_json.read_text())
     print(f"{cfg.bench.name}: {len(loops)} innermost loops tagged", file=sys.stderr)
 
@@ -341,7 +341,7 @@ def build(tc: Toolchain, cfg: Config, out: Path, decisions: Path | None, exe: Pa
     bdir.mkdir(parents=True, exist_ok=True)
     bc, asm, report = bdir / "final.bc", bdir / "final.s", bdir / "report.json"
     tagged = out / "tagged.bc"
-    opt_s = pipeline.optimize(tc, pipeline.advised_pipeline(tc, tagged), tagged, bc,
+    opt_s = pipeline.optimize(tc, pipeline.advised_pipeline(tc, tagged, cfg.bench), tagged, bc,
                               decisions=decisions, report=report, remarks=bdir / "remarks.yaml")
     llc_s = pipeline.codegen(tc, bc, asm)
     objs = pipeline.compile_extra(tc, cfg.bench, bdir)

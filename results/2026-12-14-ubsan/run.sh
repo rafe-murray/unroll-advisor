@@ -20,7 +20,9 @@ ua() { python3 -m unroll_advisor "$@"; }
 step() { local k=$1; shift; echo "+ [$k] $*"; "$@" || { echo "FAIL [$k] $*"; return 1; }; }
 same() { python3 - "$1" "$2" <<'P'
 import json, sys
-key = lambda p: [(l["id"], l["function"], l["loc"]) for l in json.load(open(p))]
+# The recorded path depends on where the sources were checked out; compare file names.
+key = lambda p: [(l["id"], l["function"], l["loc"]["file"].rsplit("/", 1)[-1], l["loc"]["line"])
+                 for l in json.load(open(p))]
 sys.exit(0 if key(sys.argv[1]) == key(sys.argv[2]) else f"loop IDs differ: {sys.argv[1]} {sys.argv[2]}")
 P
 }
