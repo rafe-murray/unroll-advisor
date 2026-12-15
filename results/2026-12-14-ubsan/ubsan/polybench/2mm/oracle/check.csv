@@ -1,0 +1,13 @@
+config,ok,returncode
+O3,True,0
+nounroll,True,0
+L4-U1,True,0
+L4-U4,True,0
+L5-U1,True,0
+L5-U4,True,0
+L4-U1+L5-U1,True,0
+L4-U1+L5-U4,True,0
+L4-U4+L5-U1,True,0
+L4-U4+L5-U4,True,0
+decisions-mca,True,0
+decisions-ithemal,True,0

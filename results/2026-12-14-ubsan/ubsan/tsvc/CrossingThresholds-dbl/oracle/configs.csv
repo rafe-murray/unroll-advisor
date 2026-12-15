@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,207378,14c5aedb0ba7778aa8ebed2c7259c80b307923ca1b71024a2851037950cfe35e,
+U1,,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/oracle/decisions/U1.txt,oracle/bin/U1,205218,f8d90520e468b7db4d02ed4fdf9a0b34dfc591d9d7a758dafe4245be8828fbba,
+U2,,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/oracle/decisions/U2.txt,oracle/bin/U2,205570,b23e9558c2a67e98f6567cfd21099dfe59d7f9ec03f19241c9e2e53ec2becd8e,
+U4,,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/oracle/decisions/U4.txt,oracle/bin/U4,206322,3f4ad03d89d7c2dd2c7374af8c3f364a311e75c85228aac2d0a26dbeed4ccc22,
+U8,,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/oracle/decisions/U8.txt,oracle/bin/U8,207986,e8bd65b1fb7462a6f192ef0e91b9ee02f73bf8007db11f0308d1b8762ee6b775,
+U16,,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/oracle/decisions/U16.txt,oracle/bin/U16,211730,02162525301b8fa38169b1e2e87516c5b3c646e652107a5283e0af749c889463,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,203330,e2bc6925b3c6d51468b6fbec4ba2b7853ac44ac6de7220645547083049a134f2,
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,206962,d582fd36b092fb04a84f7c753b82a10a55794ccbec3c60c70ebc00bf62cb2603,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/decisions-mca.txt,oracle/bin/decisions-mca,204690,71e5d8373c99cb2b1d859d23a4b5efa68d3b78cffa76195ee7b954a30198710d,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,208306,d0d316a0d3e9c0df634460c2ce6816f0a04e01f3c060b2f65a30052711715219,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,204786,0c3e968f81344babdc6b03ce3a22c1a0e6a6ce8fea5c30ca33d68f72be69b755,
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/CrossingThresholds-dbl/decisions-uica.txt,oracle/bin/decisions-uica,205266,b4efd90484a96428fffb4c0885f11bf04bfc46bb58e28a1e394e9a824f6b373b,

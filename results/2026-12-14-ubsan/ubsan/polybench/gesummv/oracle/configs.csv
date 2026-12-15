@@ -1,0 +1,12 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,184722,479a13f43e042f33c0856e3da1b6f6f93468e78a437f21042f2695b263351253,
+nounroll,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/oracle/decisions/nounroll.txt,oracle/bin/nounroll,184658,ff56dc533971f2adc0b75ab779b41d4a53234efe52b8e9c9195fa492e7f936e8,
+L1-U1,1,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/oracle/decisions/L1-U1.txt,,184658,ff56dc533971f2adc0b75ab779b41d4a53234efe52b8e9c9195fa492e7f936e8,nounroll
+L1-U2,1,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/oracle/decisions/L1-U2.txt,,184722,479a13f43e042f33c0856e3da1b6f6f93468e78a437f21042f2695b263351253,O3
+L1-U4,1,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,184962,bed3dc40e1b864e74636aca28c0801a1a28cfaf69e197bf3876a0fcd85efe0c6,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/decisions-mca.txt,oracle/bin/decisions-mca,184802,e1258806dbd781fc7f27340581ff6a936f42382246f05591b231ce8b686fd0d2,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/decisions-oracle.txt,,184722,479a13f43e042f33c0856e3da1b6f6f93468e78a437f21042f2695b263351253,O3
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/decisions-uica.txt,,184658,ff56dc533971f2adc0b75ab779b41d4a53234efe52b8e9c9195fa492e7f936e8,nounroll
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/decisions-uica-skl.txt,,184658,ff56dc533971f2adc0b75ab779b41d4a53234efe52b8e9c9195fa492e7f936e8,nounroll
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/decisions-ithemal.txt,oracle/bin/decisions-ithemal,186130,57a324c5976dc0ddb5d75691ce8318276fc195eb4b09df6a3a1411009042a9f8,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/gesummv/decisions-ithemal-147.txt,,184722,479a13f43e042f33c0856e3da1b6f6f93468e78a437f21042f2695b263351253,O3

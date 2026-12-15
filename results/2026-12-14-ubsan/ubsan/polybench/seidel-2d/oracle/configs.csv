@@ -1,0 +1,11 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,184274,04ff1d5a2bbdb9db03bf8a2961bcd6fe3615279e0b2236507d4a1d57e2e8de44,
+nounroll,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/oracle/decisions/nounroll.txt,oracle/bin/nounroll,184258,4cd88221a6068ea8fb8b0d15ff77435b83e1e9b064ee9c0b3648f33b1dd7e612,
+L1-U1,1,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/oracle/decisions/L1-U1.txt,,184274,04ff1d5a2bbdb9db03bf8a2961bcd6fe3615279e0b2236507d4a1d57e2e8de44,O3
+L1-U2,1,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,184418,c99d96c551dc507fad17a2ed3c6a63420da4b44b1967a023cadef135bde6092c,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/decisions-mca.txt,oracle/bin/decisions-mca,184754,66a499583e8aab44fffbe3bcd28e78a6c1308a0e918f0e0fd4b294e02af08c10,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/decisions-oracle.txt,,184274,04ff1d5a2bbdb9db03bf8a2961bcd6fe3615279e0b2236507d4a1d57e2e8de44,O3
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/decisions-uica.txt,,184258,4cd88221a6068ea8fb8b0d15ff77435b83e1e9b064ee9c0b3648f33b1dd7e612,nounroll
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/decisions-uica-skl.txt,,184274,04ff1d5a2bbdb9db03bf8a2961bcd6fe3615279e0b2236507d4a1d57e2e8de44,O3
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/decisions-ithemal.txt,oracle/bin/decisions-ithemal,185954,c98b7ffe3f371ca0ade7878ffde50f190b85c7ddaf23e44cc69b21ee54bc9668,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/seidel-2d/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,184402,06fbda634a5dee9e7f1610591d7e09654af1368081662552c5e6c66cb75df1dc,

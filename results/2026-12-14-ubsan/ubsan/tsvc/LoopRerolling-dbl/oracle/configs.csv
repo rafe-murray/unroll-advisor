@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,204226,381de7f4a686dac456dc91ff639a03d76cc44f33ed6fa80a01b77a8ccb5bfc73,
+U1,,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/oracle/decisions/U1.txt,oracle/bin/U1,204002,e5c6553568f9e46efce7d0f9a802940d29ebea19db827d345af58dc82d516367,
+U2,,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/oracle/decisions/U2.txt,oracle/bin/U2,204914,93fc4f1141c1f0dd62852e7b678f3bda515c4bc2c98295ffb529240e207e3949,
+U4,,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/oracle/decisions/U4.txt,oracle/bin/U4,206818,07dde86da43539647cde024ccd8d5249ca82e703e98d739fe019652cb4bb10a5,
+U8,,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/oracle/decisions/U8.txt,oracle/bin/U8,210738,b53fceafe5cfa13aacb42196ce1f5fd0e922b3b032751ccc5e691492dbe8dc65,
+U16,,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/oracle/decisions/U16.txt,oracle/bin/U16,218802,f45e8f45fb23d28d4f6c9dcd1aeb73fe0a2750ae04ef4e8089daf736da1e992a,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,199986,7d1e98e5ca7547b1d54479c77e1864f053ebb1827d3b0e2e418e33c7b01c731b,
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,211842,abefb7b2edd6282ee68219c22c2e30ad23525656553773bedc2e209192199777,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/decisions-mca.txt,oracle/bin/decisions-mca,203122,f814e61da9751113d2c037c2ea7bc7d550e33a2c6f8afc73290e14bd8b2ab140,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,207538,b214a8087a3b725d716a1ffec77d9453b53fd239986daf83499622c55b4f0e97,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,201442,b4b1282a696b0b6fba3be6f92b1e92390067c30d71917369bb72ec0e962e267a,
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/LoopRerolling-dbl/decisions-uica.txt,oracle/bin/decisions-uica,205202,dcdaa96e87f7b5b65f6db0d19297b713b5976bf881b30159fe1c7ed26ce68b01,

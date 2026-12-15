@@ -1,0 +1,97 @@
++ [ControlLoops-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlLoops-dbl --cflags=-fsanitize=undefined -fno-sanitize=array-bounds -fno-sanitize-recover=undefined --ldflags=-fsanitize=undefined --models mca -o out/ubsan-nobounds/tsvc/ControlLoops-dbl
+ControlLoops-dbl: 30 innermost loops tagged
+out/ubsan-nobounds/tsvc/ControlLoops-dbl/predictions.csv
++ [ControlLoops-dbl] same out/ubsan-nobounds/tsvc/ControlLoops-dbl/loops.json ../results/2026-12-08-tsvc-timing/linux2/ControlLoops-dbl/loops.json
++ [ControlLoops-dbl] ua tsvc build out/ubsan-nobounds/tsvc/ControlLoops-dbl --decisions out/ubsan-nobounds/tsvc/ControlLoops-dbl/decisions-ithemal-147.txt out/ubsan-nobounds/tsvc/ControlLoops-dbl/decisions-ithemal.txt out/ubsan-nobounds/tsvc/ControlLoops-dbl/decisions-mca.txt out/ubsan-nobounds/tsvc/ControlLoops-dbl/decisions-oracle.txt out/ubsan-nobounds/tsvc/ControlLoops-dbl/decisions-uica-skl.txt out/ubsan-nobounds/tsvc/ControlLoops-dbl/decisions-uica.txt
+ControlLoops-dbl: 14 kernel loops in 13 tests
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/O3: .text=210370 B  opt=0.18s llc=0.20s link=0.40s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/U1: .text=208962 B  opt=0.19s llc=0.18s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/U2: .text=210418 B  opt=0.16s llc=0.17s link=0.10s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/U4: .text=213314 B  opt=0.19s llc=0.18s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/U8: .text=219122 B  opt=0.18s llc=0.19s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/U16: .text=230738 B  opt=0.20s llc=0.22s link=0.10s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/decisions-ithemal-147: .text=204754 B  opt=0.19s llc=0.15s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/decisions-ithemal: .text=224482 B  opt=0.19s llc=0.21s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/decisions-mca: .text=207538 B  opt=0.18s llc=0.15s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/decisions-oracle: .text=214466 B  opt=0.17s llc=0.19s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/decisions-uica-skl: .text=207682 B  opt=0.19s llc=0.18s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/bin/decisions-uica: .text=209810 B  opt=0.20s llc=0.18s link=0.08s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/configs.csv
++ [ControlLoops-dbl] ua tsvc check out/ubsan-nobounds/tsvc/ControlLoops-dbl
+check: 12/12 configs match ControlLoops-dbl.reference_output
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-dbl/oracle/check.csv
+UBSAN OK [ControlLoops-dbl]
++ [ControlLoops-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlLoops-flt --cflags=-fsanitize=undefined -fno-sanitize=array-bounds -fno-sanitize-recover=undefined --ldflags=-fsanitize=undefined --models mca -o out/ubsan-nobounds/tsvc/ControlLoops-flt
+ControlLoops-flt: 30 innermost loops tagged
+out/ubsan-nobounds/tsvc/ControlLoops-flt/predictions.csv
++ [ControlLoops-flt] same out/ubsan-nobounds/tsvc/ControlLoops-flt/loops.json ../results/2026-12-08-tsvc-timing/linux2/ControlLoops-flt/loops.json
++ [ControlLoops-flt] ua tsvc build out/ubsan-nobounds/tsvc/ControlLoops-flt --decisions out/ubsan-nobounds/tsvc/ControlLoops-flt/decisions-ithemal-147.txt out/ubsan-nobounds/tsvc/ControlLoops-flt/decisions-ithemal.txt out/ubsan-nobounds/tsvc/ControlLoops-flt/decisions-mca.txt out/ubsan-nobounds/tsvc/ControlLoops-flt/decisions-oracle.txt out/ubsan-nobounds/tsvc/ControlLoops-flt/decisions-uica-skl.txt out/ubsan-nobounds/tsvc/ControlLoops-flt/decisions-uica.txt
+ControlLoops-flt: 14 kernel loops in 13 tests
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/O3: .text=207250 B  opt=0.19s llc=0.16s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/U1: .text=205826 B  opt=0.17s llc=0.14s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/U2: .text=207298 B  opt=0.17s llc=0.15s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/U4: .text=210194 B  opt=0.17s llc=0.18s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/U8: .text=216082 B  opt=0.19s llc=0.19s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/U16: .text=227378 B  opt=0.52s llc=0.23s link=0.11s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/decisions-ithemal-147: .text=203586 B  opt=0.42s llc=0.17s link=0.10s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/decisions-ithemal: .text=222242 B  opt=0.20s llc=0.21s link=0.10s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/decisions-mca: .text=205826 B  opt=0.17s llc=0.15s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/decisions-oracle: .text=213442 B  opt=0.18s llc=0.17s link=0.07s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/decisions-uica-skl: .text=210066 B  opt=0.18s llc=0.17s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/bin/decisions-uica: .text=212658 B  opt=0.20s llc=0.19s link=0.09s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/configs.csv
++ [ControlLoops-flt] ua tsvc check out/ubsan-nobounds/tsvc/ControlLoops-flt
+check: 12/12 configs match ControlLoops-flt.reference_output
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/ControlLoops-flt/oracle/check.csv
+UBSAN OK [ControlLoops-flt]
++ [Expansion-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Expansion-dbl --cflags=-fsanitize=undefined -fno-sanitize=array-bounds -fno-sanitize-recover=undefined --ldflags=-fsanitize=undefined --models mca -o out/ubsan-nobounds/tsvc/Expansion-dbl
+Expansion-dbl: 28 innermost loops tagged
+out/ubsan-nobounds/tsvc/Expansion-dbl/predictions.csv
++ [Expansion-dbl] same out/ubsan-nobounds/tsvc/Expansion-dbl/loops.json ../results/2026-12-08-tsvc-timing/linux2/Expansion-dbl/loops.json
++ [Expansion-dbl] ua tsvc build out/ubsan-nobounds/tsvc/Expansion-dbl --decisions out/ubsan-nobounds/tsvc/Expansion-dbl/decisions-ithemal-147.txt out/ubsan-nobounds/tsvc/Expansion-dbl/decisions-ithemal.txt out/ubsan-nobounds/tsvc/Expansion-dbl/decisions-mca.txt out/ubsan-nobounds/tsvc/Expansion-dbl/decisions-oracle.txt out/ubsan-nobounds/tsvc/Expansion-dbl/decisions-uica-skl.txt out/ubsan-nobounds/tsvc/Expansion-dbl/decisions-uica.txt
+Expansion-dbl: 12 kernel loops in 12 tests
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/O3: .text=209570 B  opt=0.18s llc=0.22s link=0.10s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/U1: .text=208786 B  opt=0.17s llc=0.17s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/U2: .text=209970 B  opt=0.18s llc=0.16s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/U4: .text=212706 B  opt=0.18s llc=0.16s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/U8: .text=218066 B  opt=0.24s llc=0.20s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/U16: .text=228770 B  opt=0.53s llc=0.51s link=0.10s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/decisions-ithemal-147: .text=204578 B  opt=0.18s llc=0.44s link=0.10s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/decisions-ithemal: .text=211602 B  opt=0.39s llc=0.18s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/decisions-mca: .text=209906 B  opt=0.19s llc=0.17s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/decisions-oracle: .text=210530 B  opt=0.17s llc=0.15s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/decisions-uica-skl: .text=209426 B  opt=0.18s llc=0.16s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/bin/decisions-uica: .text=219458 B  opt=0.36s llc=0.23s link=0.09s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/configs.csv
++ [Expansion-dbl] ua tsvc check out/ubsan-nobounds/tsvc/Expansion-dbl
+check: 12/12 configs match Expansion-dbl.reference_output
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-dbl/oracle/check.csv
+UBSAN OK [Expansion-dbl]
++ [Expansion-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Expansion-flt --cflags=-fsanitize=undefined -fno-sanitize=array-bounds -fno-sanitize-recover=undefined --ldflags=-fsanitize=undefined --models mca -o out/ubsan-nobounds/tsvc/Expansion-flt
+Expansion-flt: 28 innermost loops tagged
+out/ubsan-nobounds/tsvc/Expansion-flt/predictions.csv
++ [Expansion-flt] same out/ubsan-nobounds/tsvc/Expansion-flt/loops.json ../results/2026-12-08-tsvc-timing/linux2/Expansion-flt/loops.json
++ [Expansion-flt] ua tsvc build out/ubsan-nobounds/tsvc/Expansion-flt --decisions out/ubsan-nobounds/tsvc/Expansion-flt/decisions-ithemal-147.txt out/ubsan-nobounds/tsvc/Expansion-flt/decisions-ithemal.txt out/ubsan-nobounds/tsvc/Expansion-flt/decisions-mca.txt out/ubsan-nobounds/tsvc/Expansion-flt/decisions-oracle.txt out/ubsan-nobounds/tsvc/Expansion-flt/decisions-uica-skl.txt out/ubsan-nobounds/tsvc/Expansion-flt/decisions-uica.txt
+Expansion-flt: 12 kernel loops in 12 tests
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/O3: .text=206514 B  opt=0.18s llc=0.16s link=0.11s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/U1: .text=205730 B  opt=0.19s llc=0.14s link=0.07s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/U2: .text=206946 B  opt=0.18s llc=0.15s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/U4: .text=209746 B  opt=0.18s llc=0.16s link=0.07s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/U8: .text=215218 B  opt=0.22s llc=0.17s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/U16: .text=226162 B  opt=0.51s llc=0.22s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/decisions-ithemal-147: .text=203426 B  opt=0.17s llc=0.14s link=0.07s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/decisions-ithemal: .text=209682 B  opt=0.45s llc=0.18s link=0.41s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/decisions-mca: .text=208258 B  opt=0.22s llc=0.19s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/decisions-oracle: .text=209762 B  opt=0.20s llc=0.15s link=0.09s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/decisions-uica-skl: .text=208578 B  opt=0.18s llc=0.17s link=0.08s
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/bin/decisions-uica: .text=218834 B  opt=0.34s llc=0.22s link=0.08s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/configs.csv
++ [Expansion-flt] ua tsvc check out/ubsan-nobounds/tsvc/Expansion-flt
+check: 12/12 configs match Expansion-flt.reference_output
+/tmp/rmurra04/proj-ubsan/advisor/out/ubsan-nobounds/tsvc/Expansion-flt/oracle/check.csv
+UBSAN OK [Expansion-flt]
+DONE

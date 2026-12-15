@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,200514,e320a28e6790a040c3c382f712b4d30d1802e1c915f8ab070ebe3a20c2f54905,
+U1,,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/oracle/decisions/U1.txt,oracle/bin/U1,200178,924b0e2c1fbb95d9ef742d24b12322d4e8f0d2ba8fb54a7a1de7e7d7fe51a100,
+U2,,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/oracle/decisions/U2.txt,oracle/bin/U2,200338,af8c375cca31c4df9f27abc0d8b477421da60e1172d6463ae836db839e4ade15,
+U4,,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/oracle/decisions/U4.txt,oracle/bin/U4,200546,f298dc1a7e344e43ea730260be399390575e799b3f82682bef9ea7e4d61c71f7,
+U8,,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/oracle/decisions/U8.txt,oracle/bin/U8,200930,8d2b042f3264a7fb7fc56451c099a3cdcf75872d23aba0a1802ee44ed4efe884,
+U16,,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/oracle/decisions/U16.txt,oracle/bin/U16,201778,1f3358b673b3b345db234c2d1ccfa220f3e75241190458894ab3104924356f76,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,197538,cb426345830dc7260003ff3ded8cbdc4042b2430d17e02d655f6ca643f17374f,
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,199394,c94c98273181c1ae11d784789d5108740392ae54e14f9172fde6c11bc11e9628,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/decisions-mca.txt,oracle/bin/decisions-mca,199842,83d06514b48b51f3a33e1977754c9a75fffdd994c78df81d9cf8ffc9f076fb78,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/decisions-oracle.txt,,200514,e320a28e6790a040c3c382f712b4d30d1802e1c915f8ab070ebe3a20c2f54905,O3
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,198082,c5ccce199b306a2c7f4fddd3b77b7cc88883f8385c10d0ed16639f921bef6c05,
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Recurrences-flt/decisions-uica.txt,oracle/bin/decisions-uica,199298,c5b313a8fd16d955b0b00f566ec8eaed894cc634f2aa0bb024a280c07d6c7456,

@@ -1,0 +1,44 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,184994,febcff5d5642375fb70d5197e93333774ba8c43781dde9a9cd64cb5d88b7ba46,
+nounroll,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/nounroll.txt,oracle/bin/nounroll,184738,0e4656cd3fc76ba2304f98dff46a90560beb8f97e1aad5b06fa349472350a99b,
+L1-U1,1,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U1.txt,oracle/bin/L1-U1,184914,da38c8538b25ae6dd972e83e01262fdbf80f1eac1289799200cd1941a3818421,
+L1-U2,1,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U2.txt,,184994,febcff5d5642375fb70d5197e93333774ba8c43781dde9a9cd64cb5d88b7ba46,O3
+L1-U4,1,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,185090,5f5e0918ac63a1c51165257490597760f7f1317757f0cc70e44bb784c859f841,
+L1-U8,1,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,185298,ad60e7e185ed7992610544b90d91a1d0f83ba454760e651363131acb9ff1b4e0,
+L1-U16,1,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,185730,bca8a25006a58edbd14765bb7edd824a849ad53515d5591e05248cc7f8761375,
+L2-U1,2,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L2-U1.txt,oracle/bin/L2-U1,184866,3b851a0b7fc0e258bfc2c30339bfec0cc058bc9fba7edaeba5b2594ede8bd8da,
+L2-U2,2,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L2-U2.txt,,184994,febcff5d5642375fb70d5197e93333774ba8c43781dde9a9cd64cb5d88b7ba46,O3
+L2-U4,2,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L2-U4.txt,oracle/bin/L2-U4,185218,ee770374e36f123e289b9189842f4d87be6d78232ba0c41a34f6407aa276846d,
+L2-U8,2,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L2-U8.txt,oracle/bin/L2-U8,185682,b454b74790bc5ee946a553137428a1b1885d3d815afc88c16fe34adbb4a32a31,
+L2-U16,2,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L2-U16.txt,oracle/bin/L2-U16,186626,d3f7fe69f86d4acf6ab86bb715c04b2d6b666997cf24c7b5e8c363221f4da523,
+L1-U1+L2-U1,,,1:1 2:1,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U1+L2-U1.txt,oracle/bin/L1-U1+L2-U1,184802,27de6f61f2ff41b973546f3ff7bb8749c0f820de4856bd64389c29c12e493613,
+L1-U1+L2-U2,,,1:1 2:2,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U1+L2-U2.txt,,184914,da38c8538b25ae6dd972e83e01262fdbf80f1eac1289799200cd1941a3818421,L1-U1
+L1-U1+L2-U4,,,1:1 2:4,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U1+L2-U4.txt,oracle/bin/L1-U1+L2-U4,185154,d58460d01d6688fc70e10045591c86984fbca31eaa23c74fe48066faa9a3dbf5,
+L1-U1+L2-U8,,,1:1 2:8,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U1+L2-U8.txt,oracle/bin/L1-U1+L2-U8,185618,0a676e8067cab58bc9eabc64da2a34de04c955693663a3e0bd43f02f5051a1a3,
+L1-U1+L2-U16,,,1:1 2:16,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U1+L2-U16.txt,oracle/bin/L1-U1+L2-U16,186546,7f64d0b5fe8749f24eb6b8167708a9af40112d0a6b53476ad0b64d7c91a35d86,
+L1-U2+L2-U1,,,1:2 2:1,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U2+L2-U1.txt,,184866,3b851a0b7fc0e258bfc2c30339bfec0cc058bc9fba7edaeba5b2594ede8bd8da,L2-U1
+L1-U2+L2-U2,,,1:2 2:2,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U2+L2-U2.txt,,184994,febcff5d5642375fb70d5197e93333774ba8c43781dde9a9cd64cb5d88b7ba46,O3
+L1-U2+L2-U4,,,1:2 2:4,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U2+L2-U4.txt,,185218,ee770374e36f123e289b9189842f4d87be6d78232ba0c41a34f6407aa276846d,L2-U4
+L1-U2+L2-U8,,,1:2 2:8,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U2+L2-U8.txt,,185682,b454b74790bc5ee946a553137428a1b1885d3d815afc88c16fe34adbb4a32a31,L2-U8
+L1-U2+L2-U16,,,1:2 2:16,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U2+L2-U16.txt,,186626,d3f7fe69f86d4acf6ab86bb715c04b2d6b666997cf24c7b5e8c363221f4da523,L2-U16
+L1-U4+L2-U1,,,1:4 2:1,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U4+L2-U1.txt,oracle/bin/L1-U4+L2-U1,184978,e20dcd98c12fa9e9093cbb752b4c845716f698622368e35033f5b3ab6f7e2b08,
+L1-U4+L2-U2,,,1:4 2:2,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U4+L2-U2.txt,,185090,5f5e0918ac63a1c51165257490597760f7f1317757f0cc70e44bb784c859f841,L1-U4
+L1-U4+L2-U4,,,1:4 2:4,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U4+L2-U4.txt,oracle/bin/L1-U4+L2-U4,185330,179beef9748013ec7155a8f0fb29d89c2dbe862d87c5b6df11ddfde259e245c9,
+L1-U4+L2-U8,,,1:4 2:8,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U4+L2-U8.txt,oracle/bin/L1-U4+L2-U8,185794,aa5e9936a05616674a0495aa657dbc567e9c829af5a2009d91d57037a2a91531,
+L1-U4+L2-U16,,,1:4 2:16,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U4+L2-U16.txt,oracle/bin/L1-U4+L2-U16,186722,5c0c12623c3b4adbe67815a218a4266c4488434dac060eded082b543ccfb5194,
+L1-U8+L2-U1,,,1:8 2:1,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U8+L2-U1.txt,oracle/bin/L1-U8+L2-U1,185186,43c22efa28a4b1085430af3d25aaae06a5fd8f6277f8def41e3c5f2a9979cf34,
+L1-U8+L2-U2,,,1:8 2:2,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U8+L2-U2.txt,,185298,ad60e7e185ed7992610544b90d91a1d0f83ba454760e651363131acb9ff1b4e0,L1-U8
+L1-U8+L2-U4,,,1:8 2:4,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U8+L2-U4.txt,oracle/bin/L1-U8+L2-U4,185538,a54a8ec7ebf36950ef55912d457f62d08c35547e882c70e359d76953732a4247,
+L1-U8+L2-U8,,,1:8 2:8,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U8+L2-U8.txt,oracle/bin/L1-U8+L2-U8,186002,b0a76ecfe5921af010b3b43dcac6887224e478a9fa8f028754109e60fc1c500e,
+L1-U8+L2-U16,,,1:8 2:16,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U8+L2-U16.txt,oracle/bin/L1-U8+L2-U16,186946,bc3bd59e7dd20c68c865552bcef5ef37ad1e6ad7498d53c20f9d422bd5ebb106,
+L1-U16+L2-U1,,,1:16 2:1,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U16+L2-U1.txt,oracle/bin/L1-U16+L2-U1,185618,7b887c81b243b634b2216c1ced35a39aedead47646754dbd2105c0a496b17402,
+L1-U16+L2-U2,,,1:16 2:2,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U16+L2-U2.txt,,185730,bca8a25006a58edbd14765bb7edd824a849ad53515d5591e05248cc7f8761375,L1-U16
+L1-U16+L2-U4,,,1:16 2:4,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U16+L2-U4.txt,oracle/bin/L1-U16+L2-U4,185970,aa179845e2148850da0a9d662254185e254f036d0aca287b2cf4e3a61d8b354f,
+L1-U16+L2-U8,,,1:16 2:8,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U16+L2-U8.txt,oracle/bin/L1-U16+L2-U8,186434,bd6e7221fc77ff4b3df684254cd083832f6b66485eddd30b37cf1752dcc06a86,
+L1-U16+L2-U16,,,1:16 2:16,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/oracle/decisions/L1-U16+L2-U16.txt,oracle/bin/L1-U16+L2-U16,187362,f6499cd55aa02748da0f61fbf96ecc9b2f0ac97134e66908679a28b768bf3158,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/decisions-mca.txt,oracle/bin/decisions-mca,185074,9839e9864ffd58bd414842e229f1503e6a6e7be1921b210a1cdf015178a64e54,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/decisions-oracle.txt,,184994,febcff5d5642375fb70d5197e93333774ba8c43781dde9a9cd64cb5d88b7ba46,O3
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/decisions-uica.txt,,184802,27de6f61f2ff41b973546f3ff7bb8749c0f820de4856bd64389c29c12e493613,L1-U1+L2-U1
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/decisions-uica-skl.txt,,184802,27de6f61f2ff41b973546f3ff7bb8749c0f820de4856bd64389c29c12e493613,L1-U1+L2-U1
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/decisions-ithemal.txt,,187362,f6499cd55aa02748da0f61fbf96ecc9b2f0ac97134e66908679a28b768bf3158,L1-U16+L2-U16
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/mvt/decisions-ithemal-147.txt,,184914,da38c8538b25ae6dd972e83e01262fdbf80f1eac1289799200cd1941a3818421,L1-U1

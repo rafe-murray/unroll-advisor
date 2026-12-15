@@ -1,0 +1,9 @@
+config,ok,returncode
+O3,True,0
+nounroll,True,0
+L1-U1,True,0
+L2-U1,True,0
+L1-U1+L2-U1,True,0
+decisions-mca,True,0
+decisions-oracle,True,0
+decisions-ithemal,True,0

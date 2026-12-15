@@ -1,0 +1,14 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,184194,6a4558ac4418605fbe6fbeb492c024a1eb70802f15b5f1944227261ec63a3085,
+nounroll,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/oracle/decisions/nounroll.txt,oracle/bin/nounroll,184114,4ca6622279e3ba2c0cf357c12739daaed3ec7c9f25e8e0a3b368b303cde78fb1,
+L1-U1,1,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/oracle/decisions/L1-U1.txt,,184114,4ca6622279e3ba2c0cf357c12739daaed3ec7c9f25e8e0a3b368b303cde78fb1,nounroll
+L1-U2,1,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/oracle/decisions/L1-U2.txt,,184194,6a4558ac4418605fbe6fbeb492c024a1eb70802f15b5f1944227261ec63a3085,O3
+L1-U4,1,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,184322,87c1ab9b050531ff1cafa00965387150745428b237b269532c763600cd90db1b,
+L1-U8,1,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,184594,01472628fde1a94345f51a25d6bc12bad85f9f14a14a7bb2728de95fda1a07f0,
+L1-U16,1,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,185138,7eb292e1bd84d21ceb599e124b9e17ba71e76d1da4c100b6650e988705394567,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/decisions-mca.txt,oracle/bin/decisions-mca,186658,dadbac96f37e37546bcbe63cdf3f98d8f932b1978273dfd67682ad77991727cf,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/decisions-oracle.txt,,184194,6a4558ac4418605fbe6fbeb492c024a1eb70802f15b5f1944227261ec63a3085,O3
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/decisions-uica.txt,,184114,4ca6622279e3ba2c0cf357c12739daaed3ec7c9f25e8e0a3b368b303cde78fb1,nounroll
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/decisions-uica-skl.txt,,184114,4ca6622279e3ba2c0cf357c12739daaed3ec7c9f25e8e0a3b368b303cde78fb1,nounroll
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/decisions-ithemal.txt,,185138,7eb292e1bd84d21ceb599e124b9e17ba71e76d1da4c100b6650e988705394567,L1-U16
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/floyd-warshall/decisions-ithemal-147.txt,,184114,4ca6622279e3ba2c0cf357c12739daaed3ec7c9f25e8e0a3b368b303cde78fb1,nounroll

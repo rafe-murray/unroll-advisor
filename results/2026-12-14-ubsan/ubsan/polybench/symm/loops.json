@@ -1,0 +1,47 @@
+[
+  {
+    "blocks": 17,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/symm/symm.c",
+      "line": 38
+    }
+  },
+  {
+    "blocks": 10,
+    "function": "init_array",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/symm/symm.c",
+      "line": 43
+    }
+  },
+  {
+    "blocks": 8,
+    "function": "init_array",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/symm/symm.c",
+      "line": 45
+    }
+  },
+  {
+    "blocks": 24,
+    "function": "kernel_symm",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/symm/symm.c",
+      "line": 97
+    }
+  },
+  {
+    "blocks": 15,
+    "function": "print_array",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/symm/symm.c",
+      "line": 62
+    }
+  }
+]

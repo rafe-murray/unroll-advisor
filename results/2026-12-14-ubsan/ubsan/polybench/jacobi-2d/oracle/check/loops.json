@@ -1,0 +1,38 @@
+[
+  {
+    "blocks": 14,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/jacobi-2d/jacobi-2d.c",
+      "line": 33
+    }
+  },
+  {
+    "blocks": 33,
+    "function": "kernel_jacobi_2d",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/jacobi-2d/jacobi-2d.c",
+      "line": 76
+    }
+  },
+  {
+    "blocks": 33,
+    "function": "kernel_jacobi_2d",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/jacobi-2d/jacobi-2d.c",
+      "line": 79
+    }
+  },
+  {
+    "blocks": 15,
+    "function": "print_array",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/jacobi-2d/jacobi-2d.c",
+      "line": 53
+    }
+  }
+]

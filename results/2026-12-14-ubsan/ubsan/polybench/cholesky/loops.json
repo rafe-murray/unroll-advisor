@@ -1,0 +1,74 @@
+[
+  {
+    "blocks": 10,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/cholesky/cholesky.c",
+      "line": 33
+    }
+  },
+  {
+    "blocks": 8,
+    "function": "init_array",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/cholesky/cholesky.c",
+      "line": 35
+    }
+  },
+  {
+    "blocks": 9,
+    "function": "init_array",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/cholesky/cholesky.c",
+      "line": 45
+    }
+  },
+  {
+    "blocks": 17,
+    "function": "init_array",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/cholesky/cholesky.c",
+      "line": 49
+    }
+  },
+  {
+    "blocks": 13,
+    "function": "init_array",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/cholesky/cholesky.c",
+      "line": 52
+    }
+  },
+  {
+    "blocks": 16,
+    "function": "kernel_cholesky",
+    "id": 5,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/cholesky/cholesky.c",
+      "line": 93
+    }
+  },
+  {
+    "blocks": 16,
+    "function": "kernel_cholesky",
+    "id": 6,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/cholesky/cholesky.c",
+      "line": 99
+    }
+  },
+  {
+    "blocks": 15,
+    "function": "print_array",
+    "id": 7,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/cholesky/cholesky.c",
+      "line": 71
+    }
+  }
+]

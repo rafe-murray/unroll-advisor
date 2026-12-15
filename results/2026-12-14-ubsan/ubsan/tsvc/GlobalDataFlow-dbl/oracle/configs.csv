@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,209282,6252280685ab1862d0de01ed785bd8916aeec4d3695f293e78bded584e2e2139,
+U1,,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/oracle/decisions/U1.txt,oracle/bin/U1,207266,a9644d48611173961c7a30bb2c124dfb2f919cdb9e2cd5ea3f7e9dd9f00034dd,
+U2,,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/oracle/decisions/U2.txt,oracle/bin/U2,208338,b01da2b739e5ba66469b9b07a08ee4b6c11bc6a0d4f5ba70a3d44cdefc3071d5,
+U4,,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/oracle/decisions/U4.txt,oracle/bin/U4,210674,2f757319f3face3fba35e01192f6247450b9d25b89621aa170a305e6b3511ff0,
+U8,,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/oracle/decisions/U8.txt,oracle/bin/U8,215202,e3c443a30826ef0c8710dbdabcea092804ad9d409f3c4c850eab366936f90725,
+U16,,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/oracle/decisions/U16.txt,oracle/bin/U16,223506,fd768e75e3f2a07b6c01230b6679f47a36afcd34062568b14f623c7ca33397f8,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,203330,1c057e7242b725b237ffacb0709fa2272ce36574bc7a706ca9d6436e5ef76f55,
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,217154,fff4e8fe1415908d03fc5a0a8c0fb396ed7c55f10fc6f603149aaaef49ffb4c1,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/decisions-mca.txt,oracle/bin/decisions-mca,209394,0c3a26a5ed125d6cd8db2ee1cf7076f8365eefaa1d8f0b5771b5c66e138a5332,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/decisions-oracle.txt,,209282,6252280685ab1862d0de01ed785bd8916aeec4d3695f293e78bded584e2e2139,O3
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,206370,b59807a4a914ad717561bc3be2c8ef0bc70ea000792873214c64dd241fc1191d,
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/GlobalDataFlow-dbl/decisions-uica.txt,oracle/bin/decisions-uica,208994,f55bdd46f2db37f9a744d2b9d5171686c74c460e32ef88c5b7e847ca2df0a7b2,

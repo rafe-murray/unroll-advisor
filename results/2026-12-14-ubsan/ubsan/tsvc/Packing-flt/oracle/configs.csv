@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,200722,9ab20c0b36603e964415cae8cebbfdd36a8756b8ae41350575298dcfdb0aebf9,
+U1,,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/oracle/decisions/U1.txt,oracle/bin/U1,200450,2bb5ded0384078df41567c4661fd85baf7acde024fa21cff700598d900232723,
+U2,,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/oracle/decisions/U2.txt,,200722,9ab20c0b36603e964415cae8cebbfdd36a8756b8ae41350575298dcfdb0aebf9,O3
+U4,,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/oracle/decisions/U4.txt,oracle/bin/U4,201218,e6ad6dac6e4c6c194ab6a42ac201dfabf2d779f756ab50a5f12c5b160de4fcce,
+U8,,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/oracle/decisions/U8.txt,oracle/bin/U8,202194,b8ae7babbada931a52c20df7c8178ca95b3366936aa0cff5b5ce960a78656309,
+U16,,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/oracle/decisions/U16.txt,oracle/bin/U16,204178,1d9c11dae440322a26c8691d5fd4300c594916e9b27870df5357da114a07ec7a,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,197762,54fdd13ae50af627b5ae2079fb4da9450149d9db7facd07fca49ec1347f8c0b3,
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,201794,9e16f6894c7fb5dfd116f81d3ecbede842cfd69dca1233682b1bed554d7ae05d,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/decisions-mca.txt,oracle/bin/decisions-mca,200114,953682cbb88aa89c7ad6479e7d2441df63359bd1226a088ff4404ae5960c8552,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/decisions-oracle.txt,,200722,9ab20c0b36603e964415cae8cebbfdd36a8756b8ae41350575298dcfdb0aebf9,O3
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,198354,c884ac20da930ba46e0254b271d843a3bef7bdffba19a52d57c952eb4839b8e0,
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Packing-flt/decisions-uica.txt,oracle/bin/decisions-uica,199570,bb504ef76a488ab684cb68bc805c832085531471a9d7743b8d2222d66dc709b9,

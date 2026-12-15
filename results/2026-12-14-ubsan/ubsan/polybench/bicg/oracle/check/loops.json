@@ -1,0 +1,56 @@
+[
+  {
+    "blocks": 7,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/bicg/bicg.c",
+      "line": 33
+    }
+  },
+  {
+    "blocks": 11,
+    "function": "init_array",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/bicg/bicg.c",
+      "line": 37
+    }
+  },
+  {
+    "blocks": 6,
+    "function": "kernel_bicg",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/bicg/bicg.c",
+      "line": 83
+    }
+  },
+  {
+    "blocks": 24,
+    "function": "kernel_bicg",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/bicg/bicg.c",
+      "line": 88
+    }
+  },
+  {
+    "blocks": 11,
+    "function": "print_array",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/bicg/bicg.c",
+      "line": 55
+    }
+  },
+  {
+    "blocks": 11,
+    "function": "print_array",
+    "id": 5,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/bicg/bicg.c",
+      "line": 61
+    }
+  }
+]
