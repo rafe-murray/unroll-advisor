@@ -1,0 +1,782 @@
+\documentclass[sigplan,screen]{acmart}
+
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\pagestyle{plain}
+\acmConference[EECE 578A]{EECE 578A Course Project}{December 2026}{Vancouver, Canada}
+
+\usepackage{booktabs}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta}
+
+\definecolor{s1}{HTML}{2A78D6}
+\definecolor{s2}{HTML}{EB6834}
+\definecolor{s3}{HTML}{1BAF7A}
+\definecolor{s4}{HTML}{EDA100}
+\definecolor{s5}{HTML}{E87BA4}
+
+\newcommand{\Us}{U^\star}
+\newcommand{\Othree}{\texttt{-O3}}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+
+\begin{document}
+
+\title{Do Accurate Basic-Block Throughput Models Make Good Loop-Unrolling Decisions?}
+\subtitle{An Evaluation of llvm-mca, Ithemal and uiCA as Unroll Advisors in LLVM}
+
+\author{Rafe Murray}
+\affiliation{%
+  \institution{University of British Columbia}
+  \city{Vancouver}
+  \country{Canada}}
+
+\begin{abstract}
+Basic-block throughput models such as llvm-mca, Ithemal and uiCA are judged by
+their prediction error on isolated blocks, yet their main use in a compiler
+would be to choose between code variants. This paper measures how well that
+error translates into decisions. An out-of-tree LLVM~23 pass plugin and a
+Python driver compile each innermost loop at unroll factors
+$U\in\{1,2,4,8,16\}$, extract the main loop body from the machine code, score
+it with each model, and set the factor with the lowest predicted cycles per
+source iteration. Every decision is timed on a Cascade Lake server against
+\Othree{} and against a measured per-loop oracle, over all 30 PolyBench/C
+kernels and the 36 TSVC programs of the \texttt{llvm-test-suite}. On PolyBench
+the oracle itself is within 1\% of \Othree{} (geometric mean 0.993), and no
+advisor is distinguishable from it. On TSVC, where the oracle gains 2.4\%,
+Ithemal captures 50\% of the headroom, uiCA 18\%, and llvm-mca $-8\%$.
+However, Ithemal wins because its predictions saturate near 22 cycles, so it
+picks $U=16$ almost everywhere, and $U=16$ happens to suit TSVC. Per loop, no
+model ranks the factors better than chance (pooled Kendall $\tau_b$ between
+$-0.015$ and $0.115$). The failure analysis attributes most losses to
+measurement noise, the rest to Ithemal's saturation and to memory-bound loops,
+which all three models assume hit in L1.
+\end{abstract}
+
+\keywords{loop unrolling, throughput models, LLVM, machine learning in compilers}
+
+\maketitle
+\sloppy
+
+\section{Introduction}
+
+LLVM's loop unroller~\cite{lattner2004} chooses its factors with size
+thresholds. Full unrolling is allowed up to an estimated cost of 300 units at
+\Othree{}, and on x86 the partial and runtime unrolling that matters for large
+or unknown trip counts is capped by the scheduling model's
+\texttt{LoopMicroOpBufferSize} (50 micro-ops on Skylake-server and Cascade
+Lake). Neither threshold asks whether the unrolled body runs faster per
+original iteration on the target. As a result, the heuristic can unroll a loop
+whose throughput is already bound by a port or a dependency chain, adding code
+for no gain, and it can under-unroll a loop whose increment, compare and
+branch compete with useful work for issue slots.
+
+At the same time, a line of work has built models that predict exactly the
+quantity this decision trades off: the steady-state cycles of a basic block
+executed repeatedly. Ithemal~\cite{mendis2019} is a hierarchical LSTM trained
+on the BHive data set~\cite{chen2019}; uiCA~\cite{abel2022} is an analytical
+pipeline simulator; llvm-mca ships with LLVM and uses its scheduling models.
+These models are evaluated on their error over isolated blocks, and uiCA is
+usually within 1\% of measurement. Whether that accuracy produces good
+compiler decisions has not been tested.
+
+This project connects the two. For each innermost loop, an advisor picks
+\[
+  \Us = \arg\min_{U\in\{1,2,4,8,16\}} \; \frac{T(B_U)}{U\cdot s} + \lambda\cdot\mathrm{bytes}(B_U),
+\]
+where $T(B_U)$ is a model's predicted cycles per iteration of the body unrolled
+$U$ times, $s$ is the number of source iterations one pre-unroll trip covers
+(the vector width times the interleave count), and $\lambda$ is an optional
+size penalty. LLVM's own unroller still performs the transformation and
+decides its legality, so every measured difference comes from the factor
+alone.
+
+The contributions are as follows:
+\begin{itemize}
+\item An LLVM new-pass-manager plugin and driver that apply a per-loop factor to
+  the vectorized main body only, measure the factor \Othree{} actually used,
+  and extract each loop body from \texttt{llc}'s output with two cross-checks
+  (Section~\ref{sec:design}).
+\item A timed evaluation of five advisors (llvm-mca, Ithemal, Ithemal limited
+  to BHive's size range, and uiCA for Cascade Lake and for Skylake) against
+  \Othree{} and a measured oracle on PolyBench and TSVC, with 30 interleaved
+  rounds per configuration and every executable checked for correct output
+  (Section~\ref{sec:eval}).
+\item Decision-quality metrics (Kendall $\tau_b$, agreement, oracle headroom)
+  and a per-loop failure analysis that separates noise from memory-bound
+  loops, multi-block bodies and model error.
+\end{itemize}
+
+The answer is mostly negative. Model accuracy on BHive does not carry over to
+unroll decisions, chiefly for two reasons. First, the analytical models predict
+the same cost at every factor for most loops, because the bottleneck they find
+(a port or a loop-carried chain) costs the same per source iteration whatever
+$U$ is. Second, Ithemal's predictions level off at about 22 cycles for long
+blocks, so its predicted cost falls like $22/U$. On top of this, the
+measurable headroom over \Othree{} is small and of the same size as the
+variation caused by code placement alone.
+
+\section{Background}
+\label{sec:background}
+
+\subsection{Unrolling in LLVM}
+
+At \Othree{}, the loop vectorizer runs before \texttt{loop-unroll}. It turns a
+loop into up to three \emph{instances}: a vector body that covers
+$\mathrm{VF}\times\mathrm{IC}$ source iterations per trip, an optional vector
+epilogue, and a scalar remainder. The unroller then visits each instance
+separately. It honours \texttt{llvm.loop.unroll.count} metadata, which this
+project uses to force a factor. The order of the two passes matters, because
+the vectorizer drops interleaving on loops that already carry unroll metadata.
+A factor set at the start of the pipeline therefore changes the vectorizer's
+output as well as the unroller's.
+
+\Othree{}'s chosen factors are often not powers of two. Among the 70 PolyBench
+kernel loops, 22 use factors such as 3, 5, 6, 7 or 10, which divide a constant
+trip count so that no remainder loop is needed.
+
+\subsection{Basic-block throughput models}
+
+BHive~\cite{chen2019} measures about 300k x86-64 basic blocks, each executed
+in an unrolled loop with its data in L1, and reports cycles per 100
+iterations. Its blocks contain no branches, and they are short: over the
+314,876 Skylake blocks, the median is 15 bytes and the 99th percentile is
+147 bytes.
+
+\textbf{Ithemal}~\cite{mendis2019} learns throughput from BHive with a
+hierarchical LSTM over tokenized instructions. Its released Skylake model
+reached 10.0\% mean absolute percentage error and Kendall $\tau=0.862$ on
+2000 BHive blocks in my sanity check, close to the error reported for it.
+\textbf{uiCA}~\cite{abel2022} simulates the front end and back end of recent
+Intel cores, with instruction data from uops.info~\cite{abel2019}.
+\textbf{llvm-mca} simulates out-of-order dispatch and execution with LLVM's
+scheduling model for the target CPU. All three assume that every memory
+access hits in L1, and all three score one block in isolation.
+
+\section{Design and Implementation}
+\label{sec:design}
+
+\begin{figure}
+\centering
+\begin{tikzpicture}[
+  node distance=3.2mm,
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize,
+              minimum width=33mm, inner sep=2.5pt},
+  >={Stealth[length=2mm]}]
+\node[box] (fe) {clang \texttt{-disable-llvm-passes}\\IR for the advised sources};
+\node[box, below=of fe] (tag) {\texttt{unroll-advisor-tag}\\one ID per innermost loop};
+\node[box, below=of tag] (opt) {\texttt{opt} \Othree{} pipeline, once per $U$\\\texttt{trip} $\cdot$ \texttt{apply} $\cdot$ \texttt{retag} $\cdot$ \texttt{mark}};
+\node[box, below=of opt] (llc) {\texttt{llc}, then extract each body\\(\texttt{names\_ok}, \texttt{loc\_ok})};
+\node[box, right=6mm of llc, minimum width=24mm] (score) {score each body\\mca / Ithemal / uiCA};
+\node[box, above=of score, minimum width=24mm] (decide) {decide $\Us$\\per loop};
+\node[box, above=of decide, minimum width=24mm] (build) {build with\\$\Us$; time};
+\draw[->] (fe) -- (tag);
+\draw[->] (tag) -- (opt);
+\draw[->] (opt) -- (llc);
+\draw[->] (llc) -- (score);
+\draw[->] (score) -- (decide);
+\draw[->] (decide) -- (build);
+\end{tikzpicture}
+\caption{The advisor pipeline. Only the final build and the timing runs need
+the target machine; sweeping and scoring are static.}
+\Description{Flow chart of the advisor: frontend, tagging, one opt run per unroll factor, llc and extraction, scoring by each model, the per-loop decision, and the final build.}
+\label{fig:pipeline}
+\end{figure}
+
+Figure~\ref{fig:pipeline} shows the pipeline. I wrote the plugin (430 lines of C++) and the driver, oracle and analysis
+scripts (about 2,200 lines of Python in the driver alone). LLVM,
+Ithemal's released model and Docker image, uiCA, PolyBench and the
+\texttt{llvm-test-suite} are reused unchanged, except that the Ithemal image
+had to be rebuilt.
+
+\subsection{Tagging loops and applying a factor}
+
+Clang emits unoptimized IR for the sources under study, and a tagging pass
+adds \texttt{!\{"unroll-advisor.id", i32 N\}} to every innermost loop's
+metadata. The tag survives vectorization, so the vector body, the vector
+epilogue and the scalar remainder all carry the same ID. The driver then runs
+the exact \Othree{} pipeline (from \texttt{-print-pipeline-passes}) with four
+passes spliced in. With no decisions the output is bit-identical to
+\texttt{default<O3>}.
+
+The \texttt{trip} pass runs just before \texttt{loop-vectorize} and records
+each loop's constant trip count and induction step. The \texttt{apply} pass
+runs just before \texttt{loop-unroll}. It identifies the \emph{main} instance
+as the one with the largest induction step and sets
+\texttt{llvm.loop.unroll.count}$=U$ on that instance only, so epilogues and
+remainders keep \Othree{}'s own factors in every variant. The \texttt{retag}
+pass, just after \texttt{loop-unroll}, divides each instance's step after
+unrolling by its step before, which gives the factor that was really applied,
+including \Othree{}'s own choice. It also restores the attributes that the
+unroller discards when it rebuilds a loop ID. Finally, \texttt{mark} renames
+each instance's blocks to \texttt{ua<id>\_<instance>\_<n>} and writes a report
+of roles, factors and trip counts.
+
+The first version of the plugin set the factor on every instance. On
+\texttt{gemm} that made a ``no unrolling'' build 11\% slower than \Othree{};
+restricted to the main body, the same build is 0.999 of \Othree{}. The slowdown
+came from the epilogues, which the models never scored, so the restriction is
+necessary for a fair test.
+
+\subsection{Extracting and scoring bodies}
+
+\texttt{llc}'s verbose assembly prints each machine block's IR name and its
+loop nesting. A loop's body is the innermost machine loop whose header is
+\texttt{ua<id>\_<k>\_0}. Two cross-checks are recorded for every body: no
+block may come from another IR loop (\texttt{names\_ok}), and the body's
+\texttt{.loc} lines must span the loop's source line (\texttt{loc\_ok}). An
+unconditional jump to the loop exit is dropped, since it runs once per loop
+and not once per iteration.
+
+Each body is scored as a BHive-style block. Because BHive blocks have no
+branches, the jumps are removed and the rest is re-encoded with
+\texttt{llvm-mc} before Ithemal or uiCA sees it. llvm-mca reports the slope
+between 100 and 600 iterations, so that pipeline fill does not favour large
+bodies. The prediction is divided by the source iterations one trip covers.
+When the trip count is constant, the driver also splits it between the main
+body, the epilogue and the remainder, and ranks a weighted cost over all three;
+otherwise it ranks the main body alone. Costs within 0.25\% of the best count
+as ties, which go to the smaller $U$. A loop that a model cannot score at
+some $U$ keeps \Othree{}'s factor.
+
+Five advisors are compared. \textbf{mca} uses llvm-mca with
+\texttt{-mcpu=cascadelake}. \textbf{ithemal} uses the BHive-trained Skylake model,
+since no Cascade Lake model exists. \textbf{ithemal-147} is the same model
+restricted to bodies of at most 147 bytes, the 99th percentile of BHive, so
+that it only ranks blocks like the ones it was trained on. \textbf{uica} and
+\textbf{uica-skl} run uiCA at commit \texttt{6ebeeab} for Cascade Lake and for
+client Skylake. The gap between the last two measures what the Skylake proxy
+costs Ithemal.
+
+\subsection{The measured oracle}
+
+The oracle finds each loop's best factor by timing. For PolyBench it builds
+one executable per (loop, $U$), with every other loop at \Othree{}'s choice.
+Because loops can interact, it also builds every combination of factors across
+a function's loops when there are at most 64 of them (13 kernels). A loop or
+combination enters the oracle's decisions only if its whole 95\% confidence
+interval (CI) is below 1; otherwise the loop keeps \Othree{}'s factor. TSVC
+runs each category's tests in turn and prints one time per test, so one
+executable with every kernel loop at $U$ times every test at $U$. Its
+per-test oracle therefore needs only six executables per program.
+
+\section{Evaluation}
+\label{sec:eval}
+
+\subsection{Methodology}
+
+\textbf{Machine and compiler.} All timing ran on \texttt{ssh-linux2}, a shared
+UBC server: a KVM guest with 8 vCPUs reported as Intel Xeon (Cascade Lake),
+Ubuntu 24.04.4, with roughly 200 users logged in. It offers no root access, so
+frequency could not be fixed, and \texttt{perf\_event\_paranoid} is 4, so
+hardware counters were unavailable; all times are wall-clock. The compiler
+is the LLVM 23.1.4 release archive with \texttt{-O3 -march=cascadelake}.
+Ithemal needs Docker, which the server lacks, so Ithemal and uiCA scored
+bodies from an identical sweep on an M2 Mac (Homebrew LLVM 23.1.6). The
+\texttt{loops.json} files of the two hosts were checked to name the same
+loops by ID, function, line and block count for every benchmark, and 590 of
+594 PolyBench kernel-loop llvm-mca rows are identical between hosts.
+
+\textbf{Benchmarks.} PolyBench/C 4.2.1~\cite{polybench} at the LARGE size, all
+30 kernels, timed with \texttt{POLYBENCH\_TIME}. TSVC~\cite{maleki2011} as
+built by \texttt{llvm-test-suite} at \texttt{682520a}: 18 categories in double
+and single precision, 36 programs with 151 test functions each run at the
+program's \texttt{RUN\_OPTIONS}. TSVC's timer is disabled in the test suite,
+so the build redirects its \texttt{clock()} to a \texttt{CLOCK\_MONOTONIC}
+wrapper with 10\,\textmu s resolution; \texttt{tsc.inc} is unchanged.
+
+\textbf{Runs and statistics.} Every configuration runs in 30 rounds (10 for
+the $\lambda$ sweep), pinned to one CPU with \texttt{taskset}. Each round runs
+every configuration of a benchmark once in a new random order, so that load
+drift affects all configurations alike. I report the median time, its ratio to
+\Othree{}'s median with a 95\% bootstrap CI, and geometric means of the ratios
+across benchmarks. The 1-minute load average from other users had a median of
+1.7--4.2 per session and peaks above 18.
+
+\textbf{Correctness.} Every PolyBench executable checked in every session (1,487 checks in
+total) produces output identical to an \texttt{-O0} build at the MEDIUM size
+with \texttt{POLYBENCH\_DUMP\_ARRAYS}. All 424 TSVC executables match their
+\texttt{.reference\_output} under the \texttt{fpcmp} rules that
+\texttt{llvm-test-suite} uses. One TSVC test, \texttt{s176}, does no work at
+its \texttt{RUN\_OPTIONS} and is excluded, which leaves 300 of 302 tests.
+
+\textbf{Noise floor.} The variance of this machine limits every result below,
+so it is worth stating first. On \texttt{gemm}, setting loop~3 to $U=2$
+changed only the epilogue code, which runs 12 of 1100 iterations, yet the
+executable ran 4\% slower. Likewise, setting loop~3 and loop~4 to $U=1$
+separately costs 4\% each, while setting both costs nothing. Changes this
+small to the work done cannot explain 4\%, so the most likely cause is code
+placement, which Mytkowicz et al.~\cite{mytkowicz2009} showed can bias
+measurements by similar amounts. Moreover, the same executable re-timed in a
+later session moves by 1--4\%, which the bootstrap CIs within one session do
+not capture.
+
+\subsection{Coverage}
+
+\begin{table}
+\caption{Bodies each model can score, per (loop, $U$, instance). Kernel loops
+only.}
+\label{tab:coverage}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{PolyBench (495)} & \multicolumn{2}{c}{TSVC (1687)} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+model & scored & loops & scored & loops \\
+\midrule
+mca         & 495 & 70/70 & 1687 & 322/324 \\
+uica        & 495 & 70/70 & 1601 & 304/324 \\
+uica-skl    & 470 & 66/70 & 1205 & 224/324 \\
+ithemal     & 470 & 66/70 & 1265 & 236/324 \\
+ithemal-147 & ---$^\dagger$ & 64/70 & 654$^\dagger$ & 233/324 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\footnotesize $^\dagger$971 further TSVC bodies exceed 147\,B and are
+skipped by design. \emph{loops} counts loops with a decision.
+\end{table}
+
+The driver reaches 322 of TSVC's 324 kernel loops; the other two are deleted
+or fully unrolled by \Othree{} before the advisor sees them. Both
+cross-checks pass at every $U$ for 297 of the 301 kernel loops that have a
+main body at every factor. Table~\ref{tab:coverage} shows what each model can
+then score. Ithemal's tokenizer cannot decode EVEX (AVX-512) instructions, and
+neither can uiCA's client Skylake target, so both lose every body that
+contains one. This costs little on PolyBench, where only 25 kernel-loop bodies
+are affected, but 24\% of TSVC's kernel bodies contain EVEX. The other
+unscored PolyBench bodies are \texttt{print\_array}'s loops, which contain
+calls that BHive never includes. The size limit costs \texttt{ithemal-147} far
+more: above $U=2$ most bodies exceed 147 bytes (87\% of TSVC's kernel bodies at
+$U=8$), so for most loops it chooses only between $U=1$ and $U=2$.
+
+Only 163 of TSVC's 324 kernel loops have a single-block main body at every
+$U$, although the proposal expected mostly single-block bodies. The driver scores
+them by concatenating their blocks in layout order.
+
+\subsection{Speedup on PolyBench}
+
+\begin{table}
+\caption{PolyBench, geometric mean over the 30 kernels of time relative to
+\Othree{}, in three timing sessions. Session C is the $\lambda=0$ point of
+the size sweep (10 rounds) and also reports \texttt{.text} relative to
+\Othree{}.}
+\label{tab:polybench}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+config & A (30) & B (30) & C (10) & C \texttt{.text} \\
+\midrule
+no unrolling     & 0.970 & ---   & 0.984 & 0.891 \\
+oracle           & 0.990 & 0.993 & ---   & ---   \\
+mca              & 0.981 & 0.994 & 1.001 & 1.108 \\
+ithemal          & ---   & 0.996 & 0.993 & 1.603 \\
+ithemal-147      & ---   & 0.994$^\ast$ & 0.990$^\ast$ & 0.949 \\
+uica             & ---   & ---   & 0.968 & 1.013 \\
+uica-skl         & ---   & ---   & 0.977 & 0.977 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\footnotesize $^\ast$29 kernels: jacobi-2d has no body within 147\,B.
+\end{table}
+
+Table~\ref{tab:polybench} summarizes PolyBench. The central observation is
+that the oracle itself barely improves on \Othree{}. Of the 70 kernel loops,
+only 6 have a single-loop configuration whose whole CI is below 1, and
+\Othree{}'s own configuration is the fastest for 11 more. The combined oracle
+found two winners that the per-loop search missed, \texttt{gemm} with both
+loops at $U=16$ (0.984) and \texttt{cholesky} with two loops at $U=2$
+(0.915), but over the 13 kernels with combinations its geometric mean equals
+the per-loop oracle's (0.992). The headroom over \Othree{} is therefore below
+1\%, which is smaller than the 1--4\% by which one executable moves between
+sessions.
+
+Against that floor, no advisor is distinguishable from \Othree{}. In
+session~B, which timed four configurations side by side, the geometric means
+lie between 0.993 and 0.996, and no kernel has its whole CI above 1. The
+spread between sessions is as large as the spread between advisors: mca
+measures 0.981 in session~A and 0.994 in session~B with identical
+executables. Session~C ranks uiCA first (0.968), but with 10 rounds its
+per-kernel CIs span $\pm$20--60\%, so I do not treat that ordering as a
+result. One kernel stands out in every session: \texttt{lu} is 4--11\% faster
+than \Othree{} under every advisor and under the no-unrolling build,
+which suggests that \Othree{}'s factor for its hot loop is poor and that any
+other choice helps.
+
+\subsection{Decision quality}
+
+\begin{table*}
+\caption{Decision quality over the 70 PolyBench kernel loops. $\tau_b$ is
+Kendall's rank correlation between predicted cost and measured time across
+$U$ per loop; it is undefined when a model predicts the same cost at every
+$U$. ``Best $U$'' is the factor whose single-loop configuration had the
+fastest median. Headroom captured is pooled over the 6 loops where it is
+defined.}
+\label{tab:quality}
+\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+model & $\tau$ undefined & mean $\tau_b$ & pooled $\tau_b$ & $\Us$ = best $U$ & within $2\times$ & $\Us$ = \Othree{} & $\Us<$ best (median $\log_2$) & headroom, loops \\
+\midrule
+mca         & 45 of 70 & $-0.041$ & $-0.015$ & 17 (24\%) & 31 (44\%) & 10 of 70 & 47 ($-1$) & 0.33 \\
+ithemal     &  0 of 66 & $0.012$  & $0.012$  & 13 (20\%) & 24 (36\%) &  1 of 66 &  3 ($+3$) & 0.78 \\
+ithemal-147 &  0 of 48 & $0.132$  & $0.115$  & 12 (19\%) & 34 (53\%) & 12 of 64 & 42 ($-1$) & 0.43 \\
+uica        & 39 of 70 & $-0.016$ & $-0.011$ & 16 (23\%) & 36 (51\%) & 10 of 70 & 49 ($-1$) & 0.61 \\
+uica-skl    & 39 of 66 & $-0.015$ & $-0.007$ & 16 (24\%) & 35 (53\%) & 10 of 66 & 46 ($-1$) & 0.61 \\
+\Othree{}   & ---      & ---      & ---      & 11 (16\%) & 31 (44\%) & ---      & 31 (0)    & 0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Speedup alone cannot separate a good model from a lucky one when the headroom
+is this small, so Table~\ref{tab:quality} looks at each decision instead. No
+model ranks the factors of a loop better than chance: the pooled $\tau_b$ lies
+between $-0.015$ and $0.012$ for four models, and \texttt{ithemal-147} reaches
+0.115 only over shorter rankings of two or three factors. Similarly, every
+model picks the measured best factor for 19--24\% of loops, which is what a
+uniformly random choice among five factors would achieve. \Othree{} does
+slightly worse at 16\%, partly because 22 of its factors are not powers of two
+and so can never match exactly.
+
+The table also shows how differently the models fail. llvm-mca and uiCA
+predict exactly the same cost at every factor for 45 and 39 of the 70 loops.
+For these loops their steady-state model finds a bottleneck, either a port or
+a loop-carried dependency chain, that costs the same per source iteration
+regardless of $U$, and the overhead that unrolling removes is hidden behind
+it. The tie rule then picks $U=1$, which is why mca, uiCA and
+\texttt{ithemal-147} sit one factor of two below the best $U$ at the median.
+Ithemal never ties; instead it sits three factors of two above, because it
+picks $U=16$ for 62 of its 66 loops.
+
+The reason is saturation. Ithemal's predictions level off at about 22 cycles
+whatever the block length: dependent chains of 30, 60 and 100 \texttt{add}s
+receive 20.7, 21.7 and 21.8 cycles. Unrolled bodies at $U\ge8$ are 600--1900
+bytes long, far outside BHive's range, so $T(B_U)/U$ falls roughly as $22/U$.
+In fact, 54 of its PolyBench predictions are below the rename bound of
+$\mathit{instructions}/4$ cycles, which no Cascade Lake block can beat, and 41\%
+of its scored bodies are within 5\% of the ceiling. The size limit removes
+every prediction below the bound, but almost half of the bodies between 101
+and 147 bytes still sit at the ceiling, so the restriction does not fully
+remove the effect.
+
+Headroom captured favours Ithemal (0.78 against 0.33--0.61), but only because
+three of the six loops with defined headroom happen to be fastest at $U=16$.
+Its $\tau_b$ of 0.012 shows that the gain comes from those loops, since the
+rankings themselves carry no information.
+
+\subsection{Why the advisors lose}
+
+\begin{table}
+\caption{PolyBench loops where $\Us$ differs from \Othree{}'s factor and the
+single-loop configuration is slower than \Othree{}, by class. Losses whose CI
+lies entirely above 1 are in parentheses.}
+\label{tab:failures}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+model & losses & memory & model error & multiple & noise \\
+\midrule
+mca         & 30 (3) & 2     & 0  & 0     & 28 (3) \\
+ithemal     & 32 (1) & 0     & 11 & 9 (1) & 12 \\
+ithemal-147 & 24 (3) & 1     & 7  & 1     & 15 (3) \\
+uica        & 30 (3) & 3 (1) & 2  & 0     & 25 (2) \\
+uica-skl    & 28 (3) & 2 (1) & 2  & 0     & 24 (2) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The proposal's 100\% goal was to classify every loop where an advisor loses
+to \Othree{}. A loss is first tested for noise: it is \emph{noise} if the loop
+has under 1\% of its kernel's estimated time, if the model's own predicted
+kernel ratio falls inside the measured CI (which includes every tie), or if a
+significant loss that the model did not predict never reproduces when the
+whole decisions executable is timed. Only when none of these holds did the model's predicted
+gain demonstrably fail, and the loss is then classified as
+\emph{memory-bound} if the loop needs more than 8\,B/cycle from beyond L2 at
+llvm-mca's predicted speed (from a hand-written reuse analysis) or if its
+kernel runs at least $2\times$ slower than llvm-mca's L1-hit estimate. It is
+\emph{multi-block} if the ranked cost covers under 90\% of the iterations or a
+body has more than two blocks, and \emph{model error} if neither applies.
+
+Table~\ref{tab:failures} gives the result. For every model, losses are about
+as common as wins (for example, mca has 30 loops faster and 30 slower), which
+is what noise around \Othree{} looks like. Only three loops ever lose
+significantly, and no decisions executable is significantly slower than
+\Othree{} in any session. Each model nevertheless has a characteristic
+failure:
+
+\begin{itemize}
+\item \textbf{mca} mostly ties. On the scalar floating-point reductions that
+  make up most of PolyBench's hot loops, it predicts the latency of the FMA
+  chain, 4 cycles per iteration at every $U$, and the measurement is flat as
+  well: these kernels run at 0.95--1.14$\times$ llvm-mca's estimate. Its two
+  failed predictions are on memory-bound loops. For \texttt{syr2k} loop~3 it
+  predicts a 23\% gain at $U=16$, but the kernel runs at 11$\times$ the L1
+  estimate and the loop needs 11.5\,B/cycle from beyond L2, so every $U$
+  measures the same.
+\item \textbf{ithemal} fails through saturation. Of its 20 non-noise
+  losses, 19 carry a saturation or ceiling flag. On latency-bound reductions
+  such as \texttt{2mm} loop~4 it predicts that $U=16$ makes the kernel 33\%
+  faster; the measured
+  ratio is 1.219 [0.879, 1.363]. On streaming loops the same error coincides
+  with memory-bound behaviour, hence \emph{multiple}.
+\item \textbf{ithemal-147} errs on the same reductions in the other
+  direction. \Othree{}'s own body is often just under 147 bytes and at the
+  ceiling, so \Othree{}'s factor looks slow, and in range Ithemal also
+  underestimates loop-carried chains: for four dependent \texttt{vfmadd}s,
+  which take at least 16 cycles, it predicts 4.36.
+\item \textbf{uica} agrees with llvm-mca on 57 of 70 loops and ties the same
+  way. Its predicted gains fail on memory-bound loops and on \texttt{adi},
+  where it predicts $U=4$ to speed up a \texttt{vdivsd} recurrence by 17\%.
+\end{itemize}
+
+Multi-block bodies never decide a loss on their own, because the losing loops
+have no control flow in their machine bodies; the conditionals in
+\texttt{floyd-warshall} and \texttt{nussinov} are if-converted. The three
+significant losses illustrate the noise floor once more. On \texttt{gemm}
+loop~4 at $U=1$ the single-loop configuration is 1.069 [1.057, 1.083] and
+reproduces in a second session, yet the mca build that sets both
+\texttt{gemm} loops to $U=1$ measures 0.996 and 1.004 in two sessions. The
+slowdown therefore belongs to that one executable's layout.
+
+\subsection{TSVC}
+
+\begin{table}
+\caption{TSVC, time relative to \Othree{}. Session~1 sets every kernel loop to
+one $U$; session~2 times the oracle and the advisors. Faster/slower count tests
+whose whole CI is below/above 1. Headroom captured is
+$(1-r)/(1-r_{\mathrm{oracle}})$.}
+\label{tab:tsvc}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+config & tests gm & faster & slower & \texttt{.text} & captured \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Session 1 (300 tests)}} \\
+all $U=1$  & 1.026 & 15 & 74 & --- & --- \\
+all $U=2$  & 1.000 & 31 & 41 & --- & --- \\
+all $U=4$  & 0.989 & 44 & 26 & --- & --- \\
+all $U=8$  & 0.989 & 54 & 34 & --- & --- \\
+all $U=16$ & 0.986 & 60 & 31 & --- & --- \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Session 2 (300 tests)}} \\
+oracle      & 0.976 & 69 &  4 & 1.017 & ---       \\
+ithemal     & 0.988 & 37 & 29 & 0.730 & 50\%      \\
+uica        & 0.996 & 46 & 41 & 0.652 & 18\%      \\
+uica-skl    & 0.997 & 36 & 32 & 0.744 & 13\%      \\
+mca         & 1.002 & 44 & 63 & 0.556 & $-8\%$    \\
+ithemal-147 & 1.010 & 17 & 54 & 0.669 & $-44\%$   \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+TSVC behaves differently from PolyBench, which makes it a useful second test
+(Table~\ref{tab:tsvc}). Here the factor matters more: forcing $U=1$ on every
+kernel loop costs 2.6\%, whereas any $U\ge4$ gains about 1\%. Every single
+factor still makes some tests significantly slower, so the choice has to be
+made per test. The per-test oracle, which keeps a test's fastest $U$ only when
+its whole CI is below 1, selects 93 tests. Their geometric mean was 0.917 in
+session~1 and 0.923 when re-timed in session~2, and 66 of them remained
+significantly faster. Over the suite the oracle reaches 0.976 per test, so
+TSVC's headroom of 2.4\% is more than twice PolyBench's.
+
+Ithemal captures the most of it, half, and it does so for the reason found on
+PolyBench. It chooses $U=16$ for 289 of the 490 loops it decides, and setting
+every loop to $U=16$ already gives 0.986 in session~1, so its decisions amount
+to ``$U=16$ wherever Ithemal can score the body''. The policy suits TSVC for
+the same reason it hurts nothing on PolyBench: the large factor rarely slows a
+loop down. llvm-mca, on the other hand, picks $U=1$ for 711 of its 900 loops,
+again through ties, and $U=1$ is the worst single factor on TSVC; as a result
+it is slower than \Othree{} on 63 tests. The size limit is similarly harmful
+for \texttt{ithemal-147}, which can only choose $U\le2$ for most loops.
+Finally, uiCA spreads its choices more evenly than any other model (70 of its
+304 kernel loops at $U=16$) and lands between the two extremes.
+
+The \texttt{.text} column needs care. Every advisor build is 26--44\% smaller
+than \Othree{}'s, but the savings come from the harness loops that fill and
+check the arrays, which the advisors also decide (mostly at $U=1$) and which
+run outside the timed region. With only the kernel loops at $U=1$, the
+median program's \texttt{.text} is 0.993 of \Othree{}'s.
+
+\subsection{Trading speed for size}
+
+\begin{figure}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\columnwidth, height=58mm,
+  xlabel={\texttt{.text} / \Othree{} (geometric mean)},
+  ylabel={speedup over \Othree{}},
+  xmin=0.86, xmax=1.66, ymin=0.99, ymax=1.04,
+  tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  grid=major, grid style={gray!20},
+  legend style={font=\scriptsize, at={(0.98,0.98)}, anchor=north east, draw=none, fill=white, fill opacity=0.85, text opacity=1},
+  legend cell align=left,
+  every axis plot/.append style={thick, mark size=1.8pt}]
+\addplot[color=s1, mark=*] coordinates {(1.108,0.999)(1.026,1.001)(0.996,0.999)(0.955,1.024)(0.938,1.023)(0.936,1.022)(0.933,1.025)(0.909,1.019)(0.891,1.016)};
+\addlegendentry{mca}
+\addplot[color=s2, mark=square*] coordinates {(1.603,1.007)(1.448,1.009)(1.195,1.032)(1.138,1.015)(1.041,1.009)(0.982,1.002)(0.959,1.008)(0.948,1.016)(0.945,1.014)};
+\addlegendentry{ithemal}
+\addplot[color=s3, mark=triangle*] coordinates {(0.949,1.010)(0.949,1.010)(0.947,1.011)(0.943,1.010)(0.942,1.008)(0.934,1.008)(0.933,1.007)(0.932,1.017)(0.930,1.017)};
+\addlegendentry{ithemal-147}
+\addplot[color=s4, mark=diamond*] coordinates {(1.013,1.033)(0.971,1.024)(0.953,1.025)(0.950,1.018)(0.948,1.016)(0.930,1.010)(0.927,1.011)(0.925,1.015)(0.925,1.015)};
+\addlegendentry{uica}
+\addplot[color=s5, mark=pentagon*] coordinates {(0.977,1.024)(0.977,1.023)(0.966,1.023)(0.966,1.022)(0.966,1.022)(0.950,1.014)(0.947,1.013)(0.945,1.014)(0.945,1.014)};
+\addlegendentry{uica-skl}
+\addplot[only marks, mark=x, mark size=3pt, black] coordinates {(1,1)};
+\node[font=\scriptsize, anchor=north west] at (axis cs:1.0,1.0) {\Othree{}};
+\end{axis}
+\end{tikzpicture}
+\caption{PolyBench, geometric mean over 30 kernels as $\lambda$ grows from 0
+(rightmost point of each line) to 0.3 cycles per byte (leftmost), 10 rounds.
+Differences of 1--2\% in speedup are within the session's noise.}
+\Description{Line chart of speedup against code size for five models as lambda grows; all speedups lie between 0.999 and 1.033.}
+\label{fig:lambda}
+\end{figure}
+
+The size penalty $\lambda$ was meant to stop a model from buying a small gain
+with a large body. Figure~\ref{fig:lambda} sweeps it from 0 to 0.3 cycles per
+source iteration per byte, at which point every scored loop is at $U=1$.
+Size responds as intended: Ithemal's \texttt{.text} falls from 1.60$\times$ to
+0.94$\times$ of \Othree{}'s, and every model ends below \Othree{}'s size. Speed,
+however, stays between 0.999 and 1.033 throughout, inside the noise of a
+10-round session, and the no-unrolling build lands at 0.891$\times$ the size
+for a 1.6\% speedup. On PolyBench, then, the curve measures the size cost of
+each model's choices and shows no speed benefit that a penalty could trade
+against.
+
+\subsection{The Skylake proxy}
+
+Proposal risk~2 asked how much it costs to use a Skylake model for a Cascade
+Lake target. uiCA answers this directly. On all 705 PolyBench bodies that both
+of its targets can score, \texttt{SKL} and \texttt{CLX} predict identical
+cycles, and the 66 kernel loops both decide receive the same factor, even
+though the two instruction tables differ in 4,120 of 5,239 entries. What
+separates the targets is AVX-512 support, which client Skylake lacks. The
+proxy therefore costs coverage alone, and on TSVC it loses the same EVEX
+bodies that Ithemal loses.
+
+\subsection{Compile time}
+
+The advisor compiles one variant per factor, so \texttt{opt} and \texttt{llc}
+run six times. Over PolyBench this takes 14.1\,s against 1.9\,s for \Othree{}
+alone. Scoring dominates: on TSVC a body takes 41\,ms with uiCA, 75\,ms with
+llvm-mca and 114\,ms with Ithemal, which includes starting its container under
+emulation. For a TSVC program, scoring with all five models takes a median of
+42\,s, against 3.0\,s for all six compilations. Even llvm-mca alone adds
+about 11\,s per program, roughly 20 times the cost of compiling it once at
+\Othree{}, so an in-compiler advisor would need a much cheaper model.
+
+\section{Related Work}
+
+\textbf{Learned unroll heuristics.} Monsifrot et al.~\cite{monsifrot2002}
+learned whether to unroll with decision trees, and Stephenson and
+Amarasinghe~\cite{stephenson2005} predicted the factor from static loop
+features with nearest-neighbour and SVM classifiers, choosing the best factor
+for 65\% of loops and gaining 5\% on SPEC~2000. Leather et
+al.~\cite{leather2009} generated the features automatically for the same
+decision in GCC. All of these learn a mapping from loop features to factors,
+which needs per-loop labels measured on the target. This project instead
+reuses a model trained for a different task, block throughput, and asks
+whether its accuracy transfers. Sarkar's analytical model~\cite{sarkar2001}
+chooses factors from a cost model of the unrolled loop; the advisors here
+follow that structure with off-the-shelf throughput models as the cost.
+
+\textbf{Throughput models.} Besides Ithemal, uiCA and llvm-mca,
+DiffTune~\cite{renda2020} learns llvm-mca's parameters from measurements, and
+GRANITE~\cite{sykora2022} replaces Ithemal's LSTM with a graph neural network.
+All of them are evaluated on per-block error against BHive or similar data.
+The results above suggest that this error is the wrong yardstick for
+compiler use: a model can be accurate on short blocks and still saturate on
+unrolled ones, and two accurate models can agree on a flat cost that makes
+every factor look equal.
+
+\textbf{ML in production compilers.} MLGO~\cite{trofin2021} embeds learned
+policies for inlining and register allocation in LLVM through its
+\texttt{MLModelRunner} interface; it has no unrolling advisor.
+NeuroVectorizer~\cite{hajali2020} chooses vectorization and interleave factors
+with reinforcement learning, and CompilerGym~\cite{cummins2022} exposes such
+decisions as environments. Each of these trains on end-to-end measurements,
+whereas the advisors here never observe a run time.
+
+\textbf{Measurement bias.} Mytkowicz et al.~\cite{mytkowicz2009} showed that
+link order and environment size can change measured performance by more than
+typical optimization effects, and STABILIZER~\cite{curtsinger2013} randomizes
+layout to remove that bias. The placement effects seen on \texttt{gemm} are of
+this kind, and layout randomization is the obvious next step for this study.
+
+\section{Goals and Lessons Learned}
+
+\textbf{Goals.} The 75\% goal (plugin, driver, extraction, the llvm-mca and
+Ithemal advisors, the oracle, and speedup, headroom, \texttt{.text} and $\tau$
+against \Othree{} with every output checked) is met on PolyBench. The 100\%
+goal is met except for the \texttt{llvm-test-suite} subset beyond TSVC, which
+I cut at the check-in to time all of PolyBench first: the uiCA advisor, TSVC
+with coverage and timing, the $\lambda$ curve and the failure analysis are all
+complete. A 30-round uiCA timing session on PolyBench did not reach the repository in
+time, and the UBSan smoke builds from
+the proposal were not run, nor was the \texttt{-fno-vectorize}
+comparison. Neither 125\% goal was attempted, because the 100\% results showed
+no policy worth distilling into the compiler.
+
+\textbf{Lessons.} The largest lesson is to measure the noise floor before
+the effect. The first oracle run on \texttt{gemm}, at the check-in, already showed that headroom
+was small and that unrelated code changes moved times by 4\%, yet the first
+reaction was to add configurations (combinations, more sessions) and not to
+reduce the noise itself. With hindsight, a layout-randomizing harness or a
+machine with performance counters and a fixed frequency would have done more
+for the conclusions than another oracle session. The second lesson concerns
+the oracle's selection rule. Picking the fastest median and then requiring
+its CI to lie below 1 discards real winners, as on \texttt{lu}, where a
+slightly slower combination did pass the test; ranking by the upper end of
+the CI would avoid that. Third, applying a factor to every loop instance at
+first made one advisor look 12\% worse than it was. Validating each
+measurement against a configuration that should equal \Othree{} would have
+caught this sooner. Finally, Ithemal's saturation was visible in a five-line
+probe with chains of \texttt{add}s, and such out-of-range probes should come
+before any timing.
+
+\section{AI Use}
+
+I used Claude Code (Anthropic's Claude Opus models) throughout the project.
+It wrote most of the plugin, the driver and the analysis scripts from my
+specifications, ran the sweeps and timing sessions on the server, drafted
+the result READMEs, and drafted this report from the committed results; 46 of
+the repository's 62 commits carry its co-author line. I reviewed every
+change, and I can explain each part of the design.
+
+Several of its errors reached the repository and were caught later. The
+check-in attributed all of \texttt{gemm}'s unscored loops to EVEX; a probe
+that removed the calls from \texttt{print\_array}'s body showed that Ithemal
+fails on \texttt{call} instructions, and the attribution was corrected. The
+uiCA scorer let parallel worker processes share standard output with XED's
+error messages, which corrupted result lines and dropped predictions until a
+sweep refused to finish; the fix redirects each worker's output. The TSVC
+report divided by the zero run time of \texttt{s176}, which surfaced as a
+crash and was fixed before the affected program was timed. In each case the
+error was found because the pipeline checks its own outputs (every body has a
+prediction, every loop ID matches, every executable is verified) and stops
+when a check fails.
+
+\todo{Attach logs or excerpts and report token usage here.}
+
+\section{Conclusion}
+
+This project asked whether basic-block throughput models that are accurate
+on BHive make good unroll decisions in LLVM. On the evidence of 30 PolyBench
+kernels and 36 TSVC programs, they do not yet. The analytical models predict a
+flat cost for most loops and default to no unrolling; Ithemal saturates and
+defaults to the largest factor. The best-scoring advisor on TSVC succeeds
+because its default suits that suite, and no model ranks factors better than
+chance on PolyBench. Meanwhile, the headroom over \Othree{} is under 1\% on
+PolyBench and 2.4\% on TSVC, comparable to the variation caused by code
+placement on a shared server. A throughput model would need to capture memory
+behaviour and loop-carried overhead, and to stay calibrated on blocks far
+longer than BHive's, before it could guide this decision.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\end{document}
