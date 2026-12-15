@@ -300,6 +300,14 @@ with \texttt{POLYBENCH\_DUMP\_ARRAYS}. All 424 TSVC executables match their
 \texttt{.reference\_output} under the \texttt{fpcmp} rules that
 \texttt{llvm-test-suite} uses. One TSVC test, \texttt{s176}, does no work at
 its \texttt{RUN\_OPTIONS} and is excluded, which leaves 300 of 302 tests.
+Two further checks rebuild every timed configuration. With
+\texttt{-fsanitize=undefined} and no recovery, all 597 PolyBench executables
+and those of 32 TSVC programs run clean. The other four TSVC programs fail in
+every configuration, \Othree{} included, because two tests read
+\texttt{aa[0][i]} past the end of row~0 of \texttt{aa[256][256]}; with only
+the array-bounds check disabled, they pass too. With the loop vectorizer off,
+a fresh sweep of both suites yields 920 executables, every one of which
+matches its reference.
 
 \textbf{Noise floor.} The variance of this machine limits every result below,
 so it is worth stating first. On \texttt{gemm}, setting loop~3 to $U=2$
@@ -723,8 +731,9 @@ goal is met except for the \texttt{llvm-test-suite} subset beyond TSVC, which
 I cut at the check-in to time all of PolyBench first: the uiCA advisor, TSVC
 with coverage and timing, the $\lambda$ curve and the failure analysis are all
 complete, including a 30-round session that times every advisor side by
-side. \todo{UBSan result}. The \texttt{-fno-vectorize}
-comparison from the proposal was not run. Neither 125\% goal was attempted, because the 100\% results showed
+side. The UBSan smoke builds and the \texttt{-fno-vectorize} correctness
+check are done (Section~\ref{sec:eval}). \todo{-fno-vectorize timing}.
+Neither 125\% goal was attempted, because the 100\% results showed
 no policy worth distilling into the compiler.
 
 \textbf{Lessons.} The largest lesson is to measure the noise floor before
