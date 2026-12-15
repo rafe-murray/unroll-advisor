@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import shlex
 from pathlib import Path
 
 from . import advisor, agreement, coverage, kendall, oracle, tsvc
@@ -26,7 +27,8 @@ def main() -> None:
         sp.add_argument("--program", help="TSVC program, e.g. Searching-dbl")
         sp.add_argument("--src", nargs="+", help="advised sources (instead of --polybench)")
         sp.add_argument("--extra", nargs="*", default=[], help="support sources, plain -O3")
-        sp.add_argument("--cflags", default="")
+        sp.add_argument("--cflags", default="",
+                        help="with --polybench/--tsvc: added to the benchmark's own flags")
         sp.add_argument("--ldflags", default="")
         sp.add_argument("--name", help="benchmark name (default: --kernel, or the first --src's stem)")
         sp.add_argument("--target", default="x86_64-unknown-linux-gnu")
@@ -134,6 +136,10 @@ def main() -> None:
             bench = Benchmark.from_args(args.src, args.extra, args.cflags, args.ldflags)
         else:
             p.error("give --polybench/--kernel, --tsvc/--program or --src")
+        if args.polybench or args.tsvc:
+            # E.g. -fsanitize=undefined. Kept in config.json, so build and check use them too.
+            bench.cflags += shlex.split(args.cflags)
+            bench.ldflags += shlex.split(args.ldflags)
         if args.name:
             bench.name = args.name
         cfg = Config(bench, args.target, args.mcpu,
