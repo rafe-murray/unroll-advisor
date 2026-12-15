@@ -1,7 +1,7 @@
 # All five advisors timed over PolyBench in one session (2026-12-10 to 12-11)
 
-Every model's λ = 0 decisions, the oracle's and nounroll, timed against `-O3`
-in a single 30-round session per kernel, for all 30 PolyBench/C 4.2.1-beta
+Every model's λ = 0 decisions and the oracle's, timed against `-O3` in a
+single 30-round session per kernel, for all 30 PolyBench/C 4.2.1-beta
 kernels. Before this run, uiCA's decisions had only the 10-round λ session
 (`../2026-12-03-lambda`), and no session timed all five models together.
 LARGE dataset, `-march=cascadelake`, LLVM 23.1.4 release archive, on
@@ -18,7 +18,9 @@ LARGE dataset, `-march=cascadelake`, LLVM 23.1.4 release archive, on
   kernel starts from the 9c0cc32 linux2 sweep and builds `O3`, `nounroll` and
   the six decisions files with `oracle build --no-sweep`. All 174 distinct
   executables match `-O0` on MEDIUM with `POLYBENCH_DUMP_ARRAYS`
-  (`<kernel>/check.csv`).
+  (`<kernel>/check.csv`). `nounroll` was built and checked but not timed
+  (`--only '^(O3|decisions-.*)$'`); a decisions config that compiles to its
+  executable shows `(= nounroll)` in `table.md`.
 - **Timing** (`run-uica.sh time`, linux2, CPU 3, log `run-uica-time.log`).
   30 interleaved rounds per kernel in the `runs-uica.csv` session: 4,590
   runs from 22:43 MST on 12-10 to 08:39 on 12-11. The 1-minute load had a

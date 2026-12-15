@@ -23,7 +23,7 @@ file here in a few seconds on any host.
 - **Kernel timings.** `../2026-12-03-polybench-ithemal` (30 rounds: mca,
   ithemal, ithemal-147 and the oracle's decisions) and `../2026-12-03-lambda`
   (10 rounds, λ = 0: all five), and `../2026-12-10-polybench-uica` (30 rounds:
-  all five, the oracle's decisions and nounroll).
+  all five and the oracle's decisions).
 
 ## Files
 
