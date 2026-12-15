@@ -1,0 +1,1299 @@
++ [correlation] ua oracle time out/correlation --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~24 min left
+round 2/30 done, ~23 min left
+round 3/30 done, ~22 min left
+round 4/30 done, ~21 min left
+round 5/30 done, ~21 min left
+round 6/30 done, ~20 min left
+round 7/30 done, ~19 min left
+round 8/30 done, ~18 min left
+round 9/30 done, ~17 min left
+round 10/30 done, ~17 min left
+round 11/30 done, ~16 min left
+round 12/30 done, ~15 min left
+round 13/30 done, ~14 min left
+round 14/30 done, ~13 min left
+round 15/30 done, ~12 min left
+round 16/30 done, ~12 min left
+round 17/30 done, ~11 min left
+round 18/30 done, ~10 min left
+round 19/30 done, ~9 min left
+round 20/30 done, ~8 min left
+round 21/30 done, ~7 min left
+round 22/30 done, ~7 min left
+round 23/30 done, ~6 min left
+round 24/30 done, ~5 min left
+round 25/30 done, ~4 min left
+round 26/30 done, ~3 min left
+round 27/30 done, ~2 min left
+round 28/30 done, ~2 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/runs-uica.csv
++ [correlation] ua oracle report out/correlation --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/summary-uica.csv
+O3 median 9.7541 s over 30 runs
+                nounroll: 0.996 x O3 time [0.962, 1.045]  .text 2680 B
+           decisions-mca: 0.989 x O3 time [0.951, 1.049]  .text 3144 B
+        decisions-oracle: 1.000 x O3 time [0.963, 1.039]  .text 2600 B
+          decisions-uica: 0.996 x O3 time [0.962, 1.044]  .text 2680 B
+      decisions-uica-skl: 0.996 x O3 time [0.962, 1.044]  .text 2680 B
+       decisions-ithemal: 0.972 x O3 time [0.941, 0.997]  .text 4760 B
+   decisions-ithemal-147: 0.990 x O3 time [0.954, 1.014]  .text 2760 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/summary-uica.csv
+TIMED OK [correlation]
++ [covariance] ua oracle time out/covariance --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~25 min left
+round 2/30 done, ~23 min left
+round 3/30 done, ~22 min left
+round 4/30 done, ~21 min left
+round 5/30 done, ~20 min left
+round 6/30 done, ~20 min left
+round 7/30 done, ~19 min left
+round 8/30 done, ~18 min left
+round 9/30 done, ~17 min left
+round 10/30 done, ~16 min left
+round 11/30 done, ~16 min left
+round 12/30 done, ~15 min left
+round 13/30 done, ~14 min left
+round 14/30 done, ~13 min left
+round 15/30 done, ~12 min left
+round 16/30 done, ~11 min left
+round 17/30 done, ~11 min left
+round 18/30 done, ~10 min left
+round 19/30 done, ~9 min left
+round 20/30 done, ~8 min left
+round 21/30 done, ~7 min left
+round 22/30 done, ~7 min left
+round 23/30 done, ~6 min left
+round 24/30 done, ~5 min left
+round 25/30 done, ~4 min left
+round 26/30 done, ~3 min left
+round 27/30 done, ~2 min left
+round 28/30 done, ~2 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/runs-uica.csv
++ [covariance] ua oracle report out/covariance --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/summary-uica.csv
+O3 median 9.7352 s over 30 runs
+                nounroll: 0.972 x O3 time [0.921, 1.004]  .text 2184 B
+           decisions-mca: 0.966 x O3 time [0.917, 1.033]  .text 2456 B
+        decisions-oracle: 1.000 x O3 time [0.949, 1.054]  .text 2216 B
+          decisions-uica: 0.972 x O3 time [0.919, 1.004]  .text 2184 B
+      decisions-uica-skl: 0.972 x O3 time [0.922, 1.004]  .text 2184 B
+       decisions-ithemal: 0.978 x O3 time [0.930, 1.012]  .text 4232 B
+   decisions-ithemal-147: 0.965 x O3 time [0.918, 1.006]  .text 2040 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/summary-uica.csv
+TIMED OK [covariance]
++ [2mm] ua oracle time out/2mm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~5 min left
+round 2/30 done, ~5 min left
+round 3/30 done, ~5 min left
+round 4/30 done, ~5 min left
+round 5/30 done, ~5 min left
+round 6/30 done, ~4 min left
+round 7/30 done, ~4 min left
+round 8/30 done, ~4 min left
+round 9/30 done, ~4 min left
+round 10/30 done, ~4 min left
+round 11/30 done, ~3 min left
+round 12/30 done, ~3 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~3 min left
+round 15/30 done, ~3 min left
+round 16/30 done, ~3 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/runs-uica.csv
++ [2mm] ua oracle report out/2mm --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/summary-uica.csv
+O3 median 2.4954 s over 30 runs
+           decisions-mca: 0.930 x O3 time [0.765, 1.128]  .text 3176 B
+        decisions-oracle: 1.000 x O3 time [0.827, 1.213]  .text 2920 B
+          decisions-uica: 0.995 x O3 time [0.765, 1.187]  .text 3064 B
+      decisions-uica-skl: 0.995 x O3 time [0.765, 1.195]  .text 3064 B
+       decisions-ithemal: 0.921 x O3 time [0.759, 1.109]  .text 3384 B
+   decisions-ithemal-147: 0.995 x O3 time [0.765, 1.202]  .text 3064 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/summary-uica.csv
+TIMED OK [2mm]
++ [3mm] ua oracle time out/3mm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~8 min left
+round 2/30 done, ~8 min left
+round 3/30 done, ~8 min left
+round 4/30 done, ~7 min left
+round 5/30 done, ~7 min left
+round 6/30 done, ~7 min left
+round 7/30 done, ~6 min left
+round 8/30 done, ~6 min left
+round 9/30 done, ~6 min left
+round 10/30 done, ~6 min left
+round 11/30 done, ~5 min left
+round 12/30 done, ~5 min left
+round 13/30 done, ~5 min left
+round 14/30 done, ~4 min left
+round 15/30 done, ~4 min left
+round 16/30 done, ~4 min left
+round 17/30 done, ~4 min left
+round 18/30 done, ~3 min left
+round 19/30 done, ~3 min left
+round 20/30 done, ~3 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~2 min left
+round 23/30 done, ~2 min left
+round 24/30 done, ~2 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/runs-uica.csv
++ [3mm] ua oracle report out/3mm --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/summary-uica.csv
+O3 median 4.2246 s over 30 runs
+           decisions-mca: 0.934 x O3 time [0.802, 1.067]  .text 3368 B
+        decisions-oracle: 1.000 x O3 time [0.919, 1.087]  .text 3224 B
+          decisions-uica: 0.971 x O3 time [0.868, 1.046]  .text 3240 B
+      decisions-uica-skl: 0.971 x O3 time [0.864, 1.052]  .text 3240 B
+       decisions-ithemal: 0.980 x O3 time [0.857, 1.065]  .text 3912 B
+   decisions-ithemal-147: 0.971 x O3 time [0.868, 1.047]  .text 3240 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/summary-uica.csv
+TIMED OK [3mm]
++ [atax] ua oracle time out/atax --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/runs-uica.csv
++ [atax] ua oracle report out/atax --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/summary-uica.csv
+O3 median 0.0063 s over 30 runs
+           decisions-mca: 1.001 x O3 time [0.977, 1.022]  .text 2040 B
+        decisions-oracle: 1.000 x O3 time [0.981, 1.022]  .text 2456 B
+          decisions-uica: 0.993 x O3 time [0.974, 1.011]  .text 2056 B
+      decisions-uica-skl: 0.995 x O3 time [0.975, 1.010]  .text 2200 B
+       decisions-ithemal: 0.988 x O3 time [0.966, 1.000]  .text 4280 B
+   decisions-ithemal-147: 0.993 x O3 time [0.974, 1.010]  .text 2056 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/summary-uica.csv
+TIMED OK [atax]
++ [bicg] ua oracle time out/bicg --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/runs-uica.csv
++ [bicg] ua oracle report out/bicg --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/summary-uica.csv
+O3 median 0.0110 s over 30 runs
+           decisions-mca: 1.000 x O3 time [0.986, 1.020]  .text 2104 B
+        decisions-oracle: 1.000 x O3 time [0.982, 1.017]  .text 1976 B
+          decisions-uica: 1.003 x O3 time [0.990, 1.029]  .text 1896 B
+      decisions-uica-skl: 1.001 x O3 time [0.987, 1.022]  .text 2024 B
+       decisions-ithemal: 0.995 x O3 time [0.980, 1.013]  .text 2712 B
+   decisions-ithemal-147: 0.996 x O3 time [0.986, 1.013]  .text 1848 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/summary-uica.csv
+TIMED OK [bicg]
++ [doitgen] ua oracle time out/doitgen --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~1 min left
+round 14/30 done, ~1 min left
+round 15/30 done, ~1 min left
+round 16/30 done, ~1 min left
+round 17/30 done, ~1 min left
+round 18/30 done, ~1 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/runs-uica.csv
++ [doitgen] ua oracle report out/doitgen --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/summary-uica.csv
+O3 median 0.4976 s over 30 runs
+           decisions-mca: 1.009 x O3 time [1.002, 1.029]  .text 3448 B
+        decisions-oracle: 1.000 x O3 time [0.994, 1.007]  .text 4216 B
+          decisions-uica: 1.003 x O3 time [0.991, 1.018]  .text 3464 B
+      decisions-uica-skl: 1.003 x O3 time [0.992, 1.019]  .text 3464 B
+       decisions-ithemal: 0.999 x O3 time [0.989, 1.004]  .text 6072 B
+   decisions-ithemal-147: 0.995 x O3 time [0.984, 1.008]  .text 3784 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/summary-uica.csv
+TIMED OK [doitgen]
++ [mvt] ua oracle time out/mvt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/runs-uica.csv
++ [mvt] ua oracle report out/mvt --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/summary-uica.csv
+O3 median 0.0256 s over 30 runs
+           decisions-mca: 0.984 x O3 time [0.957, 1.018]  .text 2200 B
+        decisions-oracle: 1.000 x O3 time [0.966, 1.037]  .text 2168 B
+          decisions-uica: 0.975 x O3 time [0.950, 1.017]  .text 2296 B
+      decisions-uica-skl: 0.975 x O3 time [0.951, 1.017]  .text 2296 B
+       decisions-ithemal: 0.992 x O3 time [0.960, 1.039]  .text 2536 B
+   decisions-ithemal-147: 0.985 x O3 time [0.958, 1.021]  .text 2200 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/summary-uica.csv
+TIMED OK [mvt]
++ [gemm] ua oracle time out/gemm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/runs-uica.csv
++ [gemm] ua oracle report out/gemm --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/summary-uica.csv
+O3 median 0.3561 s over 30 runs
+           decisions-mca: 1.003 x O3 time [0.986, 1.025]  .text 2904 B
+        decisions-oracle: 1.000 x O3 time [0.988, 1.013]  .text 2904 B
+          decisions-uica: 1.003 x O3 time [0.988, 1.032]  .text 2696 B
+      decisions-uica-skl: 1.003 x O3 time [0.988, 1.031]  .text 2696 B
+       decisions-ithemal: 1.006 x O3 time [0.984, 1.016]  .text 5720 B
+   decisions-ithemal-147: 1.003 x O3 time [0.986, 1.032]  .text 2696 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/summary-uica.csv
+TIMED OK [gemm]
++ [gemver] ua oracle time out/gemver --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/runs-uica.csv
++ [gemver] ua oracle report out/gemver --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/summary-uica.csv
+O3 median 0.0292 s over 30 runs
+           decisions-mca: 0.981 x O3 time [0.957, 1.010]  .text 2616 B
+        decisions-oracle: 1.000 x O3 time [0.977, 1.023]  .text 3016 B
+          decisions-uica: 0.984 x O3 time [0.956, 1.013]  .text 2888 B
+      decisions-uica-skl: 0.984 x O3 time [0.956, 1.013]  .text 2888 B
+       decisions-ithemal: 0.987 x O3 time [0.966, 1.012]  .text 6056 B
+   decisions-ithemal-147: 0.991 x O3 time [0.973, 1.019]  .text 2920 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/summary-uica.csv
+TIMED OK [gemver]
++ [gesummv] ua oracle time out/gesummv --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/runs-uica.csv
++ [gesummv] ua oracle report out/gesummv --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/summary-uica.csv
+O3 median 0.0048 s over 30 runs
+           decisions-mca: 1.001 x O3 time [0.993, 1.023]  .text 1800 B
+        decisions-oracle: 1.000 x O3 time [0.990, 1.010]  .text 1992 B
+          decisions-uica: 1.009 x O3 time [0.997, 1.018]  .text 1928 B
+      decisions-uica-skl: 1.009 x O3 time [0.998, 1.020]  .text 1928 B
+       decisions-ithemal: 1.004 x O3 time [0.988, 1.026]  .text 2680 B
+   decisions-ithemal-147: 1.000 x O3 time [0.991, 1.010]  .text 1992 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/summary-uica.csv
+TIMED OK [gesummv]
++ [symm] ua oracle time out/symm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~4 min left
+round 2/30 done, ~4 min left
+round 3/30 done, ~4 min left
+round 4/30 done, ~4 min left
+round 5/30 done, ~4 min left
+round 6/30 done, ~4 min left
+round 7/30 done, ~3 min left
+round 8/30 done, ~3 min left
+round 9/30 done, ~3 min left
+round 10/30 done, ~3 min left
+round 11/30 done, ~3 min left
+round 12/30 done, ~3 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~2 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/runs-uica.csv
++ [symm] ua oracle report out/symm --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/summary-uica.csv
+O3 median 2.1019 s over 30 runs
+           decisions-mca: 0.978 x O3 time [0.816, 1.245]  .text 3144 B
+        decisions-oracle: 1.000 x O3 time [0.805, 1.243]  .text 3208 B
+          decisions-uica: 1.099 x O3 time [0.826, 1.195]  .text 3080 B
+      decisions-uica-skl: 1.099 x O3 time [0.826, 1.199]  .text 3080 B
+       decisions-ithemal: 0.951 x O3 time [0.790, 1.036]  .text 3960 B
+   decisions-ithemal-147: 1.099 x O3 time [0.840, 1.195]  .text 3080 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/summary-uica.csv
+TIMED OK [symm]
++ [syr2k] ua oracle time out/syr2k --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~11 min left
+round 2/30 done, ~11 min left
+round 3/30 done, ~10 min left
+round 4/30 done, ~10 min left
+round 5/30 done, ~9 min left
+round 6/30 done, ~9 min left
+round 7/30 done, ~9 min left
+round 8/30 done, ~8 min left
+round 9/30 done, ~8 min left
+round 10/30 done, ~7 min left
+round 11/30 done, ~7 min left
+round 12/30 done, ~7 min left
+round 13/30 done, ~6 min left
+round 14/30 done, ~6 min left
+round 15/30 done, ~5 min left
+round 16/30 done, ~5 min left
+round 17/30 done, ~5 min left
+round 18/30 done, ~4 min left
+round 19/30 done, ~4 min left
+round 20/30 done, ~4 min left
+round 21/30 done, ~3 min left
+round 22/30 done, ~3 min left
+round 23/30 done, ~3 min left
+round 24/30 done, ~2 min left
+round 25/30 done, ~2 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/runs-uica.csv
++ [syr2k] ua oracle report out/syr2k --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/summary-uica.csv
+O3 median 5.1304 s over 30 runs
+           decisions-mca: 1.103 x O3 time [1.048, 1.191]  .text 4664 B
+        decisions-oracle: 1.000 x O3 time [0.937, 1.070]  .text 3224 B
+          decisions-uica: 1.089 x O3 time [1.001, 1.164]  .text 4648 B
+      decisions-uica-skl: 1.000 x O3 time [0.940, 1.066]  .text 3224 B
+       decisions-ithemal: 1.040 x O3 time [0.982, 1.116]  .text 4472 B
+   decisions-ithemal-147: 1.000 x O3 time [0.934, 1.067]  .text 3224 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/summary-uica.csv
+TIMED OK [syr2k]
++ [syrk] ua oracle time out/syrk --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~1 min left
+round 2/30 done, ~1 min left
+round 3/30 done, ~1 min left
+round 4/30 done, ~1 min left
+round 5/30 done, ~1 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~1 min left
+round 14/30 done, ~1 min left
+round 15/30 done, ~1 min left
+round 16/30 done, ~1 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/runs-uica.csv
++ [syrk] ua oracle report out/syrk --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/summary-uica.csv
+O3 median 0.4764 s over 30 runs
+           decisions-mca: 0.963 x O3 time [0.944, 0.985]  .text 3768 B
+        decisions-oracle: 1.000 x O3 time [0.980, 1.019]  .text 2808 B
+          decisions-uica: 0.988 x O3 time [0.967, 1.009]  .text 3192 B
+      decisions-uica-skl: 1.000 x O3 time [0.981, 1.020]  .text 2808 B
+       decisions-ithemal: 1.005 x O3 time [0.977, 1.042]  .text 4072 B
+   decisions-ithemal-147: 1.000 x O3 time [0.981, 1.022]  .text 2808 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/summary-uica.csv
+TIMED OK [syrk]
++ [trmm] ua oracle time out/trmm --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~4 min left
+round 2/30 done, ~4 min left
+round 3/30 done, ~4 min left
+round 4/30 done, ~3 min left
+round 5/30 done, ~3 min left
+round 6/30 done, ~3 min left
+round 7/30 done, ~3 min left
+round 8/30 done, ~3 min left
+round 9/30 done, ~3 min left
+round 10/30 done, ~3 min left
+round 11/30 done, ~2 min left
+round 12/30 done, ~2 min left
+round 13/30 done, ~2 min left
+round 14/30 done, ~2 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/runs-uica.csv
++ [trmm] ua oracle report out/trmm --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/summary-uica.csv
+O3 median 2.0687 s over 30 runs
+           decisions-mca: 0.837 x O3 time [0.721, 1.004]  .text 2456 B
+        decisions-oracle: 1.000 x O3 time [0.808, 1.251]  .text 2520 B
+          decisions-uica: 0.846 x O3 time [0.721, 1.039]  .text 2456 B
+      decisions-uica-skl: 0.846 x O3 time [0.721, 1.029]  .text 2456 B
+       decisions-ithemal: 0.876 x O3 time [0.752, 1.076]  .text 2808 B
+   decisions-ithemal-147: 0.846 x O3 time [0.718, 1.042]  .text 2456 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/summary-uica.csv
+TIMED OK [trmm]
++ [cholesky] ua oracle time out/cholesky --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~98 min left
+round 2/30 done, ~99 min left
+round 3/30 done, ~95 min left
+round 4/30 done, ~93 min left
+round 5/30 done, ~89 min left
+round 6/30 done, ~85 min left
+round 7/30 done, ~82 min left
+round 8/30 done, ~79 min left
+round 9/30 done, ~76 min left
+round 10/30 done, ~72 min left
+round 11/30 done, ~68 min left
+round 12/30 done, ~64 min left
+round 13/30 done, ~61 min left
+round 14/30 done, ~57 min left
+round 15/30 done, ~54 min left
+round 16/30 done, ~50 min left
+round 17/30 done, ~47 min left
+round 18/30 done, ~43 min left
+round 19/30 done, ~39 min left
+round 20/30 done, ~36 min left
+round 21/30 done, ~32 min left
+round 22/30 done, ~29 min left
+round 23/30 done, ~25 min left
+round 24/30 done, ~21 min left
+round 25/30 done, ~18 min left
+round 26/30 done, ~14 min left
+round 27/30 done, ~11 min left
+round 28/30 done, ~7 min left
+round 29/30 done, ~4 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/runs-uica.csv
++ [cholesky] ua oracle report out/cholesky --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/summary-uica.csv
+O3 median 1.8307 s over 30 runs
+           decisions-mca: 0.949 x O3 time [0.753, 1.067]  .text 4344 B
+        decisions-oracle: 1.000 x O3 time [0.788, 1.275]  .text 3464 B
+          decisions-uica: 0.955 x O3 time [0.755, 1.078]  .text 4040 B
+      decisions-uica-skl: 0.985 x O3 time [0.773, 1.199]  .text 3880 B
+       decisions-ithemal: 0.967 x O3 time [0.762, 1.155]  .text 4488 B
+   decisions-ithemal-147: 0.958 x O3 time [0.758, 1.038]  .text 3080 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/summary-uica.csv
+TIMED OK [cholesky]
++ [durbin] ua oracle time out/durbin --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/runs-uica.csv
++ [durbin] ua oracle report out/durbin --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/summary-uica.csv
+O3 median 0.0029 s over 30 runs
+           decisions-mca: 1.001 x O3 time [0.983, 1.025]  .text 4008 B
+        decisions-oracle: 1.000 x O3 time [0.981, 1.019]  .text 2168 B
+          decisions-uica: 1.008 x O3 time [0.992, 1.028]  .text 3272 B
+      decisions-uica-skl: 0.999 x O3 time [0.986, 1.017]  .text 1768 B
+       decisions-ithemal: 1.010 x O3 time [0.995, 1.045]  .text 4376 B
+   decisions-ithemal-147: 0.997 x O3 time [0.981, 1.018]  .text 1912 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/summary-uica.csv
+TIMED OK [durbin]
++ [gramschmidt] ua oracle time out/gramschmidt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~27 min left
+round 2/30 done, ~26 min left
+round 3/30 done, ~25 min left
+round 4/30 done, ~24 min left
+round 5/30 done, ~23 min left
+round 6/30 done, ~22 min left
+round 7/30 done, ~21 min left
+round 8/30 done, ~21 min left
+round 9/30 done, ~20 min left
+round 10/30 done, ~19 min left
+round 11/30 done, ~18 min left
+round 12/30 done, ~17 min left
+round 13/30 done, ~16 min left
+round 14/30 done, ~15 min left
+round 15/30 done, ~14 min left
+round 16/30 done, ~13 min left
+round 17/30 done, ~12 min left
+round 18/30 done, ~11 min left
+round 19/30 done, ~10 min left
+round 20/30 done, ~9 min left
+round 21/30 done, ~8 min left
+round 22/30 done, ~7 min left
+round 23/30 done, ~7 min left
+round 24/30 done, ~6 min left
+round 25/30 done, ~5 min left
+round 26/30 done, ~4 min left
+round 27/30 done, ~3 min left
+round 28/30 done, ~2 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/runs-uica.csv
++ [gramschmidt] ua oracle report out/gramschmidt --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/summary-uica.csv
+O3 median 8.0198 s over 30 runs
+           decisions-mca: 0.989 x O3 time [0.950, 1.028]  .text 5640 B  headroom captured 74%
+        decisions-oracle: 0.986 x O3 time [0.948, 1.015]  .text 3880 B  headroom captured 100%
+          decisions-uica: 0.998 x O3 time [0.965, 1.026]  .text 3224 B  headroom captured 16%
+      decisions-uica-skl: 0.981 x O3 time [0.945, 1.015]  .text 3528 B  headroom captured 136%
+       decisions-ithemal: 0.977 x O3 time [0.944, 1.018]  .text 4184 B  headroom captured 159%
+   decisions-ithemal-147: 0.978 x O3 time [0.951, 1.007]  .text 3592 B  headroom captured 157%
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/summary-uica.csv
+TIMED OK [gramschmidt]
++ [lu] ua oracle time out/lu --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~131 min left
+round 2/30 done, ~129 min left
+round 3/30 done, ~123 min left
+round 4/30 done, ~119 min left
+round 5/30 done, ~113 min left
+round 6/30 done, ~108 min left
+round 7/30 done, ~103 min left
+round 8/30 done, ~99 min left
+round 9/30 done, ~94 min left
+round 10/30 done, ~90 min left
+round 11/30 done, ~86 min left
+round 12/30 done, ~81 min left
+round 13/30 done, ~77 min left
+round 14/30 done, ~72 min left
+round 15/30 done, ~67 min left
+round 16/30 done, ~63 min left
+round 17/30 done, ~58 min left
+round 18/30 done, ~53 min left
+round 19/30 done, ~49 min left
+round 20/30 done, ~44 min left
+round 21/30 done, ~40 min left
+round 22/30 done, ~36 min left
+round 23/30 done, ~31 min left
+round 24/30 done, ~27 min left
+round 25/30 done, ~22 min left
+round 26/30 done, ~18 min left
+round 27/30 done, ~13 min left
+round 28/30 done, ~9 min left
+round 29/30 done, ~4 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/runs-uica.csv
++ [lu] ua oracle report out/lu --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/summary-uica.csv
+O3 median 6.1803 s over 30 runs
+                nounroll: 0.914 x O3 time [0.867, 0.941]  .text 3144 B
+           decisions-mca: 0.900 x O3 time [0.864, 0.932]  .text 3880 B  headroom captured 110%
+        decisions-oracle: 0.909 x O3 time [0.867, 0.955]  .text 3656 B  headroom captured 100%
+          decisions-uica: 0.895 x O3 time [0.861, 0.925]  .text 3304 B  headroom captured 115%
+      decisions-uica-skl: 0.914 x O3 time [0.866, 0.939]  .text 3144 B  headroom captured 95%
+       decisions-ithemal: 0.901 x O3 time [0.850, 0.936]  .text 4920 B  headroom captured 109%
+   decisions-ithemal-147: 0.900 x O3 time [0.860, 0.943]  .text 3224 B  headroom captured 110%
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/summary-uica.csv
+TIMED OK [lu]
++ [ludcmp] ua oracle time out/ludcmp --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~102 min left
+round 2/30 done, ~102 min left
+round 3/30 done, ~99 min left
+round 4/30 done, ~95 min left
+round 5/30 done, ~91 min left
+round 6/30 done, ~88 min left
+round 7/30 done, ~85 min left
+round 8/30 done, ~81 min left
+round 9/30 done, ~77 min left
+round 10/30 done, ~74 min left
+round 11/30 done, ~70 min left
+round 12/30 done, ~66 min left
+round 13/30 done, ~63 min left
+round 14/30 done, ~59 min left
+round 15/30 done, ~55 min left
+round 16/30 done, ~52 min left
+round 17/30 done, ~48 min left
+round 18/30 done, ~45 min left
+round 19/30 done, ~41 min left
+round 20/30 done, ~37 min left
+round 21/30 done, ~33 min left
+round 22/30 done, ~30 min left
+round 23/30 done, ~26 min left
+round 24/30 done, ~22 min left
+round 25/30 done, ~19 min left
+round 26/30 done, ~15 min left
+round 27/30 done, ~11 min left
+round 28/30 done, ~7 min left
+round 29/30 done, ~4 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/runs-uica.csv
++ [ludcmp] ua oracle report out/ludcmp --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/summary-uica.csv
+O3 median 5.4976 s over 30 runs
+                nounroll: 1.009 x O3 time [0.940, 1.065]  .text 4120 B
+           decisions-mca: 0.973 x O3 time [0.931, 1.023]  .text 4648 B
+        decisions-oracle: 1.000 x O3 time [0.942, 1.064]  .text 4680 B
+          decisions-uica: 1.014 x O3 time [0.951, 1.078]  .text 4280 B
+      decisions-uica-skl: 1.009 x O3 time [0.940, 1.067]  .text 4120 B
+       decisions-ithemal: 1.052 x O3 time [1.001, 1.099]  .text 5752 B
+   decisions-ithemal-147: 1.078 x O3 time [1.034, 1.142]  .text 4296 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/summary-uica.csv
+TIMED OK [ludcmp]
++ [trisolv] ua oracle time out/trisolv --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/runs-uica.csv
++ [trisolv] ua oracle report out/trisolv --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/summary-uica.csv
+O3 median 0.0040 s over 30 runs
+                nounroll: 0.981 x O3 time [0.884, 1.080]  .text 1752 B
+           decisions-mca: 1.008 x O3 time [0.891, 1.125]  .text 1848 B
+        decisions-oracle: 1.000 x O3 time [0.914, 1.097]  .text 1800 B
+          decisions-uica: 0.981 x O3 time [0.880, 1.076]  .text 1752 B
+      decisions-uica-skl: 0.981 x O3 time [0.885, 1.080]  .text 1752 B
+       decisions-ithemal: 0.990 x O3 time [0.876, 1.087]  .text 2056 B
+   decisions-ithemal-147: 0.986 x O3 time [0.873, 1.079]  .text 1736 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/summary-uica.csv
+TIMED OK [trisolv]
++ [deriche] ua oracle time out/deriche --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~2 min left
+round 2/30 done, ~2 min left
+round 3/30 done, ~2 min left
+round 4/30 done, ~2 min left
+round 5/30 done, ~2 min left
+round 6/30 done, ~1 min left
+round 7/30 done, ~1 min left
+round 8/30 done, ~1 min left
+round 9/30 done, ~1 min left
+round 10/30 done, ~1 min left
+round 11/30 done, ~1 min left
+round 12/30 done, ~1 min left
+round 13/30 done, ~1 min left
+round 14/30 done, ~1 min left
+round 15/30 done, ~1 min left
+round 16/30 done, ~1 min left
+round 17/30 done, ~1 min left
+round 18/30 done, ~1 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/runs-uica.csv
++ [deriche] ua oracle report out/deriche --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/summary-uica.csv
+O3 median 0.4339 s over 30 runs
+           decisions-mca: 0.996 x O3 time [0.953, 1.046]  .text 3816 B
+        decisions-oracle: 1.010 x O3 time [0.952, 1.053]  .text 3704 B
+          decisions-uica: 0.954 x O3 time [0.912, 0.998]  .text 3464 B
+      decisions-uica-skl: 0.973 x O3 time [0.925, 1.010]  .text 3544 B
+       decisions-ithemal: 1.002 x O3 time [0.952, 1.047]  .text 8280 B
+   decisions-ithemal-147: 0.982 x O3 time [0.934, 1.018]  .text 3432 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/summary-uica.csv
+TIMED OK [deriche]
++ [floyd-warshall] ua oracle time out/floyd-warshall --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~31 min left
+round 2/30 done, ~30 min left
+round 3/30 done, ~28 min left
+round 4/30 done, ~27 min left
+round 5/30 done, ~27 min left
+round 6/30 done, ~25 min left
+round 7/30 done, ~24 min left
+round 8/30 done, ~23 min left
+round 9/30 done, ~22 min left
+round 10/30 done, ~21 min left
+round 11/30 done, ~20 min left
+round 12/30 done, ~19 min left
+round 13/30 done, ~18 min left
+round 14/30 done, ~17 min left
+round 15/30 done, ~16 min left
+round 16/30 done, ~15 min left
+round 17/30 done, ~14 min left
+round 18/30 done, ~13 min left
+round 19/30 done, ~11 min left
+round 20/30 done, ~10 min left
+round 21/30 done, ~9 min left
+round 22/30 done, ~8 min left
+round 23/30 done, ~7 min left
+round 24/30 done, ~6 min left
+round 25/30 done, ~5 min left
+round 26/30 done, ~4 min left
+round 27/30 done, ~3 min left
+round 28/30 done, ~2 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/runs-uica.csv
++ [floyd-warshall] ua oracle report out/floyd-warshall --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/summary-uica.csv
+O3 median 15.4521 s over 30 runs
+                nounroll: 0.994 x O3 time [0.977, 1.020]  .text 1928 B
+           decisions-mca: 1.006 x O3 time [0.986, 1.023]  .text 4584 B
+        decisions-oracle: 1.000 x O3 time [0.983, 1.016]  .text 2040 B
+          decisions-uica: 0.994 x O3 time [0.977, 1.019]  .text 1928 B
+      decisions-uica-skl: 0.994 x O3 time [0.976, 1.015]  .text 1928 B
+       decisions-ithemal: 1.006 x O3 time [0.985, 1.026]  .text 3736 B
+   decisions-ithemal-147: 0.994 x O3 time [0.977, 1.016]  .text 1928 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/summary-uica.csv
+TIMED OK [floyd-warshall]
++ [nussinov] ua oracle time out/nussinov --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~9 min left
+round 2/30 done, ~9 min left
+round 3/30 done, ~9 min left
+round 4/30 done, ~8 min left
+round 5/30 done, ~8 min left
+round 6/30 done, ~8 min left
+round 7/30 done, ~7 min left
+round 8/30 done, ~7 min left
+round 9/30 done, ~7 min left
+round 10/30 done, ~7 min left
+round 11/30 done, ~6 min left
+round 12/30 done, ~6 min left
+round 13/30 done, ~6 min left
+round 14/30 done, ~5 min left
+round 15/30 done, ~5 min left
+round 16/30 done, ~5 min left
+round 17/30 done, ~4 min left
+round 18/30 done, ~4 min left
+round 19/30 done, ~4 min left
+round 20/30 done, ~3 min left
+round 21/30 done, ~3 min left
+round 22/30 done, ~3 min left
+round 23/30 done, ~2 min left
+round 24/30 done, ~2 min left
+round 25/30 done, ~2 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~1 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/runs-uica.csv
++ [nussinov] ua oracle report out/nussinov --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/summary-uica.csv
+O3 median 4.0413 s over 30 runs
+           decisions-mca: 0.962 x O3 time [0.894, 1.040]  .text 3048 B  headroom captured 26%
+        decisions-oracle: 0.856 x O3 time [0.791, 0.903]  .text 2120 B  headroom captured 100%
+          decisions-uica: 0.981 x O3 time [0.919, 1.036]  .text 2072 B  headroom captured 13%
+      decisions-uica-skl: 0.967 x O3 time [0.885, 1.035]  .text 1928 B  headroom captured 23%
+       decisions-ithemal: 0.856 x O3 time [0.790, 0.908]  .text 2120 B  headroom captured 100%
+   decisions-ithemal-147: 1.000 x O3 time [0.931, 1.075]  .text 1816 B  headroom captured 0%
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/summary-uica.csv
+TIMED OK [nussinov]
++ [adi] ua oracle time out/adi --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~23 min left
+round 2/30 done, ~22 min left
+round 3/30 done, ~21 min left
+round 4/30 done, ~20 min left
+round 5/30 done, ~20 min left
+round 6/30 done, ~19 min left
+round 7/30 done, ~18 min left
+round 8/30 done, ~18 min left
+round 9/30 done, ~17 min left
+round 10/30 done, ~16 min left
+round 11/30 done, ~15 min left
+round 12/30 done, ~14 min left
+round 13/30 done, ~13 min left
+round 14/30 done, ~13 min left
+round 15/30 done, ~12 min left
+round 16/30 done, ~11 min left
+round 17/30 done, ~10 min left
+round 18/30 done, ~10 min left
+round 19/30 done, ~9 min left
+round 20/30 done, ~8 min left
+round 21/30 done, ~7 min left
+round 22/30 done, ~6 min left
+round 23/30 done, ~6 min left
+round 24/30 done, ~5 min left
+round 25/30 done, ~4 min left
+round 26/30 done, ~3 min left
+round 27/30 done, ~2 min left
+round 28/30 done, ~2 min left
+round 29/30 done, ~1 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/runs-uica.csv
++ [adi] ua oracle report out/adi --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/summary-uica.csv
+O3 median 9.4342 s over 30 runs
+           decisions-mca: 1.022 x O3 time [0.986, 1.051]  .text 3192 B
+        decisions-oracle: 1.000 x O3 time [0.971, 1.032]  .text 2904 B
+          decisions-uica: 1.016 x O3 time [0.985, 1.046]  .text 3784 B
+      decisions-uica-skl: 1.016 x O3 time [0.985, 1.046]  .text 3784 B
+       decisions-ithemal: 1.013 x O3 time [0.985, 1.052]  .text 7240 B
+   decisions-ithemal-147: 0.980 x O3 time [0.951, 1.011]  .text 2728 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/summary-uica.csv
+TIMED OK [adi]
++ [fdtd-2d] ua oracle time out/fdtd-2d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~5 min left
+round 2/30 done, ~5 min left
+round 3/30 done, ~5 min left
+round 4/30 done, ~4 min left
+round 5/30 done, ~4 min left
+round 6/30 done, ~4 min left
+round 7/30 done, ~4 min left
+round 8/30 done, ~4 min left
+round 9/30 done, ~4 min left
+round 10/30 done, ~3 min left
+round 11/30 done, ~3 min left
+round 12/30 done, ~3 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~3 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/runs-uica.csv
++ [fdtd-2d] ua oracle report out/fdtd-2d --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/summary-uica.csv
+O3 median 1.5807 s over 30 runs
+           decisions-mca: 0.974 x O3 time [0.877, 1.096]  .text 4760 B
+        decisions-oracle: 1.000 x O3 time [0.892, 1.118]  .text 4744 B
+          decisions-uica: 0.967 x O3 time [0.866, 1.008]  .text 5576 B
+      decisions-uica-skl: 1.001 x O3 time [0.891, 1.139]  .text 4392 B
+       decisions-ithemal: 0.912 x O3 time [0.818, 1.036]  .text 10200 B
+   decisions-ithemal-147: 0.956 x O3 time [0.852, 0.996]  .text 4440 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/summary-uica.csv
+TIMED OK [fdtd-2d]
++ [heat-3d] ua oracle time out/heat-3d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~5 min left
+round 2/30 done, ~5 min left
+round 3/30 done, ~5 min left
+round 4/30 done, ~5 min left
+round 5/30 done, ~4 min left
+round 6/30 done, ~4 min left
+round 7/30 done, ~4 min left
+round 8/30 done, ~4 min left
+round 9/30 done, ~4 min left
+round 10/30 done, ~4 min left
+round 11/30 done, ~3 min left
+round 12/30 done, ~3 min left
+round 13/30 done, ~3 min left
+round 14/30 done, ~3 min left
+round 15/30 done, ~3 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~2 min left
+round 18/30 done, ~2 min left
+round 19/30 done, ~2 min left
+round 20/30 done, ~2 min left
+round 21/30 done, ~2 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~1 min left
+round 27/30 done, ~1 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/runs-uica.csv
++ [heat-3d] ua oracle report out/heat-3d --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/summary-uica.csv
+O3 median 1.9799 s over 30 runs
+           decisions-mca: 0.987 x O3 time [0.899, 1.093]  .text 3400 B
+        decisions-oracle: 1.000 x O3 time [0.911, 1.111]  .text 4392 B
+          decisions-uica: 0.999 x O3 time [0.902, 1.097]  .text 4392 B
+      decisions-uica-skl: 0.999 x O3 time [0.903, 1.095]  .text 4392 B
+       decisions-ithemal: 1.023 x O3 time [0.887, 1.097]  .text 7592 B
+   decisions-ithemal-147: 1.009 x O3 time [0.907, 1.133]  .text 3944 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/summary-uica.csv
+TIMED OK [heat-3d]
++ [jacobi-1d] ua oracle time out/jacobi-1d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~0 min left
+round 2/30 done, ~0 min left
+round 3/30 done, ~0 min left
+round 4/30 done, ~0 min left
+round 5/30 done, ~0 min left
+round 6/30 done, ~0 min left
+round 7/30 done, ~0 min left
+round 8/30 done, ~0 min left
+round 9/30 done, ~0 min left
+round 10/30 done, ~0 min left
+round 11/30 done, ~0 min left
+round 12/30 done, ~0 min left
+round 13/30 done, ~0 min left
+round 14/30 done, ~0 min left
+round 15/30 done, ~0 min left
+round 16/30 done, ~0 min left
+round 17/30 done, ~0 min left
+round 18/30 done, ~0 min left
+round 19/30 done, ~0 min left
+round 20/30 done, ~0 min left
+round 21/30 done, ~0 min left
+round 22/30 done, ~0 min left
+round 23/30 done, ~0 min left
+round 24/30 done, ~0 min left
+round 25/30 done, ~0 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/runs-uica.csv
++ [jacobi-1d] ua oracle report out/jacobi-1d --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/summary-uica.csv
+O3 median 0.0003 s over 30 runs
+                nounroll: 0.987 x O3 time [0.892, 1.069]  .text 2280 B
+           decisions-mca: 0.982 x O3 time [0.882, 1.038]  .text 2344 B  headroom captured 57%
+        decisions-oracle: 0.969 x O3 time [0.864, 1.037]  .text 3688 B  headroom captured 100%
+          decisions-uica: 0.987 x O3 time [0.892, 1.073]  .text 2280 B  headroom captured 43%
+      decisions-uica-skl: 1.000 x O3 time [0.909, 1.103]  .text 2472 B  headroom captured 0%
+       decisions-ithemal: 0.997 x O3 time [0.885, 1.112]  .text 7544 B  headroom captured 10%
+   decisions-ithemal-147: 1.004 x O3 time [0.916, 1.076]  .text 2344 B  headroom captured -14%
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/summary-uica.csv
+TIMED OK [jacobi-1d]
++ [jacobi-2d] ua oracle time out/jacobi-2d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~3 min left
+round 2/30 done, ~3 min left
+round 3/30 done, ~3 min left
+round 4/30 done, ~3 min left
+round 5/30 done, ~3 min left
+round 6/30 done, ~3 min left
+round 7/30 done, ~3 min left
+round 8/30 done, ~2 min left
+round 9/30 done, ~2 min left
+round 10/30 done, ~2 min left
+round 11/30 done, ~2 min left
+round 12/30 done, ~2 min left
+round 13/30 done, ~2 min left
+round 14/30 done, ~2 min left
+round 15/30 done, ~2 min left
+round 16/30 done, ~2 min left
+round 17/30 done, ~1 min left
+round 18/30 done, ~1 min left
+round 19/30 done, ~1 min left
+round 20/30 done, ~1 min left
+round 21/30 done, ~1 min left
+round 22/30 done, ~1 min left
+round 23/30 done, ~1 min left
+round 24/30 done, ~1 min left
+round 25/30 done, ~1 min left
+round 26/30 done, ~0 min left
+round 27/30 done, ~0 min left
+round 28/30 done, ~0 min left
+round 29/30 done, ~0 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/runs-uica.csv
++ [jacobi-2d] ua oracle report out/jacobi-2d --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/summary-uica.csv
+O3 median 1.4897 s over 30 runs
+                nounroll: 1.052 x O3 time [0.983, 1.151]  .text 2520 B
+           decisions-mca: 1.018 x O3 time [0.982, 1.173]  .text 2792 B
+        decisions-oracle: 1.000 x O3 time [0.961, 1.038]  .text 2632 B
+          decisions-uica: 1.052 x O3 time [0.983, 1.162]  .text 2520 B
+      decisions-uica-skl: 1.000 x O3 time [0.962, 1.041]  .text 2632 B
+       decisions-ithemal: 1.022 x O3 time [0.960, 1.170]  .text 10328 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/summary-uica.csv
+TIMED OK [jacobi-2d]
++ [seidel-2d] ua oracle time out/seidel-2d --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-uica.csv
+round 1/30 done, ~48 min left
+round 2/30 done, ~47 min left
+round 3/30 done, ~45 min left
+round 4/30 done, ~43 min left
+round 5/30 done, ~42 min left
+round 6/30 done, ~40 min left
+round 7/30 done, ~38 min left
+round 8/30 done, ~37 min left
+round 9/30 done, ~35 min left
+round 10/30 done, ~33 min left
+round 11/30 done, ~32 min left
+round 12/30 done, ~30 min left
+round 13/30 done, ~28 min left
+round 14/30 done, ~27 min left
+round 15/30 done, ~25 min left
+round 16/30 done, ~23 min left
+round 17/30 done, ~22 min left
+round 18/30 done, ~20 min left
+round 19/30 done, ~18 min left
+round 20/30 done, ~17 min left
+round 21/30 done, ~15 min left
+round 22/30 done, ~13 min left
+round 23/30 done, ~12 min left
+round 24/30 done, ~10 min left
+round 25/30 done, ~8 min left
+round 26/30 done, ~7 min left
+round 27/30 done, ~5 min left
+round 28/30 done, ~3 min left
+round 29/30 done, ~2 min left
+round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/runs-uica.csv
++ [seidel-2d] ua oracle report out/seidel-2d --runs runs-uica.csv
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/summary-uica.csv
+O3 median 16.6439 s over 30 runs
+                nounroll: 0.997 x O3 time [0.981, 1.013]  .text 1448 B
+           decisions-mca: 1.002 x O3 time [0.982, 1.019]  .text 1720 B
+        decisions-oracle: 1.000 x O3 time [0.984, 1.016]  .text 1736 B
+          decisions-uica: 0.997 x O3 time [0.982, 1.012]  .text 1448 B
+      decisions-uica-skl: 0.993 x O3 time [0.979, 1.012]  .text 1624 B
+       decisions-ithemal: 0.997 x O3 time [0.981, 1.009]  .text 2696 B
+   decisions-ithemal-147: 1.001 x O3 time [0.987, 1.013]  .text 1496 B
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/summary-uica.csv
+TIMED OK [seidel-2d]
+DONE

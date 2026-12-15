@@ -1,12 +1,12 @@
-| model | τ loops | τ undefined | mean τ-b | pooled τ-b | decided | U* = best U | within 2× | U* = -O3 | headroom, loops | headroom, kernels (lambda) | headroom, kernels (ithemal) |
-| :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| mca | 70 | 45 | -0.041 | -0.015 | 70 of 70 | 17 (24%) | 31 (44%) | 10 of 70 (14%) | 0.33 / 0.34 (6) | -0.15 / -0.37 (8) | 0.13 / 0.01 (8) |
-| ithemal | 66 | 0 | 0.012 | 0.012 | 66 of 70 | 13 (20%) | 24 (36%) | 1 of 66 (2%) | 0.78 / 0.72 (6) | -0.67 / -0.15 (8) | 0.40 / 0.48 (8) |
-| ithemal-147 | 48 | 0 | 0.132 | 0.115 | 64 of 70 | 12 (19%) | 34 (53%) | 12 of 64 (19%) | 0.43 / 0.82 (6) | -0.25 / 0.00 (8) | 0.13 / 0.14 (8) |
-| uica | 70 | 39 | -0.016 | -0.011 | 70 of 70 | 16 (23%) | 36 (51%) | 10 of 70 (14%) | 0.61 / 0.82 (6) | 0.54 / 0.23 (8) | not timed |
-| uica-skl | 66 | 39 | -0.015 | -0.007 | 66 of 70 | 16 (24%) | 35 (53%) | 10 of 66 (15%) | 0.61 / 0.82 (6) | 0.56 / 0.52 (8) | not timed |
-| `-O3` | | | | | 70 of 70 | 11 (16%) | 31 (44%) | | 0 | | |
-| oracle, re-timed | | | | | | | | | | not timed | 0.47 / 0.38 (8) |
+| model | τ loops | τ undefined | mean τ-b | pooled τ-b | decided | U* = best U | within 2× | U* = -O3 | headroom, loops | headroom, kernels (lambda) | headroom, kernels (ithemal) | headroom, kernels (uica) |
+| :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
+| mca | 70 | 45 | -0.041 | -0.015 | 70 of 70 | 17 (24%) | 31 (44%) | 10 of 70 (14%) | 0.33 / 0.34 (6) | -0.15 / -0.37 (8) | 0.13 / 0.01 (8) | 0.45 / 0.28 (8) |
+| ithemal | 66 | 0 | 0.012 | 0.012 | 66 of 70 | 13 (20%) | 24 (36%) | 1 of 66 (2%) | 0.78 / 0.72 (6) | -0.67 / -0.15 (8) | 0.40 / 0.48 (8) | 0.64 / 0.39 (8) |
+| ithemal-147 | 48 | 0 | 0.132 | 0.115 | 64 of 70 | 12 (19%) | 34 (53%) | 12 of 64 (19%) | 0.43 / 0.82 (6) | -0.25 / 0.00 (8) | 0.13 / 0.14 (8) | 0.39 / 0.40 (8) |
+| uica | 70 | 39 | -0.016 | -0.011 | 70 of 70 | 16 (23%) | 36 (51%) | 10 of 70 (14%) | 0.61 / 0.82 (6) | 0.54 / 0.23 (8) | not timed | 0.49 / 0.18 (8) |
+| uica-skl | 66 | 39 | -0.015 | -0.007 | 66 of 70 | 16 (24%) | 35 (53%) | 10 of 66 (15%) | 0.61 / 0.82 (6) | 0.56 / 0.52 (8) | not timed | 0.38 / 0.25 (8) |
+| `-O3` | | | | | 70 of 70 | 11 (16%) | 31 (44%) | | 0 | | | |
+| oracle, re-timed | | | | | | | | | | not timed | 0.47 / 0.38 (8) | 0.59 / 0.24 (8) |
 
 Per-loop headroom status (the same for every model):
 O3 fastest: 11, defined: 6, within noise: 53
@@ -14,6 +14,7 @@ O3 fastest: 11, defined: 6, within noise: 53
 Per-kernel headroom status, per session:
 - lambda: O3 fastest: 1, defined: 8, within noise: 21
 - ithemal: O3 fastest: 1, defined: 8, within noise: 21
+- uica: O3 fastest: 1, defined: 8, within noise: 21
 
 Per-loop headroom captured, where defined (r = ratio to -O3 in the oracle session):
 
@@ -51,3 +52,16 @@ Per-kernel headroom captured, where defined, ithemal session (r_oracle from the 
 | jacobi-1d | L2-U8 (0.9460) | 0.057 | 0.833 | -0.317 | 0.344 |
 | lu | L5-U16+L6-U2 (0.9104) | 0.771 | 0.407 | 0.731 | 0.881 |
 | nussinov | L2-U16 (0.8329) | 0.082 | 0.411 | 0.000 | 0.411 |
+
+Per-kernel headroom captured, where defined, uica session (r_oracle from the oracle sessions):
+
+| kernel | oracle config (r) | mca | ithemal | ithemal-147 | uica | uica-skl | oracle |
+| :-- | :-- | --: | --: | --: | --: | --: | --: |
+| cholesky | L5-U2+L6-U2 (0.9512) | 1.049 | 0.676 | 0.861 | 0.932 | 0.303 | 0.000 |
+| deriche | L4-U1 (0.9567) | 0.097 | -0.051 | 0.418 | 1.062 | 0.635 | -0.226 |
+| doitgen | L0-U2+L1-U4 (0.9872) | -0.727 | 0.109 | 0.375 | -0.266 | -0.266 | 0.000 |
+| gemm | L3-U16+L4-U16 (0.9839) | -0.211 | -0.398 | -0.180 | -0.180 | -0.180 | 0.000 |
+| gramschmidt | L2-U16 (0.9700) | 0.353 | 0.757 | 0.747 | 0.077 | 0.650 | 0.477 |
+| jacobi-1d | L2-U8 (0.9460) | 0.330 | 0.056 | -0.081 | 0.246 | 0.000 | 0.576 |
+| lu | L5-U16+L6-U2 (0.9104) | 1.113 | 1.103 | 1.115 | 1.170 | 0.963 | 1.016 |
+| nussinov | L2-U16 (0.8329) | 0.227 | 0.865 | 0.000 | 0.113 | 0.199 | 0.865 |

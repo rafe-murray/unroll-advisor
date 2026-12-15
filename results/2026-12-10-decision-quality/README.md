@@ -22,7 +22,8 @@ file here in a few seconds on any host.
   `init_array` loop 2, which it deletes.
 - **Kernel timings.** `../2026-12-03-polybench-ithemal` (30 rounds: mca,
   ithemal, ithemal-147 and the oracle's decisions) and `../2026-12-03-lambda`
-  (10 rounds, λ = 0: all five). uiCA has only the 10-round session so far.
+  (10 rounds, λ = 0: all five), and `../2026-12-10-polybench-uica` (30 rounds:
+  all five, the oracle's decisions and nounroll).
 
 ## Files
 
@@ -45,15 +46,15 @@ loops with a U* (the rest keep `-O3`'s choice). *Best U* is the U whose
 to the smaller U). *U\* = -O3* counts loops where both give a factor. Headroom
 cells are pooled / median (loops or kernels where it is defined).
 
-| model | τ loops | τ undefined | mean τ-b | pooled τ-b | decided | U* = best U | within 2× | U* = -O3 | headroom, loops | headroom, kernels (λ session, 10 rounds) | headroom, kernels (ithemal session, 30 rounds) |
-| :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| mca | 70 | 45 | -0.041 | -0.015 | 70 of 70 | 17 (24%) | 31 (44%) | 10 of 70 (14%) | 0.33 / 0.34 (6) | -0.15 / -0.37 (8) | 0.13 / 0.01 (8) |
-| ithemal | 66 | 0 | 0.012 | 0.012 | 66 of 70 | 13 (20%) | 24 (36%) | 1 of 66 (2%) | 0.78 / 0.72 (6) | -0.67 / -0.15 (8) | 0.40 / 0.48 (8) |
-| ithemal-147 | 48 | 0 | 0.132 | 0.115 | 64 of 70 | 12 (19%) | 34 (53%) | 12 of 64 (19%) | 0.43 / 0.82 (6) | -0.25 / 0.00 (8) | 0.13 / 0.14 (8) |
-| uica | 70 | 39 | -0.016 | -0.011 | 70 of 70 | 16 (23%) | 36 (51%) | 10 of 70 (14%) | 0.61 / 0.82 (6) | 0.54 / 0.23 (8) | not timed |
-| uica-skl | 66 | 39 | -0.015 | -0.007 | 66 of 70 | 16 (24%) | 35 (53%) | 10 of 66 (15%) | 0.61 / 0.82 (6) | 0.56 / 0.52 (8) | not timed |
-| `-O3` | | | | | 70 of 70 | 11 (16%) | 31 (44%) | | 0 | | |
-| oracle, re-timed | | | | | | | | | | not timed | 0.47 / 0.38 (8) |
+| model | τ loops | τ undefined | mean τ-b | pooled τ-b | decided | U* = best U | within 2× | U* = -O3 | headroom, loops | headroom, kernels (lambda) | headroom, kernels (ithemal) | headroom, kernels (uica) |
+| :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
+| mca | 70 | 45 | -0.041 | -0.015 | 70 of 70 | 17 (24%) | 31 (44%) | 10 of 70 (14%) | 0.33 / 0.34 (6) | -0.15 / -0.37 (8) | 0.13 / 0.01 (8) | 0.45 / 0.28 (8) |
+| ithemal | 66 | 0 | 0.012 | 0.012 | 66 of 70 | 13 (20%) | 24 (36%) | 1 of 66 (2%) | 0.78 / 0.72 (6) | -0.67 / -0.15 (8) | 0.40 / 0.48 (8) | 0.64 / 0.39 (8) |
+| ithemal-147 | 48 | 0 | 0.132 | 0.115 | 64 of 70 | 12 (19%) | 34 (53%) | 12 of 64 (19%) | 0.43 / 0.82 (6) | -0.25 / 0.00 (8) | 0.13 / 0.14 (8) | 0.39 / 0.40 (8) |
+| uica | 70 | 39 | -0.016 | -0.011 | 70 of 70 | 16 (23%) | 36 (51%) | 10 of 70 (14%) | 0.61 / 0.82 (6) | 0.54 / 0.23 (8) | not timed | 0.49 / 0.18 (8) |
+| uica-skl | 66 | 39 | -0.015 | -0.007 | 66 of 70 | 16 (24%) | 35 (53%) | 10 of 66 (15%) | 0.61 / 0.82 (6) | 0.56 / 0.52 (8) | not timed | 0.38 / 0.25 (8) |
+| `-O3` | | | | | 70 of 70 | 11 (16%) | 31 (44%) | | 0 | | | |
+| oracle, re-timed | | | | | | | | | | not timed | 0.47 / 0.38 (8) | 0.59 / 0.24 (8) |
 
 ### Kendall τ-b
 
@@ -143,8 +144,8 @@ Per loop, where defined (r = ratio to `-O3`):
 | lu | 6 | 4 | 1 (0.9500) | U1: 1.000 | U16: 0.436 | U1: 1.000 | U1: 1.000 | U1: 1.000 |
 | nussinov | 2 | 4 | 16 (0.8329) | U4: 0.000 | U16: 1.000 | U4: 0.000 | U8: 0.443 | U8: 0.443 |
 
-Per kernel, where defined, in the 30-round ithemal session (the λ session's
-table is in `summary.md`):
+Per kernel, where defined, in the 30-round ithemal session (the λ and uiCA
+sessions' tables are in `summary.md`):
 
 | kernel | oracle config (r) | mca | ithemal | ithemal-147 | oracle |
 | :-- | :-- | --: | --: | --: | --: |
@@ -169,14 +170,13 @@ table is in `summary.md`):
   sessions. In the 10-round λ session the CIs are ±20–60% wide (gemm's
   `decisions-mca-l0` is 1.020 [0.523, 1.661]), and single kernels dominate the
   pooled values: ithemal's doitgen config came out at 1.605 there and 0.993 in
-  the ithemal session, a headroom of −47 against 0.56.
+  the ithemal session, a headroom of −47 against 0.56. In the 30-round uiCA
+  session, which times all five models and the oracle side by side, every
+  model pools 0.38–0.64 and the re-timed oracle 0.59, so the ranking between
+  models changes from one session to the next.
 
 ## Caveats
 
-- **uiCA's kernel-level headroom** uses the 10-round λ session only. A
-  30-round uiCA timing session is running; when it lands, add it to
-  `SESSIONS` in `run.sh` (`name=dir:summary file:config template`) and
-  re-run.
 - **Mac predictions, linux2 timings.** Ithemal and uiCA scored Mac-targeted
   bodies; the loops match by ID, but the bodies are not guaranteed to be
   byte-identical to linux2's (as in `../2026-12-03-lambda`).

@@ -1,0 +1,9 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,4392,570f79f8a6b89845124d3793e480544180513446fe4f1fc9adf964d8fbbda8d8,
+nounroll,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/decisions/nounroll.txt,oracle/bin/nounroll,3112,e6fae5341952412ecbc52d39f8bfb6e2ea1b7fd7fdd630fd6613eb4ded63e562,
+decisions-mca,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/decisions-mca.txt,oracle/bin/decisions-mca,3400,07b67440670e588218a26e0fbfc612274867e3383daec8a0360f90eb52b0dd25,
+decisions-oracle,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/decisions-oracle.txt,,4392,570f79f8a6b89845124d3793e480544180513446fe4f1fc9adf964d8fbbda8d8,O3
+decisions-uica,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/decisions-uica.txt,oracle/bin/decisions-uica,4392,4d864d36d1a2c291c715f846aa9eae553da2bc06b7a32283746f287e7f02f0a9,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/decisions-uica-skl.txt,,4392,4d864d36d1a2c291c715f846aa9eae553da2bc06b7a32283746f287e7f02f0a9,decisions-uica
+decisions-ithemal,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/decisions-ithemal.txt,oracle/bin/decisions-ithemal,7592,63aea5919433ddc0b123788c180a44881c601e81f3fb9a2289df2fd3938f2e59,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,3944,6b4279a3ca96d70ee1dcfd9687cca5237c63fdac33c125409dc36c6d8ec261e3,

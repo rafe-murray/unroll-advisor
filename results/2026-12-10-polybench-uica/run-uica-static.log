@@ -1,0 +1,654 @@
++ [correlation] ua oracle build out/correlation --no-sweep --decisions out/correlation/decisions-mca.txt out/correlation/decisions-oracle.txt out/correlation/decisions-uica.txt out/correlation/decisions-uica-skl.txt out/correlation/decisions-ithemal.txt out/correlation/decisions-ithemal-147.txt
+correlation: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/bin/O3: .text=2600 B  opt=0.04s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/bin/nounroll: .text=2680 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/bin/decisions-mca: .text=3144 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/bin/decisions-oracle: .text=2600 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/bin/decisions-uica: .text=2680 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/bin/decisions-uica-skl: .text=2680 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/bin/decisions-ithemal: .text=4760 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/bin/decisions-ithemal-147: .text=2760 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/configs.csv
++ [correlation] ua oracle check out/correlation
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/check/bin/O3: .text=2344 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/check/bin/nounroll: .text=2472 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/check/bin/decisions-mca: .text=2936 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/check/bin/decisions-ithemal: .text=4552 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/check/bin/decisions-ithemal-147: .text=2568 B  opt=0.02s llc=0.02s link=0.03s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/correlation/oracle/check.csv
+STATIC OK [correlation]
++ [covariance] ua oracle build out/covariance --no-sweep --decisions out/covariance/decisions-mca.txt out/covariance/decisions-oracle.txt out/covariance/decisions-uica.txt out/covariance/decisions-uica-skl.txt out/covariance/decisions-ithemal.txt out/covariance/decisions-ithemal-147.txt
+covariance: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/bin/O3: .text=2216 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/bin/nounroll: .text=2184 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/bin/decisions-mca: .text=2456 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/bin/decisions-oracle: .text=2216 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/bin/decisions-uica: .text=2184 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/bin/decisions-uica-skl: .text=2184 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/bin/decisions-ithemal: .text=4232 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/bin/decisions-ithemal-147: .text=2040 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/configs.csv
++ [covariance] ua oracle check out/covariance
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/check/bin/O3: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/check/bin/nounroll: .text=1976 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/check/bin/decisions-mca: .text=2248 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/check/bin/decisions-ithemal: .text=3688 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/check/bin/decisions-ithemal-147: .text=1848 B  opt=0.02s llc=0.02s link=0.03s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/check.csv
+STATIC OK [covariance]
++ [2mm] ua oracle build out/2mm --no-sweep --decisions out/2mm/decisions-mca.txt out/2mm/decisions-oracle.txt out/2mm/decisions-uica.txt out/2mm/decisions-uica-skl.txt out/2mm/decisions-ithemal.txt out/2mm/decisions-ithemal-147.txt
+2mm: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/bin/O3: .text=2920 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/bin/nounroll: .text=2920 B  opt=0.03s llc=0.03s link=0.15s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/bin/decisions-mca: .text=3176 B  opt=0.26s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/bin/decisions-oracle: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/bin/decisions-uica: .text=3064 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/bin/decisions-uica-skl: .text=3064 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/bin/decisions-ithemal: .text=3384 B  opt=0.03s llc=0.03s link=0.07s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/bin/decisions-ithemal-147: .text=3064 B  opt=0.04s llc=0.04s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/configs.csv
++ [2mm] ua oracle check out/2mm
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/check/bin/O3: .text=2744 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/check/bin/nounroll: .text=2600 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/check/bin/decisions-mca: .text=2984 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/check/bin/decisions-uica: .text=2760 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/check/bin/decisions-ithemal: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/2mm/oracle/check.csv
+STATIC OK [2mm]
++ [3mm] ua oracle build out/3mm --no-sweep --decisions out/3mm/decisions-mca.txt out/3mm/decisions-oracle.txt out/3mm/decisions-uica.txt out/3mm/decisions-uica-skl.txt out/3mm/decisions-ithemal.txt out/3mm/decisions-ithemal-147.txt
+3mm: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/bin/O3: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/bin/nounroll: .text=3112 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/bin/decisions-mca: .text=3368 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/bin/decisions-oracle: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/bin/decisions-uica: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/bin/decisions-uica-skl: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/bin/decisions-ithemal: .text=3912 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/bin/decisions-ithemal-147: .text=3240 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/configs.csv
++ [3mm] ua oracle check out/3mm
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/check/bin/O3: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/check/bin/nounroll: .text=3064 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/check/bin/decisions-mca: .text=3320 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/check/bin/decisions-uica: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/check/bin/decisions-ithemal: .text=3768 B  opt=0.03s llc=0.03s link=0.04s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/3mm/oracle/check.csv
+STATIC OK [3mm]
++ [atax] ua oracle build out/atax --no-sweep --decisions out/atax/decisions-mca.txt out/atax/decisions-oracle.txt out/atax/decisions-uica.txt out/atax/decisions-uica-skl.txt out/atax/decisions-ithemal.txt out/atax/decisions-ithemal-147.txt
+atax: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/bin/O3: .text=2456 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/bin/nounroll: .text=1976 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/bin/decisions-mca: .text=2040 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/bin/decisions-oracle: .text=2456 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/bin/decisions-uica: .text=2056 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/bin/decisions-uica-skl: .text=2200 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/bin/decisions-ithemal: .text=4280 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/bin/decisions-ithemal-147: .text=2056 B  opt=0.02s llc=0.02s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/configs.csv
++ [atax] ua oracle check out/atax
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/check/bin/O3: .text=2408 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/check/bin/nounroll: .text=1880 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/check/bin/decisions-mca: .text=1944 B  opt=0.39s llc=0.11s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/check/bin/decisions-uica: .text=2056 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/check/bin/decisions-uica-skl: .text=2184 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/check/bin/decisions-ithemal: .text=4264 B  opt=0.02s llc=0.03s link=0.04s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/atax/oracle/check.csv
+STATIC OK [atax]
++ [bicg] ua oracle build out/bicg --no-sweep --decisions out/bicg/decisions-mca.txt out/bicg/decisions-oracle.txt out/bicg/decisions-uica.txt out/bicg/decisions-uica-skl.txt out/bicg/decisions-ithemal.txt out/bicg/decisions-ithemal-147.txt
+bicg: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/bin/O3: .text=1976 B  opt=0.14s llc=0.13s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/bin/nounroll: .text=1944 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/bin/decisions-mca: .text=2104 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/bin/decisions-oracle: .text=1976 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/bin/decisions-uica: .text=1896 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/bin/decisions-uica-skl: .text=2024 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/bin/decisions-ithemal: .text=2712 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/bin/decisions-ithemal-147: .text=1848 B  opt=0.02s llc=0.02s link=0.04s
+8 configs, 7 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/configs.csv
++ [bicg] ua oracle check out/bicg
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/check/bin/O3: .text=1960 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/check/bin/nounroll: .text=1720 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/check/bin/decisions-mca: .text=1880 B  opt=0.03s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/check/bin/decisions-uica: .text=1784 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/check/bin/decisions-uica-skl: .text=1928 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/check/bin/decisions-ithemal: .text=2648 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/check/bin/decisions-ithemal-147: .text=1752 B  opt=0.02s llc=0.02s link=0.05s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/bicg/oracle/check.csv
+STATIC OK [bicg]
++ [doitgen] ua oracle build out/doitgen --no-sweep --decisions out/doitgen/decisions-mca.txt out/doitgen/decisions-oracle.txt out/doitgen/decisions-uica.txt out/doitgen/decisions-uica-skl.txt out/doitgen/decisions-ithemal.txt out/doitgen/decisions-ithemal-147.txt
+doitgen: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/bin/O3: .text=4216 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/bin/nounroll: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/bin/decisions-mca: .text=3448 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/bin/decisions-oracle: .text=4216 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/bin/decisions-uica: .text=3464 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/bin/decisions-uica-skl: .text=3464 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/bin/decisions-ithemal: .text=6072 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/bin/decisions-ithemal-147: .text=3784 B  opt=0.03s llc=0.04s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/configs.csv
++ [doitgen] ua oracle check out/doitgen
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/check/bin/O3: .text=6232 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/check/bin/nounroll: .text=3976 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/check/bin/decisions-mca: .text=4296 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/check/bin/decisions-uica: .text=6168 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/check/bin/decisions-ithemal: .text=8056 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/check/bin/decisions-ithemal-147: .text=6488 B  opt=0.04s llc=0.06s link=0.05s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/doitgen/oracle/check.csv
+STATIC OK [doitgen]
++ [mvt] ua oracle build out/mvt --no-sweep --decisions out/mvt/decisions-mca.txt out/mvt/decisions-oracle.txt out/mvt/decisions-uica.txt out/mvt/decisions-uica-skl.txt out/mvt/decisions-ithemal.txt out/mvt/decisions-ithemal-147.txt
+mvt: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/bin/O3: .text=2168 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/bin/nounroll: .text=2040 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/bin/decisions-mca: .text=2200 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/bin/decisions-oracle: .text=2168 B  opt=0.02s llc=0.02s link=0.39s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/bin/decisions-uica: .text=2296 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/bin/decisions-uica-skl: .text=2296 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/bin/decisions-ithemal: .text=2536 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/bin/decisions-ithemal-147: .text=2200 B  opt=0.02s llc=0.03s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/configs.csv
++ [mvt] ua oracle check out/mvt
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/check/bin/O3: .text=1960 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/check/bin/nounroll: .text=1848 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/check/bin/decisions-mca: .text=2008 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/check/bin/decisions-uica: .text=2104 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/check/bin/decisions-ithemal: .text=2344 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/check/bin/decisions-ithemal-147: .text=2008 B  opt=0.02s llc=0.02s link=0.04s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/mvt/oracle/check.csv
+STATIC OK [mvt]
++ [gemm] ua oracle build out/gemm --no-sweep --decisions out/gemm/decisions-mca.txt out/gemm/decisions-oracle.txt out/gemm/decisions-uica.txt out/gemm/decisions-uica-skl.txt out/gemm/decisions-ithemal.txt out/gemm/decisions-ithemal-147.txt
+gemm: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/bin/O3: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/bin/nounroll: .text=2664 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/bin/decisions-mca: .text=2904 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/bin/decisions-oracle: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/bin/decisions-uica: .text=2696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/bin/decisions-uica-skl: .text=2696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/bin/decisions-ithemal: .text=5720 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/bin/decisions-ithemal-147: .text=2696 B  opt=0.03s llc=0.02s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/configs.csv
++ [gemm] ua oracle check out/gemm
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/check/bin/O3: .text=4696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/check/bin/nounroll: .text=2504 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/check/bin/decisions-mca: .text=2760 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/check/bin/decisions-uica: .text=2520 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/check/bin/decisions-ithemal: .text=4696 B  opt=0.04s llc=0.03s link=0.04s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemm/oracle/check.csv
+STATIC OK [gemm]
++ [gemver] ua oracle build out/gemver --no-sweep --decisions out/gemver/decisions-mca.txt out/gemver/decisions-oracle.txt out/gemver/decisions-uica.txt out/gemver/decisions-uica-skl.txt out/gemver/decisions-ithemal.txt out/gemver/decisions-ithemal-147.txt
+gemver: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/bin/O3: .text=3016 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/bin/nounroll: .text=2552 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/bin/decisions-mca: .text=2616 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/bin/decisions-oracle: .text=3016 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/bin/decisions-uica: .text=2888 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/bin/decisions-uica-skl: .text=2888 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/bin/decisions-ithemal: .text=6056 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/bin/decisions-ithemal-147: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/configs.csv
++ [gemver] ua oracle check out/gemver
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/check/bin/O3: .text=2792 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/check/bin/nounroll: .text=2312 B  opt=0.08s llc=0.04s link=0.28s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/check/bin/decisions-mca: .text=2376 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/check/bin/decisions-uica: .text=2664 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/check/bin/decisions-ithemal: .text=5864 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/check/bin/decisions-ithemal-147: .text=2712 B  opt=0.03s llc=0.03s link=0.47s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/gemver/oracle/check.csv
+STATIC OK [gemver]
++ [gesummv] ua oracle build out/gesummv --no-sweep --decisions out/gesummv/decisions-mca.txt out/gesummv/decisions-oracle.txt out/gesummv/decisions-uica.txt out/gesummv/decisions-uica-skl.txt out/gesummv/decisions-ithemal.txt out/gesummv/decisions-ithemal-147.txt
+gesummv: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/bin/O3: .text=1992 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/bin/nounroll: .text=1736 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/bin/decisions-mca: .text=1800 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/bin/decisions-oracle: .text=1992 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/bin/decisions-uica: .text=1928 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/bin/decisions-uica-skl: .text=1928 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/bin/decisions-ithemal: .text=2680 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/bin/decisions-ithemal-147: .text=1992 B  opt=0.02s llc=0.02s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/configs.csv
++ [gesummv] ua oracle check out/gesummv
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/check/bin/O3: .text=1800 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/check/bin/nounroll: .text=1528 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/check/bin/decisions-mca: .text=1592 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/check/bin/decisions-uica: .text=1736 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/check/bin/decisions-ithemal: .text=2552 B  opt=0.03s llc=0.03s link=0.04s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/gesummv/oracle/check.csv
+STATIC OK [gesummv]
++ [symm] ua oracle build out/symm --no-sweep --decisions out/symm/decisions-mca.txt out/symm/decisions-oracle.txt out/symm/decisions-uica.txt out/symm/decisions-uica-skl.txt out/symm/decisions-ithemal.txt out/symm/decisions-ithemal-147.txt
+symm: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/bin/O3: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/bin/nounroll: .text=2872 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/bin/decisions-mca: .text=3144 B  opt=0.03s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/bin/decisions-oracle: .text=3208 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/bin/decisions-uica: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/bin/decisions-uica-skl: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/bin/decisions-ithemal: .text=3960 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/bin/decisions-ithemal-147: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/configs.csv
++ [symm] ua oracle check out/symm
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/check/bin/O3: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/check/bin/nounroll: .text=2648 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/check/bin/decisions-mca: .text=2920 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/check/bin/decisions-uica: .text=2840 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/check/bin/decisions-ithemal: .text=3768 B  opt=0.04s llc=0.04s link=0.04s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/symm/oracle/check.csv
+STATIC OK [symm]
++ [syr2k] ua oracle build out/syr2k --no-sweep --decisions out/syr2k/decisions-mca.txt out/syr2k/decisions-oracle.txt out/syr2k/decisions-uica.txt out/syr2k/decisions-uica-skl.txt out/syr2k/decisions-ithemal.txt out/syr2k/decisions-ithemal-147.txt
+syr2k: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/bin/O3: .text=3224 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/bin/nounroll: .text=2984 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/bin/decisions-mca: .text=4664 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/bin/decisions-oracle: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/bin/decisions-uica: .text=4648 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/bin/decisions-uica-skl: .text=3224 B  opt=0.37s llc=0.06s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/bin/decisions-ithemal: .text=4472 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/bin/decisions-ithemal-147: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/configs.csv
++ [syr2k] ua oracle check out/syr2k
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/check/bin/O3: .text=3096 B  opt=0.03s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/check/bin/nounroll: .text=2824 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/check/bin/decisions-mca: .text=4488 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/check/bin/decisions-uica: .text=4520 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/check/bin/decisions-ithemal: .text=4344 B  opt=0.03s llc=0.04s link=0.04s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/syr2k/oracle/check.csv
+STATIC OK [syr2k]
++ [syrk] ua oracle build out/syrk --no-sweep --decisions out/syrk/decisions-mca.txt out/syrk/decisions-oracle.txt out/syrk/decisions-uica.txt out/syrk/decisions-uica-skl.txt out/syrk/decisions-ithemal.txt out/syrk/decisions-ithemal-147.txt
+syrk: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/bin/O3: .text=2808 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/bin/nounroll: .text=2792 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/bin/decisions-mca: .text=3768 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/bin/decisions-oracle: .text=2808 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/bin/decisions-uica: .text=3192 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/bin/decisions-uica-skl: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/bin/decisions-ithemal: .text=4072 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/bin/decisions-ithemal-147: .text=2808 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/configs.csv
++ [syrk] ua oracle check out/syrk
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/check/bin/O3: .text=2632 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/check/bin/nounroll: .text=2616 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/check/bin/decisions-mca: .text=3624 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/check/bin/decisions-uica: .text=3032 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/check/bin/decisions-ithemal: .text=3880 B  opt=0.03s llc=0.03s link=0.04s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/syrk/oracle/check.csv
+STATIC OK [syrk]
++ [trmm] ua oracle build out/trmm --no-sweep --decisions out/trmm/decisions-mca.txt out/trmm/decisions-oracle.txt out/trmm/decisions-uica.txt out/trmm/decisions-uica-skl.txt out/trmm/decisions-ithemal.txt out/trmm/decisions-ithemal-147.txt
+trmm: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/bin/O3: .text=2520 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/bin/nounroll: .text=2184 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/bin/decisions-mca: .text=2456 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/bin/decisions-oracle: .text=2520 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/bin/decisions-uica: .text=2456 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/bin/decisions-uica-skl: .text=2456 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/bin/decisions-ithemal: .text=2808 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/bin/decisions-ithemal-147: .text=2456 B  opt=0.02s llc=0.03s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/configs.csv
++ [trmm] ua oracle check out/trmm
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/check/bin/O3: .text=3160 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/check/bin/nounroll: .text=2776 B  opt=0.16s llc=0.34s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/check/bin/decisions-mca: .text=3048 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/check/bin/decisions-uica: .text=3112 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/check/bin/decisions-ithemal: .text=3480 B  opt=0.17s llc=0.09s link=0.06s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/trmm/oracle/check.csv
+STATIC OK [trmm]
++ [cholesky] ua oracle build out/cholesky --no-sweep --decisions out/cholesky/decisions-mca.txt out/cholesky/decisions-oracle.txt out/cholesky/decisions-uica.txt out/cholesky/decisions-uica-skl.txt out/cholesky/decisions-ithemal.txt out/cholesky/decisions-ithemal-147.txt
+cholesky: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/bin/O3: .text=3464 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/bin/nounroll: .text=3016 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/bin/decisions-mca: .text=4344 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/bin/decisions-oracle: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/bin/decisions-uica: .text=4040 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/bin/decisions-uica-skl: .text=3880 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/bin/decisions-ithemal: .text=4488 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/bin/decisions-ithemal-147: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 7 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/configs.csv
++ [cholesky] ua oracle check out/cholesky
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/check/bin/O3: .text=4632 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/check/bin/nounroll: .text=2824 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/check/bin/decisions-mca: .text=4152 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/check/bin/decisions-uica: .text=3832 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/check/bin/decisions-uica-skl: .text=3688 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/check/bin/decisions-ithemal: .text=4328 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/check/bin/decisions-ithemal-147: .text=2904 B  opt=0.04s llc=0.03s link=0.04s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/check.csv
+STATIC OK [cholesky]
++ [durbin] ua oracle build out/durbin --no-sweep --decisions out/durbin/decisions-mca.txt out/durbin/decisions-oracle.txt out/durbin/decisions-uica.txt out/durbin/decisions-uica-skl.txt out/durbin/decisions-ithemal.txt out/durbin/decisions-ithemal-147.txt
+durbin: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/bin/O3: .text=2168 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/bin/nounroll: .text=1672 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/bin/decisions-mca: .text=4008 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/bin/decisions-oracle: .text=2168 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/bin/decisions-uica: .text=3272 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/bin/decisions-uica-skl: .text=1768 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/bin/decisions-ithemal: .text=4376 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/bin/decisions-ithemal-147: .text=1912 B  opt=0.03s llc=0.02s link=0.04s
+8 configs, 7 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/configs.csv
++ [durbin] ua oracle check out/durbin
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/check/bin/O3: .text=1976 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/check/bin/nounroll: .text=1464 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/check/bin/decisions-mca: .text=3816 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/check/bin/decisions-uica: .text=3080 B  opt=0.03s llc=0.03s link=0.29s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/check/bin/decisions-uica-skl: .text=1608 B  opt=0.04s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/check/bin/decisions-ithemal: .text=4216 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/check/bin/decisions-ithemal-147: .text=1688 B  opt=0.02s llc=0.03s link=0.04s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/durbin/oracle/check.csv
+STATIC OK [durbin]
++ [gramschmidt] ua oracle build out/gramschmidt --no-sweep --decisions out/gramschmidt/decisions-mca.txt out/gramschmidt/decisions-oracle.txt out/gramschmidt/decisions-uica.txt out/gramschmidt/decisions-uica-skl.txt out/gramschmidt/decisions-ithemal.txt out/gramschmidt/decisions-ithemal-147.txt
+gramschmidt: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/bin/O3: .text=3800 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/bin/nounroll: .text=2888 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/bin/decisions-mca: .text=5640 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/bin/decisions-oracle: .text=3880 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/bin/decisions-uica: .text=3224 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/bin/decisions-uica-skl: .text=3528 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/bin/decisions-ithemal: .text=4184 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/bin/decisions-ithemal-147: .text=3592 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 8 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/configs.csv
++ [gramschmidt] ua oracle check out/gramschmidt
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check/bin/O3: .text=3608 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check/bin/nounroll: .text=2696 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-mca: .text=5464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-oracle: .text=3688 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-uica: .text=3048 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-uica-skl: .text=3352 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-ithemal: .text=3992 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check/bin/decisions-ithemal-147: .text=3400 B  opt=0.03s llc=0.03s link=0.04s
+check: 8/8 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/gramschmidt/oracle/check.csv
+STATIC OK [gramschmidt]
++ [lu] ua oracle build out/lu --no-sweep --decisions out/lu/decisions-mca.txt out/lu/decisions-oracle.txt out/lu/decisions-uica.txt out/lu/decisions-uica-skl.txt out/lu/decisions-ithemal.txt out/lu/decisions-ithemal-147.txt
+lu: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/bin/O3: .text=3432 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/bin/nounroll: .text=3144 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/bin/decisions-mca: .text=3880 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/bin/decisions-oracle: .text=3656 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/bin/decisions-uica: .text=3304 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/bin/decisions-uica-skl: .text=3144 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/bin/decisions-ithemal: .text=4920 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/bin/decisions-ithemal-147: .text=3224 B  opt=0.04s llc=0.03s link=0.04s
+8 configs, 7 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/configs.csv
++ [lu] ua oracle check out/lu
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/check/bin/O3: .text=4568 B  opt=0.06s llc=0.26s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/check/bin/nounroll: .text=3000 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/check/bin/decisions-mca: .text=3736 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/check/bin/decisions-oracle: .text=4792 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/check/bin/decisions-uica: .text=3144 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/check/bin/decisions-ithemal: .text=4728 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/check/bin/decisions-ithemal-147: .text=3064 B  opt=0.03s llc=0.04s link=0.04s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/lu/oracle/check.csv
+STATIC OK [lu]
++ [ludcmp] ua oracle build out/ludcmp --no-sweep --decisions out/ludcmp/decisions-mca.txt out/ludcmp/decisions-oracle.txt out/ludcmp/decisions-uica.txt out/ludcmp/decisions-uica-skl.txt out/ludcmp/decisions-ithemal.txt out/ludcmp/decisions-ithemal-147.txt
+ludcmp: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/bin/O3: .text=4680 B  opt=0.05s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/bin/nounroll: .text=4120 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/bin/decisions-mca: .text=4648 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/bin/decisions-oracle: .text=4680 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/bin/decisions-uica: .text=4280 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/bin/decisions-uica-skl: .text=4120 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/bin/decisions-ithemal: .text=5752 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/bin/decisions-ithemal-147: .text=4296 B  opt=0.04s llc=0.04s link=0.03s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/configs.csv
++ [ludcmp] ua oracle check out/ludcmp
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/check/bin/O3: .text=5832 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/check/bin/nounroll: .text=3960 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/check/bin/decisions-mca: .text=4488 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/check/bin/decisions-uica: .text=4120 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/check/bin/decisions-ithemal: .text=5592 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/check/bin/decisions-ithemal-147: .text=4136 B  opt=0.36s llc=0.17s link=0.05s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/check.csv
+STATIC OK [ludcmp]
++ [trisolv] ua oracle build out/trisolv --no-sweep --decisions out/trisolv/decisions-mca.txt out/trisolv/decisions-oracle.txt out/trisolv/decisions-uica.txt out/trisolv/decisions-uica-skl.txt out/trisolv/decisions-ithemal.txt out/trisolv/decisions-ithemal-147.txt
+trisolv: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/bin/O3: .text=1800 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/bin/nounroll: .text=1752 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/bin/decisions-mca: .text=1848 B  opt=0.11s llc=0.04s link=0.06s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/bin/decisions-oracle: .text=1800 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/bin/decisions-uica: .text=1752 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/bin/decisions-uica-skl: .text=1752 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/bin/decisions-ithemal: .text=2056 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/bin/decisions-ithemal-147: .text=1736 B  opt=0.02s llc=0.03s link=0.04s
+8 configs, 5 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/configs.csv
++ [trisolv] ua oracle check out/trisolv
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/check/bin/O3: .text=1608 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/check/bin/nounroll: .text=1560 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/check/bin/decisions-mca: .text=1656 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/check/bin/decisions-ithemal: .text=1848 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/check/bin/decisions-ithemal-147: .text=1544 B  opt=0.03s llc=0.02s link=0.04s
+check: 5/5 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/trisolv/oracle/check.csv
+STATIC OK [trisolv]
++ [deriche] ua oracle build out/deriche --no-sweep --decisions out/deriche/decisions-mca.txt out/deriche/decisions-oracle.txt out/deriche/decisions-uica.txt out/deriche/decisions-uica-skl.txt out/deriche/decisions-ithemal.txt out/deriche/decisions-ithemal-147.txt
+deriche: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/bin/O3: .text=3656 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/bin/nounroll: .text=3448 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/bin/decisions-mca: .text=3816 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/bin/decisions-oracle: .text=3704 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/bin/decisions-uica: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/bin/decisions-uica-skl: .text=3544 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/bin/decisions-ithemal: .text=8280 B  opt=0.04s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/bin/decisions-ithemal-147: .text=3432 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 8 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/configs.csv
++ [deriche] ua oracle check out/deriche
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check/bin/O3: .text=6024 B  opt=0.04s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check/bin/nounroll: .text=3272 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check/bin/decisions-mca: .text=3464 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check/bin/decisions-oracle: .text=6072 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check/bin/decisions-uica: .text=3176 B  opt=0.05s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check/bin/decisions-uica-skl: .text=3256 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check/bin/decisions-ithemal: .text=7592 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check/bin/decisions-ithemal-147: .text=3080 B  opt=0.03s llc=0.03s link=0.04s
+check: 8/8 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/deriche/oracle/check.csv
+STATIC OK [deriche]
++ [floyd-warshall] ua oracle build out/floyd-warshall --no-sweep --decisions out/floyd-warshall/decisions-mca.txt out/floyd-warshall/decisions-oracle.txt out/floyd-warshall/decisions-uica.txt out/floyd-warshall/decisions-uica-skl.txt out/floyd-warshall/decisions-ithemal.txt out/floyd-warshall/decisions-ithemal-147.txt
+floyd-warshall: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/bin/O3: .text=2040 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/bin/nounroll: .text=1928 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/bin/decisions-mca: .text=4584 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/bin/decisions-oracle: .text=2040 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/bin/decisions-uica: .text=1928 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/bin/decisions-uica-skl: .text=1928 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/bin/decisions-ithemal: .text=3736 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/bin/decisions-ithemal-147: .text=1928 B  opt=0.02s llc=0.02s link=0.04s
+8 configs, 4 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/configs.csv
++ [floyd-warshall] ua oracle check out/floyd-warshall
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/check/bin/O3: .text=2312 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/check/bin/nounroll: .text=2200 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/check/bin/decisions-mca: .text=4440 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/check/bin/decisions-ithemal: .text=3576 B  opt=0.04s llc=0.03s link=0.04s
+check: 4/4 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/floyd-warshall/oracle/check.csv
+STATIC OK [floyd-warshall]
++ [nussinov] ua oracle build out/nussinov --no-sweep --decisions out/nussinov/decisions-mca.txt out/nussinov/decisions-oracle.txt out/nussinov/decisions-uica.txt out/nussinov/decisions-uica-skl.txt out/nussinov/decisions-ithemal.txt out/nussinov/decisions-ithemal-147.txt
+nussinov: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/bin/O3: .text=1816 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/bin/nounroll: .text=1528 B  opt=0.03s llc=0.11s link=0.08s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/bin/decisions-mca: .text=3048 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/bin/decisions-oracle: .text=2120 B  opt=0.02s llc=0.03s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/bin/decisions-uica: .text=2072 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/bin/decisions-uica-skl: .text=1928 B  opt=0.02s llc=0.03s link=0.41s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/bin/decisions-ithemal: .text=2120 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/bin/decisions-ithemal-147: .text=1816 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/configs.csv
++ [nussinov] ua oracle check out/nussinov
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/check/bin/O3: .text=1528 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/check/bin/nounroll: .text=1256 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/check/bin/decisions-mca: .text=2728 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/check/bin/decisions-oracle: .text=1800 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/check/bin/decisions-uica: .text=1736 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/check/bin/decisions-uica-skl: .text=1624 B  opt=0.03s llc=0.04s link=0.04s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/nussinov/oracle/check.csv
+STATIC OK [nussinov]
++ [adi] ua oracle build out/adi --no-sweep --decisions out/adi/decisions-mca.txt out/adi/decisions-oracle.txt out/adi/decisions-uica.txt out/adi/decisions-uica-skl.txt out/adi/decisions-ithemal.txt out/adi/decisions-ithemal-147.txt
+adi: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/bin/O3: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/bin/nounroll: .text=2568 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/bin/decisions-mca: .text=3192 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/bin/decisions-oracle: .text=2904 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/bin/decisions-uica: .text=3784 B  opt=0.04s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/bin/decisions-uica-skl: .text=3784 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/bin/decisions-ithemal: .text=7240 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/bin/decisions-ithemal-147: .text=2728 B  opt=0.03s llc=0.03s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/configs.csv
++ [adi] ua oracle check out/adi
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/check/bin/O3: .text=3208 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/check/bin/nounroll: .text=2376 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/check/bin/decisions-mca: .text=3032 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/check/bin/decisions-uica: .text=3592 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/check/bin/decisions-ithemal: .text=7016 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/check/bin/decisions-ithemal-147: .text=2536 B  opt=0.03s llc=0.03s link=0.04s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/adi/oracle/check.csv
+STATIC OK [adi]
++ [fdtd-2d] ua oracle build out/fdtd-2d --no-sweep --decisions out/fdtd-2d/decisions-mca.txt out/fdtd-2d/decisions-oracle.txt out/fdtd-2d/decisions-uica.txt out/fdtd-2d/decisions-uica-skl.txt out/fdtd-2d/decisions-ithemal.txt out/fdtd-2d/decisions-ithemal-147.txt
+fdtd-2d: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/bin/O3: .text=4744 B  opt=0.03s llc=0.05s link=0.11s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/bin/nounroll: .text=4040 B  opt=0.04s llc=0.34s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/bin/decisions-mca: .text=4760 B  opt=0.04s llc=0.05s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/bin/decisions-oracle: .text=4744 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/bin/decisions-uica: .text=5576 B  opt=0.03s llc=0.06s link=0.33s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/bin/decisions-uica-skl: .text=4392 B  opt=0.10s llc=0.07s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/bin/decisions-ithemal: .text=10200 B  opt=0.04s llc=0.08s link=0.06s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/bin/decisions-ithemal-147: .text=4440 B  opt=0.04s llc=0.05s link=0.04s
+8 configs, 7 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/configs.csv
++ [fdtd-2d] ua oracle check out/fdtd-2d
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/check/bin/O3: .text=4936 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/check/bin/nounroll: .text=3816 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/check/bin/decisions-mca: .text=4536 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/check/bin/decisions-uica: .text=4120 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/check/bin/decisions-uica-skl: .text=4312 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/check/bin/decisions-ithemal: .text=9400 B  opt=0.05s llc=0.06s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/check/bin/decisions-ithemal-147: .text=4248 B  opt=0.03s llc=0.04s link=0.04s
+check: 7/7 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/fdtd-2d/oracle/check.csv
+STATIC OK [fdtd-2d]
++ [heat-3d] ua oracle build out/heat-3d --no-sweep --decisions out/heat-3d/decisions-mca.txt out/heat-3d/decisions-oracle.txt out/heat-3d/decisions-uica.txt out/heat-3d/decisions-uica-skl.txt out/heat-3d/decisions-ithemal.txt out/heat-3d/decisions-ithemal-147.txt
+heat-3d: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/bin/O3: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/bin/nounroll: .text=3112 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/bin/decisions-mca: .text=3400 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/bin/decisions-oracle: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/bin/decisions-uica: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/bin/decisions-uica-skl: .text=4392 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/bin/decisions-ithemal: .text=7592 B  opt=0.04s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/bin/decisions-ithemal-147: .text=3944 B  opt=0.03s llc=0.04s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/configs.csv
++ [heat-3d] ua oracle check out/heat-3d
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/check/bin/O3: .text=4472 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/check/bin/nounroll: .text=2920 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/check/bin/decisions-mca: .text=3208 B  opt=0.04s llc=0.04s link=0.35s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/check/bin/decisions-uica: .text=3432 B  opt=0.04s llc=0.05s link=0.06s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/check/bin/decisions-ithemal: .text=4472 B  opt=0.03s llc=0.04s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/check/bin/decisions-ithemal-147: .text=2968 B  opt=0.07s llc=0.07s link=0.04s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/heat-3d/oracle/check.csv
+STATIC OK [heat-3d]
++ [jacobi-1d] ua oracle build out/jacobi-1d --no-sweep --decisions out/jacobi-1d/decisions-mca.txt out/jacobi-1d/decisions-oracle.txt out/jacobi-1d/decisions-uica.txt out/jacobi-1d/decisions-uica-skl.txt out/jacobi-1d/decisions-ithemal.txt out/jacobi-1d/decisions-ithemal-147.txt
+jacobi-1d: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/bin/O3: .text=2472 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/bin/nounroll: .text=2280 B  opt=0.02s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/bin/decisions-mca: .text=2344 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/bin/decisions-oracle: .text=3688 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/bin/decisions-uica: .text=2280 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/bin/decisions-uica-skl: .text=2472 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/bin/decisions-ithemal: .text=7544 B  opt=0.03s llc=0.05s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/bin/decisions-ithemal-147: .text=2344 B  opt=0.02s llc=0.03s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/configs.csv
++ [jacobi-1d] ua oracle check out/jacobi-1d
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/check/bin/O3: .text=2280 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/check/bin/nounroll: .text=2088 B  opt=0.02s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/check/bin/decisions-mca: .text=2152 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/check/bin/decisions-oracle: .text=3384 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/check/bin/decisions-ithemal: .text=7352 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/check/bin/decisions-ithemal-147: .text=2168 B  opt=0.02s llc=0.03s link=0.03s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-1d/oracle/check.csv
+STATIC OK [jacobi-1d]
++ [jacobi-2d] ua oracle build out/jacobi-2d --no-sweep --decisions out/jacobi-2d/decisions-mca.txt out/jacobi-2d/decisions-oracle.txt out/jacobi-2d/decisions-uica.txt out/jacobi-2d/decisions-uica-skl.txt out/jacobi-2d/decisions-ithemal.txt
+jacobi-2d: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/bin/O3: .text=2632 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/bin/nounroll: .text=2520 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/bin/decisions-mca: .text=2792 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/bin/decisions-oracle: .text=2632 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/bin/decisions-uica: .text=2520 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/bin/decisions-uica-skl: .text=2632 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/bin/decisions-ithemal: .text=10328 B  opt=0.03s llc=0.05s link=0.04s
+7 configs, 4 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/configs.csv
++ [jacobi-2d] ua oracle check out/jacobi-2d
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/check/bin/O3: .text=2552 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/check/bin/nounroll: .text=2488 B  opt=0.03s llc=0.03s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/check/bin/decisions-mca: .text=2952 B  opt=0.02s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/check/bin/decisions-ithemal: .text=8888 B  opt=0.03s llc=0.04s link=0.04s
+check: 4/4 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/check.csv
+STATIC OK [jacobi-2d]
++ [seidel-2d] ua oracle build out/seidel-2d --no-sweep --decisions out/seidel-2d/decisions-mca.txt out/seidel-2d/decisions-oracle.txt out/seidel-2d/decisions-uica.txt out/seidel-2d/decisions-uica-skl.txt out/seidel-2d/decisions-ithemal.txt out/seidel-2d/decisions-ithemal-147.txt
+seidel-2d: 0 loops, 0 (loop, U) configs, 0 combinations
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/bin/O3: .text=1736 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/bin/nounroll: .text=1448 B  opt=0.02s llc=0.02s link=0.03s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/bin/decisions-mca: .text=1720 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/bin/decisions-oracle: .text=1736 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/bin/decisions-uica: .text=1448 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/bin/decisions-uica-skl: .text=1624 B  opt=0.02s llc=0.02s link=0.13s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/bin/decisions-ithemal: .text=2696 B  opt=0.03s llc=0.04s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/bin/decisions-ithemal-147: .text=1496 B  opt=0.02s llc=0.02s link=0.04s
+8 configs, 6 distinct executables
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/configs.csv
++ [seidel-2d] ua oracle check out/seidel-2d
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/check/bin/O3: .text=1480 B  opt=0.03s llc=0.03s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/check/bin/nounroll: .text=1240 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/check/bin/decisions-mca: .text=1512 B  opt=0.02s llc=0.02s link=0.05s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/check/bin/decisions-uica-skl: .text=1416 B  opt=0.03s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/check/bin/decisions-ithemal: .text=2520 B  opt=0.02s llc=0.02s link=0.04s
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/check/bin/decisions-ithemal-147: .text=1304 B  opt=0.02s llc=0.02s link=0.04s
+check: 6/6 configs match the -O0 output (MEDIUM)
+/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/check.csv
+STATIC OK [seidel-2d]
+DONE

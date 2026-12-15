@@ -1,0 +1,8 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,2632,c83684e984daa8d0aaaeec930fae281ec5048435c86d16b8019bb68d931ce635,
+nounroll,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/oracle/decisions/nounroll.txt,oracle/bin/nounroll,2520,1caff09180c301ee969688709acd74a7f7e1291e3175778234a0e3de7fe65df0,
+decisions-mca,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/decisions-mca.txt,oracle/bin/decisions-mca,2792,8ad1fa11b3f299885d2298da3afb9d5996165fd6dc0212c3fc9d8166feeb39ce,
+decisions-oracle,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/decisions-oracle.txt,,2632,c83684e984daa8d0aaaeec930fae281ec5048435c86d16b8019bb68d931ce635,O3
+decisions-uica,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/decisions-uica.txt,,2520,1caff09180c301ee969688709acd74a7f7e1291e3175778234a0e3de7fe65df0,nounroll
+decisions-uica-skl,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/decisions-uica-skl.txt,,2632,c83684e984daa8d0aaaeec930fae281ec5048435c86d16b8019bb68d931ce635,O3
+decisions-ithemal,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/jacobi-2d/decisions-ithemal.txt,oracle/bin/decisions-ithemal,10328,76c1b41a043598d25b5938ae1981aa20dc2c9296c7850839301211cc7f2d7a95,
