@@ -1,0 +1,6 @@
+# model=mca lambda=0; '<loop id> <U>', read by unroll-advisor-apply
+0 1
+1 1
+2 2
+3 2
+4 8

@@ -1,0 +1,1195 @@
++ [correlation] sweep
+correlation: 6 innermost loops tagged
+out/novec-mac/polybench/correlation/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     6    1               4.000
+   1     8    1               4.000
+   2     5    1               4.000
+   3     4    1               4.000
+   4     5    1               4.000
+   5     1    8               6.375
+out/novec-mac/polybench/correlation/decisions-mca.txt
+loop 0: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     8   16               1.343
+   2     5   16               1.374
+   3     4   16               1.380
+   4     5   16               1.356
+out/novec-mac/polybench/correlation/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    4               5.511
+   1     8    1               2.509
+   2     5    1               2.003
+   3     -    2               5.353
+   4     5    2               1.969
+out/novec-mac/polybench/correlation/decisions-ithemal-147.txt
+loop 5: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     6    1               4.000
+   1     8    1               4.000
+   2     5    1               4.000
+   3     4    1               4.000
+   4     5    1               4.000
+out/novec-mac/polybench/correlation/decisions-uica.txt
+loop 0: 'uica-skl' could not score every U; left at -O3's choice
+loop 5: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     8    1               4.000
+   2     5    1               4.000
+   3     4    1               4.000
+   4     5    1               4.000
+out/novec-mac/polybench/correlation/decisions-uica-skl.txt
++ [covariance] sweep
+covariance: 5 innermost loops tagged
+out/novec-mac/polybench/covariance/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     8    1               4.000
+   1     8    1               4.000
+   2     8    4               1.000
+   3     5    1               4.000
+   4     1    4               6.375
+out/novec-mac/polybench/covariance/decisions-mca.txt
+loop 0: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     8   16               1.343
+   2     8   16               1.374
+   3     5   16               1.352
+out/novec-mac/polybench/covariance/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    4               5.401
+   1     8    1               2.509
+   2     -    4               1.456
+   3     5    2               2.396
+out/novec-mac/polybench/covariance/decisions-ithemal-147.txt
+loop 4: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     8    1               4.000
+   1     8    1               4.000
+   2     8    2               1.500
+   3     5    1               4.000
+out/novec-mac/polybench/covariance/decisions-uica.txt
+loop 0: 'uica-skl' could not score every U; left at -O3's choice
+loop 4: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     8    1               4.000
+   2     8    2               1.500
+   3     5    1               4.000
+out/novec-mac/polybench/covariance/decisions-uica-skl.txt
++ [2mm] sweep
+2mm: 7 innermost loops tagged
+out/novec-mac/polybench/2mm/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     4    1               4.000
+   3     4    1               4.000
+   4     5    1               4.000
+   5     6    1               4.000
+   6     1    4               5.897
+out/novec-mac/polybench/2mm/decisions-mca.txt
+loop 2: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4   16               1.384
+   1     4   16               1.370
+   4     5   16               1.340
+   5     6   16               1.344
+out/novec-mac/polybench/2mm/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 5: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               4.153
+   1     -    1               4.418
+   2     -    1               4.256
+   4     5    1               4.126
+   5     6    1               2.075
+out/novec-mac/polybench/2mm/decisions-ithemal-147.txt
+loop 6: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     4    1               4.000
+   4     5    1               4.000
+   5     6    1               4.000
+out/novec-mac/polybench/2mm/decisions-uica.txt
+loop 2: 'uica-skl' could not score every U; left at -O3's choice
+loop 6: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   4     5    1               4.000
+   5     6    1               4.000
+out/novec-mac/polybench/2mm/decisions-uica-skl.txt
++ [3mm] sweep
+3mm: 8 innermost loops tagged
+out/novec-mac/polybench/3mm/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     4    1               4.000
+   3     4    1               4.000
+   4     5    1               4.000
+   5     6    1               4.000
+   6     6    1               4.000
+   7     1    4               5.897
+out/novec-mac/polybench/3mm/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     4   16               1.385
+   1     4   16               1.369
+   3     4   16               1.384
+   4     5   16               1.356
+   5     6   16               1.359
+   6     6   16               1.351
+out/novec-mac/polybench/3mm/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 5: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 6: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               4.153
+   1     -    1               4.591
+   3     -    1               4.236
+   4     5    1               2.050
+   5     6    1               2.041
+   6     6    1               2.041
+out/novec-mac/polybench/3mm/decisions-ithemal-147.txt
+loop 7: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   3     4    1               4.000
+   4     5    1               4.000
+   5     6    1               4.000
+   6     6    1               4.000
+out/novec-mac/polybench/3mm/decisions-uica.txt
+loop 7: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   3     4    1               4.000
+   4     5    1               4.000
+   5     6    1               4.000
+   6     6    1               4.000
+out/novec-mac/polybench/3mm/decisions-uica-skl.txt
++ [atax] sweep
+atax: 6 innermost loops tagged
+out/novec-mac/polybench/atax/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     7    1               4.000
+   1     4    1               4.000
+   3     7    1               4.000
+   4     6    1               1.500
+   5     1    4               6.375
+out/novec-mac/polybench/atax/decisions-mca.txt
+loop 1: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     7   16               1.371
+   3     7   16               1.362
+   4     6   16               1.350
+out/novec-mac/polybench/atax/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    4               5.507
+   1     -    1               4.380
+   3     7    1               2.051
+   4     -    4               3.274
+out/novec-mac/polybench/atax/decisions-ithemal-147.txt
+loop 1: 'uica' could not score every U; left at -O3's choice
+loop 5: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     7    1               4.000
+   3     7    1               4.000
+   4     6    2               2.000
+out/novec-mac/polybench/atax/decisions-uica.txt
+loop 1: 'uica-skl' could not score every U; left at -O3's choice
+loop 5: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     7    1               4.000
+   3     7    1               4.000
+   4     6    2               2.000
+out/novec-mac/polybench/atax/decisions-uica-skl.txt
++ [bicg] sweep
+bicg: 6 innermost loops tagged
+out/novec-mac/polybench/bicg/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     4    1               4.000
+   3     2    1               3.000
+   4     1   16               6.128
+   5     1   16               6.375
+out/novec-mac/polybench/bicg/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     5   16               1.368
+   1     4   16               1.384
+   3     2   16               1.350
+out/novec-mac/polybench/bicg/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    4               5.415
+   1     -    1               4.418
+   3     2    2               9.824
+out/novec-mac/polybench/bicg/decisions-ithemal-147.txt
+loop 4: 'uica' could not score every U; left at -O3's choice
+loop 5: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     4    1               4.000
+   3     2    1               9.000
+out/novec-mac/polybench/bicg/decisions-uica.txt
+loop 4: 'uica-skl' could not score every U; left at -O3's choice
+loop 5: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     4    1               4.000
+   3     2    1               9.000
+out/novec-mac/polybench/bicg/decisions-uica-skl.txt
++ [doitgen] sweep
+doitgen: 5 innermost loops tagged
+out/novec-mac/polybench/doitgen/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1    10    1               1.000
+   2     4    1               4.000
+   3     4    1               4.000
+   4     1    4               6.375
+out/novec-mac/polybench/doitgen/decisions-mca.txt
+loop 2: 'ithemal' could not score every U; left at -O3's choice
+loop 3: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5   16               1.355
+   1    10    2               1.056
+out/novec-mac/polybench/doitgen/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               1.927
+   1     -    2               1.056
+   2     -    1               4.171
+   3     -    1               4.264
+out/novec-mac/polybench/doitgen/decisions-ithemal-147.txt
+loop 4: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1    10    4               1.000
+   2     4    2               4.000
+   3     4    2               4.000
+out/novec-mac/polybench/doitgen/decisions-uica.txt
+loop 2: 'uica-skl' could not score every U; left at -O3's choice
+loop 3: 'uica-skl' could not score every U; left at -O3's choice
+loop 4: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1    10    4               1.000
+out/novec-mac/polybench/doitgen/decisions-uica-skl.txt
++ [mvt] sweep
+mvt: 5 innermost loops tagged
+out/novec-mac/polybench/mvt/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     8    1               4.000
+   2     5    1               4.000
+   3     1    8               6.438
+   4     1   16               6.118
+out/novec-mac/polybench/mvt/decisions-mca.txt
+loop 0: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     8   16               1.367
+   2     5   16               1.358
+out/novec-mac/polybench/mvt/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               4.143
+   1     -    1               2.098
+   2     5    2               3.522
+out/novec-mac/polybench/mvt/decisions-ithemal-147.txt
+loop 3: 'uica' could not score every U; left at -O3's choice
+loop 4: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     8    1               4.000
+   2     5    1               4.000
+out/novec-mac/polybench/mvt/decisions-uica.txt
+loop 0: 'uica-skl' could not score every U; left at -O3's choice
+loop 3: 'uica-skl' could not score every U; left at -O3's choice
+loop 4: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     8    1               4.000
+   2     5    1               4.000
+out/novec-mac/polybench/mvt/decisions-uica-skl.txt
++ [gemm] sweep
+gemm: 6 innermost loops tagged
+out/novec-mac/polybench/gemm/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     4    1               4.000
+   3     5    2               1.000
+   4     5    2               1.500
+   5     1    4               5.897
+out/novec-mac/polybench/gemm/decisions-mca.txt
+loop 1: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4   16               1.384
+   3     5    2               1.105
+   4     5   16               1.351
+out/novec-mac/polybench/gemm/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               4.153
+   1     -    1               4.153
+   3     5    2               1.105
+   4     5    4               5.429
+out/novec-mac/polybench/gemm/decisions-ithemal-147.txt
+loop 5: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   3     5    4               1.000
+   4     5    2               1.990
+out/novec-mac/polybench/gemm/decisions-uica.txt
+loop 1: 'uica-skl' could not score every U; left at -O3's choice
+loop 5: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   3     5    4               1.000
+   4     5    2               1.990
+out/novec-mac/polybench/gemm/decisions-uica-skl.txt
++ [gemver] sweep
+gemver: 6 innermost loops tagged
+out/novec-mac/polybench/gemver/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               2.500
+   2     5    1               4.000
+   3     8    4               1.000
+   4     5    1               4.000
+   5     1   16               6.375
+out/novec-mac/polybench/gemver/decisions-mca.txt
+loop 0: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     4   16               1.362
+   2     5   16               1.359
+   3     8   16               1.375
+   4     5   16               1.355
+out/novec-mac/polybench/gemver/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               4.106
+   1     -    1               3.231
+   2     5    2               3.338
+   3     -    1               1.856
+   4     5    2               3.142
+out/novec-mac/polybench/gemver/decisions-ithemal-147.txt
+loop 5: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               3.000
+   2     5    1               4.000
+   3     8    2               1.500
+   4     5    1               4.000
+out/novec-mac/polybench/gemver/decisions-uica.txt
+loop 0: 'uica-skl' could not score every U; left at -O3's choice
+loop 5: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     4    1               3.000
+   2     5    1               4.000
+   3     8    2               1.500
+   4     5    1               4.000
+out/novec-mac/polybench/gemver/decisions-uica-skl.txt
++ [gesummv] sweep
+gesummv: 3 innermost loops tagged
+out/novec-mac/polybench/gesummv/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               4.250
+   1     2    1               3.000
+   2     1    8               6.375
+out/novec-mac/polybench/gesummv/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   1     2   16               1.360
+out/novec-mac/polybench/gesummv/decisions-ithemal.txt
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   1     2    2              10.848
+out/novec-mac/polybench/gesummv/decisions-ithemal-147.txt
+loop 2: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               5.370
+   1     2    1               9.000
+out/novec-mac/polybench/gesummv/decisions-uica.txt
+loop 2: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     2    1               9.000
+out/novec-mac/polybench/gesummv/decisions-uica-skl.txt
++ [symm] sweep
+symm: 5 innermost loops tagged
+out/novec-mac/polybench/symm/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               5.373
+   1     4    1               4.000
+   3     2    1               4.000
+   4     1    4               5.897
+out/novec-mac/polybench/symm/decisions-mca.txt
+loop 0: 'ithemal' could not score every U; left at -O3's choice
+loop 1: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   3     2   16               1.361
+out/novec-mac/polybench/symm/decisions-ithemal.txt
+loop 0: U=2,4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1              10.526
+   1     -    1               4.489
+   3     2    2              10.739
+out/novec-mac/polybench/symm/decisions-ithemal-147.txt
+loop 4: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               6.000
+   1     4    1               4.000
+   3     2    1               4.000
+out/novec-mac/polybench/symm/decisions-uica.txt
+loop 0: 'uica-skl' could not score every U; left at -O3's choice
+loop 1: 'uica-skl' could not score every U; left at -O3's choice
+loop 4: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   3     2    1               4.000
+out/novec-mac/polybench/symm/decisions-uica-skl.txt
++ [syr2k] sweep
+syr2k: 5 innermost loops tagged
+out/novec-mac/polybench/syr2k/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    1               5.498
+   1     4    1               4.000
+   2     8    2               1.000
+   3     2    2               2.500
+   4     1    4               5.897
+out/novec-mac/polybench/syr2k/decisions-mca.txt
+loop 1: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     2   16               1.386
+   2     8    2               1.062
+   3     2   16               1.365
+out/novec-mac/polybench/syr2k/decisions-ithemal.txt
+loop 0: U=2,4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               9.007
+   1     -    1               4.222
+   2     8    2               1.062
+   3     2    1               3.076
+out/novec-mac/polybench/syr2k/decisions-ithemal-147.txt
+loop 4: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               6.700
+   1     4    1               4.000
+   2     8    2               1.000
+   3     2    8               3.031
+out/novec-mac/polybench/syr2k/decisions-uica.txt
+loop 1: 'uica-skl' could not score every U; left at -O3's choice
+loop 4: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     2    2               6.700
+   2     8    2               1.000
+   3     2    8               3.031
+out/novec-mac/polybench/syr2k/decisions-uica-skl.txt
++ [syrk] sweep
+syrk: 5 innermost loops tagged
+out/novec-mac/polybench/syrk/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     8    2               1.000
+   3     4    2               1.500
+   4     1    4               5.897
+out/novec-mac/polybench/syrk/decisions-mca.txt
+loop 1: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4   16               1.385
+   2     8    2               1.062
+   3     4   16               1.381
+out/novec-mac/polybench/syrk/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               4.222
+   1     -    1               4.222
+   2     8    2               1.062
+   3     4    1               3.973
+out/novec-mac/polybench/syrk/decisions-ithemal-147.txt
+loop 4: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     8    2               1.000
+   3     4    4               2.000
+out/novec-mac/polybench/syrk/decisions-uica.txt
+loop 1: 'uica-skl' could not score every U; left at -O3's choice
+loop 4: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   2     8    2               1.000
+   3     4    4               2.000
+out/novec-mac/polybench/syrk/decisions-uica-skl.txt
++ [trmm] sweep
+trmm: 4 innermost loops tagged
+out/novec-mac/polybench/trmm/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     4    1               4.000
+   3     1    4               5.897
+out/novec-mac/polybench/trmm/decisions-mca.txt
+loop 0: 'ithemal' could not score every U; left at -O3's choice
+loop 1: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   2     4   16               1.334
+out/novec-mac/polybench/trmm/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               4.062
+   1     -    1               5.128
+   2     4    2               3.167
+out/novec-mac/polybench/trmm/decisions-ithemal-147.txt
+loop 3: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     4    1               4.000
+out/novec-mac/polybench/trmm/decisions-uica.txt
+loop 0: 'uica-skl' could not score every U; left at -O3's choice
+loop 1: 'uica-skl' could not score every U; left at -O3's choice
+loop 3: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   2     4    1               4.000
+out/novec-mac/polybench/trmm/decisions-uica-skl.txt
++ [cholesky] sweep
+cholesky: 8 innermost loops tagged
+out/novec-mac/polybench/cholesky/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   3     5    2               1.500
+   4    10    1               1.000
+   5     4    1               4.000
+   6     8    1               4.000
+   7     1   16               5.907
+out/novec-mac/polybench/cholesky/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     4   16               1.377
+   3     5   16               1.364
+   4    10    8               1.036
+   5     4   16               1.377
+   6     8    2               1.188
+out/novec-mac/polybench/cholesky/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=16 out of 'ithemal-147' range; chose among the rest
+loop 5: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 6: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    4               5.496
+   3     -    1               4.366
+   4    10    8               1.036
+   5     4    1               1.933
+   6     -    2               1.188
+out/novec-mac/polybench/cholesky/decisions-ithemal-147.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   3     5    4               2.000
+   4    10    8               1.000
+   5     4    1               4.000
+   6     8    1               4.000
+   7     1   16               3.375
+out/novec-mac/polybench/cholesky/decisions-uica.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   3     5    4               2.000
+   4    10    8               1.000
+   5     4    1               4.000
+   6     8    1               4.000
+   7     1   16               3.375
+out/novec-mac/polybench/cholesky/decisions-uica-skl.txt
++ [durbin] sweep
+durbin: 5 innermost loops tagged
+out/novec-mac/polybench/durbin/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     8    4               1.000
+   1     8    1               4.000
+   2     4    8               1.292
+   4     1    4               5.950
+out/novec-mac/polybench/durbin/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     8   16               1.096
+   1     8    2               1.167
+   2     4   16               1.365
+out/novec-mac/polybench/durbin/decisions-ithemal.txt
+loop 0: U=16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     8    2               1.479
+   1     -    2               1.167
+   2     4    2               2.252
+out/novec-mac/polybench/durbin/decisions-ithemal-147.txt
+loop 4: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     8   16               1.062
+   1     8    1               4.000
+   2     4    8               1.784
+out/novec-mac/polybench/durbin/decisions-uica.txt
+loop 4: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     8   16               1.062
+   1     8    1               4.000
+   2     4    8               1.784
+out/novec-mac/polybench/durbin/decisions-uica-skl.txt
++ [gramschmidt] sweep
+gramschmidt: 8 innermost loops tagged
+out/novec-mac/polybench/gramschmidt/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     3    1               4.000
+   2    10    1               4.000
+   3     5    1               4.000
+   4     5    1               4.000
+   5     4    1               1.500
+   6     1    4               5.897
+   7     1    4               5.897
+out/novec-mac/polybench/gramschmidt/decisions-mca.txt
+loop 0: 'ithemal' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   2    10   16               1.350
+   3     5   16               1.347
+   4     5   16               1.356
+   5     4   16               1.375
+out/novec-mac/polybench/gramschmidt/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 5: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    1               8.297
+   2     -    1               1.804
+   3     5    1               4.762
+   4     5    1               2.794
+   5     4    2               2.082
+out/novec-mac/polybench/gramschmidt/decisions-ithemal-147.txt
+loop 6: 'uica' could not score every U; left at -O3's choice
+loop 7: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     3    2               4.000
+   2    10    1               4.000
+   3     5    1               4.000
+   4     5    1               4.000
+   5     4   16               2.263
+out/novec-mac/polybench/gramschmidt/decisions-uica.txt
+loop 0: 'uica-skl' could not score every U; left at -O3's choice
+loop 6: 'uica-skl' could not score every U; left at -O3's choice
+loop 7: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   2    10    1               4.000
+   3     5    1               4.000
+   4     5    1               4.000
+   5     4   16               2.263
+out/novec-mac/polybench/gramschmidt/decisions-uica-skl.txt
++ [lu] sweep
+lu: 8 innermost loops tagged
+out/novec-mac/polybench/lu/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   3     5    2               1.500
+   4    10    1               1.000
+   5     4    1               4.000
+   6     4    1               4.000
+   7     1    4               5.897
+out/novec-mac/polybench/lu/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     4   16               1.377
+   3     5   16               1.364
+   4    10    8               1.036
+   5     4   16               1.354
+   6     4   16               1.356
+out/novec-mac/polybench/lu/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=16 out of 'ithemal-147' range; chose among the rest
+loop 5: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 6: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    4               5.495
+   3     -    1               4.366
+   4    10    8               1.036
+   5     4    1               1.744
+   6     4    1               1.643
+out/novec-mac/polybench/lu/decisions-ithemal-147.txt
+loop 7: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   3     5    4               2.000
+   4    10    8               1.000
+   5     4    1               4.000
+   6     4    1               4.000
+out/novec-mac/polybench/lu/decisions-uica.txt
+loop 7: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   3     5    4               2.000
+   4    10    8               1.000
+   5     4    1               4.000
+   6     4    1               4.000
+out/novec-mac/polybench/lu/decisions-uica-skl.txt
++ [ludcmp] sweep
+ludcmp: 11 innermost loops tagged
+out/novec-mac/polybench/ludcmp/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   4     5    2               1.500
+   5    10    1               1.000
+   6     8    1               4.000
+   7     8    1               4.000
+   8     8    1               4.000
+   9     8    1               4.000
+  10     1   16               5.964
+out/novec-mac/polybench/ludcmp/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     4   16               1.379
+   1     4   16               1.376
+   4     5   16               1.364
+   5    10    8               1.036
+   6     8    4               1.242
+   7     8    4               0.853
+   8     8   16               0.732
+   9     8   16               0.823
+out/novec-mac/polybench/ludcmp/decisions-ithemal.txt
+loop 0: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 5: U=16 out of 'ithemal-147' range; chose among the rest
+loop 6: U=16 out of 'ithemal-147' range; chose among the rest
+loop 7: U=16 out of 'ithemal-147' range; chose among the rest
+loop 8: U=16 out of 'ithemal-147' range; chose among the rest
+loop 9: U=16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    2               5.910
+   1     4    4               5.497
+   4     -    1               4.366
+   5    10    8               1.036
+   6     8    4               1.242
+   7     8    4               0.853
+   8     8    4               0.953
+   9     8    4               0.900
+out/novec-mac/polybench/ludcmp/decisions-ithemal-147.txt
+loop 10: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    4               3.980
+   1     4    1               4.000
+   4     5    4               2.000
+   5    10    8               1.000
+   6     8    1               4.000
+   7     8    1               4.000
+   8     8    1               4.000
+   9     8    1               4.000
+out/novec-mac/polybench/ludcmp/decisions-uica.txt
+loop 10: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    4               3.980
+   1     4    1               4.000
+   4     5    4               2.000
+   5    10    8               1.000
+   6     8    1               4.000
+   7     8    1               4.000
+   8     8    1               4.000
+   9     8    1               4.000
+out/novec-mac/polybench/ludcmp/decisions-uica-skl.txt
++ [trisolv] sweep
+trisolv: 3 innermost loops tagged
+out/novec-mac/polybench/trisolv/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+   2     1   16               6.110
+out/novec-mac/polybench/trisolv/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     4   16               1.372
+   1     4   16               1.376
+out/novec-mac/polybench/trisolv/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    4               5.474
+   1     4    2               1.701
+out/novec-mac/polybench/trisolv/decisions-ithemal-147.txt
+loop 2: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+out/novec-mac/polybench/trisolv/decisions-uica.txt
+loop 2: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     4    1               4.000
+out/novec-mac/polybench/trisolv/decisions-uica-skl.txt
++ [deriche] sweep
+deriche: 8 innermost loops tagged
+out/novec-mac/polybench/deriche/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     6    1               3.000
+   1     5    4               8.000
+   2     6    2               8.000
+   3     8    4               1.000
+   4     4    4               8.000
+   5     4    2               8.000
+   6     8    4               1.000
+   7     1    4               6.748
+out/novec-mac/polybench/deriche/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     6   16               1.379
+   1     5   16               1.371
+   2     6   16               1.378
+   3     8   16               1.375
+   4     4   16               1.363
+   5     4   16               1.384
+   6     8   16               1.373
+out/novec-mac/polybench/deriche/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 5: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 6: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    4               4.298
+   1     -    4               3.448
+   2     -    4               2.302
+   3     -    4               2.880
+   4     -    1               3.622
+   5     -    2               2.699
+   6     -    4               4.343
+out/novec-mac/polybench/deriche/decisions-ithemal-147.txt
+loop 7: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     6    1               3.000
+   1     5    1               8.000
+   2     6    2               8.000
+   3     8    4               1.500
+   4     4    1               8.000
+   5     4    2               8.000
+   6     8    4               1.500
+out/novec-mac/polybench/deriche/decisions-uica.txt
+loop 7: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     6    1               3.000
+   1     5    1               8.000
+   2     6    2               8.000
+   3     8    4               1.500
+   4     4    1               8.000
+   5     4    2               8.000
+   6     8    4               1.500
+out/novec-mac/polybench/deriche/decisions-uica-skl.txt
++ [floyd-warshall] sweep
+floyd-warshall: 3 innermost loops tagged
+out/novec-mac/polybench/floyd-warshall/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     1    4              10.875
+   1     5    2               1.500
+   2     1    4               5.893
+out/novec-mac/polybench/floyd-warshall/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   1     5   16               1.387
+out/novec-mac/polybench/floyd-warshall/decisions-ithemal.txt
+loop 0: U=1,2,4,8,16 out of 'ithemal-147' range; left at -O3's choice
+loop 1: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   1     5    4               2.585
+out/novec-mac/polybench/floyd-warshall/decisions-ithemal-147.txt
+loop 2: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     5    1               2.070
+out/novec-mac/polybench/floyd-warshall/decisions-uica.txt
+loop 2: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     5    1               2.070
+out/novec-mac/polybench/floyd-warshall/decisions-uica-skl.txt
++ [nussinov] sweep
+nussinov: 4 innermost loops tagged
+out/novec-mac/polybench/nussinov/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    4               0.250
+   2     4    4               1.250
+   3     1   16               9.284
+out/novec-mac/polybench/nussinov/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    4               0.377
+   2     4   16               1.370
+out/novec-mac/polybench/nussinov/decisions-ithemal.txt
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    4               0.377
+   2     4    4               2.231
+out/novec-mac/polybench/nussinov/decisions-ithemal-147.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    4               0.405
+   2     4    8               1.494
+out/novec-mac/polybench/nussinov/decisions-uica.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    4               0.405
+   2     4    8               1.494
+out/novec-mac/polybench/nussinov/decisions-uica-skl.txt
++ [adi] sweep
+adi: 6 innermost loops tagged
+out/novec-mac/polybench/adi/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     8    1               4.000
+   1     2    1               8.000
+   2     2   16               1.062
+   3     2    1               8.000
+   4     2    1               4.000
+   5     1    8               6.130
+out/novec-mac/polybench/adi/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     8   16               1.377
+   1     2   16               1.373
+   2     2   16               1.374
+   3     2   16               1.374
+   4     2   16               1.371
+out/novec-mac/polybench/adi/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=2,4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    4               5.436
+   1     2    2              10.966
+   2     2    1               4.160
+   3     -    1              19.421
+   4     2    2               4.093
+out/novec-mac/polybench/adi/decisions-ithemal-147.txt
+loop 5: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     8    1               4.000
+   1     2    4               6.800
+   2     2   16               1.484
+   3     2    4               6.800
+   4     2    1               4.000
+out/novec-mac/polybench/adi/decisions-uica.txt
+loop 5: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     8    1               4.000
+   1     2    4               6.800
+   2     2   16               1.484
+   3     2    4               6.800
+   4     2    1               4.000
+out/novec-mac/polybench/adi/decisions-uica-skl.txt
++ [fdtd-2d] sweep
+fdtd-2d: 9 innermost loops tagged
+out/novec-mac/polybench/fdtd-2d/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    2               1.000
+   1     2    1               8.000
+   2    16    1               1.000
+   3     6    2               1.500
+   4     4    4               1.500
+   5     4    1               2.500
+   6     1    4               6.167
+   7     1    4               6.167
+   8     1    8               6.154
+out/novec-mac/polybench/fdtd-2d/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0    10   16               1.023
+   2    16    2               1.020
+   3     6   16               1.363
+   4     4   16               1.361
+   5     4   16               1.381
+out/novec-mac/polybench/fdtd-2d/decisions-ithemal.txt
+loop 0: U=16 out of 'ithemal-147' range; chose among the rest
+loop 3: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 4: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 5: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    4               1.373
+   2    16    2               1.020
+   3     -    2               5.154
+   4     4    1               4.661
+   5     -    1               4.284
+out/novec-mac/polybench/fdtd-2d/decisions-ithemal-147.txt
+loop 6: 'uica' could not score every U; left at -O3's choice
+loop 7: 'uica' could not score every U; left at -O3's choice
+loop 8: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    4               1.062
+   1     2    1               8.000
+   2    16    2               1.000
+   3     6    8               2.000
+   4     4    2               2.000
+   5     4    8               2.953
+out/novec-mac/polybench/fdtd-2d/decisions-uica.txt
+loop 6: 'uica-skl' could not score every U; left at -O3's choice
+loop 7: 'uica-skl' could not score every U; left at -O3's choice
+loop 8: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0    10    4               1.062
+   2    16    2               1.000
+   3     6    8               2.000
+   4     4    2               2.000
+   5     4    8               2.953
+out/novec-mac/polybench/fdtd-2d/decisions-uica-skl.txt
++ [heat-3d] sweep
+heat-3d: 4 innermost loops tagged
+out/novec-mac/polybench/heat-3d/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     2    1               5.000
+   2     2    1               5.000
+   3     1    4               6.375
+out/novec-mac/polybench/heat-3d/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     5   16               1.385
+   1     2   16               1.384
+   2     2   16               1.384
+out/novec-mac/polybench/heat-3d/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=2,4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=2,4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     -    4               3.780
+   1     -    1               6.891
+   2     -    1               6.807
+out/novec-mac/polybench/heat-3d/decisions-ithemal-147.txt
+loop 3: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     2    2               6.595
+   2     2    2               6.595
+out/novec-mac/polybench/heat-3d/decisions-uica.txt
+loop 3: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     2    2               6.595
+   2     2    2               6.595
+out/novec-mac/polybench/heat-3d/decisions-uica-skl.txt
++ [jacobi-1d] sweep
+jacobi-1d: 4 innermost loops tagged
+out/novec-mac/polybench/jacobi-1d/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     3    4               1.502
+   2     3    4               1.502
+   3     1   16               6.110
+out/novec-mac/polybench/jacobi-1d/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   1     3   16               1.364
+   2     3   16               1.368
+out/novec-mac/polybench/jacobi-1d/decisions-ithemal.txt
+loop 1: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   1     3    4               4.185
+   2     3    4               5.431
+out/novec-mac/polybench/jacobi-1d/decisions-ithemal-147.txt
+loop 3: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     3    8               2.019
+   2     3   16               2.000
+out/novec-mac/polybench/jacobi-1d/decisions-uica.txt
+loop 3: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     3    8               2.019
+   2     3   16               2.000
+out/novec-mac/polybench/jacobi-1d/decisions-uica-skl.txt
++ [jacobi-2d] sweep
+jacobi-2d: 4 innermost loops tagged
+out/novec-mac/polybench/jacobi-2d/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     2    1               2.504
+   2     2    1               2.504
+   3     1    4               5.897
+out/novec-mac/polybench/jacobi-2d/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   1     2   16               1.370
+   2     2   16               1.370
+out/novec-mac/polybench/jacobi-2d/decisions-ithemal.txt
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop 2: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   1     2    1               6.120
+   2     2    1               6.120
+out/novec-mac/polybench/jacobi-2d/decisions-ithemal-147.txt
+loop 3: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     4    1               4.000
+   1     2   16               2.969
+   2     2   16               2.969
+out/novec-mac/polybench/jacobi-2d/decisions-uica.txt
+loop 3: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   1     2   16               2.969
+   2     2   16               2.969
+out/novec-mac/polybench/jacobi-2d/decisions-uica-skl.txt
++ [seidel-2d] sweep
+seidel-2d: 3 innermost loops tagged
+out/novec-mac/polybench/seidel-2d/predictions.csv
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     3    1              38.000
+   2     1    4               6.375
+out/novec-mac/polybench/seidel-2d/decisions-mca.txt
+loop  O3 U   U*  pred cyc/orig iter
+   0     5   16               1.370
+   1     3   16               1.384
+out/novec-mac/polybench/seidel-2d/decisions-ithemal.txt
+loop 0: U=8,16 out of 'ithemal-147' range; chose among the rest
+loop 1: U=4,8,16 out of 'ithemal-147' range; chose among the rest
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    4               5.479
+   1     -    2              10.861
+out/novec-mac/polybench/seidel-2d/decisions-ithemal-147.txt
+loop 2: 'uica' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     3    1              37.000
+out/novec-mac/polybench/seidel-2d/decisions-uica.txt
+loop 2: 'uica-skl' could not score every U; left at -O3's choice
+loop  O3 U   U*  pred cyc/orig iter
+   0     5    1               4.000
+   1     3    1              37.000
+out/novec-mac/polybench/seidel-2d/decisions-uica-skl.txt
+DONE

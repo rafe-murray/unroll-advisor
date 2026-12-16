@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,56822,558523fc958ba99e897df06cce5632ec6187411fa65e99a0fc84068483409339,
+U1,,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/decisions/U1.txt,oracle/bin/U1,56390,290f27263a59c5115bbaeb751983afd5d3e7776f7a8547ebadf8f56349f8278d,
+U2,,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/decisions/U2.txt,oracle/bin/U2,56486,aa9990084771ef23961ef289f242b417fc0340dc808652db115dad565e281e05,
+U4,,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/decisions/U4.txt,oracle/bin/U4,56774,1f08c2462e82dcb452ae88dc55107aa380ed6a5ec36d4c70857f9a54a4b33ecd,
+U8,,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/decisions/U8.txt,oracle/bin/U8,57494,a2a21cabb9187e3966723838f32a6e32c154ed5288cd21387c943e69eac65ce0,
+U16,,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/decisions/U16.txt,oracle/bin/U16,58790,4bb08995e1fd649a21a1f04550370f3b9939119de1e660d08e12993ade1cf2f2,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,48710,ca895e3b0500423ae542e90917cb3c747dc534e568f5300e0a3194ef9cc325fd,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,87894,23f05c5cedc17e493a7348fa73b976a3f2a552c989c969f6c1eb3cc0fadf334c,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/decisions-mca.txt,oracle/bin/decisions-mca,30310,c703fe23f965affe1642628253bf3a0e4ff0a10abd85e5301a1485f4a7305f9a,
+decisions-oracle,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,57398,5f1b3ae9b7437e0744133874c76c97d8d57e646f20072c5caf0d326b8f449ffc,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,29270,684d8d9eb21dc61a529b8b66a83916302768bf2d155e61975aa1cfac0aa6bf24,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/decisions-uica.txt,oracle/bin/decisions-uica,28774,86139f0e350ada9e64cc7c71c5b72b1c1537b0307facd200df7566f72cb2b152,

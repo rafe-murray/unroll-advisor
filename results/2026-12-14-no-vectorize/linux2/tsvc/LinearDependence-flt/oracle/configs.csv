@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,61110,10de82e2fa36ddfeeff4934a7e362dfb32c791b3e0fec921e17acc1b74bd3e9c,
+U1,,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/decisions/U1.txt,oracle/bin/U1,59478,78edfb0bf778caa07983e57bdbf219b3b7690e1a99261a73cf3e013cbde4af8d,
+U2,,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/decisions/U2.txt,oracle/bin/U2,59782,ec1c9715a846846f4b9f0a0fdfa2b78c03f39c87a37a2fd05f170931669a6086,
+U4,,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/decisions/U4.txt,oracle/bin/U4,60406,0b856cbec2b2c93051755ea7646440269fe875e0e3ee9d6488c36b043ec69ecc,
+U8,,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/decisions/U8.txt,oracle/bin/U8,62022,2341300b9f83c05739399a64fd7026d571c49d27360bbbff38f6f9ebed0213b4,
+U16,,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/decisions/U16.txt,oracle/bin/U16,65350,713839a3197b1224d852631d9fd069b19009b182e95973ff443194da8383fd3d,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,56262,cea2fafcbe3b181dc17c9746a60aceb72766f4736990ef7d1f7863d46a1e4a63,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,94422,9f641edc2c102183cd582296850b874f7b57e033fc5369a40d44aacb2501ba2c,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/decisions-mca.txt,oracle/bin/decisions-mca,35750,66159f073b1757db29033a6e6214214038b87e8dae71180be9056b0b1a175f30,
+decisions-oracle,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,62054,7f57f1501460aa51437e007c39ac9c5ff222d0437b7c4c19d1bc064c286f56a3,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,37366,9ba0f55c45bfe09c7875933fe74898a1adddad3e71aab0846f7ec30cff41e248,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/decisions-uica.txt,oracle/bin/decisions-uica,36150,37ff4f77913d154a533bfea835ca98642ca606b8f175026b9801f4937ad6f1d9,

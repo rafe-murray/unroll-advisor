@@ -1,0 +1,83 @@
+[
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 36
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 39
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_fdtd_2d",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 104
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_fdtd_2d",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 107
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_fdtd_2d",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 110
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_fdtd_2d",
+    "id": 5,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 113
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 6,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 62
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 7,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 71
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 8,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/fdtd-2d/fdtd-2d.c",
+      "line": 79
+    }
+  }
+]

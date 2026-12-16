@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,58342,e01dabce4c0f2e8cb8ce26204816ffe73b5ac16f55fdd52034e7573a9469db40,
+U1,,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/decisions/U1.txt,oracle/bin/U1,56918,3d8e47fbbd9783958ca845c07a4e1d8421fe5d099f3d3260f603464810cb802f,
+U2,,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/decisions/U2.txt,oracle/bin/U2,57158,a434ba165888f7bfb1d3e7b7f6ecaeb6dd956129562aed83aff7f777f387a0dc,
+U4,,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/decisions/U4.txt,oracle/bin/U4,57478,ebd3bd1a3f54002ec415ecddd742842289e85f8b9203dd9e00178fddddabaea9,
+U8,,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/decisions/U8.txt,oracle/bin/U8,58150,f3f4c6893297b52b1396fdeb0b598a0a66242afd337819e46be0fc55c59bf217,
+U16,,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/decisions/U16.txt,oracle/bin/U16,59558,3ab2774adba83a6a94f02a7bb2c3e5df6cbad75d06324260cc3d6457750f7b7e,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,49798,302c628a1d103be64f48c2a7a28c511901af5701791c514e975f5fc3b58818f7,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,88710,d10a193c92e87bc033a9b1761eba2f1e248ed6add7b34940b2ac2baed8e804d3,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/decisions-mca.txt,oracle/bin/decisions-mca,31366,ab86de8a4ede1faf09faf68093dec14e9ac8d425e2f1c28f696f98018273fa26,
+decisions-oracle,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,59318,2bd2cdbd9f8ab68482f9ed8d997f699fee00c4c3c9e62ce03848c21df24ddb2b,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,30406,1235d5c6cfb47d7aab082455edb0c98f179fc16285d56a25b5bf3defafdd02c3,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/decisions-uica.txt,oracle/bin/decisions-uica,30070,3793946d8ae145a8df4e982b8ce6457e04f06af848b1deafa90d4ddd0fcc4121,

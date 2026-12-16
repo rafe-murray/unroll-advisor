@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,57510,bb1546b6d69561f3344817dd65488d4e5459e93a62c5317a5b7beac311753e93,
+U1,,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/decisions/U1.txt,oracle/bin/U1,56790,926a9756f18fee3587e30d9f9e2c5223c37cc0492d543498880cfb39783a4210,
+U2,,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/decisions/U2.txt,oracle/bin/U2,57110,6c9325b971630210de8d8fa1b9255918110ea8b31dbc21312ab9b453f45b893a,
+U4,,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/decisions/U4.txt,oracle/bin/U4,57926,05afd72f9ceb7b33c429b5fa37927a5b9e9168faee989ea817a443f3ef3abe23,
+U8,,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/decisions/U8.txt,oracle/bin/U8,59430,b92cf8b24f42e1dc2ec58446bf73e2df33c64f4f50dde8ea64c9c47e60a95908,
+U16,,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/decisions/U16.txt,oracle/bin/U16,62534,2b469d586d6a8b8daa908e29ec1acdb13b1383438f1f9e5b95901997ae67218a,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,53270,deb143172d31ee7a9cac4bc28eb5e1f318792464e04c632e630cb965ece06d1c,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,92278,250aa43a34def26cb2a076a7704f5b8e5d934b90b84067dc4e82c80f649e32dd,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/decisions-mca.txt,oracle/bin/decisions-mca,33702,211234efae028e52a12b9b05a87312b0ee9866d76bba20de3ba1f7c1b411198d,
+decisions-oracle,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,57542,b992b8ac1b92b12cef81f9ec8e44c83956efc251f4a07f9d585dad94cbcbd4d7,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,35878,7371dc95afd8d960c647a5d68e9cae24b606c1b6d5bdbee4be42cb55081ef98c,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/decisions-uica.txt,oracle/bin/decisions-uica,34886,55332c146728eeacd108e39e30edf5bf091262d501758ebe57970b01c8adeac7,

@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,1544,1269faba85bf45834cce04e34a7f2233a1d87abf02f2813a568cb539514e127b,
+nounroll,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1352,d2518d931d6215736597366e0fe33521fab3e84a23383ffd687d062c76781ad1,
+L1-U1,1,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/oracle/decisions/L1-U1.txt,oracle/bin/L1-U1,1464,76339e3bb8df54153f62031214e08c1f13eee493fd9f95faf83c2646e0fd35e6,
+L1-U2,1,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,1464,0125f1d5676ccea3ed9ba5be6ca1d60f7171c0da8844243ec88c1cfaa7297ab8,
+L1-U4,1,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/oracle/decisions/L1-U4.txt,,1544,1269faba85bf45834cce04e34a7f2233a1d87abf02f2813a568cb539514e127b,O3
+L1-U8,1,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,1640,de8c0fa1012603cadd1ef6bea5cce175f4db759cd34ce05d6c73332b46781b12,
+L1-U16,1,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,1800,bcbd45f292091a2e44fcc26304bb5c0c475e3f7c6c040f4a7b70a793c3610e3a,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,1464,c640c2fac95c20b31317955194bf30c538e9a7968d45ccd86b24583610d4331b,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/decisions-ithemal.txt,oracle/bin/decisions-ithemal,2024,72829fea0f15dd64508639f6516bf15bdaee6773f9a901222beb8a90c8816050,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/decisions-mca.txt,oracle/bin/decisions-mca,1448,e497b59907d669a369b61528b560e9bc74fce9592ed50495181060250029df41,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/decisions-uica-skl.txt,,1352,d2518d931d6215736597366e0fe33521fab3e84a23383ffd687d062c76781ad1,nounroll
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/trisolv/decisions-uica.txt,,1352,d2518d931d6215736597366e0fe33521fab3e84a23383ffd687d062c76781ad1,nounroll
