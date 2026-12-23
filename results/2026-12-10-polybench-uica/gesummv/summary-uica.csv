@@ -1,0 +1,9 @@
+config,loop,U,combo,same_as,n,median_s,ratio_to_O3,ci_lo,ci_hi,text_bytes
+O3,,,,,30,0.004831,1.0000,0.9902,1.0097,1992
+nounroll,,,,,0,,,,,1736
+decisions-mca,,,,,30,0.004837,1.0012,0.9930,1.0228,1800
+decisions-oracle,,,,O3,30,0.004831,1.0000,0.9902,1.0099,1992
+decisions-uica,,,,,30,0.004873,1.0087,0.9974,1.0183,1928
+decisions-uica-skl,,,,decisions-uica,30,0.004873,1.0087,0.9979,1.0202,1928
+decisions-ithemal,,,,,30,0.004853,1.0045,0.9882,1.0257,2680
+decisions-ithemal-147,,,,O3,30,0.004831,1.0000,0.9910,1.0095,1992

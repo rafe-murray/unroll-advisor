@@ -1,0 +1,9 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,3464,157c1eb432521f1172873f0b16a0cb0ec2d596acb6687000a80d039003dc6d66,
+nounroll,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/oracle/decisions/nounroll.txt,oracle/bin/nounroll,3016,c8a1ef748882fd0ba85ac242aa7c7c08edd48b410910b239896466a2a410e555,
+decisions-mca,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/decisions-mca.txt,oracle/bin/decisions-mca,4344,36583a973e87279837dfcaeb94a79f2c94f2ff0e95ae772008f034f91fb643ee,
+decisions-oracle,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/decisions-oracle.txt,,3464,157c1eb432521f1172873f0b16a0cb0ec2d596acb6687000a80d039003dc6d66,O3
+decisions-uica,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/decisions-uica.txt,oracle/bin/decisions-uica,4040,a183a9afaccecb5bdc496063fcabc6ad91bf2450e95b0c8278b11878094976d0,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,3880,c50178921a03f40a614737a3aa9dc7ed4b05a3978082a9e276f1c9f953aad25a,
+decisions-ithemal,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/decisions-ithemal.txt,oracle/bin/decisions-ithemal,4488,79c75e159f4d2eef23b436123f894b1d46f9a71288652cc241b99df562dd11ab,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/cholesky/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,3080,381a35cceb7c9efa4f7c6bf80ef9e0afc05734420c804a144b7aa8fb691dbc10,

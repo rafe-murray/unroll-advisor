@@ -1,0 +1,47 @@
+[
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/syr2k/syr2k.c",
+      "line": 38
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/syr2k/syr2k.c",
+      "line": 43
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_syr2k",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/syr2k/syr2k.c",
+      "line": 89
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_syr2k",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/syr2k/syr2k.c",
+      "line": 92
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/blas/syr2k/syr2k.c",
+      "line": 60
+    }
+  }
+]

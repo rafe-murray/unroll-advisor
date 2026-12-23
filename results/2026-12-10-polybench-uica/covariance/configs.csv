@@ -1,0 +1,9 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,2216,be233eda043db491965fb231be2e28adef4086f5df38b2dd578d911172860470,
+nounroll,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/oracle/decisions/nounroll.txt,oracle/bin/nounroll,2184,ae11e3fba662d353a04c6da5178170cb6cc84840437292d736d0e7df23400332,
+decisions-mca,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/decisions-mca.txt,oracle/bin/decisions-mca,2456,17b062a102b4e1c956d44c91d915bf21a179ec561c8c2579c2293b650deae6cd,
+decisions-oracle,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/decisions-oracle.txt,,2216,be233eda043db491965fb231be2e28adef4086f5df38b2dd578d911172860470,O3
+decisions-uica,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/decisions-uica.txt,,2184,ae11e3fba662d353a04c6da5178170cb6cc84840437292d736d0e7df23400332,nounroll
+decisions-uica-skl,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/decisions-uica-skl.txt,,2184,ae11e3fba662d353a04c6da5178170cb6cc84840437292d736d0e7df23400332,nounroll
+decisions-ithemal,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/decisions-ithemal.txt,oracle/bin/decisions-ithemal,4232,3a4a708be3299dae5f2f68017c8cb3fb27f47772b689ef211b2584fc27c14f5e,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/covariance/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,2040,def1093675022330537b2feef909eca66149090592c7e2babb9d38f4a27152cb,

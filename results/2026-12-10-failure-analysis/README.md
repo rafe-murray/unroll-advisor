@@ -23,8 +23,8 @@ committed. Nothing new was timed.
     (`../2026-12-03-polybench-combos-104c9c3`, 13 kernels).
   - `kernel_level`: the whole `decisions-<model>` executable
     (`../2026-11-30-polybench-9c0cc32`, `../2026-12-03-polybench-ithemal`,
-    `../2026-12-03-polybench-combos-104c9c3` and `../2026-12-03-lambda` at
-    λ = 0).
+    `../2026-12-03-polybench-combos-104c9c3`, `../2026-12-03-lambda` at
+    λ = 0 and `../2026-12-10-polybench-uica`).
 - **Loss.** U* differs from `-O3`'s own factor (`applied_U` of the `O3`
   variant) and the config's median ratio is above 1. The loss is *significant*
   when the whole CI is above 1; otherwise there is no measurable difference.
@@ -117,9 +117,16 @@ Why each noise loss is noise:
 - **Only three loops ever lose significantly**: gemm loops 3 and 4 at U=1
   and mvt loop 1 at U=1 (mca, ithemal-147, uica, uica-skl), plus gemm loop 4
   at U=16 (ithemal). The 144 losses cover 43 distinct loops.
-- **No kernel ever loses significantly as a whole.** For no loss is any
-  timing of that model's whole decisions executable significantly slower
-  than `-O3`.
+- **Four whole executables lose significantly, all in one session, and
+  each on a loop whose class is not noise.** In the 30-round uiCA session
+  (`../2026-12-10-polybench-uica`), `decisions-mca` and `decisions-uica` are
+  slower than `-O3` on syr2k (1.103 [1.048, 1.191] and 1.089 [1.001, 1.164]),
+  where loop 3 at U=16 is memory-bound, and `decisions-ithemal` and
+  `decisions-ithemal-147` on ludcmp (1.052 [1.001, 1.099] and 1.078
+  [1.034, 1.142]), where loop 6 at U=4 is a model error. No earlier session
+  has any of these significant. (`decisions-mca` on doitgen, 1.009
+  [1.002, 1.029] in the same session, has no losing loop.) For no loss classed as noise is any timing of
+  the whole decisions executable significantly slower than `-O3`.
 - **Multi-block never decides a loss on its own.** No losing loop has control
   flow in its machine body: floyd-warshall's and nussinov's conditionals are
   if-converted to `vpminsd` and `cmov`. nussinov's U ≥ 4 bodies do branch
@@ -284,10 +291,10 @@ of 0.672, and the measurement is 1.219 [0.879, 1.363].
   23.1.6), while the timed executables come from the linux2 sweep
   (LLVM 23.1.4). The loop IDs match, but the bodies are not guaranteed to be
   byte-identical.
-- **Pending uiCA timing.** The uiCA decisions are being re-timed at 30
-  rounds. Re-running `classify.py` picks up any new `decisions-uica*` rows in
-  `results/*/<kernel>/summary*.csv` as `kernel_level` evidence. The
-  per-loop classes only change if a new single-loop oracle is added.
+- **New sessions.** `classify.py` picks up any `decisions-*` rows in
+  `results/*/<kernel>/summary*.csv` as `kernel_level` evidence; the 30-round
+  uiCA session was added this way and changed no class. The per-loop classes
+  only change if a new single-loop oracle is added.
 
 ## Reproducing
 

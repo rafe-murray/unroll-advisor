@@ -1,0 +1,9 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,4680,ea8f51169a6d541ddecb7dc593508a68d170db3b88159cfdb3edc3b685883a4d,
+nounroll,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/oracle/decisions/nounroll.txt,oracle/bin/nounroll,4120,7c386b9f3aea4a66d5a05180b5269b76e1067db19a7de48c419ed43825bff38f,
+decisions-mca,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/decisions-mca.txt,oracle/bin/decisions-mca,4648,512fbd77740818116da6d0027ca3976558da48b83ae9331cb38ea1c6b4b467b1,
+decisions-oracle,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/decisions-oracle.txt,,4680,ea8f51169a6d541ddecb7dc593508a68d170db3b88159cfdb3edc3b685883a4d,O3
+decisions-uica,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/decisions-uica.txt,oracle/bin/decisions-uica,4280,7d07104d78f69405f448969cffc3f6d23e50d20880326605f8020f2e3c6be2ac,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/decisions-uica-skl.txt,,4120,7c386b9f3aea4a66d5a05180b5269b76e1067db19a7de48c419ed43825bff38f,nounroll
+decisions-ithemal,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/decisions-ithemal.txt,oracle/bin/decisions-ithemal,5752,dc63ea9dab91b79f2a60c5b066eb499042e32d50559aef246b981199701a6c5f,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/ludcmp/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,4296,5513dbbd07e9d1a5f8a2e938484288c5993f1f06710942255819a78bb9213445,

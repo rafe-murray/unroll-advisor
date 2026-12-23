@@ -1,0 +1,47 @@
+[
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/covariance/covariance.c",
+      "line": 35
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_covariance",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/covariance/covariance.c",
+      "line": 76
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_covariance",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/covariance/covariance.c",
+      "line": 82
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_covariance",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/covariance/covariance.c",
+      "line": 89
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/datamining/covariance/covariance.c",
+      "line": 52
+    }
+  }
+]

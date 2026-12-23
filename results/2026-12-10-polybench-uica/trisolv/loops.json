@@ -1,0 +1,29 @@
+[
+  {
+    "blocks": 3,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/trisolv/trisolv.c",
+      "line": 37
+    }
+  },
+  {
+    "blocks": 3,
+    "function": "kernel_trisolv",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/trisolv/trisolv.c",
+      "line": 77
+    }
+  },
+  {
+    "blocks": 5,
+    "function": "print_array",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/solvers/trisolv/trisolv.c",
+      "line": 54
+    }
+  }
+]

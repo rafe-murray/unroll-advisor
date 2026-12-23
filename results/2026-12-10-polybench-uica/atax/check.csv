@@ -1,0 +1,7 @@
+config,ok,returncode
+O3,True,0
+nounroll,True,0
+decisions-mca,True,0
+decisions-uica,True,0
+decisions-uica-skl,True,0
+decisions-ithemal,True,0

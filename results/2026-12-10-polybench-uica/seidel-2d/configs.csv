@@ -1,0 +1,9 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,1736,6deb204bcc603fee804c84e866ede3197af1917b7950698eb6bcd0a3a6447395,
+nounroll,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1448,2060350c4af810b32aebe55078d8533e6a31530aa0a3cab41d4135f8f9ad9a47,
+decisions-mca,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/decisions-mca.txt,oracle/bin/decisions-mca,1720,ddfee0223fa96ec6e6b0529c32922abc7f6db3f87c50b652ab74a76bb52e7438,
+decisions-oracle,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/decisions-oracle.txt,,1736,6deb204bcc603fee804c84e866ede3197af1917b7950698eb6bcd0a3a6447395,O3
+decisions-uica,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/decisions-uica.txt,,1448,2060350c4af810b32aebe55078d8533e6a31530aa0a3cab41d4135f8f9ad9a47,nounroll
+decisions-uica-skl,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,1624,35237866c0835d3bbc5c80d992c129bf4c88df775fa598a65aea3c2d4be0b80b,
+decisions-ithemal,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/decisions-ithemal.txt,oracle/bin/decisions-ithemal,2696,c3bfa10d9df36f76311c7f5f878b8c239830135c7186efd2983951c83a684941,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-uica-suite/advisor/out/seidel-2d/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,1496,5e1bb1377c9904b7b78e7e5d778ed3a078aba41d20b4a146ca5d63d844488548,
