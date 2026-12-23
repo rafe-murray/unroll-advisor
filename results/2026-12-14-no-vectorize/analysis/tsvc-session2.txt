@@ -1,0 +1,10 @@
+36 programs, 300 timed tests
+                config  tests gm  faster*  slower*  programs gm  faster*  slower*  .text gm  captured
+      decisions-oracle    0.9698       85        6       0.9800        4        0     1.016      nan%
+         decisions-mca    1.0344       39      117       1.0433        2       14     0.565     -114%
+        decisions-uica    1.0032       60       80       1.0157        3        7     0.564      -11%
+    decisions-uica-skl    1.0045       51       75       1.0165        2        7     0.576      -15%
+     decisions-ithemal    0.9905       58       62       0.9981        4        2     1.571       32%
+ decisions-ithemal-147    1.0524       19      128       1.0526        0       14     0.892     -173%
+
+oracle's 102 tests: session-1 best geomean 0.9046, re-timed in session 2 0.9087; still significant in session 2: 84; re-timed slower than -O3: 2

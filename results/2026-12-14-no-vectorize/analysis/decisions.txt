@@ -1,0 +1,18 @@
+
+polybench: 30 benchmarks, 73 kernel loops, 350 kernel bodies
+  -O3's own factor (no vectorization): U2:12 U3:3 U4:15 U5:15 U6:6 U7:1 U8:15 U10:2 U16:1
+  model         decided  U* (no vectorization)                    | decided  U* (vectorized)                         | bodies scored
+  mca             70    U1:48 U2:10 U4:10 U8:1 U16:1             |    70    U1:58 U2:3 U4:5 U16:4                    | 350
+  uica            70    U1:40 U2:12 U4:7 U8:6 U16:5              |    70    U1:58 U2:6 U4:3 U8:1 U16:2               | 350
+  uica-skl        70    U1:40 U2:12 U4:7 U8:6 U16:5              |    66    U1:58 U2:3 U4:3 U8:1 U16:1               | 350
+  ithemal         70    U2:7 U4:2 U16:61                         |    66    U2:1 U4:2 U8:1 U16:62                    | 350
+  ithemal-147     70    U1:30 U2:25 U4:15                        |    64    U1:38 U2:18 U4:8                         | 204
+
+tsvc: 36 benchmarks, 324 kernel loops, 1596 kernel bodies
+  -O3's own factor (no vectorization): U1:14 U2:40 U3:14 U4:74 U5:60 U8:74 U10:18 U11:2 U16:16 U20:2 U?:6
+  model         decided  U* (no vectorization)                    | decided  U* (vectorized)                         | bodies scored
+  mca            322    U1:149 U2:69 U4:64 U8:8 U16:32           |   322    U1:223 U2:41 U4:16 U8:14 U16:28          | 1596
+  uica           306    U1:93 U2:30 U4:32 U8:27 U16:124          |   304    U1:135 U2:37 U4:31 U8:29 U16:72          | 1516
+  uica-skl       296    U1:88 U2:29 U4:31 U8:27 U16:121          |   224    U1:118 U2:24 U4:14 U8:18 U16:50          | 1466
+  ithemal        308    U1:4 U2:3 U4:8 U8:6 U16:287              |   236    U1:3 U4:8 U8:10 U16:215                  | 1526
+  ithemal-147    304    U1:128 U2:79 U4:56 U8:29 U16:12          |   232    U1:120 U2:45 U4:34 U8:21 U16:12          | 839

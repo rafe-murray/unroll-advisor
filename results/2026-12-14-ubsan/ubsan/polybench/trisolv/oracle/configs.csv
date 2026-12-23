@@ -1,0 +1,14 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,184274,c518234a3aa718904a1a3577930801fef1002d3e5d25712aeb6c1d5e263ef328,
+nounroll,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/oracle/decisions/nounroll.txt,oracle/bin/nounroll,183986,ce7b761c56657f9e316725944bc65997cf4f90a59c3fb07041abe3b8bdf4428c,
+L1-U1,1,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/oracle/decisions/L1-U1.txt,,184274,c518234a3aa718904a1a3577930801fef1002d3e5d25712aeb6c1d5e263ef328,O3
+L1-U2,1,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,184338,96a466c4afb00ce301e92267a2446565a11609c53184d0fd67ce35f8f34178fe,
+L1-U4,1,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,184482,88675ff8de0cd65ae3ddb1bfb991bdbaa97a54399f94f7d71ba2aaed08cfbc08,
+L1-U8,1,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,184770,e6451f476663d5dd711aea84f56745066890ba422189b0eb7da1f7b0cf06a348,
+L1-U16,1,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,185250,8fcb49ff82a437971965562368ee10c47bb5138fa95df2a101d90ca81bc5287b,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/decisions-mca.txt,oracle/bin/decisions-mca,184146,349ecadbf0702cd408e14088023f21a503a0aa801694ed7bd06b7dcebdf4da05,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/decisions-oracle.txt,,184274,c518234a3aa718904a1a3577930801fef1002d3e5d25712aeb6c1d5e263ef328,O3
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/decisions-uica.txt,,183986,ce7b761c56657f9e316725944bc65997cf4f90a59c3fb07041abe3b8bdf4428c,nounroll
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/decisions-uica-skl.txt,,184274,c518234a3aa718904a1a3577930801fef1002d3e5d25712aeb6c1d5e263ef328,O3
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/decisions-ithemal.txt,,185250,8fcb49ff82a437971965562368ee10c47bb5138fa95df2a101d90ca81bc5287b,L1-U16
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/polybench/trisolv/decisions-ithemal-147.txt,,184338,96a466c4afb00ce301e92267a2446565a11609c53184d0fd67ce35f8f34178fe,L1-U2

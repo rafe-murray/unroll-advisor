@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,56934,732f3fa04ae32526c5f0a3f2a6def097b70e22c09059256593caa71fd3babf71,
+U1,,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/decisions/U1.txt,oracle/bin/U1,56486,3a398f1fb4ecfe99d8a68e3a72f776a2774e2a7257fc4cc3cc70fc0c7c94aff8,
+U2,,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/decisions/U2.txt,oracle/bin/U2,56614,50b8992a60dbf2f2f292cc5f0bbc73212ddc7427835613c170c2661d35c6d908,
+U4,,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/decisions/U4.txt,oracle/bin/U4,56886,c1fafeea9f56f877c12dbcc1d90b7323f1e2451461e7d79760d1d9c080abacc7,
+U8,,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/decisions/U8.txt,oracle/bin/U8,57670,b3f7b79fdb6ecd1f9f13ec2ecfd714943b428337271f185819af9022a04da795,
+U16,,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/decisions/U16.txt,oracle/bin/U16,59510,73e2518fe038295d9f8566b0dd68b4af722665f2d7d6436aca4aa08e326c02af,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,52982,a963e0276f04b0988e4b7f549baebaf1a363d6cf234fa2ae0d880009df65a55b,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,89222,e7b893746b7c84f75eeccee513365edc8a37dda863ca1ad0975d1a6b95fea18c,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-mca.txt,oracle/bin/decisions-mca,32406,f62345796e39ecc86b8fc5e75031d4b7fcbafb2bfc6e1fc8f6c6ce3596730147,
+decisions-oracle,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,57798,915a489ff7ebfd0f0db6741bace7415ce2c0a6e2119c8236dca2f0dae866f29a,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,33958,016c39817359353b723636c1d18646be4e41b36acbb9e3bd33a25fa6f4859911,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-uica.txt,oracle/bin/decisions-uica,33174,5e3f8604924aab9e592ff8617a67a951821d779f8884ad58fb2445838a456396,

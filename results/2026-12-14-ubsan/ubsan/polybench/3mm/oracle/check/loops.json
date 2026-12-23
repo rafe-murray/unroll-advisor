@@ -1,0 +1,74 @@
+[
+  {
+    "blocks": 12,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "line": 35
+    }
+  },
+  {
+    "blocks": 13,
+    "function": "init_array",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "line": 38
+    }
+  },
+  {
+    "blocks": 12,
+    "function": "init_array",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "line": 41
+    }
+  },
+  {
+    "blocks": 13,
+    "function": "init_array",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "line": 44
+    }
+  },
+  {
+    "blocks": 16,
+    "function": "kernel_3mm",
+    "id": 4,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "line": 89
+    }
+  },
+  {
+    "blocks": 16,
+    "function": "kernel_3mm",
+    "id": 5,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "line": 97
+    }
+  },
+  {
+    "blocks": 16,
+    "function": "kernel_3mm",
+    "id": 6,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "line": 105
+    }
+  },
+  {
+    "blocks": 15,
+    "function": "print_array",
+    "id": 7,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/linear-algebra/kernels/3mm/3mm.c",
+      "line": 60
+    }
+  }
+]

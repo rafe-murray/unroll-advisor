@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,202338,88e730631bd2766a6e5d56e4a4f413d46cc9a2f63bbfd93606747397524e9110,
+U1,,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/oracle/decisions/U1.txt,oracle/bin/U1,202274,64468d1bbe62df93c0c6d6bfd21c1c9320da580168bbc9d5a711abbb48be199b,
+U2,,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/oracle/decisions/U2.txt,oracle/bin/U2,202850,214b779c6dfe01bb878ebe3413df86594ec9c23f3ecde8318f6ddd6b7f9adcac,
+U4,,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/oracle/decisions/U4.txt,oracle/bin/U4,204610,0b4bf80666a24e11498d8f76e8caa8c9f7c627f7e1746cebf81fbbc9ed37a7dd,
+U8,,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/oracle/decisions/U8.txt,oracle/bin/U8,207986,07cece4854822f5f6d1be51d327aabfb9db25d5535909a1738cb843492c9b5a1,
+U16,,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/oracle/decisions/U16.txt,oracle/bin/U16,212178,4cdf103397dcaf819845519a83401b3b02be14640e131e85c05352bb3bc226c0,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,200498,0a77f4b4a29c69992d83df9a4dc3ed7b0ad3faa65ad8a70d3d75e204a399575e,
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,209794,0ed65ff1ada29319b6bc161ddb827bd18289c2019899f8e86baa55abd2bd76ca,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/decisions-mca.txt,oracle/bin/decisions-mca,202210,ea6f54b328851babc979ccb8d57d37543960c5494a50f968291aecd0f35f767c,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,204626,de9e445efd2dcb0faebf6b025d0b7f796a9244d9c5273e10bd700a76b402a190,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,202466,83c2f2a5862b4d46ed3871efe8ba264c56e5c694b5d509d4813219e6bd5ac04c,
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Symbolics-flt/decisions-uica.txt,oracle/bin/decisions-uica,203682,a2e5c03ce97b227b050bef9a915e0379bddf8dc1c6d283831308da68bf7e76d7,

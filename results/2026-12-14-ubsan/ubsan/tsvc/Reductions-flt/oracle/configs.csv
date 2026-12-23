@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,208114,8dc65c7878e4b0a407c6e25f18724ba545040cdf427c6036995412518ec41540,
+U1,,1,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/oracle/decisions/U1.txt,oracle/bin/U1,206210,6fe3bb240a1e008669700c0aa025f4aff67d258f219e36d9290e110d5047376a,
+U2,,2,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/oracle/decisions/U2.txt,oracle/bin/U2,207554,90212ecbf4bc89c2a18a4dc2446f17b29a7379da8e2921dfcf23a79eabd3e17b,
+U4,,4,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/oracle/decisions/U4.txt,oracle/bin/U4,209858,e3f2f3d94150de64b5b23416d63cb3f51118d4f578e379aadb59c3b922bc91f6,
+U8,,8,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/oracle/decisions/U8.txt,oracle/bin/U8,214162,46cb1492c667bb1946446e1c8d9bdaed8a1319f9a22e86ea8571d1b7ffce6190,
+U16,,16,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/oracle/decisions/U16.txt,oracle/bin/U16,223490,88e1b5dec8dd1ae06e53471abff59a4c2e472c4b65dc211ee05a97a4d86c8398,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,204690,b6ee160e32cf3c1b0c054757d49c12f8cf604a1e7a84024ee5aa871c166346b4,
+decisions-ithemal,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/decisions-ithemal.txt,oracle/bin/decisions-ithemal,206850,eb7efd446bb1114dd7df9c4cae9b8310566d5b740fa185a02e462a06101429d4,
+decisions-mca,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/decisions-mca.txt,oracle/bin/decisions-mca,210098,b9831c5471f87e87928a112f1f76fddaa1bfbcc806a498ced70820d0357bb422,
+decisions-oracle,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/decisions-oracle.txt,oracle/bin/decisions-oracle,207762,28ba0726c325b4e9c9b7967736f81985ae899009f681c320d1a9dfb7e96a625a,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,204594,964f40bded08eaf437340fd328158ff91bb7e6779f9fb038947ac3c9d5465285,
+decisions-uica,,,,/tmp/rmurra04/proj-ubsan/advisor/out/ubsan/tsvc/Reductions-flt/decisions-uica.txt,oracle/bin/decisions-uica,205426,e1cbd28f4b5006a33a972577097ca3ff21c33eba275ce7311937ebe13017d3cc,

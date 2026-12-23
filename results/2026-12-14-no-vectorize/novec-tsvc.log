@@ -1,0 +1,1693 @@
++ [ControlFlow-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlFlow-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/ControlFlow-dbl
+ControlFlow-dbl: 38 innermost loops tagged
+out/no-vectorize/tsvc/ControlFlow-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 46
++ [ControlFlow-dbl] ua decide out/no-vectorize/tsvc/ControlFlow-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     -    1               3.334
+  15     2    2               3.000
+  16     4    1               1.500
+  17     4    1               2.000
+  18     2    4               2.917
+  19     2    2               3.000
+  20     2    4               3.000
+  21     3    8               1.125
+  22     4    1               1.500
+  23     5   16               1.688
+  24     2    2               3.000
+  25     2   16               3.531
+  26     1    1               5.000
+  27     2    2               2.500
+  28     2    1               4.000
+  29     4    2               2.000
+  30     4    1               2.250
+  31     2   16               4.031
+  32     4   16               2.125
+  33     4    2               2.001
+  34     4    1               2.000
+  35     1    4               1.500
+  36     2    1               1.000
+  37     8    8               0.125
+out/no-vectorize/tsvc/ControlFlow-dbl/decisions-mca.txt
++ [ControlFlow-dbl] ua tsvc build out/no-vectorize/tsvc/ControlFlow-dbl --decisions out/no-vectorize/tsvc/ControlFlow-dbl/decisions-mca.txt
+ControlFlow-dbl: 22 kernel loops in 22 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/O3: .text=68726 B  opt=0.42s llc=0.51s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U1: .text=66486 B  opt=0.75s llc=0.50s link=0.39s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U2: .text=68102 B  opt=0.44s llc=0.53s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U4: .text=71590 B  opt=0.42s llc=0.50s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U8: .text=78646 B  opt=0.39s llc=0.50s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U16: .text=92358 B  opt=0.42s llc=0.57s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/decisions-mca: .text=44822 B  opt=0.22s llc=0.28s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/configs.csv
++ [ControlFlow-dbl] ua tsvc check out/no-vectorize/tsvc/ControlFlow-dbl
+check: 7/7 configs match ControlFlow-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/check.csv
+NOVEC OK [ControlFlow-dbl]
++ [ControlFlow-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlFlow-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/ControlFlow-flt
+ControlFlow-flt: 38 innermost loops tagged
+out/no-vectorize/tsvc/ControlFlow-flt/predictions.csv
+vectorized loop instances in O3: 0 of 46
++ [ControlFlow-flt] ua decide out/no-vectorize/tsvc/ControlFlow-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     -    1               3.334
+  15     2    2               3.000
+  16     4    1               1.500
+  17     4    1               2.000
+  18     2    4               2.917
+  19     2    2               3.000
+  20     2    4               3.000
+  21     3    8               1.125
+  22     4    1               1.500
+  23     5   16               1.688
+  24     2    2               3.000
+  25     2   16               3.531
+  26     1    1               5.000
+  27     2    2               2.500
+  28     2    1               4.000
+  29     4    2               2.000
+  30     4    1               2.250
+  31     2   16               4.031
+  32     4   16               2.125
+  33     4    2               2.001
+  34     4    1               2.000
+  35     1    4               1.500
+  36     2    1               1.000
+  37     8    8               0.125
+out/no-vectorize/tsvc/ControlFlow-flt/decisions-mca.txt
++ [ControlFlow-flt] ua tsvc build out/no-vectorize/tsvc/ControlFlow-flt --decisions out/no-vectorize/tsvc/ControlFlow-flt/decisions-mca.txt
+ControlFlow-flt: 22 kernel loops in 22 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/O3: .text=66278 B  opt=0.42s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U1: .text=64038 B  opt=0.38s llc=0.51s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U2: .text=65670 B  opt=0.41s llc=0.53s link=0.41s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U4: .text=69158 B  opt=0.46s llc=0.90s link=0.09s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U8: .text=76134 B  opt=0.40s llc=0.50s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U16: .text=89910 B  opt=0.43s llc=0.57s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/decisions-mca: .text=44070 B  opt=0.23s llc=0.28s link=0.06s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/configs.csv
++ [ControlFlow-flt] ua tsvc check out/no-vectorize/tsvc/ControlFlow-flt
+check: 7/7 configs match ControlFlow-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/check.csv
+NOVEC OK [ControlFlow-flt]
++ [ControlLoops-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlLoops-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/ControlLoops-dbl
+ControlLoops-dbl: 30 innermost loops tagged
+out/no-vectorize/tsvc/ControlLoops-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 38
++ [ControlLoops-dbl] ua decide out/no-vectorize/tsvc/ControlLoops-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  15     8    2               1.000
+  16     8    2               1.000
+  17     5    1               2.000
+  18     8    4               1.000
+  19     8    4               1.000
+  20     5    1               1.500
+  21     8    4               1.000
+  22     5    2               1.500
+  23     5    2               1.500
+  24    16    1               4.000
+  25    10    1               4.000
+  26     1    1              16.500
+  27    16    1               4.000
+  28     2    1               1.000
+  29     8    8               0.125
+out/no-vectorize/tsvc/ControlLoops-dbl/decisions-mca.txt
++ [ControlLoops-dbl] ua tsvc build out/no-vectorize/tsvc/ControlLoops-dbl --decisions out/no-vectorize/tsvc/ControlLoops-dbl/decisions-mca.txt
+ControlLoops-dbl: 14 kernel loops in 13 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/O3: .text=61942 B  opt=0.37s llc=0.46s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U1: .text=60294 B  opt=0.35s llc=0.41s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U2: .text=60806 B  opt=0.38s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U4: .text=61814 B  opt=0.37s llc=0.45s link=0.41s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U8: .text=63734 B  opt=0.42s llc=0.90s link=0.09s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U16: .text=67622 B  opt=0.38s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/decisions-mca: .text=33878 B  opt=0.25s llc=0.24s link=0.06s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/configs.csv
++ [ControlLoops-dbl] ua tsvc check out/no-vectorize/tsvc/ControlLoops-dbl
+check: 7/7 configs match ControlLoops-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/check.csv
+NOVEC OK [ControlLoops-dbl]
++ [ControlLoops-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program ControlLoops-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/ControlLoops-flt
+ControlLoops-flt: 30 innermost loops tagged
+out/no-vectorize/tsvc/ControlLoops-flt/predictions.csv
+vectorized loop instances in O3: 0 of 38
++ [ControlLoops-flt] ua decide out/no-vectorize/tsvc/ControlLoops-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  15     8    2               1.000
+  16     8    2               1.000
+  17     5    1               2.000
+  18     8    2               1.000
+  19     8    2               1.000
+  20     5    1               1.500
+  21     8    2               1.000
+  22     5    2               1.500
+  23     5    2               1.500
+  24    16    1               4.000
+  25    10    1               4.000
+  26     1    1              16.500
+  27    16    1               4.000
+  28     2    1               1.000
+  29     8    8               0.125
+out/no-vectorize/tsvc/ControlLoops-flt/decisions-mca.txt
++ [ControlLoops-flt] ua tsvc build out/no-vectorize/tsvc/ControlLoops-flt --decisions out/no-vectorize/tsvc/ControlLoops-flt/decisions-mca.txt
+ControlLoops-flt: 14 kernel loops in 13 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/O3: .text=59334 B  opt=0.73s llc=0.91s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U1: .text=57686 B  opt=0.48s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U2: .text=58214 B  opt=0.36s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U4: .text=59190 B  opt=0.35s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U8: .text=61174 B  opt=0.36s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U16: .text=64998 B  opt=0.37s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/decisions-mca: .text=32902 B  opt=0.20s llc=0.24s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/configs.csv
++ [ControlLoops-flt] ua tsvc check out/no-vectorize/tsvc/ControlLoops-flt
+check: 7/7 configs match ControlLoops-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/check.csv
+NOVEC OK [ControlLoops-flt]
++ [CrossingThresholds-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program CrossingThresholds-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/CrossingThresholds-dbl
+CrossingThresholds-dbl: 25 innermost loops tagged
+out/no-vectorize/tsvc/CrossingThresholds-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 34
++ [CrossingThresholds-dbl] ua decide out/no-vectorize/tsvc/CrossingThresholds-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     4    1               2.000
+  15     2    2               2.500
+  16     8    4               1.000
+  17     5    4               1.500
+  18    16    1               1.000
+  19     4    2               1.500
+  20     8    1               1.000
+  21     5    1               4.000
+  22    16    1               4.000
+  23     2    1               1.000
+  24     8    8               0.125
+out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-mca.txt
++ [CrossingThresholds-dbl] ua tsvc build out/no-vectorize/tsvc/CrossingThresholds-dbl --decisions out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-mca.txt
+CrossingThresholds-dbl: 9 kernel loops in 8 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/O3: .text=59590 B  opt=0.36s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U1: .text=59158 B  opt=0.33s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U2: .text=59270 B  opt=0.32s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U4: .text=59574 B  opt=0.33s llc=0.44s link=0.23s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U8: .text=60326 B  opt=0.37s llc=0.81s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U16: .text=62214 B  opt=0.33s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/decisions-mca: .text=33270 B  opt=0.21s llc=0.26s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/configs.csv
++ [CrossingThresholds-dbl] ua tsvc check out/no-vectorize/tsvc/CrossingThresholds-dbl
+check: 7/7 configs match CrossingThresholds-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/check.csv
+NOVEC OK [CrossingThresholds-dbl]
++ [CrossingThresholds-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program CrossingThresholds-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/CrossingThresholds-flt
+CrossingThresholds-flt: 25 innermost loops tagged
+out/no-vectorize/tsvc/CrossingThresholds-flt/predictions.csv
+vectorized loop instances in O3: 0 of 34
++ [CrossingThresholds-flt] ua decide out/no-vectorize/tsvc/CrossingThresholds-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     4    1               2.000
+  15     2    2               2.500
+  16     8    4               1.000
+  17     5    4               1.500
+  18    16    1               1.000
+  19     4    2               1.500
+  20     8    1               1.000
+  21     5    1               4.000
+  22    16    1               4.000
+  23     2    1               1.000
+  24     8    8               0.125
+out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-mca.txt
++ [CrossingThresholds-flt] ua tsvc build out/no-vectorize/tsvc/CrossingThresholds-flt --decisions out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-mca.txt
+CrossingThresholds-flt: 9 kernel loops in 8 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/O3: .text=56934 B  opt=0.45s llc=0.55s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U1: .text=56486 B  opt=0.34s llc=0.46s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U2: .text=56614 B  opt=0.31s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U4: .text=56886 B  opt=0.33s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U8: .text=57670 B  opt=0.34s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U16: .text=59510 B  opt=0.75s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/decisions-mca: .text=32406 B  opt=0.67s llc=0.29s link=0.06s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/configs.csv
++ [CrossingThresholds-flt] ua tsvc check out/no-vectorize/tsvc/CrossingThresholds-flt
+check: 7/7 configs match CrossingThresholds-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/check.csv
+NOVEC OK [CrossingThresholds-flt]
++ [Equivalencing-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Equivalencing-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Equivalencing-dbl
+Equivalencing-dbl: 26 innermost loops tagged
+out/no-vectorize/tsvc/Equivalencing-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 35
++ [Equivalencing-dbl] ua decide out/no-vectorize/tsvc/Equivalencing-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     8    4               1.000
+  15    10    1               4.000
+  16     8    4               1.000
+  17    10    1               4.000
+  18     8    4               1.000
+  19    10    1               4.000
+  20     8    4               1.000
+  21    16    1               4.000
+  22     8    4               1.000
+  23    10    1               4.000
+  24     2    1               1.000
+  25     8    8               0.125
+out/no-vectorize/tsvc/Equivalencing-dbl/decisions-mca.txt
++ [Equivalencing-dbl] ua tsvc build out/no-vectorize/tsvc/Equivalencing-dbl --decisions out/no-vectorize/tsvc/Equivalencing-dbl/decisions-mca.txt
+Equivalencing-dbl: 10 kernel loops in 5 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/O3: .text=58342 B  opt=0.37s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U1: .text=56918 B  opt=0.32s llc=0.75s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U2: .text=57158 B  opt=0.70s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U4: .text=57478 B  opt=0.36s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U8: .text=58150 B  opt=0.33s llc=0.41s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U16: .text=59558 B  opt=0.35s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/decisions-mca: .text=31366 B  opt=0.20s llc=0.24s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/configs.csv
++ [Equivalencing-dbl] ua tsvc check out/no-vectorize/tsvc/Equivalencing-dbl
+check: 7/7 configs match Equivalencing-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/check.csv
+NOVEC OK [Equivalencing-dbl]
++ [Equivalencing-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Equivalencing-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Equivalencing-flt
+Equivalencing-flt: 26 innermost loops tagged
+out/no-vectorize/tsvc/Equivalencing-flt/predictions.csv
+vectorized loop instances in O3: 0 of 35
++ [Equivalencing-flt] ua decide out/no-vectorize/tsvc/Equivalencing-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     8    4               1.000
+  15    10    1               4.000
+  16     8    4               1.000
+  17    10    1               4.000
+  18     8    4               1.000
+  19    10    1               4.000
+  20     8    4               1.000
+  21    16    1               4.000
+  22     8    4               1.000
+  23    10    1               4.000
+  24     2    1               1.000
+  25     8    8               0.125
+out/no-vectorize/tsvc/Equivalencing-flt/decisions-mca.txt
++ [Equivalencing-flt] ua tsvc build out/no-vectorize/tsvc/Equivalencing-flt --decisions out/no-vectorize/tsvc/Equivalencing-flt/decisions-mca.txt
+Equivalencing-flt: 10 kernel loops in 5 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/O3: .text=55574 B  opt=0.34s llc=0.46s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U1: .text=54182 B  opt=0.32s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U2: .text=54342 B  opt=0.34s llc=0.61s link=0.20s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U4: .text=54678 B  opt=0.33s llc=0.80s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U8: .text=55398 B  opt=0.35s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U16: .text=56710 B  opt=0.34s llc=0.44s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/decisions-mca: .text=30582 B  opt=0.19s llc=0.21s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/configs.csv
++ [Equivalencing-flt] ua tsvc check out/no-vectorize/tsvc/Equivalencing-flt
+check: 7/7 configs match Equivalencing-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/check.csv
+NOVEC OK [Equivalencing-flt]
++ [Expansion-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Expansion-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Expansion-dbl
+Expansion-dbl: 28 innermost loops tagged
+out/no-vectorize/tsvc/Expansion-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 37
++ [Expansion-dbl] ua decide out/no-vectorize/tsvc/Expansion-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     5    1               1.500
+  15     2    2               2.500
+  16     4    2               2.000
+  17     2    1               3.000
+  18     5   16               1.031
+  19     2    1               2.668
+  20     8    4               1.000
+  21     5    2               1.500
+  22     3    1               4.000
+  23     4   16               1.021
+  24     2    8               2.625
+  25     4   16               2.062
+  26     2    1               1.000
+  27     8    8               0.125
+out/no-vectorize/tsvc/Expansion-dbl/decisions-mca.txt
++ [Expansion-dbl] ua tsvc build out/no-vectorize/tsvc/Expansion-dbl --decisions out/no-vectorize/tsvc/Expansion-dbl/decisions-mca.txt
+Expansion-dbl: 12 kernel loops in 12 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/O3: .text=62310 B  opt=0.40s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U1: .text=61110 B  opt=0.38s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U2: .text=61574 B  opt=0.36s llc=0.45s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U4: .text=62726 B  opt=0.37s llc=0.80s link=0.10s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U8: .text=64998 B  opt=0.67s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U16: .text=69622 B  opt=0.39s llc=0.52s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/decisions-mca: .text=36582 B  opt=0.20s llc=0.23s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/configs.csv
++ [Expansion-dbl] ua tsvc check out/no-vectorize/tsvc/Expansion-dbl
+check: 7/7 configs match Expansion-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/check.csv
+NOVEC OK [Expansion-dbl]
++ [Expansion-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Expansion-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Expansion-flt
+Expansion-flt: 28 innermost loops tagged
+out/no-vectorize/tsvc/Expansion-flt/predictions.csv
+vectorized loop instances in O3: 0 of 37
++ [Expansion-flt] ua decide out/no-vectorize/tsvc/Expansion-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     5    1               1.500
+  15     2    2               2.500
+  16     4    2               2.000
+  17     2    1               3.000
+  18     5   16               1.031
+  19     2    1               2.668
+  20     8    4               1.000
+  21     5    2               1.500
+  22     3    1               4.000
+  23     4   16               1.021
+  24     2    8               2.625
+  25     4   16               2.062
+  26     2    1               1.000
+  27     8    8               0.125
+out/no-vectorize/tsvc/Expansion-flt/decisions-mca.txt
++ [Expansion-flt] ua tsvc build out/no-vectorize/tsvc/Expansion-flt --decisions out/no-vectorize/tsvc/Expansion-flt/decisions-mca.txt
+Expansion-flt: 12 kernel loops in 12 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/O3: .text=59654 B  opt=0.36s llc=0.43s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U1: .text=58438 B  opt=0.38s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U2: .text=58870 B  opt=0.37s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U4: .text=60038 B  opt=0.35s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U8: .text=62326 B  opt=0.73s llc=0.46s link=0.37s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U16: .text=66822 B  opt=0.38s llc=0.50s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/decisions-mca: .text=35734 B  opt=0.22s llc=0.25s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/configs.csv
++ [Expansion-flt] ua tsvc check out/no-vectorize/tsvc/Expansion-flt
+check: 7/7 configs match Expansion-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/check.csv
+NOVEC OK [Expansion-flt]
++ [GlobalDataFlow-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program GlobalDataFlow-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/GlobalDataFlow-dbl
+GlobalDataFlow-dbl: 28 innermost loops tagged
+out/no-vectorize/tsvc/GlobalDataFlow-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 37
++ [GlobalDataFlow-dbl] ua decide out/no-vectorize/tsvc/GlobalDataFlow-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     8    4               1.000
+  15     5    4               1.000
+  16     4   16               1.281
+  17     8    4               1.000
+  18     1    1              11.668
+  19     4    2               2.000
+  20     8    4               1.000
+  21     5   16               7.347
+  22     5    2               1.500
+  23     4    2               2.000
+  24    16    1               4.000
+  25     5    2               1.500
+  26     2    1               1.000
+  27     8    8               0.125
+out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-mca.txt
++ [GlobalDataFlow-dbl] ua tsvc build out/no-vectorize/tsvc/GlobalDataFlow-dbl --decisions out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-mca.txt
+GlobalDataFlow-dbl: 11 kernel loops in 10 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/O3: .text=61478 B  opt=0.35s llc=0.75s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U1: .text=59990 B  opt=0.72s llc=0.46s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U2: .text=60550 B  opt=0.35s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U4: .text=61910 B  opt=0.36s llc=0.41s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U8: .text=64342 B  opt=0.36s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U16: .text=69190 B  opt=0.38s llc=0.50s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/decisions-mca: .text=35030 B  opt=0.20s llc=0.24s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/configs.csv
++ [GlobalDataFlow-dbl] ua tsvc check out/no-vectorize/tsvc/GlobalDataFlow-dbl
+check: 7/7 configs match GlobalDataFlow-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/check.csv
+NOVEC OK [GlobalDataFlow-dbl]
++ [GlobalDataFlow-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program GlobalDataFlow-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/GlobalDataFlow-flt
+GlobalDataFlow-flt: 28 innermost loops tagged
+out/no-vectorize/tsvc/GlobalDataFlow-flt/predictions.csv
+vectorized loop instances in O3: 0 of 37
++ [GlobalDataFlow-flt] ua decide out/no-vectorize/tsvc/GlobalDataFlow-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     8    4               1.000
+  15     5    4               1.000
+  16     4   16               1.281
+  17     8    4               1.000
+  18     1    1              11.668
+  19     4    2               2.000
+  20     8    2               1.000
+  21     5   16               7.347
+  22     5    2               1.500
+  23     4    2               2.000
+  24    16    1               4.000
+  25     5    2               1.500
+  26     2    1               1.000
+  27     8    8               0.125
+out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-mca.txt
++ [GlobalDataFlow-flt] ua tsvc build out/no-vectorize/tsvc/GlobalDataFlow-flt --decisions out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-mca.txt
+GlobalDataFlow-flt: 11 kernel loops in 10 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/O3: .text=58806 B  opt=0.37s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U1: .text=57318 B  opt=0.35s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U2: .text=57894 B  opt=0.69s llc=0.51s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U4: .text=59238 B  opt=0.37s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U8: .text=61670 B  opt=0.41s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U16: .text=66518 B  opt=0.35s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/decisions-mca: .text=34102 B  opt=0.21s llc=0.22s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/configs.csv
++ [GlobalDataFlow-flt] ua tsvc check out/no-vectorize/tsvc/GlobalDataFlow-flt
+check: 7/7 configs match GlobalDataFlow-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/check.csv
+NOVEC OK [GlobalDataFlow-flt]
++ [IndirectAddressing-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program IndirectAddressing-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/IndirectAddressing-dbl
+IndirectAddressing-dbl: 23 innermost loops tagged
+out/no-vectorize/tsvc/IndirectAddressing-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 32
++ [IndirectAddressing-dbl] ua decide out/no-vectorize/tsvc/IndirectAddressing-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     5    1               2.000
+  15     5    2               1.500
+  16     5    1               1.500
+  17     1    2               2.000
+  18     8    1               4.000
+  19     5    1               4.000
+  20     5    2               1.500
+  21     2    1               1.000
+  22     8    8               0.125
+out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-mca.txt
++ [IndirectAddressing-dbl] ua tsvc build out/no-vectorize/tsvc/IndirectAddressing-dbl --decisions out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-mca.txt
+IndirectAddressing-dbl: 7 kernel loops in 7 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/O3: .text=58694 B  opt=0.37s llc=0.46s link=0.36s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U1: .text=57878 B  opt=0.37s llc=0.82s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U2: .text=58198 B  opt=0.36s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U4: .text=58710 B  opt=0.34s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U8: .text=59638 B  opt=0.33s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U16: .text=61478 B  opt=0.34s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/decisions-mca: .text=31846 B  opt=0.19s llc=0.21s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/configs.csv
++ [IndirectAddressing-dbl] ua tsvc check out/no-vectorize/tsvc/IndirectAddressing-dbl
+check: 7/7 configs match IndirectAddressing-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/check.csv
+NOVEC OK [IndirectAddressing-dbl]
++ [IndirectAddressing-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program IndirectAddressing-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/IndirectAddressing-flt
+IndirectAddressing-flt: 23 innermost loops tagged
+out/no-vectorize/tsvc/IndirectAddressing-flt/predictions.csv
+vectorized loop instances in O3: 0 of 32
++ [IndirectAddressing-flt] ua decide out/no-vectorize/tsvc/IndirectAddressing-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     5    1               2.000
+  15     5    1               1.500
+  16     5    1               1.500
+  17     1    2               2.000
+  18     8    1               4.000
+  19     5    1               4.000
+  20     5    2               1.500
+  21     2    1               1.000
+  22     8    8               0.125
+out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-mca.txt
++ [IndirectAddressing-flt] ua tsvc build out/no-vectorize/tsvc/IndirectAddressing-flt --decisions out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-mca.txt
+IndirectAddressing-flt: 7 kernel loops in 7 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/O3: .text=55974 B  opt=0.33s llc=0.47s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U1: .text=55174 B  opt=0.32s llc=0.84s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U2: .text=55494 B  opt=0.36s llc=0.91s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U4: .text=55990 B  opt=0.36s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U8: .text=56918 B  opt=0.31s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U16: .text=58710 B  opt=0.36s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/decisions-mca: .text=30966 B  opt=0.17s llc=0.19s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/configs.csv
++ [IndirectAddressing-flt] ua tsvc check out/no-vectorize/tsvc/IndirectAddressing-flt
+check: 7/7 configs match IndirectAddressing-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/check.csv
+NOVEC OK [IndirectAddressing-flt]
++ [InductionVariable-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program InductionVariable-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/InductionVariable-dbl
+InductionVariable-dbl: 25 innermost loops tagged
+out/no-vectorize/tsvc/InductionVariable-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 34
++ [InductionVariable-dbl] ua decide out/no-vectorize/tsvc/InductionVariable-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     8    4               1.000
+  15     ?    2               1.500
+  16     2   16               3.062
+  17     4    1               2.000
+  18     4    1               1.500
+  19     3    8               1.125
+  20     2    1               3.000
+  21     4    1               2.000
+  22     8    1               4.000
+  23     2    1               1.000
+  24     8    8               0.125
+out/no-vectorize/tsvc/InductionVariable-dbl/decisions-mca.txt
++ [InductionVariable-dbl] ua tsvc build out/no-vectorize/tsvc/InductionVariable-dbl --decisions out/no-vectorize/tsvc/InductionVariable-dbl/decisions-mca.txt
+InductionVariable-dbl: 9 kernel loops in 9 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/O3: .text=60166 B  opt=0.37s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U1: .text=59446 B  opt=0.33s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U2: .text=59782 B  opt=0.34s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U4: .text=60614 B  opt=0.34s llc=0.47s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U8: .text=62070 B  opt=0.38s llc=0.74s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U16: .text=65270 B  opt=0.75s llc=0.50s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/decisions-mca: .text=34550 B  opt=0.20s llc=0.23s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/configs.csv
++ [InductionVariable-dbl] ua tsvc check out/no-vectorize/tsvc/InductionVariable-dbl
+check: 7/7 configs match InductionVariable-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/check.csv
+NOVEC OK [InductionVariable-dbl]
++ [InductionVariable-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program InductionVariable-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/InductionVariable-flt
+InductionVariable-flt: 25 innermost loops tagged
+out/no-vectorize/tsvc/InductionVariable-flt/predictions.csv
+vectorized loop instances in O3: 0 of 34
++ [InductionVariable-flt] ua decide out/no-vectorize/tsvc/InductionVariable-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     8    4               1.000
+  15     ?    2               1.500
+  16     2   16               3.062
+  17     4    1               2.000
+  18     4    1               1.500
+  19     3    8               1.125
+  20     2    1               3.000
+  21     4    1               2.000
+  22     8    1               4.000
+  23     2    1               1.000
+  24     8    8               0.125
+out/no-vectorize/tsvc/InductionVariable-flt/decisions-mca.txt
++ [InductionVariable-flt] ua tsvc build out/no-vectorize/tsvc/InductionVariable-flt --decisions out/no-vectorize/tsvc/InductionVariable-flt/decisions-mca.txt
+InductionVariable-flt: 9 kernel loops in 9 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/O3: .text=57510 B  opt=0.34s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U1: .text=56790 B  opt=0.31s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U2: .text=57110 B  opt=0.33s llc=0.44s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U4: .text=57926 B  opt=0.32s llc=0.45s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U8: .text=59430 B  opt=0.38s llc=0.81s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U16: .text=62534 B  opt=0.38s llc=0.77s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/decisions-mca: .text=33702 B  opt=0.20s llc=0.22s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/configs.csv
++ [InductionVariable-flt] ua tsvc check out/no-vectorize/tsvc/InductionVariable-flt
+check: 7/7 configs match InductionVariable-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/check.csv
+NOVEC OK [InductionVariable-flt]
++ [LinearDependence-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LinearDependence-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/LinearDependence-dbl
+LinearDependence-dbl: 30 innermost loops tagged
+out/no-vectorize/tsvc/LinearDependence-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 39
++ [LinearDependence-dbl] ua decide out/no-vectorize/tsvc/LinearDependence-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     8    2               1.000
+  15     8    4               0.500
+  16     4    1               2.504
+  17     8    4               1.000
+  18     8    2               1.000
+  19     8    1               1.000
+  20     8    2               1.000
+  21     4   16               1.031
+  22     4    2               1.500
+  23     4    2               1.500
+  24     3    8               0.400
+  25     8    1               4.000
+  26     5    4               1.000
+  27     8    4               1.000
+  28     2    1               1.000
+  29     8    8               0.125
+out/no-vectorize/tsvc/LinearDependence-dbl/decisions-mca.txt
++ [LinearDependence-dbl] ua tsvc build out/no-vectorize/tsvc/LinearDependence-dbl --decisions out/no-vectorize/tsvc/LinearDependence-dbl/decisions-mca.txt
+LinearDependence-dbl: 14 kernel loops in 14 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/O3: .text=63830 B  opt=0.37s llc=0.49s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U1: .text=62102 B  opt=0.37s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U2: .text=62406 B  opt=0.37s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U4: .text=62998 B  opt=0.38s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U8: .text=64742 B  opt=0.35s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U16: .text=68038 B  opt=0.37s llc=0.49s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/decisions-mca: .text=36662 B  opt=0.54s llc=0.27s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/configs.csv
++ [LinearDependence-dbl] ua tsvc check out/no-vectorize/tsvc/LinearDependence-dbl
+check: 7/7 configs match LinearDependence-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/check.csv
+NOVEC OK [LinearDependence-dbl]
++ [LinearDependence-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LinearDependence-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/LinearDependence-flt
+LinearDependence-flt: 30 innermost loops tagged
+out/no-vectorize/tsvc/LinearDependence-flt/predictions.csv
+vectorized loop instances in O3: 0 of 39
++ [LinearDependence-flt] ua decide out/no-vectorize/tsvc/LinearDependence-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     8    2               1.000
+  15     8    4               0.500
+  16     4    1               2.504
+  17     8    4               1.000
+  18     8    2               1.000
+  19     8    1               1.000
+  20     8    2               1.000
+  21     4   16               1.031
+  22     4    2               1.500
+  23     4    2               1.500
+  24     3    8               0.400
+  25     8    1               4.000
+  26     5    4               1.000
+  27     8    4               1.000
+  28     2    1               1.000
+  29     8    8               0.125
+out/no-vectorize/tsvc/LinearDependence-flt/decisions-mca.txt
++ [LinearDependence-flt] ua tsvc build out/no-vectorize/tsvc/LinearDependence-flt --decisions out/no-vectorize/tsvc/LinearDependence-flt/decisions-mca.txt
+LinearDependence-flt: 14 kernel loops in 14 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/O3: .text=61110 B  opt=0.36s llc=0.48s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U1: .text=59478 B  opt=0.37s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U2: .text=59782 B  opt=0.38s llc=0.80s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U4: .text=60406 B  opt=0.69s llc=0.46s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U8: .text=62022 B  opt=0.36s llc=0.53s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U16: .text=65350 B  opt=0.37s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/decisions-mca: .text=35750 B  opt=0.22s llc=0.27s link=0.06s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/configs.csv
++ [LinearDependence-flt] ua tsvc check out/no-vectorize/tsvc/LinearDependence-flt
+check: 7/7 configs match LinearDependence-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/check.csv
+NOVEC OK [LinearDependence-flt]
++ [LoopRerolling-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LoopRerolling-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/LoopRerolling-dbl
+LoopRerolling-dbl: 20 innermost loops tagged
+out/no-vectorize/tsvc/LoopRerolling-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 29
++ [LoopRerolling-dbl] ua decide out/no-vectorize/tsvc/LoopRerolling-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     4    2               0.400
+  15     8    4               1.000
+  16     2    1               4.000
+  17     1    1               1.500
+  18     2    1               1.000
+  19     8    8               0.125
+out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-mca.txt
++ [LoopRerolling-dbl] ua tsvc build out/no-vectorize/tsvc/LoopRerolling-dbl --decisions out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-mca.txt
+LoopRerolling-dbl: 4 kernel loops in 4 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/O3: .text=57270 B  opt=0.34s llc=0.42s link=0.09s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U1: .text=56806 B  opt=0.37s llc=0.88s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U2: .text=57142 B  opt=0.31s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U4: .text=57926 B  opt=0.37s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U8: .text=59318 B  opt=0.32s llc=0.40s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U16: .text=62102 B  opt=0.34s llc=0.40s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/decisions-mca: .text=30822 B  opt=0.17s llc=0.20s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/configs.csv
++ [LoopRerolling-dbl] ua tsvc check out/no-vectorize/tsvc/LoopRerolling-dbl
+check: 7/7 configs match LoopRerolling-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/check.csv
+NOVEC OK [LoopRerolling-dbl]
++ [LoopRerolling-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LoopRerolling-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/LoopRerolling-flt
+LoopRerolling-flt: 20 innermost loops tagged
+out/no-vectorize/tsvc/LoopRerolling-flt/predictions.csv
+vectorized loop instances in O3: 0 of 29
++ [LoopRerolling-flt] ua decide out/no-vectorize/tsvc/LoopRerolling-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     4    2               0.400
+  15     8    4               1.000
+  16     2    1               4.000
+  17     1    1               1.500
+  18     2    1               1.000
+  19     8    8               0.125
+out/no-vectorize/tsvc/LoopRerolling-flt/decisions-mca.txt
++ [LoopRerolling-flt] ua tsvc build out/no-vectorize/tsvc/LoopRerolling-flt --decisions out/no-vectorize/tsvc/LoopRerolling-flt/decisions-mca.txt
+LoopRerolling-flt: 4 kernel loops in 4 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/O3: .text=54486 B  opt=0.34s llc=0.40s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U1: .text=54054 B  opt=0.32s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U2: .text=54342 B  opt=0.34s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U4: .text=55030 B  opt=0.39s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U8: .text=56566 B  opt=0.31s llc=0.39s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U16: .text=59254 B  opt=0.33s llc=0.76s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/decisions-mca: .text=29990 B  opt=0.21s llc=0.22s link=0.24s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/configs.csv
++ [LoopRerolling-flt] ua tsvc check out/no-vectorize/tsvc/LoopRerolling-flt
+check: 7/7 configs match LoopRerolling-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/check.csv
+NOVEC OK [LoopRerolling-flt]
++ [LoopRestructuring-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LoopRestructuring-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/LoopRestructuring-dbl
+LoopRestructuring-dbl: 27 innermost loops tagged
+out/no-vectorize/tsvc/LoopRestructuring-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 36
++ [LoopRestructuring-dbl] ua decide out/no-vectorize/tsvc/LoopRestructuring-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     4    1               8.000
+  15     4    4               1.000
+  16     4    1               4.000
+  17     5    4               1.000
+  18     8    1               4.000
+  19     4    4               1.000
+  20     5    4               1.000
+  21     5    4               1.000
+  22     5    4               1.000
+  23     5    4               1.000
+  24     5    4               1.000
+  25     2    1               1.000
+  26     8    8               0.125
+out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-mca.txt
++ [LoopRestructuring-dbl] ua tsvc build out/no-vectorize/tsvc/LoopRestructuring-dbl --decisions out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-mca.txt
+LoopRestructuring-dbl: 11 kernel loops in 9 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/O3: .text=61254 B  opt=0.40s llc=0.45s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U1: .text=60646 B  opt=0.34s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U2: .text=60518 B  opt=0.36s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U4: .text=61046 B  opt=0.33s llc=0.78s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U8: .text=62278 B  opt=0.68s llc=0.50s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U16: .text=64582 B  opt=0.35s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/decisions-mca: .text=34774 B  opt=0.23s llc=0.24s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/configs.csv
++ [LoopRestructuring-dbl] ua tsvc check out/no-vectorize/tsvc/LoopRestructuring-dbl
+check: 7/7 configs match LoopRestructuring-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/check.csv
+NOVEC OK [LoopRestructuring-dbl]
++ [LoopRestructuring-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program LoopRestructuring-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/LoopRestructuring-flt
+LoopRestructuring-flt: 27 innermost loops tagged
+out/no-vectorize/tsvc/LoopRestructuring-flt/predictions.csv
+vectorized loop instances in O3: 0 of 36
++ [LoopRestructuring-flt] ua decide out/no-vectorize/tsvc/LoopRestructuring-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11    16    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     4    1               8.000
+  15     4    4               1.000
+  16     4    1               4.000
+  17     5    4               1.000
+  18     8    1               4.000
+  19     4    4               1.000
+  20     5    4               1.000
+  21     5    4               1.000
+  22     5    4               1.000
+  23     5    4               1.000
+  24     5    4               1.000
+  25     2    1               1.000
+  26     8    8               0.125
+out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-mca.txt
++ [LoopRestructuring-flt] ua tsvc build out/no-vectorize/tsvc/LoopRestructuring-flt --decisions out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-mca.txt
+LoopRestructuring-flt: 11 kernel loops in 9 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/O3: .text=58566 B  opt=0.37s llc=0.50s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U1: .text=57974 B  opt=0.38s llc=0.76s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U2: .text=57846 B  opt=0.39s llc=0.42s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U4: .text=58358 B  opt=0.32s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U8: .text=59574 B  opt=0.34s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U16: .text=61862 B  opt=0.34s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/decisions-mca: .text=33942 B  opt=0.19s llc=0.24s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/configs.csv
++ [LoopRestructuring-flt] ua tsvc check out/no-vectorize/tsvc/LoopRestructuring-flt
+check: 7/7 configs match LoopRestructuring-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/check.csv
+NOVEC OK [LoopRestructuring-flt]
++ [NodeSplitting-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program NodeSplitting-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/NodeSplitting-dbl
+NodeSplitting-dbl: 22 innermost loops tagged
+out/no-vectorize/tsvc/NodeSplitting-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 31
++ [NodeSplitting-dbl] ua decide out/no-vectorize/tsvc/NodeSplitting-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     2   16               2.062
+  15     4    1              21.000
+  16     2    2               2.500
+  17     2    4               2.500
+  18     4   16               2.208
+  19     4   16               1.375
+  20     2    1               1.000
+  21     8    8               0.125
+out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-mca.txt
++ [NodeSplitting-dbl] ua tsvc build out/no-vectorize/tsvc/NodeSplitting-dbl --decisions out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-mca.txt
+NodeSplitting-dbl: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/O3: .text=58454 B  opt=0.33s llc=0.76s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U1: .text=57830 B  opt=0.35s llc=0.84s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U2: .text=58214 B  opt=0.37s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U4: .text=58790 B  opt=0.32s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U8: .text=60054 B  opt=0.33s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U16: .text=62582 B  opt=0.34s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/decisions-mca: .text=33862 B  opt=0.18s llc=0.21s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/configs.csv
++ [NodeSplitting-dbl] ua tsvc check out/no-vectorize/tsvc/NodeSplitting-dbl
+check: 7/7 configs match NodeSplitting-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/check.csv
+NOVEC OK [NodeSplitting-dbl]
++ [NodeSplitting-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program NodeSplitting-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/NodeSplitting-flt
+NodeSplitting-flt: 22 innermost loops tagged
+out/no-vectorize/tsvc/NodeSplitting-flt/predictions.csv
+vectorized loop instances in O3: 0 of 31
++ [NodeSplitting-flt] ua decide out/no-vectorize/tsvc/NodeSplitting-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     2   16               2.062
+  15     4    1              21.000
+  16     2    2               2.500
+  17     2    4               2.500
+  18     4   16               2.208
+  19     4   16               1.375
+  20     2    1               1.000
+  21     8    8               0.125
+out/no-vectorize/tsvc/NodeSplitting-flt/decisions-mca.txt
++ [NodeSplitting-flt] ua tsvc build out/no-vectorize/tsvc/NodeSplitting-flt --decisions out/no-vectorize/tsvc/NodeSplitting-flt/decisions-mca.txt
+NodeSplitting-flt: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/O3: .text=55846 B  opt=0.36s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U1: .text=55238 B  opt=0.33s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U2: .text=55590 B  opt=0.77s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U4: .text=56198 B  opt=0.70s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U8: .text=57462 B  opt=0.32s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U16: .text=59974 B  opt=0.34s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/decisions-mca: .text=33014 B  opt=0.19s llc=0.25s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/configs.csv
++ [NodeSplitting-flt] ua tsvc check out/no-vectorize/tsvc/NodeSplitting-flt
+check: 7/7 configs match NodeSplitting-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/check.csv
+NOVEC OK [NodeSplitting-flt]
++ [Packing-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Packing-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Packing-dbl
+Packing-dbl: 19 innermost loops tagged
+out/no-vectorize/tsvc/Packing-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 28
++ [Packing-dbl] ua decide out/no-vectorize/tsvc/Packing-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     5    1               2.000
+  15     4    1               2.000
+  16     4    1               2.000
+  17     2    1               1.000
+  18     8    8               0.125
+out/no-vectorize/tsvc/Packing-dbl/decisions-mca.txt
++ [Packing-dbl] ua tsvc build out/no-vectorize/tsvc/Packing-dbl --decisions out/no-vectorize/tsvc/Packing-dbl/decisions-mca.txt
+Packing-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/O3: .text=56822 B  opt=0.32s llc=0.76s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U1: .text=56390 B  opt=0.33s llc=0.76s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U2: .text=56486 B  opt=0.31s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U4: .text=56774 B  opt=0.33s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U8: .text=57494 B  opt=0.35s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U16: .text=58790 B  opt=0.33s llc=0.40s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/decisions-mca: .text=30310 B  opt=0.16s llc=0.20s link=0.06s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/configs.csv
++ [Packing-dbl] ua tsvc check out/no-vectorize/tsvc/Packing-dbl
+check: 7/7 configs match Packing-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/check.csv
+NOVEC OK [Packing-dbl]
++ [Packing-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Packing-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Packing-flt
+Packing-flt: 19 innermost loops tagged
+out/no-vectorize/tsvc/Packing-flt/predictions.csv
+vectorized loop instances in O3: 0 of 28
++ [Packing-flt] ua decide out/no-vectorize/tsvc/Packing-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     5    1               2.000
+  15     4    1               2.000
+  16     4    1               2.000
+  17     2    1               1.000
+  18     8    8               0.125
+out/no-vectorize/tsvc/Packing-flt/decisions-mca.txt
++ [Packing-flt] ua tsvc build out/no-vectorize/tsvc/Packing-flt --decisions out/no-vectorize/tsvc/Packing-flt/decisions-mca.txt
+Packing-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/O3: .text=54054 B  opt=0.34s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U1: .text=53622 B  opt=0.33s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U2: .text=53718 B  opt=0.33s llc=0.38s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U4: .text=54006 B  opt=0.33s llc=0.42s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U8: .text=54726 B  opt=0.60s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U16: .text=56022 B  opt=0.34s llc=0.42s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/decisions-mca: .text=29462 B  opt=0.17s llc=0.19s link=0.06s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/configs.csv
++ [Packing-flt] ua tsvc check out/no-vectorize/tsvc/Packing-flt
+check: 7/7 configs match Packing-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/check.csv
+NOVEC OK [Packing-flt]
++ [Recurrences-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Recurrences-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Recurrences-dbl
+Recurrences-dbl: 19 innermost loops tagged
+out/no-vectorize/tsvc/Recurrences-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 28
++ [Recurrences-dbl] ua decide out/no-vectorize/tsvc/Recurrences-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     8    1               4.000
+  15     3    1               8.000
+  16     4    1               8.000
+  17     2    1               1.000
+  18     8    8               0.125
+out/no-vectorize/tsvc/Recurrences-dbl/decisions-mca.txt
++ [Recurrences-dbl] ua tsvc build out/no-vectorize/tsvc/Recurrences-dbl --decisions out/no-vectorize/tsvc/Recurrences-dbl/decisions-mca.txt
+Recurrences-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/O3: .text=56678 B  opt=0.70s llc=0.45s link=0.33s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U1: .text=56262 B  opt=0.31s llc=0.40s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U2: .text=56406 B  opt=0.31s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U4: .text=56630 B  opt=0.33s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U8: .text=57046 B  opt=0.35s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U16: .text=57862 B  opt=0.31s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/decisions-mca: .text=30182 B  opt=0.17s llc=0.19s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/configs.csv
++ [Recurrences-dbl] ua tsvc check out/no-vectorize/tsvc/Recurrences-dbl
+check: 7/7 configs match Recurrences-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/check.csv
+NOVEC OK [Recurrences-dbl]
++ [Recurrences-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Recurrences-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Recurrences-flt
+Recurrences-flt: 19 innermost loops tagged
+out/no-vectorize/tsvc/Recurrences-flt/predictions.csv
+vectorized loop instances in O3: 0 of 28
++ [Recurrences-flt] ua decide out/no-vectorize/tsvc/Recurrences-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     8    1               4.000
+  15     3    1               8.000
+  16     4    1               8.000
+  17     2    1               1.000
+  18     8    8               0.125
+out/no-vectorize/tsvc/Recurrences-flt/decisions-mca.txt
++ [Recurrences-flt] ua tsvc build out/no-vectorize/tsvc/Recurrences-flt --decisions out/no-vectorize/tsvc/Recurrences-flt/decisions-mca.txt
+Recurrences-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/O3: .text=53942 B  opt=0.34s llc=0.42s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U1: .text=53526 B  opt=0.34s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U2: .text=53654 B  opt=0.56s llc=0.71s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U4: .text=53894 B  opt=0.33s llc=0.43s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U8: .text=54294 B  opt=0.30s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U16: .text=55062 B  opt=0.30s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/decisions-mca: .text=29318 B  opt=0.20s llc=0.21s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/configs.csv
++ [Recurrences-flt] ua tsvc check out/no-vectorize/tsvc/Recurrences-flt
+check: 7/7 configs match Recurrences-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/check.csv
+NOVEC OK [Recurrences-flt]
++ [Reductions-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Reductions-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Reductions-dbl
+Reductions-dbl: 33 innermost loops tagged
+out/no-vectorize/tsvc/Reductions-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 41
++ [Reductions-dbl] ua decide out/no-vectorize/tsvc/Reductions-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14    16    1               4.000
+  16     1    1              36.604
+  17    16    1               4.000
+  18    10    1               4.000
+  19    10    1               4.000
+  20     5    4               2.438
+  21     8    1               4.000
+  22    11    1               4.000
+  23    20    1               4.000
+  24     4    1               5.000
+  25     4    1               8.000
+  26     8    1               4.000
+  27     8    1               4.000
+  28     8    1               5.000
+  29     8    1               4.000
+  30     8    1               4.000
+  31     2    1               1.000
+  32     8    8               0.125
+out/no-vectorize/tsvc/Reductions-dbl/decisions-mca.txt
++ [Reductions-dbl] ua tsvc build out/no-vectorize/tsvc/Reductions-dbl --decisions out/no-vectorize/tsvc/Reductions-dbl/decisions-mca.txt
+Reductions-dbl: 16 kernel loops in 15 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/O3: .text=62870 B  opt=0.38s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U1: .text=61158 B  opt=0.34s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U2: .text=61702 B  opt=0.39s llc=0.45s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U4: .text=63142 B  opt=0.62s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U8: .text=65862 B  opt=0.36s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U16: .text=71590 B  opt=0.39s llc=0.49s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/decisions-mca: .text=35174 B  opt=0.19s llc=0.23s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/configs.csv
++ [Reductions-dbl] ua tsvc check out/no-vectorize/tsvc/Reductions-dbl
+check: 7/7 configs match Reductions-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/check.csv
+NOVEC OK [Reductions-dbl]
++ [Reductions-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Reductions-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Reductions-flt
+Reductions-flt: 33 innermost loops tagged
+out/no-vectorize/tsvc/Reductions-flt/predictions.csv
+vectorized loop instances in O3: 0 of 41
++ [Reductions-flt] ua decide out/no-vectorize/tsvc/Reductions-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14    16    1               4.000
+  16     1    1              38.962
+  17    16    1               4.000
+  18    10    1               4.000
+  19    10    1               4.000
+  20     5    4               2.438
+  21     8    1               4.000
+  22    11    1               4.000
+  23    20    1               4.000
+  24     4    1               5.000
+  25     4    1               8.000
+  26     8    1               4.000
+  27     8    1               4.000
+  28     8    1               5.000
+  29     8    1               4.000
+  30     8    1               4.000
+  31     2    1               1.000
+  32     8    8               0.125
+out/no-vectorize/tsvc/Reductions-flt/decisions-mca.txt
++ [Reductions-flt] ua tsvc build out/no-vectorize/tsvc/Reductions-flt --decisions out/no-vectorize/tsvc/Reductions-flt/decisions-mca.txt
+Reductions-flt: 16 kernel loops in 15 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/O3: .text=60198 B  opt=0.76s llc=0.47s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U1: .text=58502 B  opt=0.70s llc=0.45s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U2: .text=59142 B  opt=0.38s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U4: .text=60662 B  opt=0.35s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U8: .text=63766 B  opt=0.38s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U16: .text=70070 B  opt=0.35s llc=0.51s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/decisions-mca: .text=34438 B  opt=0.22s llc=0.23s link=0.06s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/configs.csv
++ [Reductions-flt] ua tsvc check out/no-vectorize/tsvc/Reductions-flt
+check: 7/7 configs match Reductions-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/check.csv
+NOVEC OK [Reductions-flt]
++ [Searching-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Searching-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Searching-dbl
+Searching-dbl: 18 innermost loops tagged
+out/no-vectorize/tsvc/Searching-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 27
++ [Searching-dbl] ua decide out/no-vectorize/tsvc/Searching-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14    10    1               2.000
+  15    10   16               1.031
+  16     2    1               1.000
+  17     8    8               0.125
+out/no-vectorize/tsvc/Searching-dbl/decisions-mca.txt
++ [Searching-dbl] ua tsvc build out/no-vectorize/tsvc/Searching-dbl --decisions out/no-vectorize/tsvc/Searching-dbl/decisions-mca.txt
+Searching-dbl: 2 kernel loops in 2 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/O3: .text=55942 B  opt=0.29s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U1: .text=55638 B  opt=0.33s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U2: .text=55654 B  opt=0.31s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U4: .text=55734 B  opt=0.32s llc=0.40s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U8: .text=55878 B  opt=0.31s llc=0.77s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U16: .text=56182 B  opt=0.68s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/decisions-mca: .text=30150 B  opt=0.17s llc=0.21s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/configs.csv
++ [Searching-dbl] ua tsvc check out/no-vectorize/tsvc/Searching-dbl
+check: 7/7 configs match Searching-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/check.csv
+NOVEC OK [Searching-dbl]
++ [Searching-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Searching-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Searching-flt
+Searching-flt: 18 innermost loops tagged
+out/no-vectorize/tsvc/Searching-flt/predictions.csv
+vectorized loop instances in O3: 0 of 27
++ [Searching-flt] ua decide out/no-vectorize/tsvc/Searching-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14    10    1               2.000
+  15    10   16               1.031
+  16     2    1               1.000
+  17     8    8               0.125
+out/no-vectorize/tsvc/Searching-flt/decisions-mca.txt
++ [Searching-flt] ua tsvc build out/no-vectorize/tsvc/Searching-flt --decisions out/no-vectorize/tsvc/Searching-flt/decisions-mca.txt
+Searching-flt: 2 kernel loops in 2 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/O3: .text=53158 B  opt=0.43s llc=0.50s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U1: .text=52854 B  opt=0.36s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U2: .text=52870 B  opt=0.33s llc=0.42s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U4: .text=52950 B  opt=0.32s llc=0.51s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U8: .text=53110 B  opt=0.50s llc=0.45s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U16: .text=53398 B  opt=0.33s llc=0.75s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/decisions-mca: .text=29318 B  opt=0.19s llc=0.55s link=0.06s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/configs.csv
++ [Searching-flt] ua tsvc check out/no-vectorize/tsvc/Searching-flt
+check: 7/7 configs match Searching-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/check.csv
+NOVEC OK [Searching-flt]
++ [StatementReordering-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program StatementReordering-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/StatementReordering-dbl
+StatementReordering-dbl: 19 innermost loops tagged
+out/no-vectorize/tsvc/StatementReordering-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 28
++ [StatementReordering-dbl] ua decide out/no-vectorize/tsvc/StatementReordering-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     3    1               2.000
+  15     4    2               2.000
+  16     3    1               2.000
+  17     2    1               1.000
+  18     8    8               0.125
+out/no-vectorize/tsvc/StatementReordering-dbl/decisions-mca.txt
++ [StatementReordering-dbl] ua tsvc build out/no-vectorize/tsvc/StatementReordering-dbl --decisions out/no-vectorize/tsvc/StatementReordering-dbl/decisions-mca.txt
+StatementReordering-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/O3: .text=56726 B  opt=0.33s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U1: .text=56358 B  opt=0.35s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U2: .text=56518 B  opt=0.31s llc=0.41s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U4: .text=56822 B  opt=0.33s llc=0.40s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U8: .text=57366 B  opt=0.33s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U16: .text=58518 B  opt=0.33s llc=0.80s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/decisions-mca: .text=30310 B  opt=0.19s llc=0.54s link=0.07s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/configs.csv
++ [StatementReordering-dbl] ua tsvc check out/no-vectorize/tsvc/StatementReordering-dbl
+check: 7/7 configs match StatementReordering-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/check.csv
+NOVEC OK [StatementReordering-dbl]
++ [StatementReordering-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program StatementReordering-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/StatementReordering-flt
+StatementReordering-flt: 19 innermost loops tagged
+out/no-vectorize/tsvc/StatementReordering-flt/predictions.csv
+vectorized loop instances in O3: 0 of 28
++ [StatementReordering-flt] ua decide out/no-vectorize/tsvc/StatementReordering-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     3    1               2.000
+  15     4    2               2.000
+  16     3    1               2.000
+  17     2    1               1.000
+  18     8    8               0.125
+out/no-vectorize/tsvc/StatementReordering-flt/decisions-mca.txt
++ [StatementReordering-flt] ua tsvc build out/no-vectorize/tsvc/StatementReordering-flt --decisions out/no-vectorize/tsvc/StatementReordering-flt/decisions-mca.txt
+StatementReordering-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/O3: .text=54006 B  opt=0.31s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U1: .text=53670 B  opt=0.35s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U2: .text=53798 B  opt=0.29s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U4: .text=54134 B  opt=0.64s llc=0.79s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U8: .text=54646 B  opt=0.32s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U16: .text=55798 B  opt=0.35s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/decisions-mca: .text=29446 B  opt=0.18s llc=0.21s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/configs.csv
++ [StatementReordering-flt] ua tsvc check out/no-vectorize/tsvc/StatementReordering-flt
+check: 7/7 configs match StatementReordering-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/check.csv
+NOVEC OK [StatementReordering-flt]
++ [Symbolics-dbl] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Symbolics-dbl --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Symbolics-dbl
+Symbolics-dbl: 22 innermost loops tagged
+out/no-vectorize/tsvc/Symbolics-dbl/predictions.csv
+vectorized loop instances in O3: 0 of 31
++ [Symbolics-dbl] ua decide out/no-vectorize/tsvc/Symbolics-dbl --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               4.000
+   2     8    1               4.000
+   3    16    1               1.000
+   4     8    1               4.000
+   5     8    1               4.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    1               5.000
+  14     5   16               1.062
+  15     ?    1               1.334
+  16     8    2               1.000
+  17     8    4               1.000
+  18     ?    1               1.500
+  19     5    1               1.500
+  20     2    1               1.000
+  21     8    8               0.125
+out/no-vectorize/tsvc/Symbolics-dbl/decisions-mca.txt
++ [Symbolics-dbl] ua tsvc build out/no-vectorize/tsvc/Symbolics-dbl --decisions out/no-vectorize/tsvc/Symbolics-dbl/decisions-mca.txt
+Symbolics-dbl: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/O3: .text=58454 B  opt=0.35s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U1: .text=57958 B  opt=0.33s llc=0.86s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U2: .text=58102 B  opt=0.34s llc=0.75s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U4: .text=58582 B  opt=0.35s llc=0.40s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U8: .text=59446 B  opt=0.33s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U16: .text=61318 B  opt=0.39s llc=0.46s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/decisions-mca: .text=32246 B  opt=0.20s llc=0.24s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/configs.csv
++ [Symbolics-dbl] ua tsvc check out/no-vectorize/tsvc/Symbolics-dbl
+check: 7/7 configs match Symbolics-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/check.csv
+NOVEC OK [Symbolics-dbl]
++ [Symbolics-flt] ua sweep --tsvc /tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC --program Symbolics-flt --cflags=-fno-vectorize --models mca -o out/no-vectorize/tsvc/Symbolics-flt
+Symbolics-flt: 22 innermost loops tagged
+out/no-vectorize/tsvc/Symbolics-flt/predictions.csv
+vectorized loop instances in O3: 0 of 31
++ [Symbolics-flt] ua decide out/no-vectorize/tsvc/Symbolics-flt --model mca
+loop  O3 U   U*  pred cyc/orig iter
+   0    16    1               1.000
+   1     8    1               3.000
+   2     8    1               3.000
+   3    16    1               1.000
+   4     8    1               3.000
+   5     8    1               3.000
+   6    16    1               1.000
+   7    16    1               1.000
+   8    16    1               1.000
+   9    16    1               4.000
+  10     8    1               4.000
+  11     4    1               4.000
+  12    16    1               4.000
+  13     2    4               4.500
+  14     5   16               1.062
+  15     ?    1               1.334
+  16     8    2               1.000
+  17     8    4               1.000
+  18     ?    1               1.500
+  19     5    1               1.500
+  20     2    1               1.000
+  21     8    8               0.125
+out/no-vectorize/tsvc/Symbolics-flt/decisions-mca.txt
++ [Symbolics-flt] ua tsvc build out/no-vectorize/tsvc/Symbolics-flt --decisions out/no-vectorize/tsvc/Symbolics-flt/decisions-mca.txt
+Symbolics-flt: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/O3: .text=55734 B  opt=0.68s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U1: .text=55238 B  opt=0.34s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U2: .text=55382 B  opt=0.31s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U4: .text=55846 B  opt=0.32s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U8: .text=56710 B  opt=0.37s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U16: .text=58534 B  opt=0.33s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/decisions-mca: .text=31382 B  opt=0.19s llc=0.21s link=0.05s
+7 configs, 7 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/configs.csv
++ [Symbolics-flt] ua tsvc check out/no-vectorize/tsvc/Symbolics-flt
+check: 7/7 configs match Symbolics-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/check.csv
+NOVEC OK [Symbolics-flt]
+DONE

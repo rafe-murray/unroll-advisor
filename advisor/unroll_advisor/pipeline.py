@@ -113,7 +113,7 @@ def tag(tc: Toolchain, pre_bc: Path, tagged_bc: Path, loops_json: Path) -> float
                    pre_bc, "-o", tagged_bc])
 
 
-def advised_pipeline(tc: Toolchain, bc: Path) -> str:
+def advised_pipeline(tc: Toolchain, bc: Path, bench: Benchmark | None = None) -> str:
     """opt's -O3 pipeline with unroll-advisor-trip right before loop-vectorize,
     unroll-advisor-apply right before loop-unroll and unroll-advisor-retag
     right after it.
@@ -121,6 +121,10 @@ def advised_pipeline(tc: Toolchain, bc: Path) -> str:
     Applying counts any earlier would also change the vectorizer's interleave
     count (it backs off when a loop carries unroll metadata) and the full
     unroller. With no decisions the result is bit-identical to default<O3>.
+
+    -fno-vectorize in the benchmark's cflags only reaches clang, which never
+    runs these passes, so it is applied here the way clang applies it: the
+    loop vectorizer only vectorizes loops whose metadata forces it.
     """
     o3 = tc.output([tc.tool("opt"), "-passes=default<O3>", "-print-pipeline-passes",
                     "-disable-output", bc]).strip()
@@ -132,6 +136,12 @@ def advised_pipeline(tc: Toolchain, bc: Path) -> str:
         return found[0]
 
     vectorize, unroll = one("loop-vectorize"), one("loop-unroll")
+    if bench and "-fno-vectorize" in bench.cflags:
+        if "no-vectorize-forced-only" not in vectorize:
+            raise SystemExit(f"cannot turn off vectorization in {vectorize}")
+        o3 = o3.replace(vectorize, vectorize.replace("no-vectorize-forced-only",
+                                                     "vectorize-forced-only"))
+        vectorize = one("loop-vectorize")
     return (o3.replace(vectorize, f"unroll-advisor-trip,{vectorize}")
             .replace(unroll, f"unroll-advisor-apply,{unroll},unroll-advisor-retag")
             + ",unroll-advisor-mark")

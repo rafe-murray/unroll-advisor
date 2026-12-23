@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,1528,10ec9045a357f9a5b102b099553b2df49b38d0dde677c9729b869b778219fc0d,
+nounroll,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1336,4ad04939a53744dd98f79e4e244f68909c94ca473603b80bc339a116eadbb91b,
+L1-U1,1,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/oracle/decisions/L1-U1.txt,oracle/bin/L1-U1,1416,beb96cf20d7314e56d537362178a370a625f486f3b766e917f69b16e77575e06,
+L1-U2,1,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,1464,410f71240182a9c831048ef261ee1407f7116b5e3d69e51dbded604da8cbbee5,
+L1-U4,1,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,1608,709c1a24e7f39a5744432f20b75a5f53d1f5fb003f7ab7a5aef0bd25871ddbcb,
+L1-U8,1,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,1864,90b2058906d849f576e02d016241c63f158f8ed0d962862cd7951a198a85397b,
+L1-U16,1,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,2488,93ccbbee69556d2241a4aaf977ec8052db50b416a11f3a03f2b57b3274f26c51,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,1416,5745afa1e4582d98cd789601af00e9ed6ccc9366f4ef2b58e89dc431134c6104,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/decisions-ithemal.txt,oracle/bin/decisions-ithemal,2712,3a37fd11fd8ee797674d60dace6509f6bcb31985a5020f85765b2669b34f5bca,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/decisions-mca.txt,oracle/bin/decisions-mca,1608,ad9439722ced5423b4ae20b272c66dd0ab95f08128884f55a27618dc6b4a9492,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/decisions-uica-skl.txt,,1336,4ad04939a53744dd98f79e4e244f68909c94ca473603b80bc339a116eadbb91b,nounroll
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/seidel-2d/decisions-uica.txt,,1336,4ad04939a53744dd98f79e4e244f68909c94ca473603b80bc339a116eadbb91b,nounroll

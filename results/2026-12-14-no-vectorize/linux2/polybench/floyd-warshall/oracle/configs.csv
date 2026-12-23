@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,1480,7391dc0a57d0141119b2ad7709fab5e7e808375f889d8855975e4c35f4317c67,
+nounroll,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1400,52bcbeb2bb922e9b17d6e36a22e8d224e5572736f689289b5db24875f1a0922d,
+L1-U1,1,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/oracle/decisions/L1-U1.txt,,1400,52bcbeb2bb922e9b17d6e36a22e8d224e5572736f689289b5db24875f1a0922d,nounroll
+L1-U2,1,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,1496,8d65932bf8aee6e0430be6596a7d5b80726ddc60d7b738fe811b0541526c272c,
+L1-U4,1,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,1448,04f4d86375c8933a41b49f7613ede88950fb5d47fb919207503296ce8e698fd1,
+L1-U8,1,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/oracle/decisions/L1-U8.txt,oracle/bin/L1-U8,1560,72cc5c13c568577b087d678de21d92fad85c43b748992a21e51cc2e6fc697b52,
+L1-U16,1,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,1768,4859c3323905eaea8a437bd4882e742f1340a112d38b5af3b4bf9eb258cb29b4,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/decisions-ithemal-147.txt,,1448,04f4d86375c8933a41b49f7613ede88950fb5d47fb919207503296ce8e698fd1,L1-U4
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/decisions-ithemal.txt,,1768,4859c3323905eaea8a437bd4882e742f1340a112d38b5af3b4bf9eb258cb29b4,L1-U16
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/decisions-mca.txt,oracle/bin/decisions-mca,4216,3df022c1f71f1247776614251d8b9119c2f1de5c79a80d53d1a32b05914b89cf,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/decisions-uica-skl.txt,,1400,52bcbeb2bb922e9b17d6e36a22e8d224e5572736f689289b5db24875f1a0922d,nounroll
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/floyd-warshall/decisions-uica.txt,,1400,52bcbeb2bb922e9b17d6e36a22e8d224e5572736f689289b5db24875f1a0922d,nounroll

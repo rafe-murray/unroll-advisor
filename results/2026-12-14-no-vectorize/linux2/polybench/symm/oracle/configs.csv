@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,2568,6ccf22beb4780987ebd22c84f59c7313b68b1bb33c1a4290506bb9c9f57eaf02,
+nounroll,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1848,c701697d332e10ff3872e92a2af9cd2583e9a790977410606128eb1948161682,
+L3-U1,3,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/oracle/decisions/L3-U1.txt,oracle/bin/L3-U1,2440,cafcb9a2b0012db803d71e66bf5d43e561e5d719dec1e5f35cf617b26da3876b,
+L3-U2,3,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/oracle/decisions/L3-U2.txt,,2568,6ccf22beb4780987ebd22c84f59c7313b68b1bb33c1a4290506bb9c9f57eaf02,O3
+L3-U4,3,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/oracle/decisions/L3-U4.txt,oracle/bin/L3-U4,2744,262709a6e2cb92d8dde83d71ced12e5d01a7f5618a1e59f1bcb9b1470c274a1d,
+L3-U8,3,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/oracle/decisions/L3-U8.txt,oracle/bin/L3-U8,2936,a387271cb90511812bfc59041e20e7c4337e46af3c976716e38ac6d7f8bcbfe1,
+L3-U16,3,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/oracle/decisions/L3-U16.txt,oracle/bin/L3-U16,3336,408ef96a06ababdbf0be4e2de91aefd91e03073d764c8c8aed40e191477466c6,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,2056,5d21fd4c00e222f5e8ac221672e0d6bdc526174fc362a89d5943b7142e62a511,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/decisions-ithemal.txt,,3336,408ef96a06ababdbf0be4e2de91aefd91e03073d764c8c8aed40e191477466c6,L3-U16
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/decisions-mca.txt,oracle/bin/decisions-mca,2328,8abfb76da77d90667b190d40f481168bccc8f754aa7ef6d6a0a1b6f3ba937ef0,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/decisions-uica-skl.txt,,2440,cafcb9a2b0012db803d71e66bf5d43e561e5d719dec1e5f35cf617b26da3876b,L3-U1
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/symm/decisions-uica.txt,oracle/bin/decisions-uica,2056,3e0212d038846ffbe03ef2938a72ca186a255f0a330851b756915f1fb40e7bf3,

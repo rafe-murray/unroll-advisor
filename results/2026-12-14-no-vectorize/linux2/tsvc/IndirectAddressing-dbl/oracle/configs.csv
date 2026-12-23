@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,58694,630945dc333ede58230179d3cd4f62cfe26d8bad6defad87e58b2f976982af94,
+U1,,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/decisions/U1.txt,oracle/bin/U1,57878,1eb27d9a8b51bfd066028b1af5cc5a5b0d0531b5fa1aea10830fad5fc1952160,
+U2,,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/decisions/U2.txt,oracle/bin/U2,58198,1d8ef1d4bea14a28ccfe42ccc1aaf2b06a8c9342b9150d1888b2d4824591ad4b,
+U4,,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/decisions/U4.txt,oracle/bin/U4,58710,aa7f96e0c8166d2219ecfb30cb010d6ee43b703f88c852574f00a3b7c39601e0,
+U8,,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/decisions/U8.txt,oracle/bin/U8,59638,211e2452a52cffb755b781450f6e1513615e8444b5cdf348ca3a508336e1f4ba,
+U16,,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/decisions/U16.txt,oracle/bin/U16,61478,cc7a5a16703c88471b3d388720d2295cd84679b0bf8adde09507c6b943283858,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,50406,5735270bf363b9e9eb38e77da9f671a07ce36dd2577c9a71b493d3e2493bc73a,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,90678,8cbc0c34f75bfd45d12b9ec590a6c746b88ac4bb7d40b4f9552ac33e15efcbdf,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-mca.txt,oracle/bin/decisions-mca,31846,4c1c052d5b1e9c522462f63829084402b87de62c2219c4c2ba01b59fcf937aaf,
+decisions-oracle,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,59574,350ce3a57840d4d122d5e97436a1c3f038917d3ec6a45ffccb83c28842c88962,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,32278,a01097dbd8b264f696e7fe86f53fcda43e7d44fe200c8c3f102b5a9c02bdd00c,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-uica.txt,oracle/bin/decisions-uica,31494,1930410befaf1ed1de4fee4383f19e297b5abdec8ee7ac709245a41537071ae7,

@@ -1,0 +1,7 @@
+# model=uica-skl lambda=0; '<loop id> <U>', read by unroll-advisor-apply
+0 1
+3 4
+4 8
+5 1
+6 1
+7 16

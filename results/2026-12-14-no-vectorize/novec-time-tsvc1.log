@@ -1,0 +1,1885 @@
++ [ControlFlow-dbl] ua tsvc time out/no-vectorize/tsvc/ControlFlow-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+ControlFlow-dbl: round 1/30 done, ~5 min left
+ControlFlow-dbl: round 2/30 done, ~5 min left
+ControlFlow-dbl: round 3/30 done, ~5 min left
+ControlFlow-dbl: round 4/30 done, ~5 min left
+ControlFlow-dbl: round 5/30 done, ~4 min left
+ControlFlow-dbl: round 6/30 done, ~4 min left
+ControlFlow-dbl: round 7/30 done, ~4 min left
+ControlFlow-dbl: round 8/30 done, ~4 min left
+ControlFlow-dbl: round 9/30 done, ~4 min left
+ControlFlow-dbl: round 10/30 done, ~4 min left
+ControlFlow-dbl: round 11/30 done, ~3 min left
+ControlFlow-dbl: round 12/30 done, ~3 min left
+ControlFlow-dbl: round 13/30 done, ~3 min left
+ControlFlow-dbl: round 14/30 done, ~3 min left
+ControlFlow-dbl: round 15/30 done, ~3 min left
+ControlFlow-dbl: round 16/30 done, ~3 min left
+ControlFlow-dbl: round 17/30 done, ~2 min left
+ControlFlow-dbl: round 18/30 done, ~2 min left
+ControlFlow-dbl: round 19/30 done, ~2 min left
+ControlFlow-dbl: round 20/30 done, ~2 min left
+ControlFlow-dbl: round 21/30 done, ~2 min left
+ControlFlow-dbl: round 22/30 done, ~1 min left
+ControlFlow-dbl: round 23/30 done, ~1 min left
+ControlFlow-dbl: round 24/30 done, ~1 min left
+ControlFlow-dbl: round 25/30 done, ~1 min left
+ControlFlow-dbl: round 26/30 done, ~1 min left
+ControlFlow-dbl: round 27/30 done, ~1 min left
+ControlFlow-dbl: round 28/30 done, ~0 min left
+ControlFlow-dbl: round 29/30 done, ~0 min left
+ControlFlow-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/runs.csv
++ [ControlFlow-dbl] ua tsvc report out/no-vectorize/tsvc/ControlFlow-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/summary.csv
+ControlFlow-dbl: 22 tests; O3 total median 1.6793 s over 30 runs
+                    U1: total 1.215 x O3 [1.085, 1.289]  geomean over tests 1.0962  .text 66486 B
+                    U2: total 1.022 x O3 [0.931, 1.044]  geomean over tests 1.0191  .text 68102 B
+                    U4: total 1.008 x O3 [0.917, 1.080]  geomean over tests 0.9699  .text 71590 B
+                    U8: total 1.013 x O3 [0.921, 1.078]  geomean over tests 0.9877  .text 78646 B
+                   U16: total 0.962 x O3 [0.877, 0.980]  geomean over tests 0.9395  .text 92358 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1161   U16      0.906 [0.887, 0.930]* U1=1.136  U2=1.012  U4=0.992  U8=0.963  U16=0.906
+   S1279   U16      0.834 [0.811, 0.854]* U1=1.176  U2=0.994  U4=0.947  U8=0.936  U16=0.834
+    S161   U16      0.891 [0.868, 0.904]* U1=1.049  U2=1.007  U4=0.950  U8=0.978  U16=0.891
+    S162    U4      1.006 [0.991, 1.019]  U1=1.129  U2=1.139  U4=1.006  U8=1.137  U16=1.048
+   S2275    U1      0.993 [0.983, 1.003]  U1=0.993  U2=0.994  U4=1.002  U8=1.003  U16=0.993
+    S271   U16      0.966 [0.938, 0.986]* U1=1.172  U2=1.049  U4=0.995  U8=1.065  U16=0.966
+   S2710   U16      0.944 [0.923, 0.993]* U1=0.977  U2=1.005  U4=0.969  U8=0.959  U16=0.944
+   S2711   U16      0.973 [0.958, 1.002]  U1=1.173  U2=1.052  U4=1.071  U8=1.067  U16=0.973
+   S2712   U16      0.974 [0.940, 1.005]  U1=1.145  U2=1.056  U4=1.004  U8=1.044  U16=0.974
+    S272   U16      0.950 [0.926, 0.974]* U1=1.017  U2=1.005  U4=0.954  U8=0.971  U16=0.950
+    S273   U16      0.956 [0.947, 0.976]* U1=1.023  U2=1.043  U4=0.978  U8=0.957  U16=0.956
+    S274   U16      0.964 [0.933, 0.984]* U1=1.010  U2=1.011  U4=0.972  U8=0.981  U16=0.964
+    S275    U8      0.996 [0.977, 1.010]  U1=1.017  U2=1.018  U4=0.997  U8=0.996  U16=1.004
+    S276    U4      1.062 [1.011, 1.107]  U1=1.234  U2=1.105  U4=1.062  U8=1.105  U16=1.148
+    S277   U16      0.689 [0.639, 0.723]* U1=0.996  U2=0.823  U4=0.749  U8=0.727  U16=0.689
+    S278   U16      0.973 [0.950, 0.986]* U1=1.079  U2=1.003  U4=0.996  U8=0.989  U16=0.973
+    S279   U16      0.945 [0.926, 0.960]* U1=0.992  U2=0.948  U4=0.951  U8=0.945  U16=0.945
+    S441   U16      0.821 [0.774, 0.836]* U1=1.324  U2=1.000  U4=0.892  U8=0.878  U16=0.821
+    S442   U16      0.978 [0.932, 1.040]  U1=1.172  U2=1.107  U4=1.018  U8=1.031  U16=0.978
+    S443   U16      0.995 [0.975, 1.020]  U1=1.148  U2=1.035  U4=1.001  U8=1.067  U16=0.995
+    S481   U16      0.983 [0.955, 1.005]  U1=1.249  U2=1.160  U4=1.037  U8=1.109  U16=0.983
+    S482   U16      0.832 [0.804, 0.860]* U1=0.997  U2=0.911  U4=0.853  U8=0.912  U16=0.832
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/decisions-oracle.txt
+TIMED OK [ControlFlow-dbl]
++ [ControlFlow-flt] ua tsvc time out/no-vectorize/tsvc/ControlFlow-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+ControlFlow-flt: round 1/30 done, ~5 min left
+ControlFlow-flt: round 2/30 done, ~5 min left
+ControlFlow-flt: round 3/30 done, ~4 min left
+ControlFlow-flt: round 4/30 done, ~4 min left
+ControlFlow-flt: round 5/30 done, ~4 min left
+ControlFlow-flt: round 6/30 done, ~4 min left
+ControlFlow-flt: round 7/30 done, ~4 min left
+ControlFlow-flt: round 8/30 done, ~4 min left
+ControlFlow-flt: round 9/30 done, ~3 min left
+ControlFlow-flt: round 10/30 done, ~3 min left
+ControlFlow-flt: round 11/30 done, ~3 min left
+ControlFlow-flt: round 12/30 done, ~3 min left
+ControlFlow-flt: round 13/30 done, ~3 min left
+ControlFlow-flt: round 14/30 done, ~3 min left
+ControlFlow-flt: round 15/30 done, ~2 min left
+ControlFlow-flt: round 16/30 done, ~2 min left
+ControlFlow-flt: round 17/30 done, ~2 min left
+ControlFlow-flt: round 18/30 done, ~2 min left
+ControlFlow-flt: round 19/30 done, ~2 min left
+ControlFlow-flt: round 20/30 done, ~2 min left
+ControlFlow-flt: round 21/30 done, ~1 min left
+ControlFlow-flt: round 22/30 done, ~1 min left
+ControlFlow-flt: round 23/30 done, ~1 min left
+ControlFlow-flt: round 24/30 done, ~1 min left
+ControlFlow-flt: round 25/30 done, ~1 min left
+ControlFlow-flt: round 26/30 done, ~1 min left
+ControlFlow-flt: round 27/30 done, ~0 min left
+ControlFlow-flt: round 28/30 done, ~0 min left
+ControlFlow-flt: round 29/30 done, ~0 min left
+ControlFlow-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/runs.csv
++ [ControlFlow-flt] ua tsvc report out/no-vectorize/tsvc/ControlFlow-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/summary.csv
+ControlFlow-flt: 22 tests; O3 total median 1.5436 s over 30 runs
+                    U1: total 1.206 x O3 [1.128, 1.302]  geomean over tests 1.1515  .text 64038 B
+                    U2: total 1.029 x O3 [0.975, 1.112]  geomean over tests 1.0254  .text 65670 B
+                    U4: total 0.966 x O3 [0.911, 1.051]  geomean over tests 0.9562  .text 69158 B
+                    U8: total 0.923 x O3 [0.879, 0.970]  geomean over tests 0.9228  .text 76134 B
+                   U16: total 0.983 x O3 [0.927, 1.051]  geomean over tests 0.9449  .text 89910 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1161   U16      0.712 [0.684, 0.773]* U1=0.940  U2=0.991  U4=0.965  U8=0.745  U16=0.712
+   S1279    U8      0.801 [0.774, 0.831]* U1=1.094  U2=0.957  U4=0.938  U8=0.801  U16=0.815
+    S161    U8      0.848 [0.817, 0.894]* U1=1.133  U2=0.968  U4=0.918  U8=0.848  U16=0.879
+    S162    U8      1.002 [0.971, 1.075]  U1=1.270  U2=1.069  U4=1.057  U8=1.002  U16=1.138
+   S2275    U1      0.996 [0.982, 1.012]  U1=0.996  U2=0.999  U4=1.007  U8=1.002  U16=1.010
+    S271    U8      0.913 [0.877, 0.957]* U1=1.345  U2=0.990  U4=0.986  U8=0.913  U16=0.986
+   S2710   U16      0.984 [0.945, 1.007]  U1=1.010  U2=0.999  U4=1.006  U8=1.005  U16=0.984
+   S2711    U8      0.966 [0.931, 0.998]* U1=1.658  U2=1.206  U4=0.978  U8=0.966  U16=0.996
+   S2712    U8      0.890 [0.866, 0.903]* U1=1.336  U2=1.161  U4=0.981  U8=0.890  U16=0.997
+    S272    U4      0.975 [0.935, 1.002]  U1=1.018  U2=0.981  U4=0.975  U8=0.982  U16=0.986
+    S273    U4      0.968 [0.922, 1.002]  U1=1.015  U2=0.969  U4=0.968  U8=0.970  U16=0.985
+    S274   U16      1.004 [0.914, 1.054]  U1=1.085  U2=1.024  U4=1.010  U8=1.007  U16=1.004
+    S275    U8      0.994 [0.967, 1.006]  U1=1.028  U2=1.048  U4=1.004  U8=0.994  U16=1.018
+    S276    U2      1.084 [1.032, 1.136]  U1=1.374  U2=1.084  U4=1.103  U8=1.168  U16=1.175
+    S277   U16      0.623 [0.591, 0.652]* U1=0.921  U2=0.825  U4=0.680  U8=0.637  U16=0.623
+    S278    U4      0.977 [0.944, 0.999]* U1=1.135  U2=1.317  U4=0.977  U8=1.002  U16=0.999
+    S279    U4      0.980 [0.927, 1.016]  U1=1.051  U2=1.026  U4=0.980  U8=0.982  U16=0.990
+    S441   U16      0.898 [0.869, 0.917]* U1=1.294  U2=1.016  U4=0.975  U8=0.926  U16=0.898
+    S442    U4      1.010 [0.944, 1.088]  U1=1.344  U2=1.361  U4=1.010  U8=1.016  U16=1.050
+    S443    U4      0.983 [0.959, 1.027]  U1=1.347  U2=1.002  U4=0.983  U8=0.995  U16=1.012
+    S481    U8      0.966 [0.927, 1.004]  U1=1.236  U2=0.984  U4=0.967  U8=0.966  U16=0.987
+    S482    U8      0.676 [0.654, 0.708]* U1=0.996  U2=0.761  U4=0.691  U8=0.676  U16=0.751
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/decisions-oracle.txt
+TIMED OK [ControlFlow-flt]
++ [ControlLoops-dbl] ua tsvc time out/no-vectorize/tsvc/ControlLoops-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+ControlLoops-dbl: round 1/30 done, ~7 min left
+ControlLoops-dbl: round 2/30 done, ~6 min left
+ControlLoops-dbl: round 3/30 done, ~6 min left
+ControlLoops-dbl: round 4/30 done, ~6 min left
+ControlLoops-dbl: round 5/30 done, ~6 min left
+ControlLoops-dbl: round 6/30 done, ~5 min left
+ControlLoops-dbl: round 7/30 done, ~5 min left
+ControlLoops-dbl: round 8/30 done, ~5 min left
+ControlLoops-dbl: round 9/30 done, ~5 min left
+ControlLoops-dbl: round 10/30 done, ~5 min left
+ControlLoops-dbl: round 11/30 done, ~4 min left
+ControlLoops-dbl: round 12/30 done, ~4 min left
+ControlLoops-dbl: round 13/30 done, ~4 min left
+ControlLoops-dbl: round 14/30 done, ~4 min left
+ControlLoops-dbl: round 15/30 done, ~3 min left
+ControlLoops-dbl: round 16/30 done, ~3 min left
+ControlLoops-dbl: round 17/30 done, ~3 min left
+ControlLoops-dbl: round 18/30 done, ~3 min left
+ControlLoops-dbl: round 19/30 done, ~3 min left
+ControlLoops-dbl: round 20/30 done, ~2 min left
+ControlLoops-dbl: round 21/30 done, ~2 min left
+ControlLoops-dbl: round 22/30 done, ~2 min left
+ControlLoops-dbl: round 23/30 done, ~2 min left
+ControlLoops-dbl: round 24/30 done, ~1 min left
+ControlLoops-dbl: round 25/30 done, ~1 min left
+ControlLoops-dbl: round 26/30 done, ~1 min left
+ControlLoops-dbl: round 27/30 done, ~1 min left
+ControlLoops-dbl: round 28/30 done, ~0 min left
+ControlLoops-dbl: round 29/30 done, ~0 min left
+ControlLoops-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/runs.csv
++ [ControlLoops-dbl] ua tsvc report out/no-vectorize/tsvc/ControlLoops-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/summary.csv
+ControlLoops-dbl: 13 tests; O3 total median 2.2365 s over 30 runs
+                    U1: total 1.065 x O3 [0.971, 1.127]  geomean over tests 1.1191  .text 60294 B
+                    U2: total 1.001 x O3 [0.952, 1.093]  geomean over tests 1.0532  .text 60806 B
+                    U4: total 0.948 x O3 [0.903, 0.998]  geomean over tests 0.9945  .text 61814 B
+                    U8: total 0.980 x O3 [0.934, 1.090]  geomean over tests 1.0188  .text 63734 B
+                   U16: total 0.951 x O3 [0.907, 1.025]  geomean over tests 0.9783  .text 67622 B
+    test  best  time / O3            95% CI  per-U time / O3
+      va    U8      1.002 [0.992, 1.010]  U1=1.005  U2=1.010  U4=1.004  U8=1.002  U16=1.003
+     vag    U8      1.006 [0.978, 1.042]  U1=1.088  U2=1.051  U4=1.030  U8=1.006  U16=1.013
+     vas    U1      1.007 [0.978, 1.057]  U1=1.007  U2=1.020  U4=1.009  U8=1.030  U16=1.010
+    vbor    U4      0.992 [0.983, 1.002]  U1=0.999  U2=0.993  U4=0.992  U8=1.000  U16=0.997
+   vdotr    U2      0.997 [0.989, 1.005]  U1=0.999  U2=0.997  U4=1.000  U8=1.000  U16=1.000
+     vif   U16      0.801 [0.787, 0.816]* U1=1.552  U2=1.179  U4=1.032  U8=0.857  U16=0.801
+     vpv   U16      0.951 [0.932, 0.969]* U1=1.063  U2=1.034  U4=0.972  U8=0.996  U16=0.951
+   vpvpv    U4      0.993 [0.977, 1.020]  U1=1.164  U2=1.144  U4=0.993  U8=1.127  U16=1.024
+   vpvts   U16      0.957 [0.939, 0.988]* U1=1.480  U2=1.038  U4=0.966  U8=1.018  U16=0.957
+   vpvtv    U4      0.992 [0.977, 1.009]  U1=1.118  U2=1.102  U4=0.992  U8=1.133  U16=1.030
+   vsumr    U8      1.000 [0.994, 1.004]  U1=1.045  U2=1.002  U4=1.003  U8=1.000  U16=1.001
+     vtv   U16      0.951 [0.925, 0.982]* U1=1.067  U2=1.018  U4=0.964  U8=0.998  U16=0.951
+   vtvtv    U4      0.974 [0.964, 0.992]* U1=1.110  U2=1.125  U4=0.974  U8=1.110  U16=1.002
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/decisions-oracle.txt
+TIMED OK [ControlLoops-dbl]
++ [ControlLoops-flt] ua tsvc time out/no-vectorize/tsvc/ControlLoops-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+ControlLoops-flt: round 1/30 done, ~11 min left
+ControlLoops-flt: round 2/30 done, ~10 min left
+ControlLoops-flt: round 3/30 done, ~10 min left
+ControlLoops-flt: round 4/30 done, ~9 min left
+ControlLoops-flt: round 5/30 done, ~9 min left
+ControlLoops-flt: round 6/30 done, ~9 min left
+ControlLoops-flt: round 7/30 done, ~8 min left
+ControlLoops-flt: round 8/30 done, ~8 min left
+ControlLoops-flt: round 9/30 done, ~8 min left
+ControlLoops-flt: round 10/30 done, ~7 min left
+ControlLoops-flt: round 11/30 done, ~7 min left
+ControlLoops-flt: round 12/30 done, ~7 min left
+ControlLoops-flt: round 13/30 done, ~6 min left
+ControlLoops-flt: round 14/30 done, ~6 min left
+ControlLoops-flt: round 15/30 done, ~5 min left
+ControlLoops-flt: round 16/30 done, ~5 min left
+ControlLoops-flt: round 17/30 done, ~5 min left
+ControlLoops-flt: round 18/30 done, ~4 min left
+ControlLoops-flt: round 19/30 done, ~4 min left
+ControlLoops-flt: round 20/30 done, ~4 min left
+ControlLoops-flt: round 21/30 done, ~3 min left
+ControlLoops-flt: round 22/30 done, ~3 min left
+ControlLoops-flt: round 23/30 done, ~3 min left
+ControlLoops-flt: round 24/30 done, ~2 min left
+ControlLoops-flt: round 25/30 done, ~2 min left
+ControlLoops-flt: round 26/30 done, ~1 min left
+ControlLoops-flt: round 27/30 done, ~1 min left
+ControlLoops-flt: round 28/30 done, ~1 min left
+ControlLoops-flt: round 29/30 done, ~0 min left
+ControlLoops-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/runs.csv
++ [ControlLoops-flt] ua tsvc report out/no-vectorize/tsvc/ControlLoops-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/summary.csv
+ControlLoops-flt: 13 tests; O3 total median 3.5263 s over 30 runs
+                    U1: total 1.074 x O3 [1.004, 1.111]  geomean over tests 1.1894  .text 57686 B
+                    U2: total 1.029 x O3 [0.958, 1.065]  geomean over tests 1.0666  .text 58214 B
+                    U4: total 1.045 x O3 [0.995, 1.073]  geomean over tests 1.0299  .text 59190 B
+                    U8: total 1.005 x O3 [0.941, 1.045]  geomean over tests 0.9974  .text 61174 B
+                   U16: total 1.015 x O3 [0.960, 1.056]  geomean over tests 1.0316  .text 64998 B
+    test  best  time / O3            95% CI  per-U time / O3
+      va   U16      0.992 [0.981, 1.006]  U1=1.005  U2=1.005  U4=1.003  U8=0.996  U16=0.992
+     vag    U8      0.993 [0.962, 1.031]  U1=1.135  U2=1.115  U4=1.048  U8=0.993  U16=1.034
+     vas   U16      0.992 [0.970, 1.021]  U1=1.136  U2=1.045  U4=1.047  U8=1.004  U16=0.992
+    vbor    U1      1.006 [0.989, 1.076]  U1=1.006  U2=1.018  U4=1.022  U8=1.016  U16=1.010
+   vdotr   U16      1.000 [0.995, 1.008]  U1=1.000  U2=1.000  U4=1.001  U8=1.000  U16=1.000
+     vif   U16      0.829 [0.817, 0.838]* U1=1.587  U2=1.125  U4=1.010  U8=0.994  U16=0.829
+     vpv    U8      0.989 [0.936, 1.014]  U1=1.093  U2=1.021  U4=1.021  U8=0.989  U16=1.058
+   vpvpv    U8      0.989 [0.970, 1.014]  U1=1.309  U2=1.200  U4=1.028  U8=0.989  U16=1.085
+   vpvts    U8      0.997 [0.976, 1.028]  U1=1.180  U2=1.052  U4=1.114  U8=0.997  U16=1.128
+   vpvtv    U8      1.011 [0.987, 1.041]  U1=1.350  U2=1.081  U4=1.025  U8=1.011  U16=1.161
+   vsumr    U8      0.999 [0.994, 1.002]  U1=1.000  U2=1.001  U4=1.000  U8=0.999  U16=1.002
+     vtv    U8      1.007 [0.977, 1.036]  U1=1.332  U2=1.071  U4=1.087  U8=1.007  U16=1.102
+   vtvtv    U8      0.972 [0.946, 1.022]  U1=1.518  U2=1.153  U4=0.990  U8=0.972  U16=1.060
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/decisions-oracle.txt
+TIMED OK [ControlLoops-flt]
++ [CrossingThresholds-dbl] ua tsvc time out/no-vectorize/tsvc/CrossingThresholds-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+CrossingThresholds-dbl: round 1/30 done, ~5 min left
+CrossingThresholds-dbl: round 2/30 done, ~5 min left
+CrossingThresholds-dbl: round 3/30 done, ~5 min left
+CrossingThresholds-dbl: round 4/30 done, ~5 min left
+CrossingThresholds-dbl: round 5/30 done, ~5 min left
+CrossingThresholds-dbl: round 6/30 done, ~5 min left
+CrossingThresholds-dbl: round 7/30 done, ~4 min left
+CrossingThresholds-dbl: round 8/30 done, ~4 min left
+CrossingThresholds-dbl: round 9/30 done, ~4 min left
+CrossingThresholds-dbl: round 10/30 done, ~4 min left
+CrossingThresholds-dbl: round 11/30 done, ~4 min left
+CrossingThresholds-dbl: round 12/30 done, ~3 min left
+CrossingThresholds-dbl: round 13/30 done, ~3 min left
+CrossingThresholds-dbl: round 14/30 done, ~3 min left
+CrossingThresholds-dbl: round 15/30 done, ~3 min left
+CrossingThresholds-dbl: round 16/30 done, ~3 min left
+CrossingThresholds-dbl: round 17/30 done, ~2 min left
+CrossingThresholds-dbl: round 18/30 done, ~2 min left
+CrossingThresholds-dbl: round 19/30 done, ~2 min left
+CrossingThresholds-dbl: round 20/30 done, ~2 min left
+CrossingThresholds-dbl: round 21/30 done, ~2 min left
+CrossingThresholds-dbl: round 22/30 done, ~2 min left
+CrossingThresholds-dbl: round 23/30 done, ~1 min left
+CrossingThresholds-dbl: round 24/30 done, ~1 min left
+CrossingThresholds-dbl: round 25/30 done, ~1 min left
+CrossingThresholds-dbl: round 26/30 done, ~1 min left
+CrossingThresholds-dbl: round 27/30 done, ~1 min left
+CrossingThresholds-dbl: round 28/30 done, ~0 min left
+CrossingThresholds-dbl: round 29/30 done, ~0 min left
+CrossingThresholds-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/runs.csv
++ [CrossingThresholds-dbl] ua tsvc report out/no-vectorize/tsvc/CrossingThresholds-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/summary.csv
+CrossingThresholds-dbl: 8 tests; O3 total median 1.7659 s over 30 runs
+                    U1: total 1.193 x O3 [1.130, 1.235]  geomean over tests 1.1675  .text 59158 B
+                    U2: total 1.038 x O3 [1.015, 1.093]  geomean over tests 1.0498  .text 59270 B
+                    U4: total 0.980 x O3 [0.968, 1.004]  geomean over tests 0.9987  .text 59574 B
+                    U8: total 1.027 x O3 [1.000, 1.122]  geomean over tests 0.9936  .text 60326 B
+                   U16: total 0.981 x O3 [0.966, 1.058]  geomean over tests 0.9804  .text 62214 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1281    U4      0.944 [0.920, 0.982]* U1=1.037  U2=0.998  U4=0.944  U8=1.004  U16=0.971
+   S2101    U8      0.921 [0.911, 0.930]* U1=0.944  U2=0.995  U4=1.000  U8=0.921  U16=0.923
+   S2102    U4      0.998 [0.996, 1.001]  U1=0.999  U2=1.001  U4=0.998  U8=1.001  U16=1.001
+   S2111    U4      0.998 [0.994, 1.005]  U1=1.063  U2=1.003  U4=0.998  U8=1.011  U16=1.002
+    S281    U8      0.986 [0.963, 1.020]  U1=0.999  U2=0.993  U4=0.997  U8=0.986  U16=0.989
+    S291   U16      0.971 [0.949, 0.984]* U1=1.269  U2=1.134  U4=1.010  U8=1.032  U16=0.971
+    S292   U16      0.986 [0.969, 1.008]  U1=1.603  U2=1.311  U4=1.030  U8=0.998  U16=0.986
+    S293    U8      0.999 [0.987, 1.014]  U1=1.632  U2=1.003  U4=1.016  U8=0.999  U16=1.002
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-oracle.txt
+TIMED OK [CrossingThresholds-dbl]
++ [CrossingThresholds-flt] ua tsvc time out/no-vectorize/tsvc/CrossingThresholds-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+CrossingThresholds-flt: round 1/30 done, ~5 min left
+CrossingThresholds-flt: round 2/30 done, ~5 min left
+CrossingThresholds-flt: round 3/30 done, ~5 min left
+CrossingThresholds-flt: round 4/30 done, ~4 min left
+CrossingThresholds-flt: round 5/30 done, ~4 min left
+CrossingThresholds-flt: round 6/30 done, ~4 min left
+CrossingThresholds-flt: round 7/30 done, ~4 min left
+CrossingThresholds-flt: round 8/30 done, ~4 min left
+CrossingThresholds-flt: round 9/30 done, ~3 min left
+CrossingThresholds-flt: round 10/30 done, ~3 min left
+CrossingThresholds-flt: round 11/30 done, ~3 min left
+CrossingThresholds-flt: round 12/30 done, ~3 min left
+CrossingThresholds-flt: round 13/30 done, ~3 min left
+CrossingThresholds-flt: round 14/30 done, ~3 min left
+CrossingThresholds-flt: round 15/30 done, ~2 min left
+CrossingThresholds-flt: round 16/30 done, ~2 min left
+CrossingThresholds-flt: round 17/30 done, ~2 min left
+CrossingThresholds-flt: round 18/30 done, ~2 min left
+CrossingThresholds-flt: round 19/30 done, ~2 min left
+CrossingThresholds-flt: round 20/30 done, ~2 min left
+CrossingThresholds-flt: round 21/30 done, ~1 min left
+CrossingThresholds-flt: round 22/30 done, ~1 min left
+CrossingThresholds-flt: round 23/30 done, ~1 min left
+CrossingThresholds-flt: round 24/30 done, ~1 min left
+CrossingThresholds-flt: round 25/30 done, ~1 min left
+CrossingThresholds-flt: round 26/30 done, ~1 min left
+CrossingThresholds-flt: round 27/30 done, ~0 min left
+CrossingThresholds-flt: round 28/30 done, ~0 min left
+CrossingThresholds-flt: round 29/30 done, ~0 min left
+CrossingThresholds-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/runs.csv
++ [CrossingThresholds-flt] ua tsvc report out/no-vectorize/tsvc/CrossingThresholds-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/summary.csv
+CrossingThresholds-flt: 8 tests; O3 total median 1.5576 s over 30 runs
+                    U1: total 1.177 x O3 [1.089, 1.252]  geomean over tests 1.2136  .text 56486 B
+                    U2: total 1.029 x O3 [0.949, 1.079]  geomean over tests 1.0582  .text 56614 B
+                    U4: total 0.995 x O3 [0.925, 1.050]  geomean over tests 1.0091  .text 56886 B
+                    U8: total 0.962 x O3 [0.892, 0.986]  geomean over tests 0.9679  .text 57670 B
+                   U16: total 0.966 x O3 [0.901, 1.007]  geomean over tests 0.9666  .text 59510 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1281    U8      0.932 [0.876, 0.969]* U1=1.130  U2=0.981  U4=0.991  U8=0.932  U16=0.948
+   S2101   U16      0.793 [0.787, 0.804]* U1=0.934  U2=0.977  U4=1.003  U8=0.902  U16=0.793
+   S2102    U4      0.997 [0.994, 1.001]  U1=1.000  U2=1.000  U4=0.997  U8=0.998  U16=0.999
+   S2111    U2      0.996 [0.989, 1.004]  U1=1.068  U2=0.996  U4=1.000  U8=1.004  U16=1.004
+    S281    U8      0.997 [0.954, 1.028]  U1=1.009  U2=1.002  U4=0.997  U8=0.997  U16=1.011
+    S291    U8      0.996 [0.981, 1.012]  U1=1.321  U2=1.122  U4=1.030  U8=0.996  U16=1.009
+    S292    U8      0.925 [0.903, 0.943]* U1=1.718  U2=1.391  U4=1.060  U8=0.925  U16=0.995
+    S293   U16      0.994 [0.969, 1.009]  U1=1.823  U2=1.054  U4=0.996  U8=0.997  U16=0.994
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-oracle.txt
+TIMED OK [CrossingThresholds-flt]
++ [Equivalencing-dbl] ua tsvc time out/no-vectorize/tsvc/Equivalencing-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Equivalencing-dbl: round 1/30 done, ~3 min left
+Equivalencing-dbl: round 2/30 done, ~3 min left
+Equivalencing-dbl: round 3/30 done, ~3 min left
+Equivalencing-dbl: round 4/30 done, ~3 min left
+Equivalencing-dbl: round 5/30 done, ~2 min left
+Equivalencing-dbl: round 6/30 done, ~2 min left
+Equivalencing-dbl: round 7/30 done, ~2 min left
+Equivalencing-dbl: round 8/30 done, ~2 min left
+Equivalencing-dbl: round 9/30 done, ~2 min left
+Equivalencing-dbl: round 10/30 done, ~2 min left
+Equivalencing-dbl: round 11/30 done, ~2 min left
+Equivalencing-dbl: round 12/30 done, ~2 min left
+Equivalencing-dbl: round 13/30 done, ~2 min left
+Equivalencing-dbl: round 14/30 done, ~2 min left
+Equivalencing-dbl: round 15/30 done, ~1 min left
+Equivalencing-dbl: round 16/30 done, ~1 min left
+Equivalencing-dbl: round 17/30 done, ~1 min left
+Equivalencing-dbl: round 18/30 done, ~1 min left
+Equivalencing-dbl: round 19/30 done, ~1 min left
+Equivalencing-dbl: round 20/30 done, ~1 min left
+Equivalencing-dbl: round 21/30 done, ~1 min left
+Equivalencing-dbl: round 22/30 done, ~1 min left
+Equivalencing-dbl: round 23/30 done, ~1 min left
+Equivalencing-dbl: round 24/30 done, ~1 min left
+Equivalencing-dbl: round 25/30 done, ~0 min left
+Equivalencing-dbl: round 26/30 done, ~0 min left
+Equivalencing-dbl: round 27/30 done, ~0 min left
+Equivalencing-dbl: round 28/30 done, ~0 min left
+Equivalencing-dbl: round 29/30 done, ~0 min left
+Equivalencing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/runs.csv
++ [Equivalencing-dbl] ua tsvc report out/no-vectorize/tsvc/Equivalencing-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/summary.csv
+Equivalencing-dbl: 5 tests; O3 total median 0.9341 s over 30 runs
+                    U1: total 1.104 x O3 [1.036, 1.144]  geomean over tests 1.1167  .text 56918 B
+                    U2: total 1.018 x O3 [0.946, 1.045]  geomean over tests 1.0343  .text 57158 B
+                    U4: total 0.962 x O3 [0.894, 0.994]  geomean over tests 0.9787  .text 57478 B
+                    U8: total 0.993 x O3 [0.918, 1.018]  geomean over tests 0.9961  .text 58150 B
+                   U16: total 0.946 x O3 [0.882, 1.029]  geomean over tests 0.9551  .text 59558 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1421   U16      0.976 [0.961, 0.993]* U1=1.048  U2=0.997  U4=0.993  U8=1.003  U16=0.976
+    S421   U16      0.932 [0.918, 0.952]* U1=1.193  U2=1.057  U4=0.948  U8=0.997  U16=0.932
+    S422   U16      0.931 [0.915, 0.950]* U1=1.080  U2=0.993  U4=0.959  U8=0.997  U16=0.931
+    S423   U16      0.936 [0.916, 0.961]* U1=1.093  U2=1.041  U4=0.954  U8=0.989  U16=0.936
+    S424    U8      0.995 [0.969, 1.016]  U1=1.176  U2=1.086  U4=1.043  U8=0.995  U16=1.002
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/decisions-oracle.txt
+TIMED OK [Equivalencing-dbl]
++ [Equivalencing-flt] ua tsvc time out/no-vectorize/tsvc/Equivalencing-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Equivalencing-flt: round 1/30 done, ~3 min left
+Equivalencing-flt: round 2/30 done, ~2 min left
+Equivalencing-flt: round 3/30 done, ~2 min left
+Equivalencing-flt: round 4/30 done, ~2 min left
+Equivalencing-flt: round 5/30 done, ~2 min left
+Equivalencing-flt: round 6/30 done, ~2 min left
+Equivalencing-flt: round 7/30 done, ~2 min left
+Equivalencing-flt: round 8/30 done, ~2 min left
+Equivalencing-flt: round 9/30 done, ~2 min left
+Equivalencing-flt: round 10/30 done, ~2 min left
+Equivalencing-flt: round 11/30 done, ~2 min left
+Equivalencing-flt: round 12/30 done, ~2 min left
+Equivalencing-flt: round 13/30 done, ~1 min left
+Equivalencing-flt: round 14/30 done, ~1 min left
+Equivalencing-flt: round 15/30 done, ~1 min left
+Equivalencing-flt: round 16/30 done, ~1 min left
+Equivalencing-flt: round 17/30 done, ~1 min left
+Equivalencing-flt: round 18/30 done, ~1 min left
+Equivalencing-flt: round 19/30 done, ~1 min left
+Equivalencing-flt: round 20/30 done, ~1 min left
+Equivalencing-flt: round 21/30 done, ~1 min left
+Equivalencing-flt: round 22/30 done, ~1 min left
+Equivalencing-flt: round 23/30 done, ~1 min left
+Equivalencing-flt: round 24/30 done, ~1 min left
+Equivalencing-flt: round 25/30 done, ~0 min left
+Equivalencing-flt: round 26/30 done, ~0 min left
+Equivalencing-flt: round 27/30 done, ~0 min left
+Equivalencing-flt: round 28/30 done, ~0 min left
+Equivalencing-flt: round 29/30 done, ~0 min left
+Equivalencing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/runs.csv
++ [Equivalencing-flt] ua tsvc report out/no-vectorize/tsvc/Equivalencing-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/summary.csv
+Equivalencing-flt: 5 tests; O3 total median 0.7425 s over 30 runs
+                    U1: total 1.347 x O3 [1.296, 1.476]  geomean over tests 1.3744  .text 54182 B
+                    U2: total 1.083 x O3 [1.022, 1.115]  geomean over tests 1.0852  .text 54342 B
+                    U4: total 1.042 x O3 [0.981, 1.070]  geomean over tests 1.0530  .text 54678 B
+                    U8: total 0.988 x O3 [0.952, 1.011]  geomean over tests 0.9959  .text 55398 B
+                   U16: total 1.063 x O3 [1.016, 1.118]  geomean over tests 1.0593  .text 56710 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1421    U8      1.007 [0.974, 1.031]  U1=1.967  U2=1.090  U4=1.121  U8=1.007  U16=1.081
+    S421    U8      0.999 [0.978, 1.036]  U1=1.443  U2=1.131  U4=1.049  U8=0.999  U16=1.075
+    S422    U8      0.987 [0.973, 1.008]  U1=1.181  U2=1.060  U4=1.044  U8=0.987  U16=1.077
+    S423    U8      0.993 [0.959, 1.011]  U1=1.179  U2=1.095  U4=1.043  U8=0.993  U16=1.068
+    S424    U8      0.995 [0.975, 1.017]  U1=1.241  U2=1.051  U4=1.011  U8=0.995  U16=0.999
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/decisions-oracle.txt
+TIMED OK [Equivalencing-flt]
++ [Expansion-dbl] ua tsvc time out/no-vectorize/tsvc/Expansion-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Expansion-dbl: round 1/30 done, ~5 min left
+Expansion-dbl: round 2/30 done, ~5 min left
+Expansion-dbl: round 3/30 done, ~5 min left
+Expansion-dbl: round 4/30 done, ~5 min left
+Expansion-dbl: round 5/30 done, ~5 min left
+Expansion-dbl: round 6/30 done, ~4 min left
+Expansion-dbl: round 7/30 done, ~4 min left
+Expansion-dbl: round 8/30 done, ~4 min left
+Expansion-dbl: round 9/30 done, ~4 min left
+Expansion-dbl: round 10/30 done, ~4 min left
+Expansion-dbl: round 11/30 done, ~4 min left
+Expansion-dbl: round 12/30 done, ~3 min left
+Expansion-dbl: round 13/30 done, ~3 min left
+Expansion-dbl: round 14/30 done, ~3 min left
+Expansion-dbl: round 15/30 done, ~3 min left
+Expansion-dbl: round 16/30 done, ~3 min left
+Expansion-dbl: round 17/30 done, ~2 min left
+Expansion-dbl: round 18/30 done, ~2 min left
+Expansion-dbl: round 19/30 done, ~2 min left
+Expansion-dbl: round 20/30 done, ~2 min left
+Expansion-dbl: round 21/30 done, ~2 min left
+Expansion-dbl: round 22/30 done, ~1 min left
+Expansion-dbl: round 23/30 done, ~1 min left
+Expansion-dbl: round 24/30 done, ~1 min left
+Expansion-dbl: round 25/30 done, ~1 min left
+Expansion-dbl: round 26/30 done, ~1 min left
+Expansion-dbl: round 27/30 done, ~1 min left
+Expansion-dbl: round 28/30 done, ~0 min left
+Expansion-dbl: round 29/30 done, ~0 min left
+Expansion-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/runs.csv
++ [Expansion-dbl] ua tsvc report out/no-vectorize/tsvc/Expansion-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/summary.csv
+Expansion-dbl: 12 tests; O3 total median 1.8653 s over 30 runs
+                    U1: total 1.042 x O3 [0.998, 1.203]  geomean over tests 1.1080  .text 61110 B
+                    U2: total 0.950 x O3 [0.911, 1.043]  geomean over tests 1.0366  .text 61574 B
+                    U4: total 0.921 x O3 [0.883, 1.050]  geomean over tests 1.0044  .text 62726 B
+                    U8: total 0.928 x O3 [0.884, 1.024]  geomean over tests 1.0050  .text 64998 B
+                   U16: total 0.909 x O3 [0.870, 0.999]  geomean over tests 0.9888  .text 69622 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1251   U16      0.985 [0.950, 1.009]  U1=1.040  U2=1.009  U4=0.988  U8=1.005  U16=0.985
+   S2251   U16      0.992 [0.972, 1.013]  U1=1.044  U2=1.061  U4=1.017  U8=1.011  U16=0.992
+    S251   U16      0.981 [0.957, 0.993]* U1=1.079  U2=1.094  U4=0.988  U8=1.059  U16=0.981
+    S252    U8      0.972 [0.957, 0.992]* U1=1.183  U2=1.043  U4=1.032  U8=0.972  U16=0.975
+    S253    U8      0.989 [0.977, 1.002]  U1=1.026  U2=1.006  U4=1.016  U8=0.989  U16=1.000
+    S254   U16      0.974 [0.950, 0.992]* U1=1.962  U2=1.152  U4=1.001  U8=1.005  U16=0.974
+    S255   U16      0.995 [0.967, 1.011]  U1=1.170  U2=1.034  U4=1.008  U8=1.011  U16=0.995
+    S256   U16      0.999 [0.994, 1.002]  U1=1.002  U2=1.000  U4=1.002  U8=1.003  U16=0.999
+    S257   U16      0.995 [0.986, 1.002]  U1=1.003  U2=0.996  U4=1.003  U8=1.009  U16=0.995
+    S258   U16      0.987 [0.965, 1.022]  U1=0.999  U2=1.008  U4=0.991  U8=1.004  U16=0.987
+    S261    U8      0.998 [0.980, 1.037]  U1=1.044  U2=1.048  U4=1.003  U8=0.998  U16=0.999
+   S3251   U16      0.984 [0.951, 1.002]  U1=1.001  U2=0.999  U4=1.007  U8=0.996  U16=0.984
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/decisions-oracle.txt
+TIMED OK [Expansion-dbl]
++ [Expansion-flt] ua tsvc time out/no-vectorize/tsvc/Expansion-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Expansion-flt: round 1/30 done, ~5 min left
+Expansion-flt: round 2/30 done, ~4 min left
+Expansion-flt: round 3/30 done, ~4 min left
+Expansion-flt: round 4/30 done, ~4 min left
+Expansion-flt: round 5/30 done, ~4 min left
+Expansion-flt: round 6/30 done, ~4 min left
+Expansion-flt: round 7/30 done, ~4 min left
+Expansion-flt: round 8/30 done, ~3 min left
+Expansion-flt: round 9/30 done, ~3 min left
+Expansion-flt: round 10/30 done, ~3 min left
+Expansion-flt: round 11/30 done, ~3 min left
+Expansion-flt: round 12/30 done, ~3 min left
+Expansion-flt: round 13/30 done, ~3 min left
+Expansion-flt: round 14/30 done, ~2 min left
+Expansion-flt: round 15/30 done, ~2 min left
+Expansion-flt: round 16/30 done, ~2 min left
+Expansion-flt: round 17/30 done, ~2 min left
+Expansion-flt: round 18/30 done, ~2 min left
+Expansion-flt: round 19/30 done, ~2 min left
+Expansion-flt: round 20/30 done, ~2 min left
+Expansion-flt: round 21/30 done, ~1 min left
+Expansion-flt: round 22/30 done, ~1 min left
+Expansion-flt: round 23/30 done, ~1 min left
+Expansion-flt: round 24/30 done, ~1 min left
+Expansion-flt: round 25/30 done, ~1 min left
+Expansion-flt: round 26/30 done, ~1 min left
+Expansion-flt: round 27/30 done, ~0 min left
+Expansion-flt: round 28/30 done, ~0 min left
+Expansion-flt: round 29/30 done, ~0 min left
+Expansion-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/runs.csv
++ [Expansion-flt] ua tsvc report out/no-vectorize/tsvc/Expansion-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/summary.csv
+Expansion-flt: 12 tests; O3 total median 1.4353 s over 30 runs
+                    U1: total 1.085 x O3 [1.040, 1.170]  geomean over tests 1.0655  .text 58438 B
+                    U2: total 1.020 x O3 [0.980, 1.096]  geomean over tests 1.0102  .text 58870 B
+                    U4: total 0.993 x O3 [0.954, 1.012]  geomean over tests 0.9952  .text 60038 B
+                    U8: total 1.004 x O3 [0.960, 1.038]  geomean over tests 0.9942  .text 62326 B
+                   U16: total 1.014 x O3 [0.973, 1.124]  geomean over tests 1.0043  .text 66822 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1251    U8      0.977 [0.964, 0.999]* U1=1.045  U2=1.005  U4=0.986  U8=0.977  U16=0.989
+   S2251    U4      0.984 [0.966, 1.007]  U1=0.995  U2=0.999  U4=0.984  U8=0.985  U16=1.004
+    S251    U4      0.986 [0.968, 1.016]  U1=1.039  U2=1.025  U4=0.986  U8=0.995  U16=1.035
+    S252    U8      0.956 [0.935, 0.973]* U1=1.213  U2=1.003  U4=1.018  U8=0.956  U16=1.027
+    S253   U16      0.937 [0.895, 0.988]* U1=0.974  U2=0.960  U4=0.955  U8=0.945  U16=0.937
+    S254   U16      1.015 [0.970, 1.044]  U1=1.335  U2=1.107  U4=1.028  U8=1.023  U16=1.015
+    S255    U4      0.998 [0.982, 1.012]  U1=1.254  U2=1.036  U4=0.998  U8=1.015  U16=1.015
+    S256    U1      0.970 [0.931, 0.994]* U1=0.970  U2=1.008  U4=1.004  U8=0.992  U16=1.001
+    S257    U2      0.990 [0.978, 0.999]* U1=0.992  U2=0.990  U4=0.991  U8=0.999  U16=1.009
+    S258    U4      0.994 [0.965, 1.010]  U1=1.049  U2=1.002  U4=0.994  U8=1.016  U16=1.029
+    S261    U1      0.991 [0.968, 1.007]  U1=0.991  U2=0.991  U4=0.996  U8=1.009  U16=1.000
+   S3251   U16      0.994 [0.981, 1.007]  U1=1.001  U2=1.002  U4=1.002  U8=1.021  U16=0.994
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/decisions-oracle.txt
+TIMED OK [Expansion-flt]
++ [GlobalDataFlow-dbl] ua tsvc time out/no-vectorize/tsvc/GlobalDataFlow-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+GlobalDataFlow-dbl: round 1/30 done, ~5 min left
+GlobalDataFlow-dbl: round 2/30 done, ~5 min left
+GlobalDataFlow-dbl: round 3/30 done, ~5 min left
+GlobalDataFlow-dbl: round 4/30 done, ~5 min left
+GlobalDataFlow-dbl: round 5/30 done, ~5 min left
+GlobalDataFlow-dbl: round 6/30 done, ~4 min left
+GlobalDataFlow-dbl: round 7/30 done, ~4 min left
+GlobalDataFlow-dbl: round 8/30 done, ~4 min left
+GlobalDataFlow-dbl: round 9/30 done, ~4 min left
+GlobalDataFlow-dbl: round 10/30 done, ~4 min left
+GlobalDataFlow-dbl: round 11/30 done, ~3 min left
+GlobalDataFlow-dbl: round 12/30 done, ~3 min left
+GlobalDataFlow-dbl: round 13/30 done, ~3 min left
+GlobalDataFlow-dbl: round 14/30 done, ~3 min left
+GlobalDataFlow-dbl: round 15/30 done, ~3 min left
+GlobalDataFlow-dbl: round 16/30 done, ~3 min left
+GlobalDataFlow-dbl: round 17/30 done, ~2 min left
+GlobalDataFlow-dbl: round 18/30 done, ~2 min left
+GlobalDataFlow-dbl: round 19/30 done, ~2 min left
+GlobalDataFlow-dbl: round 20/30 done, ~2 min left
+GlobalDataFlow-dbl: round 21/30 done, ~2 min left
+GlobalDataFlow-dbl: round 22/30 done, ~1 min left
+GlobalDataFlow-dbl: round 23/30 done, ~1 min left
+GlobalDataFlow-dbl: round 24/30 done, ~1 min left
+GlobalDataFlow-dbl: round 25/30 done, ~1 min left
+GlobalDataFlow-dbl: round 26/30 done, ~1 min left
+GlobalDataFlow-dbl: round 27/30 done, ~1 min left
+GlobalDataFlow-dbl: round 28/30 done, ~0 min left
+GlobalDataFlow-dbl: round 29/30 done, ~0 min left
+GlobalDataFlow-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/runs.csv
++ [GlobalDataFlow-dbl] ua tsvc report out/no-vectorize/tsvc/GlobalDataFlow-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/summary.csv
+GlobalDataFlow-dbl: 10 tests; O3 total median 1.7097 s over 30 runs
+                    U1: total 1.143 x O3 [1.032, 1.187]  geomean over tests 1.0906  .text 59990 B
+                    U2: total 1.025 x O3 [0.959, 1.068]  geomean over tests 1.0532  .text 60550 B
+                    U4: total 0.980 x O3 [0.916, 1.012]  geomean over tests 1.0130  .text 61910 B
+                    U8: total 1.005 x O3 [0.935, 1.060]  geomean over tests 1.0297  .text 64342 B
+                   U16: total 0.964 x O3 [0.899, 0.992]  geomean over tests 0.9916  .text 69190 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S131   U16      0.948 [0.933, 0.961]* U1=1.056  U2=1.040  U4=0.964  U8=0.997  U16=0.948
+    S132   U16      1.036 [1.022, 1.063]  U1=1.507  U2=1.214  U4=1.181  U8=1.176  U16=1.036
+    S141    U1      0.979 [0.974, 0.985]* U1=0.979  U2=0.992  U4=1.000  U8=1.010  U16=0.993
+    S151    U4      1.002 [0.981, 1.014]  U1=1.019  U2=1.007  U4=1.002  U8=1.004  U16=1.008
+    S152    U4      0.992 [0.960, 1.034]  U1=1.033  U2=1.033  U4=0.992  U8=1.026  U16=1.005
+   S4121   U16      0.992 [0.981, 1.008]  U1=1.133  U2=1.109  U4=1.003  U8=1.075  U16=0.992
+    S431   U16      0.963 [0.948, 0.989]* U1=1.088  U2=1.032  U4=0.968  U8=1.003  U16=0.963
+    S451    U2      0.995 [0.948, 1.027]  U1=1.020  U2=0.995  U4=1.010  U8=1.001  U16=0.996
+    S452   U16      0.983 [0.960, 0.991]* U1=1.151  U2=1.083  U4=1.007  U8=1.026  U16=0.983
+    S471    U8      0.992 [0.976, 1.012]  U1=1.004  U2=1.045  U4=1.016  U8=0.992  U16=0.993
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-oracle.txt
+TIMED OK [GlobalDataFlow-dbl]
++ [GlobalDataFlow-flt] ua tsvc time out/no-vectorize/tsvc/GlobalDataFlow-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+GlobalDataFlow-flt: round 1/30 done, ~4 min left
+GlobalDataFlow-flt: round 2/30 done, ~4 min left
+GlobalDataFlow-flt: round 3/30 done, ~4 min left
+GlobalDataFlow-flt: round 4/30 done, ~4 min left
+GlobalDataFlow-flt: round 5/30 done, ~4 min left
+GlobalDataFlow-flt: round 6/30 done, ~4 min left
+GlobalDataFlow-flt: round 7/30 done, ~3 min left
+GlobalDataFlow-flt: round 8/30 done, ~3 min left
+GlobalDataFlow-flt: round 9/30 done, ~3 min left
+GlobalDataFlow-flt: round 10/30 done, ~3 min left
+GlobalDataFlow-flt: round 11/30 done, ~3 min left
+GlobalDataFlow-flt: round 12/30 done, ~3 min left
+GlobalDataFlow-flt: round 13/30 done, ~3 min left
+GlobalDataFlow-flt: round 14/30 done, ~2 min left
+GlobalDataFlow-flt: round 15/30 done, ~2 min left
+GlobalDataFlow-flt: round 16/30 done, ~2 min left
+GlobalDataFlow-flt: round 17/30 done, ~2 min left
+GlobalDataFlow-flt: round 18/30 done, ~2 min left
+GlobalDataFlow-flt: round 19/30 done, ~2 min left
+GlobalDataFlow-flt: round 20/30 done, ~1 min left
+GlobalDataFlow-flt: round 21/30 done, ~1 min left
+GlobalDataFlow-flt: round 22/30 done, ~1 min left
+GlobalDataFlow-flt: round 23/30 done, ~1 min left
+GlobalDataFlow-flt: round 24/30 done, ~1 min left
+GlobalDataFlow-flt: round 25/30 done, ~1 min left
+GlobalDataFlow-flt: round 26/30 done, ~1 min left
+GlobalDataFlow-flt: round 27/30 done, ~0 min left
+GlobalDataFlow-flt: round 28/30 done, ~0 min left
+GlobalDataFlow-flt: round 29/30 done, ~0 min left
+GlobalDataFlow-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/runs.csv
++ [GlobalDataFlow-flt] ua tsvc report out/no-vectorize/tsvc/GlobalDataFlow-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/summary.csv
+GlobalDataFlow-flt: 10 tests; O3 total median 1.3642 s over 30 runs
+                    U1: total 1.092 x O3 [1.074, 1.177]  geomean over tests 1.0766  .text 57318 B
+                    U2: total 1.045 x O3 [1.031, 1.066]  geomean over tests 1.0560  .text 57894 B
+                    U4: total 1.031 x O3 [1.013, 1.123]  geomean over tests 1.0239  .text 59238 B
+                    U8: total 1.025 x O3 [1.000, 1.089]  geomean over tests 1.0155  .text 61670 B
+                   U16: total 1.121 x O3 [1.053, 1.160]  geomean over tests 1.0411  .text 66518 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S131    U8      1.013 [0.975, 1.040]  U1=1.077  U2=1.105  U4=1.048  U8=1.013  U16=1.089
+    S132   U16      1.041 [1.016, 1.073]  U1=1.511  U2=1.205  U4=1.198  U8=1.187  U16=1.041
+    S141    U1      0.964 [0.957, 0.973]* U1=0.964  U2=0.975  U4=0.999  U8=1.021  U16=1.029
+    S151    U8      0.978 [0.952, 1.000]  U1=0.991  U2=0.990  U4=0.994  U8=0.978  U16=1.009
+    S152    U4      0.989 [0.975, 1.003]  U1=1.010  U2=0.995  U4=0.989  U8=0.996  U16=1.005
+   S4121    U8      1.002 [0.967, 1.040]  U1=1.209  U2=1.208  U4=1.012  U8=1.002  U16=1.091
+    S431    U8      1.001 [0.961, 1.036]  U1=1.077  U2=1.003  U4=1.043  U8=1.001  U16=1.083
+    S451    U1      0.934 [0.924, 0.944]* U1=0.934  U2=1.003  U4=1.005  U8=0.999  U16=0.996
+    S452    U4      0.968 [0.956, 0.997]* U1=1.108  U2=1.104  U4=0.968  U8=0.994  U16=1.072
+    S471    U8      0.979 [0.970, 1.005]  U1=0.989  U2=1.006  U4=1.001  U8=0.979  U16=1.003
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-oracle.txt
+TIMED OK [GlobalDataFlow-flt]
++ [IndirectAddressing-dbl] ua tsvc time out/no-vectorize/tsvc/IndirectAddressing-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+IndirectAddressing-dbl: round 1/30 done, ~6 min left
+IndirectAddressing-dbl: round 2/30 done, ~6 min left
+IndirectAddressing-dbl: round 3/30 done, ~6 min left
+IndirectAddressing-dbl: round 4/30 done, ~5 min left
+IndirectAddressing-dbl: round 5/30 done, ~5 min left
+IndirectAddressing-dbl: round 6/30 done, ~5 min left
+IndirectAddressing-dbl: round 7/30 done, ~5 min left
+IndirectAddressing-dbl: round 8/30 done, ~5 min left
+IndirectAddressing-dbl: round 9/30 done, ~4 min left
+IndirectAddressing-dbl: round 10/30 done, ~4 min left
+IndirectAddressing-dbl: round 11/30 done, ~4 min left
+IndirectAddressing-dbl: round 12/30 done, ~4 min left
+IndirectAddressing-dbl: round 13/30 done, ~4 min left
+IndirectAddressing-dbl: round 14/30 done, ~3 min left
+IndirectAddressing-dbl: round 15/30 done, ~3 min left
+IndirectAddressing-dbl: round 16/30 done, ~3 min left
+IndirectAddressing-dbl: round 17/30 done, ~3 min left
+IndirectAddressing-dbl: round 18/30 done, ~2 min left
+IndirectAddressing-dbl: round 19/30 done, ~2 min left
+IndirectAddressing-dbl: round 20/30 done, ~2 min left
+IndirectAddressing-dbl: round 21/30 done, ~2 min left
+IndirectAddressing-dbl: round 22/30 done, ~2 min left
+IndirectAddressing-dbl: round 23/30 done, ~1 min left
+IndirectAddressing-dbl: round 24/30 done, ~1 min left
+IndirectAddressing-dbl: round 25/30 done, ~1 min left
+IndirectAddressing-dbl: round 26/30 done, ~1 min left
+IndirectAddressing-dbl: round 27/30 done, ~1 min left
+IndirectAddressing-dbl: round 28/30 done, ~0 min left
+IndirectAddressing-dbl: round 29/30 done, ~0 min left
+IndirectAddressing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/runs.csv
++ [IndirectAddressing-dbl] ua tsvc report out/no-vectorize/tsvc/IndirectAddressing-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/summary.csv
+IndirectAddressing-dbl: 7 tests; O3 total median 1.9526 s over 30 runs
+                    U1: total 1.096 x O3 [1.009, 1.172]  geomean over tests 1.1093  .text 57878 B
+                    U2: total 1.010 x O3 [0.931, 1.033]  geomean over tests 1.0337  .text 58198 B
+                    U4: total 0.978 x O3 [0.900, 1.064]  geomean over tests 0.9866  .text 58710 B
+                    U8: total 1.040 x O3 [0.956, 1.072]  geomean over tests 1.0334  .text 59638 B
+                   U16: total 1.045 x O3 [0.957, 1.071]  geomean over tests 0.9923  .text 61478 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S4112   U16      1.010 [0.995, 1.037]  U1=1.331  U2=1.123  U4=1.032  U8=1.159  U16=1.010
+   S4113   U16      1.030 [0.991, 1.092]  U1=1.080  U2=1.081  U4=1.037  U8=1.055  U16=1.030
+   S4114   U16      0.867 [0.830, 0.899]* U1=1.001  U2=0.928  U4=0.875  U8=0.923  U16=0.867
+   S4115    U4      0.999 [0.992, 1.004]  U1=1.002  U2=1.000  U4=0.999  U8=1.000  U16=1.002
+   S4116    U8      1.010 [0.996, 1.026]  U1=1.046  U2=1.020  U4=1.014  U8=1.010  U16=1.019
+   S4117    U4      0.954 [0.937, 0.973]* U1=1.265  U2=1.004  U4=0.954  U8=1.076  U16=1.021
+    S491    U4      1.005 [0.976, 1.022]  U1=1.084  U2=1.093  U4=1.005  U8=1.026  U16=1.007
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-oracle.txt
+TIMED OK [IndirectAddressing-dbl]
++ [IndirectAddressing-flt] ua tsvc time out/no-vectorize/tsvc/IndirectAddressing-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+IndirectAddressing-flt: round 1/30 done, ~5 min left
+IndirectAddressing-flt: round 2/30 done, ~5 min left
+IndirectAddressing-flt: round 3/30 done, ~5 min left
+IndirectAddressing-flt: round 4/30 done, ~5 min left
+IndirectAddressing-flt: round 5/30 done, ~5 min left
+IndirectAddressing-flt: round 6/30 done, ~4 min left
+IndirectAddressing-flt: round 7/30 done, ~4 min left
+IndirectAddressing-flt: round 8/30 done, ~4 min left
+IndirectAddressing-flt: round 9/30 done, ~4 min left
+IndirectAddressing-flt: round 10/30 done, ~4 min left
+IndirectAddressing-flt: round 11/30 done, ~3 min left
+IndirectAddressing-flt: round 12/30 done, ~3 min left
+IndirectAddressing-flt: round 13/30 done, ~3 min left
+IndirectAddressing-flt: round 14/30 done, ~3 min left
+IndirectAddressing-flt: round 15/30 done, ~3 min left
+IndirectAddressing-flt: round 16/30 done, ~3 min left
+IndirectAddressing-flt: round 17/30 done, ~2 min left
+IndirectAddressing-flt: round 18/30 done, ~2 min left
+IndirectAddressing-flt: round 19/30 done, ~2 min left
+IndirectAddressing-flt: round 20/30 done, ~2 min left
+IndirectAddressing-flt: round 21/30 done, ~2 min left
+IndirectAddressing-flt: round 22/30 done, ~1 min left
+IndirectAddressing-flt: round 23/30 done, ~1 min left
+IndirectAddressing-flt: round 24/30 done, ~1 min left
+IndirectAddressing-flt: round 25/30 done, ~1 min left
+IndirectAddressing-flt: round 26/30 done, ~1 min left
+IndirectAddressing-flt: round 27/30 done, ~1 min left
+IndirectAddressing-flt: round 28/30 done, ~0 min left
+IndirectAddressing-flt: round 29/30 done, ~0 min left
+IndirectAddressing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/runs.csv
++ [IndirectAddressing-flt] ua tsvc report out/no-vectorize/tsvc/IndirectAddressing-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/summary.csv
+IndirectAddressing-flt: 7 tests; O3 total median 1.7744 s over 30 runs
+                    U1: total 1.148 x O3 [1.071, 1.198]  geomean over tests 1.1338  .text 55174 B
+                    U2: total 0.957 x O3 [0.914, 1.014]  geomean over tests 0.9801  .text 55494 B
+                    U4: total 0.937 x O3 [0.897, 0.966]  geomean over tests 0.9563  .text 55990 B
+                    U8: total 0.925 x O3 [0.884, 1.009]  geomean over tests 0.9330  .text 56918 B
+                   U16: total 0.957 x O3 [0.915, 1.045]  geomean over tests 0.9814  .text 58710 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S4112    U8      0.995 [0.969, 1.020]  U1=1.265  U2=1.103  U4=1.044  U8=0.995  U16=1.101
+   S4113    U8      0.971 [0.928, 1.007]  U1=1.128  U2=1.031  U4=0.997  U8=0.971  U16=1.050
+   S4114    U8      0.776 [0.742, 0.812]* U1=1.015  U2=0.861  U4=0.814  U8=0.776  U16=0.815
+   S4115   U16      1.001 [0.996, 1.005]  U1=1.003  U2=1.003  U4=1.002  U8=1.004  U16=1.001
+   S4116    U8      0.993 [0.964, 1.010]  U1=1.032  U2=1.000  U4=1.000  U8=0.993  U16=0.999
+   S4117    U4      0.836 [0.804, 0.869]* U1=1.394  U2=0.854  U4=0.836  U8=0.840  U16=0.902
+    S491    U8      0.980 [0.964, 1.011]  U1=1.151  U2=1.036  U4=1.030  U8=0.980  U16=1.032
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-oracle.txt
+TIMED OK [IndirectAddressing-flt]
++ [InductionVariable-dbl] ua tsvc time out/no-vectorize/tsvc/InductionVariable-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+InductionVariable-dbl: round 1/30 done, ~6 min left
+InductionVariable-dbl: round 2/30 done, ~6 min left
+InductionVariable-dbl: round 3/30 done, ~6 min left
+InductionVariable-dbl: round 4/30 done, ~5 min left
+InductionVariable-dbl: round 5/30 done, ~5 min left
+InductionVariable-dbl: round 6/30 done, ~5 min left
+InductionVariable-dbl: round 7/30 done, ~5 min left
+InductionVariable-dbl: round 8/30 done, ~5 min left
+InductionVariable-dbl: round 9/30 done, ~4 min left
+InductionVariable-dbl: round 10/30 done, ~4 min left
+InductionVariable-dbl: round 11/30 done, ~4 min left
+InductionVariable-dbl: round 12/30 done, ~4 min left
+InductionVariable-dbl: round 13/30 done, ~4 min left
+InductionVariable-dbl: round 14/30 done, ~3 min left
+InductionVariable-dbl: round 15/30 done, ~3 min left
+InductionVariable-dbl: round 16/30 done, ~3 min left
+InductionVariable-dbl: round 17/30 done, ~3 min left
+InductionVariable-dbl: round 18/30 done, ~3 min left
+InductionVariable-dbl: round 19/30 done, ~2 min left
+InductionVariable-dbl: round 20/30 done, ~2 min left
+InductionVariable-dbl: round 21/30 done, ~2 min left
+InductionVariable-dbl: round 22/30 done, ~2 min left
+InductionVariable-dbl: round 23/30 done, ~1 min left
+InductionVariable-dbl: round 24/30 done, ~1 min left
+InductionVariable-dbl: round 25/30 done, ~1 min left
+InductionVariable-dbl: round 26/30 done, ~1 min left
+InductionVariable-dbl: round 27/30 done, ~1 min left
+InductionVariable-dbl: round 28/30 done, ~0 min left
+InductionVariable-dbl: round 29/30 done, ~0 min left
+InductionVariable-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/runs.csv
++ [InductionVariable-dbl] ua tsvc report out/no-vectorize/tsvc/InductionVariable-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/summary.csv
+InductionVariable-dbl: 9 tests; O3 total median 1.9989 s over 30 runs
+                    U1: total 1.052 x O3 [1.006, 1.126]  geomean over tests 1.0544  .text 59446 B
+                    U2: total 1.062 x O3 [0.974, 1.092]  geomean over tests 0.9775  .text 59782 B
+                    U4: total 1.016 x O3 [0.954, 1.051]  geomean over tests 0.9668  .text 60614 B
+                    U8: total 0.989 x O3 [0.948, 1.007]  geomean over tests 0.9780  .text 62070 B
+                   U16: total 0.984 x O3 [0.936, 1.040]  geomean over tests 0.9510  .text 65270 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S121   U16      0.970 [0.941, 0.989]* U1=1.076  U2=1.067  U4=0.971  U8=1.000  U16=0.970
+    S122   U16      0.672 [0.652, 0.689]* U1=0.997  U2=0.685  U4=0.716  U8=0.699  U16=0.672
+    S123   U16      0.966 [0.932, 1.003]  U1=1.041  U2=0.988  U4=0.982  U8=0.996  U16=0.966
+    S124   U16      0.991 [0.958, 1.017]  U1=1.327  U2=1.056  U4=1.050  U8=1.046  U16=0.991
+    S125   U16      0.998 [0.973, 1.023]  U1=1.027  U2=1.006  U4=1.005  U8=1.044  U16=0.998
+    S126    U4      1.001 [0.991, 1.013]  U1=1.020  U2=1.038  U4=1.001  U8=1.001  U16=1.007
+    S127   U16      0.999 [0.980, 1.009]  U1=1.022  U2=1.008  U4=1.014  U8=1.063  U16=0.999
+    S128    U4      1.006 [0.984, 1.029]  U1=1.015  U2=1.013  U4=1.006  U8=1.009  U16=1.015
+    S453   U16      1.000 [0.997, 1.006]  U1=1.001  U2=1.002  U4=1.002  U8=1.002  U16=1.000
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/decisions-oracle.txt
+TIMED OK [InductionVariable-dbl]
++ [InductionVariable-flt] ua tsvc time out/no-vectorize/tsvc/InductionVariable-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+InductionVariable-flt: round 1/30 done, ~5 min left
+InductionVariable-flt: round 2/30 done, ~5 min left
+InductionVariable-flt: round 3/30 done, ~5 min left
+InductionVariable-flt: round 4/30 done, ~5 min left
+InductionVariable-flt: round 5/30 done, ~5 min left
+InductionVariable-flt: round 6/30 done, ~4 min left
+InductionVariable-flt: round 7/30 done, ~4 min left
+InductionVariable-flt: round 8/30 done, ~4 min left
+InductionVariable-flt: round 9/30 done, ~4 min left
+InductionVariable-flt: round 10/30 done, ~4 min left
+InductionVariable-flt: round 11/30 done, ~3 min left
+InductionVariable-flt: round 12/30 done, ~3 min left
+InductionVariable-flt: round 13/30 done, ~3 min left
+InductionVariable-flt: round 14/30 done, ~3 min left
+InductionVariable-flt: round 15/30 done, ~3 min left
+InductionVariable-flt: round 16/30 done, ~3 min left
+InductionVariable-flt: round 17/30 done, ~2 min left
+InductionVariable-flt: round 18/30 done, ~2 min left
+InductionVariable-flt: round 19/30 done, ~2 min left
+InductionVariable-flt: round 20/30 done, ~2 min left
+InductionVariable-flt: round 21/30 done, ~2 min left
+InductionVariable-flt: round 22/30 done, ~1 min left
+InductionVariable-flt: round 23/30 done, ~1 min left
+InductionVariable-flt: round 24/30 done, ~1 min left
+InductionVariable-flt: round 25/30 done, ~1 min left
+InductionVariable-flt: round 26/30 done, ~1 min left
+InductionVariable-flt: round 27/30 done, ~1 min left
+InductionVariable-flt: round 28/30 done, ~0 min left
+InductionVariable-flt: round 29/30 done, ~0 min left
+InductionVariable-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/runs.csv
++ [InductionVariable-flt] ua tsvc report out/no-vectorize/tsvc/InductionVariable-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/summary.csv
+InductionVariable-flt: 9 tests; O3 total median 1.7502 s over 30 runs
+                    U1: total 1.060 x O3 [0.992, 1.090]  geomean over tests 1.0758  .text 56790 B
+                    U2: total 0.979 x O3 [0.910, 1.045]  geomean over tests 0.9771  .text 57110 B
+                    U4: total 0.995 x O3 [0.913, 1.065]  geomean over tests 0.9683  .text 57926 B
+                    U8: total 0.966 x O3 [0.894, 1.014]  geomean over tests 0.9489  .text 59430 B
+                   U16: total 0.997 x O3 [0.915, 1.064]  geomean over tests 0.9718  .text 62534 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S121    U8      0.996 [0.959, 1.030]  U1=1.079  U2=1.109  U4=1.073  U8=0.996  U16=1.090
+    S122    U2      0.583 [0.559, 0.612]* U1=0.980  U2=0.583  U4=0.685  U8=0.613  U16=0.622
+    S123    U1      0.976 [0.950, 1.025]  U1=0.976  U2=0.986  U4=1.013  U8=0.996  U16=1.007
+    S124    U8      1.000 [0.963, 1.023]  U1=1.369  U2=1.147  U4=1.026  U8=1.000  U16=1.020
+    S125    U8      0.991 [0.959, 1.013]  U1=1.175  U2=0.997  U4=0.993  U8=0.991  U16=1.035
+    S126    U8      1.013 [1.007, 1.025]  U1=1.096  U2=1.103  U4=1.017  U8=1.013  U16=1.029
+    S127    U4      0.978 [0.956, 1.015]  U1=1.060  U2=1.004  U4=0.978  U8=1.023  U16=1.029
+    S128    U4      0.992 [0.955, 1.018]  U1=1.000  U2=1.002  U4=0.992  U8=0.996  U16=1.012
+    S453    U4      1.000 [0.998, 1.004]  U1=1.001  U2=1.004  U4=1.000  U8=1.003  U16=1.003
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/decisions-oracle.txt
+TIMED OK [InductionVariable-flt]
++ [LinearDependence-dbl] ua tsvc time out/no-vectorize/tsvc/LinearDependence-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+LinearDependence-dbl: round 1/30 done, ~4 min left
+LinearDependence-dbl: round 2/30 done, ~4 min left
+LinearDependence-dbl: round 3/30 done, ~4 min left
+LinearDependence-dbl: round 4/30 done, ~4 min left
+LinearDependence-dbl: round 5/30 done, ~4 min left
+LinearDependence-dbl: round 6/30 done, ~4 min left
+LinearDependence-dbl: round 7/30 done, ~3 min left
+LinearDependence-dbl: round 8/30 done, ~3 min left
+LinearDependence-dbl: round 9/30 done, ~3 min left
+LinearDependence-dbl: round 10/30 done, ~3 min left
+LinearDependence-dbl: round 11/30 done, ~3 min left
+LinearDependence-dbl: round 12/30 done, ~3 min left
+LinearDependence-dbl: round 13/30 done, ~3 min left
+LinearDependence-dbl: round 14/30 done, ~2 min left
+LinearDependence-dbl: round 15/30 done, ~2 min left
+LinearDependence-dbl: round 16/30 done, ~2 min left
+LinearDependence-dbl: round 17/30 done, ~2 min left
+LinearDependence-dbl: round 18/30 done, ~2 min left
+LinearDependence-dbl: round 19/30 done, ~2 min left
+LinearDependence-dbl: round 20/30 done, ~2 min left
+LinearDependence-dbl: round 21/30 done, ~1 min left
+LinearDependence-dbl: round 22/30 done, ~1 min left
+LinearDependence-dbl: round 23/30 done, ~1 min left
+LinearDependence-dbl: round 24/30 done, ~1 min left
+LinearDependence-dbl: round 25/30 done, ~1 min left
+LinearDependence-dbl: round 26/30 done, ~1 min left
+LinearDependence-dbl: round 27/30 done, ~0 min left
+LinearDependence-dbl: round 28/30 done, ~0 min left
+LinearDependence-dbl: round 29/30 done, ~0 min left
+LinearDependence-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/runs.csv
++ [LinearDependence-dbl] ua tsvc report out/no-vectorize/tsvc/LinearDependence-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/summary.csv
+LinearDependence-dbl: 14 tests; O3 total median 1.3495 s over 30 runs
+                    U1: total 1.325 x O3 [1.229, 1.364]  geomean over tests 1.2257  .text 62102 B
+                    U2: total 1.073 x O3 [1.056, 1.131]  geomean over tests 1.0651  .text 62406 B
+                    U4: total 1.024 x O3 [1.009, 1.046]  geomean over tests 1.0188  .text 62998 B
+                    U8: total 1.030 x O3 [1.015, 1.055]  geomean over tests 1.0096  .text 64742 B
+                   U16: total 1.011 x O3 [0.986, 1.098]  geomean over tests 0.9903  .text 68038 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S000    U8      0.993 [0.975, 1.016]  U1=1.374  U2=1.122  U4=1.058  U8=0.993  U16=0.996
+    S111    U8      0.991 [0.963, 1.005]  U1=1.463  U2=1.007  U4=1.004  U8=0.991  U16=0.998
+   S1111   U16      0.993 [0.982, 1.005]  U1=1.022  U2=1.002  U4=1.010  U8=1.001  U16=0.993
+   S1112    U8      1.006 [0.984, 1.033]  U1=1.431  U2=1.138  U4=1.073  U8=1.006  U16=1.012
+   S1113   U16      0.998 [0.976, 1.016]  U1=1.107  U2=1.042  U4=1.001  U8=1.005  U16=0.998
+   S1115   U16      0.958 [0.928, 0.988]* U1=1.025  U2=1.118  U4=1.006  U8=1.012  U16=0.958
+   S1119   U16      0.994 [0.965, 1.059]  U1=1.369  U2=1.073  U4=1.032  U8=0.996  U16=0.994
+    S112   U16      0.966 [0.948, 0.982]* U1=1.095  U2=1.061  U4=0.991  U8=0.999  U16=0.966
+    S113    U8      1.011 [0.987, 1.033]  U1=1.304  U2=1.229  U4=1.083  U8=1.011  U16=1.012
+    S114   U16      0.985 [0.977, 0.991]* U1=0.995  U2=1.005  U4=1.005  U8=1.007  U16=0.985
+    S115   U16      0.998 [0.986, 1.015]  U1=1.603  U2=1.050  U4=1.002  U8=1.152  U16=0.998
+    S116   U16      0.994 [0.963, 1.010]  U1=1.025  U2=1.005  U4=0.996  U8=1.000  U16=0.994
+    S118    U4      0.994 [0.989, 0.999]* U1=1.000  U2=1.000  U4=0.994  U8=0.997  U16=1.002
+    S119   U16      0.961 [0.935, 0.991]* U1=1.622  U2=1.086  U4=1.013  U8=0.976  U16=0.961
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/decisions-oracle.txt
+TIMED OK [LinearDependence-dbl]
++ [LinearDependence-flt] ua tsvc time out/no-vectorize/tsvc/LinearDependence-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+LinearDependence-flt: round 1/30 done, ~4 min left
+LinearDependence-flt: round 2/30 done, ~4 min left
+LinearDependence-flt: round 3/30 done, ~4 min left
+LinearDependence-flt: round 4/30 done, ~4 min left
+LinearDependence-flt: round 5/30 done, ~3 min left
+LinearDependence-flt: round 6/30 done, ~3 min left
+LinearDependence-flt: round 7/30 done, ~3 min left
+LinearDependence-flt: round 8/30 done, ~3 min left
+LinearDependence-flt: round 9/30 done, ~3 min left
+LinearDependence-flt: round 10/30 done, ~3 min left
+LinearDependence-flt: round 11/30 done, ~3 min left
+LinearDependence-flt: round 12/30 done, ~2 min left
+LinearDependence-flt: round 13/30 done, ~2 min left
+LinearDependence-flt: round 14/30 done, ~2 min left
+LinearDependence-flt: round 15/30 done, ~2 min left
+LinearDependence-flt: round 16/30 done, ~2 min left
+LinearDependence-flt: round 17/30 done, ~2 min left
+LinearDependence-flt: round 18/30 done, ~2 min left
+LinearDependence-flt: round 19/30 done, ~2 min left
+LinearDependence-flt: round 20/30 done, ~1 min left
+LinearDependence-flt: round 21/30 done, ~1 min left
+LinearDependence-flt: round 22/30 done, ~1 min left
+LinearDependence-flt: round 23/30 done, ~1 min left
+LinearDependence-flt: round 24/30 done, ~1 min left
+LinearDependence-flt: round 25/30 done, ~1 min left
+LinearDependence-flt: round 26/30 done, ~1 min left
+LinearDependence-flt: round 27/30 done, ~0 min left
+LinearDependence-flt: round 28/30 done, ~0 min left
+LinearDependence-flt: round 29/30 done, ~0 min left
+LinearDependence-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/runs.csv
++ [LinearDependence-flt] ua tsvc report out/no-vectorize/tsvc/LinearDependence-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/summary.csv
+LinearDependence-flt: 14 tests; O3 total median 1.2640 s over 30 runs
+                    U1: total 1.252 x O3 [1.120, 1.342]  geomean over tests 1.2337  .text 59478 B
+                    U2: total 1.045 x O3 [0.941, 1.088]  geomean over tests 1.0619  .text 59782 B
+                    U4: total 1.002 x O3 [0.902, 1.051]  geomean over tests 1.0202  .text 60406 B
+                    U8: total 0.981 x O3 [0.883, 1.048]  geomean over tests 1.0034  .text 62022 B
+                   U16: total 0.991 x O3 [0.892, 1.054]  geomean over tests 1.0064  .text 65350 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S000   U16      1.001 [0.975, 1.018]  U1=1.317  U2=1.113  U4=1.095  U8=1.044  U16=1.001
+    S111   U16      0.953 [0.942, 0.971]* U1=1.175  U2=1.005  U4=0.979  U8=1.006  U16=0.953
+   S1111    U4      1.007 [0.995, 1.018]  U1=1.038  U2=1.008  U4=1.007  U8=1.012  U16=1.013
+   S1112    U8      0.992 [0.960, 1.018]  U1=1.290  U2=1.136  U4=1.018  U8=0.992  U16=1.003
+   S1113   U16      1.001 [0.980, 1.026]  U1=1.337  U2=1.012  U4=1.008  U8=1.013  U16=1.001
+   S1115    U1      0.890 [0.880, 0.901]* U1=0.890  U2=1.062  U4=0.999  U8=0.960  U16=0.964
+   S1119    U8      0.998 [0.982, 1.015]  U1=1.611  U2=1.094  U4=1.086  U8=0.998  U16=1.064
+    S112    U8      0.999 [0.986, 1.018]  U1=1.323  U2=1.083  U4=1.002  U8=0.999  U16=1.054
+    S113   U16      0.996 [0.977, 1.020]  U1=1.278  U2=1.259  U4=1.070  U8=1.000  U16=0.996
+    S114    U2      0.984 [0.978, 0.991]* U1=0.994  U2=0.984  U4=1.003  U8=1.008  U16=1.022
+    S115    U4      1.011 [0.981, 1.034]  U1=1.849  U2=1.093  U4=1.011  U8=1.025  U16=1.125
+    S116   U16      0.917 [0.903, 0.933]* U1=1.059  U2=1.017  U4=1.005  U8=0.975  U16=0.917
+    S118    U1      0.997 [0.991, 1.001]  U1=0.997  U2=1.001  U4=1.003  U8=1.002  U16=1.002
+    S119   U16      0.991 [0.964, 1.007]  U1=1.451  U2=1.031  U4=1.004  U8=1.015  U16=0.991
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/decisions-oracle.txt
+TIMED OK [LinearDependence-flt]
++ [LoopRerolling-dbl] ua tsvc time out/no-vectorize/tsvc/LoopRerolling-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+LoopRerolling-dbl: round 1/30 done, ~8 min left
+LoopRerolling-dbl: round 2/30 done, ~7 min left
+LoopRerolling-dbl: round 3/30 done, ~7 min left
+LoopRerolling-dbl: round 4/30 done, ~7 min left
+LoopRerolling-dbl: round 5/30 done, ~7 min left
+LoopRerolling-dbl: round 6/30 done, ~6 min left
+LoopRerolling-dbl: round 7/30 done, ~6 min left
+LoopRerolling-dbl: round 8/30 done, ~6 min left
+LoopRerolling-dbl: round 9/30 done, ~6 min left
+LoopRerolling-dbl: round 10/30 done, ~5 min left
+LoopRerolling-dbl: round 11/30 done, ~5 min left
+LoopRerolling-dbl: round 12/30 done, ~5 min left
+LoopRerolling-dbl: round 13/30 done, ~4 min left
+LoopRerolling-dbl: round 14/30 done, ~4 min left
+LoopRerolling-dbl: round 15/30 done, ~4 min left
+LoopRerolling-dbl: round 16/30 done, ~4 min left
+LoopRerolling-dbl: round 17/30 done, ~3 min left
+LoopRerolling-dbl: round 18/30 done, ~3 min left
+LoopRerolling-dbl: round 19/30 done, ~3 min left
+LoopRerolling-dbl: round 20/30 done, ~3 min left
+LoopRerolling-dbl: round 21/30 done, ~2 min left
+LoopRerolling-dbl: round 22/30 done, ~2 min left
+LoopRerolling-dbl: round 23/30 done, ~2 min left
+LoopRerolling-dbl: round 24/30 done, ~2 min left
+LoopRerolling-dbl: round 25/30 done, ~1 min left
+LoopRerolling-dbl: round 26/30 done, ~1 min left
+LoopRerolling-dbl: round 27/30 done, ~1 min left
+LoopRerolling-dbl: round 28/30 done, ~1 min left
+LoopRerolling-dbl: round 29/30 done, ~0 min left
+LoopRerolling-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/runs.csv
++ [LoopRerolling-dbl] ua tsvc report out/no-vectorize/tsvc/LoopRerolling-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/summary.csv
+LoopRerolling-dbl: 4 tests; O3 total median 2.4879 s over 30 runs
+                    U1: total 1.173 x O3 [1.055, 1.226]  geomean over tests 1.1091  .text 56806 B
+                    U2: total 1.002 x O3 [0.946, 1.068]  geomean over tests 1.0242  .text 57142 B
+                    U4: total 1.061 x O3 [0.981, 1.117]  geomean over tests 0.9972  .text 57926 B
+                    U8: total 1.002 x O3 [0.941, 1.049]  geomean over tests 0.9755  .text 59318 B
+                   U16: total 1.008 x O3 [0.940, 1.066]  geomean over tests 0.9735  .text 62102 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1351    U8      1.000 [0.986, 1.010]  U1=1.537  U2=1.019  U4=1.029  U8=1.000  U16=1.003
+    S351   U16      0.951 [0.944, 0.975]* U1=0.981  U2=0.987  U4=0.988  U8=0.982  U16=0.951
+    S352    U8      1.000 [0.995, 1.079]  U1=1.003  U2=1.001  U4=1.004  U8=1.000  U16=1.002
+    S353    U8      0.923 [0.902, 0.948]* U1=1.000  U2=1.094  U4=0.969  U8=0.923  U16=0.940
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-oracle.txt
+TIMED OK [LoopRerolling-dbl]
++ [LoopRerolling-flt] ua tsvc time out/no-vectorize/tsvc/LoopRerolling-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+LoopRerolling-flt: round 1/30 done, ~7 min left
+LoopRerolling-flt: round 2/30 done, ~7 min left
+LoopRerolling-flt: round 3/30 done, ~7 min left
+LoopRerolling-flt: round 4/30 done, ~6 min left
+LoopRerolling-flt: round 5/30 done, ~6 min left
+LoopRerolling-flt: round 6/30 done, ~6 min left
+LoopRerolling-flt: round 7/30 done, ~6 min left
+LoopRerolling-flt: round 8/30 done, ~5 min left
+LoopRerolling-flt: round 9/30 done, ~5 min left
+LoopRerolling-flt: round 10/30 done, ~5 min left
+LoopRerolling-flt: round 11/30 done, ~5 min left
+LoopRerolling-flt: round 12/30 done, ~4 min left
+LoopRerolling-flt: round 13/30 done, ~4 min left
+LoopRerolling-flt: round 14/30 done, ~4 min left
+LoopRerolling-flt: round 15/30 done, ~4 min left
+LoopRerolling-flt: round 16/30 done, ~3 min left
+LoopRerolling-flt: round 17/30 done, ~3 min left
+LoopRerolling-flt: round 18/30 done, ~3 min left
+LoopRerolling-flt: round 19/30 done, ~3 min left
+LoopRerolling-flt: round 20/30 done, ~2 min left
+LoopRerolling-flt: round 21/30 done, ~2 min left
+LoopRerolling-flt: round 22/30 done, ~2 min left
+LoopRerolling-flt: round 23/30 done, ~2 min left
+LoopRerolling-flt: round 24/30 done, ~1 min left
+LoopRerolling-flt: round 25/30 done, ~1 min left
+LoopRerolling-flt: round 26/30 done, ~1 min left
+LoopRerolling-flt: round 27/30 done, ~1 min left
+LoopRerolling-flt: round 28/30 done, ~0 min left
+LoopRerolling-flt: round 29/30 done, ~0 min left
+LoopRerolling-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/runs.csv
++ [LoopRerolling-flt] ua tsvc report out/no-vectorize/tsvc/LoopRerolling-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/summary.csv
+LoopRerolling-flt: 4 tests; O3 total median 2.4379 s over 30 runs
+                    U1: total 1.046 x O3 [1.004, 1.135]  geomean over tests 1.0822  .text 54054 B
+                    U2: total 0.987 x O3 [0.948, 1.078]  geomean over tests 1.0251  .text 54342 B
+                    U4: total 0.956 x O3 [0.935, 1.018]  geomean over tests 1.0274  .text 55030 B
+                    U8: total 0.951 x O3 [0.926, 1.061]  geomean over tests 0.9948  .text 56566 B
+                   U16: total 0.940 x O3 [0.919, 1.002]  geomean over tests 0.9744  .text 59254 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1351    U8      1.006 [0.986, 1.023]  U1=1.349  U2=1.088  U4=1.055  U8=1.006  U16=1.027
+    S351   U16      0.866 [0.851, 0.880]* U1=1.026  U2=1.018  U4=0.995  U8=0.953  U16=0.866
+    S352    U4      0.998 [0.913, 1.003]  U1=1.000  U2=0.999  U4=0.998  U8=1.000  U16=0.999
+    S353    U1      0.992 [0.954, 1.027]  U1=0.992  U2=0.998  U4=1.063  U8=1.021  U16=1.015
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/decisions-oracle.txt
+TIMED OK [LoopRerolling-flt]
++ [LoopRestructuring-dbl] ua tsvc time out/no-vectorize/tsvc/LoopRestructuring-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+LoopRestructuring-dbl: round 1/30 done, ~7 min left
+LoopRestructuring-dbl: round 2/30 done, ~7 min left
+LoopRestructuring-dbl: round 3/30 done, ~7 min left
+LoopRestructuring-dbl: round 4/30 done, ~6 min left
+LoopRestructuring-dbl: round 5/30 done, ~6 min left
+LoopRestructuring-dbl: round 6/30 done, ~6 min left
+LoopRestructuring-dbl: round 7/30 done, ~6 min left
+LoopRestructuring-dbl: round 8/30 done, ~5 min left
+LoopRestructuring-dbl: round 9/30 done, ~5 min left
+LoopRestructuring-dbl: round 10/30 done, ~5 min left
+LoopRestructuring-dbl: round 11/30 done, ~5 min left
+LoopRestructuring-dbl: round 12/30 done, ~4 min left
+LoopRestructuring-dbl: round 13/30 done, ~4 min left
+LoopRestructuring-dbl: round 14/30 done, ~4 min left
+LoopRestructuring-dbl: round 15/30 done, ~4 min left
+LoopRestructuring-dbl: round 16/30 done, ~3 min left
+LoopRestructuring-dbl: round 17/30 done, ~3 min left
+LoopRestructuring-dbl: round 18/30 done, ~3 min left
+LoopRestructuring-dbl: round 19/30 done, ~3 min left
+LoopRestructuring-dbl: round 20/30 done, ~2 min left
+LoopRestructuring-dbl: round 21/30 done, ~2 min left
+LoopRestructuring-dbl: round 22/30 done, ~2 min left
+LoopRestructuring-dbl: round 23/30 done, ~2 min left
+LoopRestructuring-dbl: round 24/30 done, ~1 min left
+LoopRestructuring-dbl: round 25/30 done, ~1 min left
+LoopRestructuring-dbl: round 26/30 done, ~1 min left
+LoopRestructuring-dbl: round 27/30 done, ~1 min left
+LoopRestructuring-dbl: round 28/30 done, ~0 min left
+LoopRestructuring-dbl: round 29/30 done, ~0 min left
+LoopRestructuring-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/runs.csv
++ [LoopRestructuring-dbl] ua tsvc report out/no-vectorize/tsvc/LoopRestructuring-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/summary.csv
+LoopRestructuring-dbl: 9 tests; O3 total median 2.2899 s over 30 runs
+                    U1: total 1.087 x O3 [1.014, 1.130]  geomean over tests 1.0132  .text 60646 B
+                    U2: total 1.019 x O3 [0.985, 1.096]  geomean over tests 1.0130  .text 60518 B
+                    U4: total 0.997 x O3 [0.964, 1.036]  geomean over tests 0.9981  .text 61046 B
+                    U8: total 1.064 x O3 [0.993, 1.080]  geomean over tests 0.9976  .text 62278 B
+                   U16: total 1.017 x O3 [0.983, 1.067]  geomean over tests 0.9442  .text 64582 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1221   U16      0.584 [0.579, 0.595]* U1=1.013  U2=1.005  U4=1.002  U8=1.007  U16=0.584
+   S1232    U2      0.996 [0.993, 1.000]  U1=1.020  U2=0.996  U4=1.002  U8=1.001  U16=1.024
+    S221   U16      1.000 [0.993, 1.004]  U1=1.007  U2=1.018  U4=1.000  U8=1.002  U16=1.000
+    S222    U8      0.995 [0.987, 1.008]  U1=0.997  U2=0.998  U4=1.000  U8=0.995  U16=0.995
+   S2233   U16      1.002 [0.989, 1.015]  U1=1.006  U2=1.011  U4=1.003  U8=1.003  U16=1.002
+    S231    U4      0.987 [0.979, 0.991]* U1=1.023  U2=1.030  U4=0.987  U8=0.989  U16=0.999
+    S232    U8      0.995 [0.986, 1.003]  U1=1.023  U2=1.033  U4=1.001  U8=0.995  U16=0.997
+    S233    U8      0.996 [0.989, 1.006]  U1=1.006  U2=1.005  U4=0.997  U8=0.996  U16=1.005
+    S235    U8      0.990 [0.982, 0.995]* U1=1.023  U2=1.022  U4=0.992  U8=0.990  U16=1.001
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-oracle.txt
+TIMED OK [LoopRestructuring-dbl]
++ [LoopRestructuring-flt] ua tsvc time out/no-vectorize/tsvc/LoopRestructuring-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+LoopRestructuring-flt: round 1/30 done, ~6 min left
+LoopRestructuring-flt: round 2/30 done, ~6 min left
+LoopRestructuring-flt: round 3/30 done, ~6 min left
+LoopRestructuring-flt: round 4/30 done, ~6 min left
+LoopRestructuring-flt: round 5/30 done, ~5 min left
+LoopRestructuring-flt: round 6/30 done, ~5 min left
+LoopRestructuring-flt: round 7/30 done, ~5 min left
+LoopRestructuring-flt: round 8/30 done, ~5 min left
+LoopRestructuring-flt: round 9/30 done, ~4 min left
+LoopRestructuring-flt: round 10/30 done, ~4 min left
+LoopRestructuring-flt: round 11/30 done, ~4 min left
+LoopRestructuring-flt: round 12/30 done, ~4 min left
+LoopRestructuring-flt: round 13/30 done, ~4 min left
+LoopRestructuring-flt: round 14/30 done, ~3 min left
+LoopRestructuring-flt: round 15/30 done, ~3 min left
+LoopRestructuring-flt: round 16/30 done, ~3 min left
+LoopRestructuring-flt: round 17/30 done, ~3 min left
+LoopRestructuring-flt: round 18/30 done, ~3 min left
+LoopRestructuring-flt: round 19/30 done, ~2 min left
+LoopRestructuring-flt: round 20/30 done, ~2 min left
+LoopRestructuring-flt: round 21/30 done, ~2 min left
+LoopRestructuring-flt: round 22/30 done, ~2 min left
+LoopRestructuring-flt: round 23/30 done, ~1 min left
+LoopRestructuring-flt: round 24/30 done, ~1 min left
+LoopRestructuring-flt: round 25/30 done, ~1 min left
+LoopRestructuring-flt: round 26/30 done, ~1 min left
+LoopRestructuring-flt: round 27/30 done, ~1 min left
+LoopRestructuring-flt: round 28/30 done, ~0 min left
+LoopRestructuring-flt: round 29/30 done, ~0 min left
+LoopRestructuring-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/runs.csv
++ [LoopRestructuring-flt] ua tsvc report out/no-vectorize/tsvc/LoopRestructuring-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/summary.csv
+LoopRestructuring-flt: 9 tests; O3 total median 2.1180 s over 30 runs
+                    U1: total 0.969 x O3 [0.928, 1.073]  geomean over tests 1.0072  .text 57974 B
+                    U2: total 0.965 x O3 [0.927, 1.036]  geomean over tests 1.0077  .text 57846 B
+                    U4: total 0.962 x O3 [0.923, 1.053]  geomean over tests 1.0015  .text 58358 B
+                    U8: total 0.953 x O3 [0.915, 1.009]  geomean over tests 0.9971  .text 59574 B
+                   U16: total 0.956 x O3 [0.914, 1.052]  geomean over tests 0.9540  .text 61862 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1221   U16      0.622 [0.614, 0.626]* U1=1.005  U2=1.013  U4=1.005  U8=1.009  U16=0.622
+   S1232    U2      0.998 [0.990, 1.006]  U1=1.006  U2=0.998  U4=1.001  U8=1.000  U16=1.002
+    S221    U1      0.998 [0.992, 1.004]  U1=0.998  U2=0.998  U4=1.000  U8=1.002  U16=1.003
+    S222    U8      1.002 [0.998, 1.005]  U1=1.006  U2=1.002  U4=1.002  U8=1.002  U16=1.005
+   S2233    U8      1.003 [0.992, 1.011]  U1=1.014  U2=1.008  U4=1.006  U8=1.003  U16=1.017
+    S231    U8      0.989 [0.982, 0.995]* U1=1.019  U2=1.024  U4=0.999  U8=0.989  U16=1.017
+    S232    U8      0.992 [0.984, 1.001]  U1=1.025  U2=1.031  U4=1.008  U8=0.992  U16=1.000
+    S233    U8      0.991 [0.986, 0.998]* U1=0.993  U2=0.996  U4=1.001  U8=0.991  U16=1.004
+    S235    U8      0.987 [0.918, 0.994]* U1=0.999  U2=0.999  U4=0.992  U8=0.987  U16=1.003
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-oracle.txt
+TIMED OK [LoopRestructuring-flt]
++ [NodeSplitting-dbl] ua tsvc time out/no-vectorize/tsvc/NodeSplitting-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+NodeSplitting-dbl: round 1/30 done, ~6 min left
+NodeSplitting-dbl: round 2/30 done, ~6 min left
+NodeSplitting-dbl: round 3/30 done, ~5 min left
+NodeSplitting-dbl: round 4/30 done, ~5 min left
+NodeSplitting-dbl: round 5/30 done, ~5 min left
+NodeSplitting-dbl: round 6/30 done, ~5 min left
+NodeSplitting-dbl: round 7/30 done, ~5 min left
+NodeSplitting-dbl: round 8/30 done, ~4 min left
+NodeSplitting-dbl: round 9/30 done, ~4 min left
+NodeSplitting-dbl: round 10/30 done, ~4 min left
+NodeSplitting-dbl: round 11/30 done, ~4 min left
+NodeSplitting-dbl: round 12/30 done, ~4 min left
+NodeSplitting-dbl: round 13/30 done, ~3 min left
+NodeSplitting-dbl: round 14/30 done, ~3 min left
+NodeSplitting-dbl: round 15/30 done, ~3 min left
+NodeSplitting-dbl: round 16/30 done, ~3 min left
+NodeSplitting-dbl: round 17/30 done, ~3 min left
+NodeSplitting-dbl: round 18/30 done, ~2 min left
+NodeSplitting-dbl: round 19/30 done, ~2 min left
+NodeSplitting-dbl: round 20/30 done, ~2 min left
+NodeSplitting-dbl: round 21/30 done, ~2 min left
+NodeSplitting-dbl: round 22/30 done, ~2 min left
+NodeSplitting-dbl: round 23/30 done, ~1 min left
+NodeSplitting-dbl: round 24/30 done, ~1 min left
+NodeSplitting-dbl: round 25/30 done, ~1 min left
+NodeSplitting-dbl: round 26/30 done, ~1 min left
+NodeSplitting-dbl: round 27/30 done, ~1 min left
+NodeSplitting-dbl: round 28/30 done, ~0 min left
+NodeSplitting-dbl: round 29/30 done, ~0 min left
+NodeSplitting-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/runs.csv
++ [NodeSplitting-dbl] ua tsvc report out/no-vectorize/tsvc/NodeSplitting-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/summary.csv
+NodeSplitting-dbl: 6 tests; O3 total median 1.9191 s over 30 runs
+                    U1: total 1.014 x O3 [0.939, 1.082]  geomean over tests 1.0391  .text 57830 B
+                    U2: total 1.011 x O3 [0.929, 1.125]  geomean over tests 1.0281  .text 58214 B
+                    U4: total 0.940 x O3 [0.871, 0.986]  geomean over tests 0.9643  .text 58790 B
+                    U8: total 0.974 x O3 [0.898, 1.048]  geomean over tests 0.9851  .text 60054 B
+                   U16: total 0.966 x O3 [0.881, 1.058]  geomean over tests 0.9656  .text 62582 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1244    U4      1.000 [0.969, 1.021]  U1=1.034  U2=1.016  U4=1.000  U8=1.005  U16=1.005
+   S2244   U16      0.887 [0.864, 0.907]* U1=1.152  U2=1.160  U4=0.994  U8=0.996  U16=0.887
+    S241    U4      0.968 [0.941, 0.991]* U1=1.054  U2=1.001  U4=0.968  U8=0.992  U16=0.977
+    S242    U4      0.997 [0.992, 1.000]  U1=0.999  U2=0.997  U4=0.997  U8=0.997  U16=0.998
+    S243    U4      0.964 [0.947, 0.992]* U1=1.018  U2=1.021  U4=0.964  U8=0.984  U16=0.965
+    S244    U4      0.871 [0.854, 0.903]* U1=0.987  U2=0.983  U4=0.871  U8=0.938  U16=0.965
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-oracle.txt
+TIMED OK [NodeSplitting-dbl]
++ [NodeSplitting-flt] ua tsvc time out/no-vectorize/tsvc/NodeSplitting-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+NodeSplitting-flt: round 1/30 done, ~5 min left
+NodeSplitting-flt: round 2/30 done, ~5 min left
+NodeSplitting-flt: round 3/30 done, ~5 min left
+NodeSplitting-flt: round 4/30 done, ~4 min left
+NodeSplitting-flt: round 5/30 done, ~4 min left
+NodeSplitting-flt: round 6/30 done, ~4 min left
+NodeSplitting-flt: round 7/30 done, ~4 min left
+NodeSplitting-flt: round 8/30 done, ~4 min left
+NodeSplitting-flt: round 9/30 done, ~4 min left
+NodeSplitting-flt: round 10/30 done, ~3 min left
+NodeSplitting-flt: round 11/30 done, ~3 min left
+NodeSplitting-flt: round 12/30 done, ~3 min left
+NodeSplitting-flt: round 13/30 done, ~3 min left
+NodeSplitting-flt: round 14/30 done, ~3 min left
+NodeSplitting-flt: round 15/30 done, ~3 min left
+NodeSplitting-flt: round 16/30 done, ~2 min left
+NodeSplitting-flt: round 17/30 done, ~2 min left
+NodeSplitting-flt: round 18/30 done, ~2 min left
+NodeSplitting-flt: round 19/30 done, ~2 min left
+NodeSplitting-flt: round 20/30 done, ~2 min left
+NodeSplitting-flt: round 21/30 done, ~2 min left
+NodeSplitting-flt: round 22/30 done, ~1 min left
+NodeSplitting-flt: round 23/30 done, ~1 min left
+NodeSplitting-flt: round 24/30 done, ~1 min left
+NodeSplitting-flt: round 25/30 done, ~1 min left
+NodeSplitting-flt: round 26/30 done, ~1 min left
+NodeSplitting-flt: round 27/30 done, ~1 min left
+NodeSplitting-flt: round 28/30 done, ~0 min left
+NodeSplitting-flt: round 29/30 done, ~0 min left
+NodeSplitting-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/runs.csv
++ [NodeSplitting-flt] ua tsvc report out/no-vectorize/tsvc/NodeSplitting-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/summary.csv
+NodeSplitting-flt: 6 tests; O3 total median 1.6421 s over 30 runs
+                    U1: total 1.056 x O3 [1.025, 1.118]  geomean over tests 1.0511  .text 55238 B
+                    U2: total 1.019 x O3 [0.991, 1.034]  geomean over tests 1.0160  .text 55590 B
+                    U4: total 0.967 x O3 [0.944, 0.976]  geomean over tests 0.9636  .text 56198 B
+                    U8: total 1.006 x O3 [0.958, 1.058]  geomean over tests 0.9638  .text 57462 B
+                   U16: total 0.969 x O3 [0.946, 1.057]  geomean over tests 0.9560  .text 59974 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1244   U16      0.990 [0.966, 1.005]  U1=1.027  U2=1.050  U4=0.999  U8=1.006  U16=0.990
+   S2244   U16      0.899 [0.881, 0.923]* U1=1.281  U2=1.161  U4=0.994  U8=0.984  U16=0.899
+    S241   U16      0.994 [0.979, 1.010]  U1=1.059  U2=1.028  U4=1.003  U8=0.997  U16=0.994
+    S242    U4      0.999 [0.993, 1.002]  U1=1.000  U2=1.004  U4=0.999  U8=1.005  U16=1.000
+    S243    U8      0.835 [0.826, 0.848]* U1=0.924  U2=0.876  U4=0.859  U8=0.835  U16=0.843
+    S244    U4      0.936 [0.896, 0.951]* U1=1.047  U2=0.998  U4=0.936  U8=0.968  U16=1.023
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/decisions-oracle.txt
+TIMED OK [NodeSplitting-flt]
++ [Packing-dbl] ua tsvc time out/no-vectorize/tsvc/Packing-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Packing-dbl: round 1/30 done, ~6 min left
+Packing-dbl: round 2/30 done, ~6 min left
+Packing-dbl: round 3/30 done, ~5 min left
+Packing-dbl: round 4/30 done, ~5 min left
+Packing-dbl: round 5/30 done, ~5 min left
+Packing-dbl: round 6/30 done, ~5 min left
+Packing-dbl: round 7/30 done, ~5 min left
+Packing-dbl: round 8/30 done, ~4 min left
+Packing-dbl: round 9/30 done, ~4 min left
+Packing-dbl: round 10/30 done, ~4 min left
+Packing-dbl: round 11/30 done, ~4 min left
+Packing-dbl: round 12/30 done, ~4 min left
+Packing-dbl: round 13/30 done, ~3 min left
+Packing-dbl: round 14/30 done, ~3 min left
+Packing-dbl: round 15/30 done, ~3 min left
+Packing-dbl: round 16/30 done, ~3 min left
+Packing-dbl: round 17/30 done, ~3 min left
+Packing-dbl: round 18/30 done, ~2 min left
+Packing-dbl: round 19/30 done, ~2 min left
+Packing-dbl: round 20/30 done, ~2 min left
+Packing-dbl: round 21/30 done, ~2 min left
+Packing-dbl: round 22/30 done, ~2 min left
+Packing-dbl: round 23/30 done, ~1 min left
+Packing-dbl: round 24/30 done, ~1 min left
+Packing-dbl: round 25/30 done, ~1 min left
+Packing-dbl: round 26/30 done, ~1 min left
+Packing-dbl: round 27/30 done, ~1 min left
+Packing-dbl: round 28/30 done, ~0 min left
+Packing-dbl: round 29/30 done, ~0 min left
+Packing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/runs.csv
++ [Packing-dbl] ua tsvc report out/no-vectorize/tsvc/Packing-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/summary.csv
+Packing-dbl: 3 tests; O3 total median 1.9342 s over 30 runs
+                    U1: total 1.177 x O3 [1.125, 1.274]  geomean over tests 1.1868  .text 56390 B
+                    U2: total 0.990 x O3 [0.930, 1.095]  geomean over tests 1.0128  .text 56486 B
+                    U4: total 0.952 x O3 [0.915, 1.023]  geomean over tests 0.9974  .text 56774 B
+                    U8: total 1.030 x O3 [0.992, 1.084]  geomean over tests 1.0619  .text 57494 B
+                   U16: total 0.992 x O3 [0.918, 1.057]  geomean over tests 0.9814  .text 58790 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S341   U16      0.978 [0.840, 0.999]* U1=1.274  U2=0.998  U4=0.990  U8=1.081  U16=0.978
+    S342   U16      0.980 [0.944, 1.025]  U1=1.207  U2=1.028  U4=0.992  U8=1.096  U16=0.980
+    S343   U16      0.986 [0.956, 1.017]  U1=1.087  U2=1.013  U4=1.010  U8=1.011  U16=0.986
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/decisions-oracle.txt
+TIMED OK [Packing-dbl]
++ [Packing-flt] ua tsvc time out/no-vectorize/tsvc/Packing-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Packing-flt: round 1/30 done, ~6 min left
+Packing-flt: round 2/30 done, ~5 min left
+Packing-flt: round 3/30 done, ~5 min left
+Packing-flt: round 4/30 done, ~5 min left
+Packing-flt: round 5/30 done, ~5 min left
+Packing-flt: round 6/30 done, ~5 min left
+Packing-flt: round 7/30 done, ~4 min left
+Packing-flt: round 8/30 done, ~4 min left
+Packing-flt: round 9/30 done, ~4 min left
+Packing-flt: round 10/30 done, ~4 min left
+Packing-flt: round 11/30 done, ~4 min left
+Packing-flt: round 12/30 done, ~3 min left
+Packing-flt: round 13/30 done, ~3 min left
+Packing-flt: round 14/30 done, ~3 min left
+Packing-flt: round 15/30 done, ~3 min left
+Packing-flt: round 16/30 done, ~3 min left
+Packing-flt: round 17/30 done, ~2 min left
+Packing-flt: round 18/30 done, ~2 min left
+Packing-flt: round 19/30 done, ~2 min left
+Packing-flt: round 20/30 done, ~2 min left
+Packing-flt: round 21/30 done, ~2 min left
+Packing-flt: round 22/30 done, ~2 min left
+Packing-flt: round 23/30 done, ~1 min left
+Packing-flt: round 24/30 done, ~1 min left
+Packing-flt: round 25/30 done, ~1 min left
+Packing-flt: round 26/30 done, ~1 min left
+Packing-flt: round 27/30 done, ~1 min left
+Packing-flt: round 28/30 done, ~0 min left
+Packing-flt: round 29/30 done, ~0 min left
+Packing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/runs.csv
++ [Packing-flt] ua tsvc report out/no-vectorize/tsvc/Packing-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/summary.csv
+Packing-flt: 3 tests; O3 total median 1.7498 s over 30 runs
+                    U1: total 1.286 x O3 [1.201, 1.362]  geomean over tests 1.2272  .text 53622 B
+                    U2: total 0.975 x O3 [0.906, 0.987]  geomean over tests 0.9814  .text 53718 B
+                    U4: total 0.990 x O3 [0.925, 1.000]  geomean over tests 0.9885  .text 54006 B
+                    U8: total 1.044 x O3 [0.952, 1.077]  geomean over tests 0.9979  .text 54726 B
+                   U16: total 0.993 x O3 [0.919, 1.065]  geomean over tests 0.9929  .text 56022 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S341    U8      0.998 [0.981, 1.134]  U1=1.301  U2=0.999  U4=1.000  U8=0.998  U16=0.999
+    S342    U2      0.930 [0.861, 0.956]* U1=1.255  U2=0.930  U4=0.968  U8=0.978  U16=0.969
+    S343    U4      0.998 [0.977, 1.016]  U1=1.131  U2=1.018  U4=0.998  U8=1.018  U16=1.011
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/decisions-oracle.txt
+TIMED OK [Packing-flt]
++ [Recurrences-dbl] ua tsvc time out/no-vectorize/tsvc/Recurrences-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Recurrences-dbl: round 1/30 done, ~7 min left
+Recurrences-dbl: round 2/30 done, ~7 min left
+Recurrences-dbl: round 3/30 done, ~6 min left
+Recurrences-dbl: round 4/30 done, ~6 min left
+Recurrences-dbl: round 5/30 done, ~6 min left
+Recurrences-dbl: round 6/30 done, ~6 min left
+Recurrences-dbl: round 7/30 done, ~5 min left
+Recurrences-dbl: round 8/30 done, ~5 min left
+Recurrences-dbl: round 9/30 done, ~5 min left
+Recurrences-dbl: round 10/30 done, ~5 min left
+Recurrences-dbl: round 11/30 done, ~5 min left
+Recurrences-dbl: round 12/30 done, ~4 min left
+Recurrences-dbl: round 13/30 done, ~4 min left
+Recurrences-dbl: round 14/30 done, ~4 min left
+Recurrences-dbl: round 15/30 done, ~4 min left
+Recurrences-dbl: round 16/30 done, ~3 min left
+Recurrences-dbl: round 17/30 done, ~3 min left
+Recurrences-dbl: round 18/30 done, ~3 min left
+Recurrences-dbl: round 19/30 done, ~3 min left
+Recurrences-dbl: round 20/30 done, ~2 min left
+Recurrences-dbl: round 21/30 done, ~2 min left
+Recurrences-dbl: round 22/30 done, ~2 min left
+Recurrences-dbl: round 23/30 done, ~2 min left
+Recurrences-dbl: round 24/30 done, ~1 min left
+Recurrences-dbl: round 25/30 done, ~1 min left
+Recurrences-dbl: round 26/30 done, ~1 min left
+Recurrences-dbl: round 27/30 done, ~1 min left
+Recurrences-dbl: round 28/30 done, ~0 min left
+Recurrences-dbl: round 29/30 done, ~0 min left
+Recurrences-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/runs.csv
++ [Recurrences-dbl] ua tsvc report out/no-vectorize/tsvc/Recurrences-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/summary.csv
+Recurrences-dbl: 3 tests; O3 total median 2.2553 s over 30 runs
+                    U1: total 0.996 x O3 [0.902, 1.007]  geomean over tests 0.9977  .text 56262 B
+                    U2: total 0.997 x O3 [0.903, 1.065]  geomean over tests 0.9988  .text 56406 B
+                    U4: total 1.005 x O3 [0.907, 1.081]  geomean over tests 0.9997  .text 56630 B
+                    U8: total 1.038 x O3 [0.923, 1.138]  geomean over tests 1.0008  .text 57046 B
+                   U16: total 1.026 x O3 [0.926, 1.075]  geomean over tests 1.0005  .text 57862 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S321    U1      0.997 [0.991, 1.003]  U1=0.997  U2=0.998  U4=0.999  U8=0.998  U16=0.999
+    S322    U1      0.998 [0.916, 1.001]  U1=0.998  U2=1.000  U4=1.000  U8=1.005  U16=1.003
+    S323    U1      0.998 [0.993, 1.003]  U1=0.998  U2=0.999  U4=1.001  U8=1.000  U16=1.000
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/decisions-oracle.txt
+TIMED OK [Recurrences-dbl]
++ [Recurrences-flt] ua tsvc time out/no-vectorize/tsvc/Recurrences-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Recurrences-flt: round 1/30 done, ~7 min left
+Recurrences-flt: round 2/30 done, ~7 min left
+Recurrences-flt: round 3/30 done, ~6 min left
+Recurrences-flt: round 4/30 done, ~6 min left
+Recurrences-flt: round 5/30 done, ~6 min left
+Recurrences-flt: round 6/30 done, ~6 min left
+Recurrences-flt: round 7/30 done, ~5 min left
+Recurrences-flt: round 8/30 done, ~5 min left
+Recurrences-flt: round 9/30 done, ~5 min left
+Recurrences-flt: round 10/30 done, ~5 min left
+Recurrences-flt: round 11/30 done, ~4 min left
+Recurrences-flt: round 12/30 done, ~4 min left
+Recurrences-flt: round 13/30 done, ~4 min left
+Recurrences-flt: round 14/30 done, ~4 min left
+Recurrences-flt: round 15/30 done, ~4 min left
+Recurrences-flt: round 16/30 done, ~3 min left
+Recurrences-flt: round 17/30 done, ~3 min left
+Recurrences-flt: round 18/30 done, ~3 min left
+Recurrences-flt: round 19/30 done, ~3 min left
+Recurrences-flt: round 20/30 done, ~2 min left
+Recurrences-flt: round 21/30 done, ~2 min left
+Recurrences-flt: round 22/30 done, ~2 min left
+Recurrences-flt: round 23/30 done, ~2 min left
+Recurrences-flt: round 24/30 done, ~1 min left
+Recurrences-flt: round 25/30 done, ~1 min left
+Recurrences-flt: round 26/30 done, ~1 min left
+Recurrences-flt: round 27/30 done, ~1 min left
+Recurrences-flt: round 28/30 done, ~0 min left
+Recurrences-flt: round 29/30 done, ~0 min left
+Recurrences-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/runs.csv
++ [Recurrences-flt] ua tsvc report out/no-vectorize/tsvc/Recurrences-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/summary.csv
+Recurrences-flt: 3 tests; O3 total median 2.2465 s over 30 runs
+                    U1: total 1.001 x O3 [0.944, 1.095]  geomean over tests 1.0007  .text 53526 B
+                    U2: total 1.001 x O3 [0.945, 1.080]  geomean over tests 1.0002  .text 53654 B
+                    U4: total 1.055 x O3 [0.968, 1.113]  geomean over tests 1.0013  .text 53894 B
+                    U8: total 0.999 x O3 [0.942, 1.030]  geomean over tests 0.9995  .text 54294 B
+                   U16: total 1.004 x O3 [0.947, 1.065]  geomean over tests 1.0004  .text 55062 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S321    U2      0.999 [0.996, 1.004]  U1=0.999  U2=0.999  U4=1.000  U8=1.000  U16=1.000
+    S322    U8      1.000 [0.993, 1.006]  U1=1.002  U2=1.002  U4=1.003  U8=1.000  U16=1.000
+    S323    U8      0.998 [0.994, 1.002]  U1=1.001  U2=1.000  U4=1.001  U8=0.998  U16=1.001
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/decisions-oracle.txt
+TIMED OK [Recurrences-flt]
++ [Reductions-dbl] ua tsvc time out/no-vectorize/tsvc/Reductions-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Reductions-dbl: round 1/30 done, ~8 min left
+Reductions-dbl: round 2/30 done, ~8 min left
+Reductions-dbl: round 3/30 done, ~8 min left
+Reductions-dbl: round 4/30 done, ~7 min left
+Reductions-dbl: round 5/30 done, ~7 min left
+Reductions-dbl: round 6/30 done, ~7 min left
+Reductions-dbl: round 7/30 done, ~6 min left
+Reductions-dbl: round 8/30 done, ~6 min left
+Reductions-dbl: round 9/30 done, ~6 min left
+Reductions-dbl: round 10/30 done, ~6 min left
+Reductions-dbl: round 11/30 done, ~5 min left
+Reductions-dbl: round 12/30 done, ~5 min left
+Reductions-dbl: round 13/30 done, ~5 min left
+Reductions-dbl: round 14/30 done, ~4 min left
+Reductions-dbl: round 15/30 done, ~4 min left
+Reductions-dbl: round 16/30 done, ~4 min left
+Reductions-dbl: round 17/30 done, ~4 min left
+Reductions-dbl: round 18/30 done, ~3 min left
+Reductions-dbl: round 19/30 done, ~3 min left
+Reductions-dbl: round 20/30 done, ~3 min left
+Reductions-dbl: round 21/30 done, ~3 min left
+Reductions-dbl: round 22/30 done, ~2 min left
+Reductions-dbl: round 23/30 done, ~2 min left
+Reductions-dbl: round 24/30 done, ~2 min left
+Reductions-dbl: round 25/30 done, ~1 min left
+Reductions-dbl: round 26/30 done, ~1 min left
+Reductions-dbl: round 27/30 done, ~1 min left
+Reductions-dbl: round 28/30 done, ~1 min left
+Reductions-dbl: round 29/30 done, ~0 min left
+Reductions-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/runs.csv
++ [Reductions-dbl] ua tsvc report out/no-vectorize/tsvc/Reductions-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/summary.csv
+Reductions-dbl: 15 tests; O3 total median 2.7330 s over 30 runs
+                    U1: total 0.980 x O3 [0.930, 1.044]  geomean over tests 0.9755  .text 61158 B
+                    U2: total 1.022 x O3 [0.946, 1.047]  geomean over tests 0.9763  .text 61702 B
+                    U4: total 1.022 x O3 [0.949, 1.063]  geomean over tests 0.9984  .text 63142 B
+                    U8: total 1.032 x O3 [0.947, 1.063]  geomean over tests 1.0073  .text 65862 B
+                   U16: total 1.034 x O3 [0.948, 1.084]  geomean over tests 1.0126  .text 71590 B
+    test  best  time / O3            95% CI  per-U time / O3
+  S13110    U4      0.998 [0.990, 1.004]  U1=0.998  U2=1.002  U4=0.998  U8=1.002  U16=1.000
+    S311    U8      0.999 [0.995, 1.003]  U1=1.001  U2=0.999  U4=1.003  U8=0.999  U16=1.001
+   S3110    U4      0.995 [0.982, 1.007]  U1=0.995  U2=0.996  U4=0.995  U8=0.998  U16=1.001
+   S3111    U4      0.989 [0.981, 0.990]* U1=1.008  U2=0.989  U4=0.989  U8=0.998  U16=0.999
+  S31111    U1      0.998 [0.989, 1.007]  U1=0.998  U2=1.004  U4=1.003  U8=1.001  U16=1.006
+   S3112    U8      1.000 [0.995, 1.003]  U1=1.002  U2=1.004  U4=1.000  U8=1.000  U16=1.002
+   S3113    U4      0.996 [0.989, 1.002]  U1=1.002  U2=1.002  U4=0.996  U8=0.999  U16=1.004
+    S312    U8      0.997 [0.994, 1.002]  U1=1.000  U2=1.002  U4=1.001  U8=0.997  U16=0.999
+    S313    U1      0.995 [0.986, 0.999]* U1=0.995  U2=0.997  U4=1.001  U8=1.001  U16=1.002
+    S314    U8      0.995 [0.986, 1.003]  U1=0.998  U2=0.998  U4=0.996  U8=0.995  U16=1.002
+    S315    U2      0.993 [0.986, 0.997]* U1=0.995  U2=0.993  U4=0.996  U8=0.993  U16=0.999
+    S316    U1      0.994 [0.989, 0.999]* U1=0.994  U2=0.998  U4=0.999  U8=0.999  U16=0.995
+    S317    U1      0.991 [0.984, 0.997]* U1=0.991  U2=0.994  U4=0.997  U8=0.995  U16=0.995
+    S318    U1      0.712 [0.710, 0.714]* U1=0.712  U2=0.713  U4=1.002  U8=1.136  U16=1.203
+    S319    U1      0.990 [0.975, 1.003]  U1=0.990  U2=1.002  U4=1.000  U8=1.006  U16=0.996
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/decisions-oracle.txt
+TIMED OK [Reductions-dbl]
++ [Reductions-flt] ua tsvc time out/no-vectorize/tsvc/Reductions-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Reductions-flt: round 1/30 done, ~15 min left
+Reductions-flt: round 2/30 done, ~14 min left
+Reductions-flt: round 3/30 done, ~14 min left
+Reductions-flt: round 4/30 done, ~13 min left
+Reductions-flt: round 5/30 done, ~13 min left
+Reductions-flt: round 6/30 done, ~12 min left
+Reductions-flt: round 7/30 done, ~12 min left
+Reductions-flt: round 8/30 done, ~11 min left
+Reductions-flt: round 9/30 done, ~11 min left
+Reductions-flt: round 10/30 done, ~10 min left
+Reductions-flt: round 11/30 done, ~10 min left
+Reductions-flt: round 12/30 done, ~9 min left
+Reductions-flt: round 13/30 done, ~9 min left
+Reductions-flt: round 14/30 done, ~8 min left
+Reductions-flt: round 15/30 done, ~8 min left
+Reductions-flt: round 16/30 done, ~7 min left
+Reductions-flt: round 17/30 done, ~7 min left
+Reductions-flt: round 18/30 done, ~6 min left
+Reductions-flt: round 19/30 done, ~6 min left
+Reductions-flt: round 20/30 done, ~5 min left
+Reductions-flt: round 21/30 done, ~5 min left
+Reductions-flt: round 22/30 done, ~4 min left
+Reductions-flt: round 23/30 done, ~4 min left
+Reductions-flt: round 24/30 done, ~3 min left
+Reductions-flt: round 25/30 done, ~3 min left
+Reductions-flt: round 26/30 done, ~2 min left
+Reductions-flt: round 27/30 done, ~2 min left
+Reductions-flt: round 28/30 done, ~1 min left
+Reductions-flt: round 29/30 done, ~1 min left
+Reductions-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/runs.csv
++ [Reductions-flt] ua tsvc report out/no-vectorize/tsvc/Reductions-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/summary.csv
+Reductions-flt: 15 tests; O3 total median 5.0574 s over 30 runs
+                    U1: total 0.998 x O3 [0.981, 1.023]  geomean over tests 0.9893  .text 58502 B
+                    U2: total 0.996 x O3 [0.981, 1.022]  geomean over tests 0.9851  .text 59142 B
+                    U4: total 0.999 x O3 [0.994, 1.025]  geomean over tests 0.9997  .text 60662 B
+                    U8: total 0.990 x O3 [0.975, 1.016]  geomean over tests 1.0191  .text 63766 B
+                   U16: total 1.002 x O3 [0.980, 1.026]  geomean over tests 1.0231  .text 70070 B
+    test  best  time / O3            95% CI  per-U time / O3
+  S13110    U8      1.000 [0.996, 1.008]  U1=1.006  U2=1.001  U4=1.003  U8=1.000  U16=1.004
+    S311    U4      0.997 [0.994, 1.003]  U1=0.999  U2=0.997  U4=0.997  U8=0.997  U16=0.997
+   S3110    U2      0.997 [0.991, 1.004]  U1=1.000  U2=0.997  U4=1.000  U8=1.003  U16=1.002
+   S3111    U2      0.987 [0.983, 0.991]* U1=1.010  U2=0.987  U4=0.991  U8=1.001  U16=1.000
+  S31111   U16      0.980 [0.951, 1.003]  U1=0.984  U2=0.981  U4=0.981  U8=1.008  U16=0.980
+   S3112    U2      0.998 [0.994, 1.002]  U1=1.022  U2=0.998  U4=1.003  U8=1.000  U16=1.003
+   S3113    U1      1.000 [0.995, 1.008]  U1=1.000  U2=1.000  U4=1.001  U8=1.001  U16=1.006
+    S312    U1      0.997 [0.992, 1.000]  U1=0.997  U2=1.002  U4=0.999  U8=0.998  U16=1.003
+    S313    U8      0.999 [0.994, 1.005]  U1=1.002  U2=1.001  U4=1.002  U8=0.999  U16=1.001
+    S314    U8      1.000 [0.994, 1.007]  U1=1.000  U2=1.002  U4=1.000  U8=1.000  U16=1.004
+    S315    U4      0.998 [0.992, 1.007]  U1=1.000  U2=1.002  U4=0.998  U8=1.002  U16=1.002
+    S316    U1      0.997 [0.991, 1.001]  U1=0.997  U2=1.002  U4=1.000  U8=1.003  U16=1.005
+    S317    U2      0.991 [0.950, 1.033]  U1=1.007  U2=0.991  U4=1.030  U8=0.992  U16=1.003
+    S318    U2      0.831 [0.828, 0.834]* U1=0.834  U2=0.831  U4=0.998  U8=1.327  U16=1.402
+    S319   U16      0.995 [0.989, 1.000]  U1=0.998  U2=0.997  U4=0.996  U8=0.996  U16=0.995
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/decisions-oracle.txt
+TIMED OK [Reductions-flt]
++ [Searching-dbl] ua tsvc time out/no-vectorize/tsvc/Searching-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Searching-dbl: round 1/30 done, ~7 min left
+Searching-dbl: round 2/30 done, ~7 min left
+Searching-dbl: round 3/30 done, ~6 min left
+Searching-dbl: round 4/30 done, ~6 min left
+Searching-dbl: round 5/30 done, ~6 min left
+Searching-dbl: round 6/30 done, ~6 min left
+Searching-dbl: round 7/30 done, ~6 min left
+Searching-dbl: round 8/30 done, ~5 min left
+Searching-dbl: round 9/30 done, ~5 min left
+Searching-dbl: round 10/30 done, ~5 min left
+Searching-dbl: round 11/30 done, ~5 min left
+Searching-dbl: round 12/30 done, ~4 min left
+Searching-dbl: round 13/30 done, ~4 min left
+Searching-dbl: round 14/30 done, ~4 min left
+Searching-dbl: round 15/30 done, ~4 min left
+Searching-dbl: round 16/30 done, ~3 min left
+Searching-dbl: round 17/30 done, ~3 min left
+Searching-dbl: round 18/30 done, ~3 min left
+Searching-dbl: round 19/30 done, ~3 min left
+Searching-dbl: round 20/30 done, ~2 min left
+Searching-dbl: round 21/30 done, ~2 min left
+Searching-dbl: round 22/30 done, ~2 min left
+Searching-dbl: round 23/30 done, ~2 min left
+Searching-dbl: round 24/30 done, ~1 min left
+Searching-dbl: round 25/30 done, ~1 min left
+Searching-dbl: round 26/30 done, ~1 min left
+Searching-dbl: round 27/30 done, ~1 min left
+Searching-dbl: round 28/30 done, ~0 min left
+Searching-dbl: round 29/30 done, ~0 min left
+Searching-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/runs.csv
++ [Searching-dbl] ua tsvc report out/no-vectorize/tsvc/Searching-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/summary.csv
+Searching-dbl: 2 tests; O3 total median 2.2954 s over 30 runs
+                    U1: total 1.207 x O3 [1.171, 1.282]  geomean over tests 1.2565  .text 55638 B
+                    U2: total 1.035 x O3 [1.006, 1.128]  geomean over tests 1.0804  .text 55654 B
+                    U4: total 0.999 x O3 [0.956, 1.067]  geomean over tests 1.0143  .text 55734 B
+                    U8: total 0.962 x O3 [0.940, 1.010]  geomean over tests 1.0006  .text 55878 B
+                   U16: total 0.970 x O3 [0.932, 1.063]  geomean over tests 0.9795  .text 56182 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S331    U4      0.981 [0.898, 1.014]  U1=1.147  U2=1.014  U4=0.981  U8=0.994  U16=0.995
+    S332   U16      0.964 [0.895, 1.111]  U1=1.377  U2=1.151  U4=1.048  U8=1.008  U16=0.964
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/decisions-oracle.txt
+TIMED OK [Searching-dbl]
++ [Searching-flt] ua tsvc time out/no-vectorize/tsvc/Searching-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Searching-flt: round 1/30 done, ~7 min left
+Searching-flt: round 2/30 done, ~7 min left
+Searching-flt: round 3/30 done, ~7 min left
+Searching-flt: round 4/30 done, ~6 min left
+Searching-flt: round 5/30 done, ~6 min left
+Searching-flt: round 6/30 done, ~6 min left
+Searching-flt: round 7/30 done, ~6 min left
+Searching-flt: round 8/30 done, ~5 min left
+Searching-flt: round 9/30 done, ~5 min left
+Searching-flt: round 10/30 done, ~5 min left
+Searching-flt: round 11/30 done, ~5 min left
+Searching-flt: round 12/30 done, ~4 min left
+Searching-flt: round 13/30 done, ~4 min left
+Searching-flt: round 14/30 done, ~4 min left
+Searching-flt: round 15/30 done, ~4 min left
+Searching-flt: round 16/30 done, ~3 min left
+Searching-flt: round 17/30 done, ~3 min left
+Searching-flt: round 18/30 done, ~3 min left
+Searching-flt: round 19/30 done, ~3 min left
+Searching-flt: round 20/30 done, ~2 min left
+Searching-flt: round 21/30 done, ~2 min left
+Searching-flt: round 22/30 done, ~2 min left
+Searching-flt: round 23/30 done, ~2 min left
+Searching-flt: round 24/30 done, ~1 min left
+Searching-flt: round 25/30 done, ~1 min left
+Searching-flt: round 26/30 done, ~1 min left
+Searching-flt: round 27/30 done, ~1 min left
+Searching-flt: round 28/30 done, ~0 min left
+Searching-flt: round 29/30 done, ~0 min left
+Searching-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/runs.csv
++ [Searching-flt] ua tsvc report out/no-vectorize/tsvc/Searching-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/summary.csv
+Searching-flt: 2 tests; O3 total median 2.2223 s over 30 runs
+                    U1: total 1.413 x O3 [1.325, 1.488]  geomean over tests 1.4370  .text 52854 B
+                    U2: total 1.076 x O3 [1.026, 1.136]  geomean over tests 1.1029  .text 52870 B
+                    U4: total 1.002 x O3 [0.951, 1.081]  geomean over tests 1.0189  .text 52950 B
+                    U8: total 1.030 x O3 [0.966, 1.068]  geomean over tests 1.0201  .text 53110 B
+                   U16: total 0.988 x O3 [0.940, 1.065]  geomean over tests 0.9941  .text 53398 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S331    U4      0.977 [0.897, 0.988]* U1=1.147  U2=1.019  U4=0.977  U8=1.028  U16=1.004
+    S332   U16      0.984 [0.961, 1.042]  U1=1.800  U2=1.194  U4=1.062  U8=1.012  U16=0.984
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/decisions-oracle.txt
+TIMED OK [Searching-flt]
++ [StatementReordering-dbl] ua tsvc time out/no-vectorize/tsvc/StatementReordering-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+StatementReordering-dbl: round 1/30 done, ~6 min left
+StatementReordering-dbl: round 2/30 done, ~6 min left
+StatementReordering-dbl: round 3/30 done, ~5 min left
+StatementReordering-dbl: round 4/30 done, ~5 min left
+StatementReordering-dbl: round 5/30 done, ~5 min left
+StatementReordering-dbl: round 6/30 done, ~5 min left
+StatementReordering-dbl: round 7/30 done, ~5 min left
+StatementReordering-dbl: round 8/30 done, ~4 min left
+StatementReordering-dbl: round 9/30 done, ~4 min left
+StatementReordering-dbl: round 10/30 done, ~4 min left
+StatementReordering-dbl: round 11/30 done, ~4 min left
+StatementReordering-dbl: round 12/30 done, ~3 min left
+StatementReordering-dbl: round 13/30 done, ~3 min left
+StatementReordering-dbl: round 14/30 done, ~3 min left
+StatementReordering-dbl: round 15/30 done, ~3 min left
+StatementReordering-dbl: round 16/30 done, ~3 min left
+StatementReordering-dbl: round 17/30 done, ~3 min left
+StatementReordering-dbl: round 18/30 done, ~2 min left
+StatementReordering-dbl: round 19/30 done, ~2 min left
+StatementReordering-dbl: round 20/30 done, ~2 min left
+StatementReordering-dbl: round 21/30 done, ~2 min left
+StatementReordering-dbl: round 22/30 done, ~2 min left
+StatementReordering-dbl: round 23/30 done, ~1 min left
+StatementReordering-dbl: round 24/30 done, ~1 min left
+StatementReordering-dbl: round 25/30 done, ~1 min left
+StatementReordering-dbl: round 26/30 done, ~1 min left
+StatementReordering-dbl: round 27/30 done, ~1 min left
+StatementReordering-dbl: round 28/30 done, ~0 min left
+StatementReordering-dbl: round 29/30 done, ~0 min left
+StatementReordering-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/runs.csv
++ [StatementReordering-dbl] ua tsvc report out/no-vectorize/tsvc/StatementReordering-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/summary.csv
+StatementReordering-dbl: 3 tests; O3 total median 1.8246 s over 30 runs
+                    U1: total 1.015 x O3 [0.940, 1.121]  geomean over tests 1.0270  .text 56358 B
+                    U2: total 1.028 x O3 [0.938, 1.091]  geomean over tests 1.0215  .text 56518 B
+                    U4: total 0.985 x O3 [0.907, 1.012]  geomean over tests 0.9937  .text 56822 B
+                    U8: total 1.073 x O3 [0.984, 1.122]  geomean over tests 1.0183  .text 57366 B
+                   U16: total 0.993 x O3 [0.917, 1.057]  geomean over tests 1.0013  .text 58518 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1213   U16      0.992 [0.977, 1.009]  U1=1.008  U2=1.004  U4=0.998  U8=1.016  U16=0.992
+    S211    U4      0.990 [0.942, 1.010]  U1=1.019  U2=1.034  U4=0.990  U8=1.006  U16=1.001
+    S212    U4      0.993 [0.963, 1.008]  U1=1.054  U2=1.027  U4=0.993  U8=1.033  U16=1.012
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/decisions-oracle.txt
+TIMED OK [StatementReordering-dbl]
++ [StatementReordering-flt] ua tsvc time out/no-vectorize/tsvc/StatementReordering-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+StatementReordering-flt: round 1/30 done, ~5 min left
+StatementReordering-flt: round 2/30 done, ~4 min left
+StatementReordering-flt: round 3/30 done, ~4 min left
+StatementReordering-flt: round 4/30 done, ~4 min left
+StatementReordering-flt: round 5/30 done, ~4 min left
+StatementReordering-flt: round 6/30 done, ~4 min left
+StatementReordering-flt: round 7/30 done, ~4 min left
+StatementReordering-flt: round 8/30 done, ~3 min left
+StatementReordering-flt: round 9/30 done, ~3 min left
+StatementReordering-flt: round 10/30 done, ~3 min left
+StatementReordering-flt: round 11/30 done, ~3 min left
+StatementReordering-flt: round 12/30 done, ~3 min left
+StatementReordering-flt: round 13/30 done, ~3 min left
+StatementReordering-flt: round 14/30 done, ~3 min left
+StatementReordering-flt: round 15/30 done, ~2 min left
+StatementReordering-flt: round 16/30 done, ~2 min left
+StatementReordering-flt: round 17/30 done, ~2 min left
+StatementReordering-flt: round 18/30 done, ~2 min left
+StatementReordering-flt: round 19/30 done, ~2 min left
+StatementReordering-flt: round 20/30 done, ~2 min left
+StatementReordering-flt: round 21/30 done, ~1 min left
+StatementReordering-flt: round 22/30 done, ~1 min left
+StatementReordering-flt: round 23/30 done, ~1 min left
+StatementReordering-flt: round 24/30 done, ~1 min left
+StatementReordering-flt: round 25/30 done, ~1 min left
+StatementReordering-flt: round 26/30 done, ~1 min left
+StatementReordering-flt: round 27/30 done, ~0 min left
+StatementReordering-flt: round 28/30 done, ~0 min left
+StatementReordering-flt: round 29/30 done, ~0 min left
+StatementReordering-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/runs.csv
++ [StatementReordering-flt] ua tsvc report out/no-vectorize/tsvc/StatementReordering-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/summary.csv
+StatementReordering-flt: 3 tests; O3 total median 1.4990 s over 30 runs
+                    U1: total 1.021 x O3 [0.968, 1.104]  geomean over tests 1.0157  .text 53670 B
+                    U2: total 1.025 x O3 [0.980, 1.104]  geomean over tests 1.0102  .text 53798 B
+                    U4: total 1.000 x O3 [0.957, 1.018]  geomean over tests 1.0001  .text 54134 B
+                    U8: total 0.998 x O3 [0.941, 1.012]  geomean over tests 0.9958  .text 54646 B
+                   U16: total 1.011 x O3 [0.968, 1.070]  geomean over tests 1.0032  .text 55798 B
+    test  best  time / O3            95% CI  per-U time / O3
+   S1213    U1      0.991 [0.982, 1.016]  U1=0.991  U2=1.009  U4=1.008  U8=1.002  U16=0.994
+    S211    U8      0.986 [0.969, 1.009]  U1=1.007  U2=1.016  U4=0.990  U8=0.986  U16=0.999
+    S212    U8      1.000 [0.983, 1.022]  U1=1.050  U2=1.005  U4=1.002  U8=1.000  U16=1.017
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/decisions-oracle.txt
+TIMED OK [StatementReordering-flt]
++ [Symbolics-dbl] ua tsvc time out/no-vectorize/tsvc/Symbolics-dbl/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Symbolics-dbl: round 1/30 done, ~5 min left
+Symbolics-dbl: round 2/30 done, ~5 min left
+Symbolics-dbl: round 3/30 done, ~5 min left
+Symbolics-dbl: round 4/30 done, ~4 min left
+Symbolics-dbl: round 5/30 done, ~4 min left
+Symbolics-dbl: round 6/30 done, ~4 min left
+Symbolics-dbl: round 7/30 done, ~4 min left
+Symbolics-dbl: round 8/30 done, ~4 min left
+Symbolics-dbl: round 9/30 done, ~4 min left
+Symbolics-dbl: round 10/30 done, ~3 min left
+Symbolics-dbl: round 11/30 done, ~3 min left
+Symbolics-dbl: round 12/30 done, ~3 min left
+Symbolics-dbl: round 13/30 done, ~3 min left
+Symbolics-dbl: round 14/30 done, ~3 min left
+Symbolics-dbl: round 15/30 done, ~3 min left
+Symbolics-dbl: round 16/30 done, ~2 min left
+Symbolics-dbl: round 17/30 done, ~2 min left
+Symbolics-dbl: round 18/30 done, ~2 min left
+Symbolics-dbl: round 19/30 done, ~2 min left
+Symbolics-dbl: round 20/30 done, ~2 min left
+Symbolics-dbl: round 21/30 done, ~2 min left
+Symbolics-dbl: round 22/30 done, ~1 min left
+Symbolics-dbl: round 23/30 done, ~1 min left
+Symbolics-dbl: round 24/30 done, ~1 min left
+Symbolics-dbl: round 25/30 done, ~1 min left
+Symbolics-dbl: round 26/30 done, ~1 min left
+Symbolics-dbl: round 27/30 done, ~1 min left
+Symbolics-dbl: round 28/30 done, ~0 min left
+Symbolics-dbl: round 29/30 done, ~0 min left
+Symbolics-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/runs.csv
++ [Symbolics-dbl] ua tsvc report out/no-vectorize/tsvc/Symbolics-dbl/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/summary.csv
+Symbolics-dbl: 6 tests; O3 total median 1.5651 s over 30 runs
+                    U1: total 1.150 x O3 [1.074, 1.181]  geomean over tests 1.0838  .text 57958 B
+                    U2: total 1.015 x O3 [0.996, 1.112]  geomean over tests 1.0228  .text 58102 B
+                    U4: total 1.003 x O3 [0.989, 1.012]  geomean over tests 1.0146  .text 58582 B
+                    U8: total 1.023 x O3 [1.003, 1.103]  geomean over tests 1.0425  .text 59446 B
+                   U16: total 1.014 x O3 [0.999, 1.090]  geomean over tests 1.0205  .text 61318 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S171    U4      0.967 [0.944, 0.977]* U1=1.113  U2=1.045  U4=0.967  U8=1.045  U16=0.995
+    S172    U1      1.003 [0.990, 1.029]  U1=1.003  U2=1.065  U4=1.193  U8=1.196  U16=1.113
+    S173    U4      0.982 [0.967, 1.007]  U1=1.029  U2=1.011  U4=0.982  U8=0.998  U16=0.986
+    S174   U16      0.995 [0.980, 1.015]  U1=1.115  U2=1.004  U4=1.000  U8=1.005  U16=0.995
+    S175    U4      0.949 [0.928, 0.958]* U1=1.166  U2=0.991  U4=0.949  U8=0.983  U16=1.018
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/decisions-oracle.txt
+TIMED OK [Symbolics-dbl]
++ [Symbolics-flt] ua tsvc time out/no-vectorize/tsvc/Symbolics-flt/ --rounds 30 --cpu 3 --only ^(O3|U[0-9]+)$
+Symbolics-flt: round 1/30 done, ~4 min left
+Symbolics-flt: round 2/30 done, ~4 min left
+Symbolics-flt: round 3/30 done, ~4 min left
+Symbolics-flt: round 4/30 done, ~4 min left
+Symbolics-flt: round 5/30 done, ~4 min left
+Symbolics-flt: round 6/30 done, ~3 min left
+Symbolics-flt: round 7/30 done, ~3 min left
+Symbolics-flt: round 8/30 done, ~3 min left
+Symbolics-flt: round 9/30 done, ~3 min left
+Symbolics-flt: round 10/30 done, ~3 min left
+Symbolics-flt: round 11/30 done, ~3 min left
+Symbolics-flt: round 12/30 done, ~3 min left
+Symbolics-flt: round 13/30 done, ~2 min left
+Symbolics-flt: round 14/30 done, ~2 min left
+Symbolics-flt: round 15/30 done, ~2 min left
+Symbolics-flt: round 16/30 done, ~2 min left
+Symbolics-flt: round 17/30 done, ~2 min left
+Symbolics-flt: round 18/30 done, ~2 min left
+Symbolics-flt: round 19/30 done, ~2 min left
+Symbolics-flt: round 20/30 done, ~1 min left
+Symbolics-flt: round 21/30 done, ~1 min left
+Symbolics-flt: round 22/30 done, ~1 min left
+Symbolics-flt: round 23/30 done, ~1 min left
+Symbolics-flt: round 24/30 done, ~1 min left
+Symbolics-flt: round 25/30 done, ~1 min left
+Symbolics-flt: round 26/30 done, ~1 min left
+Symbolics-flt: round 27/30 done, ~0 min left
+Symbolics-flt: round 28/30 done, ~0 min left
+Symbolics-flt: round 29/30 done, ~0 min left
+Symbolics-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/runs.csv
++ [Symbolics-flt] ua tsvc report out/no-vectorize/tsvc/Symbolics-flt/
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/summary.csv
+Symbolics-flt: 6 tests; O3 total median 1.3021 s over 30 runs
+                    U1: total 1.242 x O3 [1.135, 1.325]  geomean over tests 1.2286  .text 55238 B
+                    U2: total 1.026 x O3 [0.947, 1.084]  geomean over tests 1.0281  .text 55382 B
+                    U4: total 1.048 x O3 [0.971, 1.095]  geomean over tests 1.0650  .text 55846 B
+                    U8: total 0.986 x O3 [0.913, 1.064]  geomean over tests 1.0017  .text 56710 B
+                   U16: total 1.032 x O3 [0.961, 1.077]  geomean over tests 1.0679  .text 58534 B
+    test  best  time / O3            95% CI  per-U time / O3
+    S171    U8      0.955 [0.919, 0.976]* U1=1.073  U2=1.029  U4=0.993  U8=0.955  U16=1.073
+    S172    U2      1.007 [0.980, 1.043]  U1=1.461  U2=1.007  U4=1.280  U8=1.132  U16=1.141
+    S173    U8      1.013 [0.990, 1.042]  U1=1.119  U2=1.062  U4=1.103  U8=1.013  U16=1.056
+    S174    U8      0.986 [0.944, 1.018]  U1=1.399  U2=1.055  U4=1.060  U8=0.986  U16=1.066
+    S175    U4      0.921 [0.909, 0.942]* U1=1.140  U2=0.990  U4=0.921  U8=0.934  U16=1.006
+* = whole CI below 1: the test's loops go into decisions-oracle.txt
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/decisions-oracle.txt
+TIMED OK [Symbolics-flt]
+DONE

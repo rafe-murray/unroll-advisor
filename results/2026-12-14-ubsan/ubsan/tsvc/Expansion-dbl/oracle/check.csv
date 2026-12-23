@@ -1,0 +1,13 @@
+config,ok,returncode
+O3,False,1
+U1,False,1
+U2,False,1
+U4,False,1
+U8,False,1
+U16,False,1
+decisions-ithemal-147,False,1
+decisions-ithemal,False,1
+decisions-mca,False,1
+decisions-oracle,False,1
+decisions-uica-skl,False,1
+decisions-uica,False,1

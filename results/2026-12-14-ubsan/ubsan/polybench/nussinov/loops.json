@@ -1,0 +1,38 @@
+[
+  {
+    "blocks": 8,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/medley/nussinov/nussinov.c",
+      "line": 38
+    }
+  },
+  {
+    "blocks": 8,
+    "function": "init_array",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/medley/nussinov/nussinov.c",
+      "line": 43
+    }
+  },
+  {
+    "blocks": 39,
+    "function": "kernel_nussinov",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/medley/nussinov/nussinov.c",
+      "line": 102
+    }
+  },
+  {
+    "blocks": 14,
+    "function": "print_array",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/medley/nussinov/nussinov.c",
+      "line": 61
+    }
+  }
+]

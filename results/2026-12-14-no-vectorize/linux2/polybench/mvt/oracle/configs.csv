@@ -1,0 +1,43 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,2024,4d8575530b4e8b2353568e7ab24e42183bf3b4928a953367ba247036d02e68a2,
+nounroll,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1944,9052aaaa1e8b84c358e2e93b58859832544c8a6ec27115fafb53e0b0217177ee,
+L1-U1,1,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U1.txt,oracle/bin/L1-U1,2024,1676c2f4380a83b8ce04f2ea4f336b4e94049f6aad779d81cb640fd3382f43c0,
+L1-U2,1,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U2.txt,oracle/bin/L1-U2,1976,90b36cf2fbcb8f23fd8f2f9ed7bf19fe7e75887fd8f01f6110e9f27957e72332,
+L1-U4,1,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U4.txt,oracle/bin/L1-U4,1928,4a91042aa6f0c9f087b10fc316d8f5ad9323052039b0af46e1f6837b044af3ec,
+L1-U8,1,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U8.txt,,2024,4d8575530b4e8b2353568e7ab24e42183bf3b4928a953367ba247036d02e68a2,O3
+L1-U16,1,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U16.txt,oracle/bin/L1-U16,2168,31b6e080aa3bdf2f2204a6d18e3270b671920646b3b5847b03470ef9b3723513,
+L2-U1,2,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L2-U1.txt,oracle/bin/L2-U1,2152,5b9a8606a85f7780ee335228485a847f1476aa65b456db16735dfcb563f20423,
+L2-U2,2,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L2-U2.txt,oracle/bin/L2-U2,2040,6bab56e571c6b7d5cfe528cbbc7de3b51f9a15a667ce4e3eef23964def90177d,
+L2-U4,2,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L2-U4.txt,oracle/bin/L2-U4,1992,dde7699fa7dceb869d8a7b40886ceb8bb1bcaec2769bc0e790b868fe97741be8,
+L2-U8,2,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L2-U8.txt,oracle/bin/L2-U8,2088,8d6ab262269b753fcc5b397616847b1c206e398151983ebcf5715922640507c7,
+L2-U16,2,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L2-U16.txt,oracle/bin/L2-U16,2248,bea5c286488631fa58103668db19425d5abee18cd0205fa4c9ef4fb391bd740e,
+L1-U1+L2-U1,,,1:1 2:1,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U1+L2-U1.txt,oracle/bin/L1-U1+L2-U1,2152,8ab60e1d0f28260ebd5311306ca2f1a383dd0199423685728be856e37a58cacf,
+L1-U1+L2-U2,,,1:1 2:2,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U1+L2-U2.txt,oracle/bin/L1-U1+L2-U2,2056,45b1d47b77a887747bbea507060a3c057279b10f70acb42418d2d193db00488b,
+L1-U1+L2-U4,,,1:1 2:4,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U1+L2-U4.txt,oracle/bin/L1-U1+L2-U4,1992,ab379fa14c34fda992d051af40a17daeac18891bf3ad5aefc70e397e8312c40f,
+L1-U1+L2-U8,,,1:1 2:8,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U1+L2-U8.txt,oracle/bin/L1-U1+L2-U8,2088,d7df587847764d03190a8c4282f1dfdb094e325f94e56521acde9879c49b3728,
+L1-U1+L2-U16,,,1:1 2:16,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U1+L2-U16.txt,oracle/bin/L1-U1+L2-U16,2248,845bfcaa58d3bb55965fe0e97a0682dd0ff7a074dda2f9fa3fc15407ca42cb18,
+L1-U2+L2-U1,,,1:2 2:1,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U2+L2-U1.txt,oracle/bin/L1-U2+L2-U1,2104,d7be5007a1dac117be5db77e5f1df0b47ec515f7fbf778ce573eea9434cee8d1,
+L1-U2+L2-U2,,,1:2 2:2,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U2+L2-U2.txt,oracle/bin/L1-U2+L2-U2,1992,60336926756fe7b3254e4e1ebc81d4da657559efa95cbad9226c78deb4ac843f,
+L1-U2+L2-U4,,,1:2 2:4,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U2+L2-U4.txt,oracle/bin/L1-U2+L2-U4,1944,b5aa6d8681c9ed20f55a4a01e0e603a9b325d6533aadd20c3f702dce5bdc1721,
+L1-U2+L2-U8,,,1:2 2:8,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U2+L2-U8.txt,oracle/bin/L1-U2+L2-U8,2040,381a16a2b4c3cf2a5bc17c3021b79bc56224a7967b9b1d6f5468e835a7fa7a6c,
+L1-U2+L2-U16,,,1:2 2:16,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U2+L2-U16.txt,oracle/bin/L1-U2+L2-U16,2200,7cacf5044d813c161477e77b95237095ea9cbc5172eae5c686bb4a9f6bf21e1c,
+L1-U4+L2-U1,,,1:4 2:1,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U4+L2-U1.txt,oracle/bin/L1-U4+L2-U1,2056,c03101bbd0048b74e382a06ca49748e9fb7fd3ce98363b3ea3ae83c9780b1ebf,
+L1-U4+L2-U2,,,1:4 2:2,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U4+L2-U2.txt,oracle/bin/L1-U4+L2-U2,1960,853d157d3ae04beb8bb8a465ad402f679c7b31d2c4f890c53e0ad214018c6b2b,
+L1-U4+L2-U4,,,1:4 2:4,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U4+L2-U4.txt,oracle/bin/L1-U4+L2-U4,1896,84e1241d4dd869273baa3b0ef412cd15650291ed7a6f70c3b9f93cff3a2b33a0,
+L1-U4+L2-U8,,,1:4 2:8,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U4+L2-U8.txt,oracle/bin/L1-U4+L2-U8,1992,7b5e30651680b5f1b1a3876ff622e0772316cd465144dda4e4228aa49b6883fc,
+L1-U4+L2-U16,,,1:4 2:16,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U4+L2-U16.txt,oracle/bin/L1-U4+L2-U16,2152,bc8a07c14020faff7a7be3a042cb3521b1405baa2591d0a5bb106183ea3f591e,
+L1-U8+L2-U1,,,1:8 2:1,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U8+L2-U1.txt,,2152,5b9a8606a85f7780ee335228485a847f1476aa65b456db16735dfcb563f20423,L2-U1
+L1-U8+L2-U2,,,1:8 2:2,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U8+L2-U2.txt,,2040,6bab56e571c6b7d5cfe528cbbc7de3b51f9a15a667ce4e3eef23964def90177d,L2-U2
+L1-U8+L2-U4,,,1:8 2:4,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U8+L2-U4.txt,,1992,dde7699fa7dceb869d8a7b40886ceb8bb1bcaec2769bc0e790b868fe97741be8,L2-U4
+L1-U8+L2-U8,,,1:8 2:8,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U8+L2-U8.txt,,2088,8d6ab262269b753fcc5b397616847b1c206e398151983ebcf5715922640507c7,L2-U8
+L1-U8+L2-U16,,,1:8 2:16,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U8+L2-U16.txt,,2248,bea5c286488631fa58103668db19425d5abee18cd0205fa4c9ef4fb391bd740e,L2-U16
+L1-U16+L2-U1,,,1:16 2:1,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U16+L2-U1.txt,oracle/bin/L1-U16+L2-U1,2296,1a52097fc9eee9664c1b3f4c16ae43cb36ad6dd6a3b46d77accab5fc7604594b,
+L1-U16+L2-U2,,,1:16 2:2,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U16+L2-U2.txt,oracle/bin/L1-U16+L2-U2,2200,c937a85b916075a596f69f020ab078bb919d200b80ca2a10e0e4f0267d5ff5de,
+L1-U16+L2-U4,,,1:16 2:4,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U16+L2-U4.txt,oracle/bin/L1-U16+L2-U4,2136,b4e44b58414601493a8c1cdb5a9520065ebae56d3d71ce6282253bce8465ba75,
+L1-U16+L2-U8,,,1:16 2:8,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U16+L2-U8.txt,oracle/bin/L1-U16+L2-U8,2232,18139e9a04458b88ff0dcf5a3c93eecc3b38c3b743268e02d51c375f87936437,
+L1-U16+L2-U16,,,1:16 2:16,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/oracle/decisions/L1-U16+L2-U16.txt,oracle/bin/L1-U16+L2-U16,2392,7ec8992c2b5403f3215ad1616719d2eae2c81b184bb02ae24866af6688c47f0c,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,1848,d7247139a22945f5594d096fda9b3ead9dc6c3eb59483c1b5dd26f3eab93be82,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/decisions-ithemal.txt,,2392,7ec8992c2b5403f3215ad1616719d2eae2c81b184bb02ae24866af6688c47f0c,L1-U16+L2-U16
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/decisions-mca.txt,oracle/bin/decisions-mca,2104,b9d8dac2619ed05ac193b242709de44f720e1800c1915e8ce82c29109ca030d6,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/decisions-uica-skl.txt,,2152,8ab60e1d0f28260ebd5311306ca2f1a383dd0199423685728be856e37a58cacf,L1-U1+L2-U1
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/mvt/decisions-uica.txt,,1944,9052aaaa1e8b84c358e2e93b58859832544c8a6ec27115fafb53e0b0217177ee,nounroll

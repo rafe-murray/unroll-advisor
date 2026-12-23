@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,61478,a4d4ba203af621cf2876c0372fadf8181dae20bd1baae76ed5332da67c00af31,
+U1,,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/decisions/U1.txt,oracle/bin/U1,59990,cfa37875036c7c53d2a3c8dfbdbeb2ab17df709174875b5ca35492192dfda3e2,
+U2,,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/decisions/U2.txt,oracle/bin/U2,60550,803ef390c948964e711be4a332b0a07308004178af43152a6c1c161a4e3c5b86,
+U4,,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/decisions/U4.txt,oracle/bin/U4,61910,223dbb845dba789ee1d50d192b7b689f1f638766d24e49838c09b2b40cea0641,
+U8,,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/decisions/U8.txt,oracle/bin/U8,64342,2a48800134892267e90e2953ef85bed34b495246330b003b6c00f3dc85ddc16a,
+U16,,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/decisions/U16.txt,oracle/bin/U16,69190,06ed5c73775304c2e018dab9b837179077d90d8b9c48ac28bcd839697d299d35,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,52550,037769cafb6308b58fc80da4e10cad8abad6f77962291b198e3e8195e346477a,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,93974,49c4bed7c53b0adc8b13cccbb9e57e660def1458ac5d077304af5b5c09577e9b,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-mca.txt,oracle/bin/decisions-mca,35030,0e019d3c93cb1ab286720b6e4fb4690f724c74ad8f8ab5658bca8d10ff0bff4c,
+decisions-oracle,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-oracle.txt,oracle/bin/decisions-oracle,62038,b33326ab1e922a2f6137fadf7e5e6afde94577d33e97d104308edf51d058ca06,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,36006,2506122f235fe509e07d7c43e6bddc29c9190a9c66984c5795ffb615614f4eb8,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-uica.txt,oracle/bin/decisions-uica,34982,51803dc111d93bcc95645d9ff904628e80333beea098aebcdde57ab8c60d66ec,

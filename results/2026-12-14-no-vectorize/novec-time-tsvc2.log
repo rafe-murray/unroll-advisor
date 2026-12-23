@@ -1,0 +1,2269 @@
++ [ControlFlow-dbl] same out/no-vectorize/tsvc/ControlFlow-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/ControlFlow-dbl/loops.json
++ [ControlFlow-dbl] ua tsvc build out/no-vectorize/tsvc/ControlFlow-dbl --decisions out/no-vectorize/tsvc/ControlFlow-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/ControlFlow-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/ControlFlow-dbl/decisions-mca.txt out/no-vectorize/tsvc/ControlFlow-dbl/decisions-oracle.txt out/no-vectorize/tsvc/ControlFlow-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/ControlFlow-dbl/decisions-uica.txt
+ControlFlow-dbl: 22 kernel loops in 22 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/O3: .text=68726 B  opt=0.40s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U1: .text=66486 B  opt=0.39s llc=0.74s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U2: .text=68102 B  opt=0.68s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U4: .text=71590 B  opt=0.41s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U8: .text=78646 B  opt=0.39s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/U16: .text=92358 B  opt=0.42s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/decisions-ithemal-147: .text=59222 B  opt=0.32s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/decisions-ithemal: .text=120166 B  opt=0.43s llc=0.99s link=0.10s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/decisions-mca: .text=44822 B  opt=0.27s llc=0.53s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/decisions-oracle: .text=87686 B  opt=0.46s llc=0.52s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/decisions-uica-skl: .text=51638 B  opt=0.28s llc=0.33s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/bin/decisions-uica: .text=49382 B  opt=0.25s llc=0.30s link=0.07s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/configs.csv
++ [ControlFlow-dbl] ua tsvc check out/no-vectorize/tsvc/ControlFlow-dbl
+check: 12/12 configs match ControlFlow-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/check.csv
++ [ControlFlow-dbl] ua tsvc time out/no-vectorize/tsvc/ControlFlow-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+ControlFlow-dbl: round 1/30 done, ~6 min left
+ControlFlow-dbl: round 2/30 done, ~6 min left
+ControlFlow-dbl: round 3/30 done, ~6 min left
+ControlFlow-dbl: round 4/30 done, ~5 min left
+ControlFlow-dbl: round 5/30 done, ~5 min left
+ControlFlow-dbl: round 6/30 done, ~5 min left
+ControlFlow-dbl: round 7/30 done, ~5 min left
+ControlFlow-dbl: round 8/30 done, ~5 min left
+ControlFlow-dbl: round 9/30 done, ~4 min left
+ControlFlow-dbl: round 10/30 done, ~4 min left
+ControlFlow-dbl: round 11/30 done, ~4 min left
+ControlFlow-dbl: round 12/30 done, ~4 min left
+ControlFlow-dbl: round 13/30 done, ~4 min left
+ControlFlow-dbl: round 14/30 done, ~3 min left
+ControlFlow-dbl: round 15/30 done, ~3 min left
+ControlFlow-dbl: round 16/30 done, ~3 min left
+ControlFlow-dbl: round 17/30 done, ~3 min left
+ControlFlow-dbl: round 18/30 done, ~2 min left
+ControlFlow-dbl: round 19/30 done, ~2 min left
+ControlFlow-dbl: round 20/30 done, ~2 min left
+ControlFlow-dbl: round 21/30 done, ~2 min left
+ControlFlow-dbl: round 22/30 done, ~2 min left
+ControlFlow-dbl: round 23/30 done, ~1 min left
+ControlFlow-dbl: round 24/30 done, ~1 min left
+ControlFlow-dbl: round 25/30 done, ~1 min left
+ControlFlow-dbl: round 26/30 done, ~1 min left
+ControlFlow-dbl: round 27/30 done, ~1 min left
+ControlFlow-dbl: round 28/30 done, ~0 min left
+ControlFlow-dbl: round 29/30 done, ~0 min left
+ControlFlow-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/runs-final.csv
++ [ControlFlow-dbl] ua tsvc report out/no-vectorize/tsvc/ControlFlow-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/summary-final.csv
+ControlFlow-dbl: 22 tests; O3 total median 1.6687 s over 30 runs
+ decisions-ithemal-147: total 1.078 x O3 [1.020, 1.112]  geomean over tests 1.0880  .text 59222 B
+     decisions-ithemal: total 0.975 x O3 [0.924, 1.050]  geomean over tests 0.9495  .text 120166 B
+         decisions-mca: total 1.128 x O3 [1.037, 1.173]  geomean over tests 1.0283  .text 44822 B
+      decisions-oracle: total 0.951 x O3 [0.903, 0.999]  geomean over tests 0.9394  .text 87686 B
+    decisions-uica-skl: total 1.047 x O3 [0.988, 1.128]  geomean over tests 1.0118  .text 51638 B
+        decisions-uica: total 1.030 x O3 [0.980, 1.071]  geomean over tests 1.0040  .text 49382 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-dbl/oracle/summary-final.csv
+TIMED OK [ControlFlow-dbl]
++ [ControlFlow-flt] same out/no-vectorize/tsvc/ControlFlow-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/ControlFlow-flt/loops.json
++ [ControlFlow-flt] ua tsvc build out/no-vectorize/tsvc/ControlFlow-flt --decisions out/no-vectorize/tsvc/ControlFlow-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/ControlFlow-flt/decisions-ithemal.txt out/no-vectorize/tsvc/ControlFlow-flt/decisions-mca.txt out/no-vectorize/tsvc/ControlFlow-flt/decisions-oracle.txt out/no-vectorize/tsvc/ControlFlow-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/ControlFlow-flt/decisions-uica.txt
+ControlFlow-flt: 22 kernel loops in 22 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/O3: .text=66278 B  opt=0.79s llc=0.81s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U1: .text=64038 B  opt=0.39s llc=0.48s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U2: .text=65670 B  opt=0.40s llc=0.49s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U4: .text=69158 B  opt=0.42s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U8: .text=76134 B  opt=0.39s llc=0.51s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/U16: .text=89910 B  opt=0.40s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/decisions-ithemal-147: .text=60806 B  opt=0.62s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/decisions-ithemal: .text=118374 B  opt=0.84s llc=0.69s link=0.09s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/decisions-mca: .text=44070 B  opt=0.22s llc=0.27s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/decisions-oracle: .text=72758 B  opt=0.40s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/decisions-uica-skl: .text=51014 B  opt=0.26s llc=0.33s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/bin/decisions-uica: .text=48646 B  opt=0.32s llc=0.40s link=0.07s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/configs.csv
++ [ControlFlow-flt] ua tsvc check out/no-vectorize/tsvc/ControlFlow-flt
+check: 12/12 configs match ControlFlow-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/check.csv
++ [ControlFlow-flt] ua tsvc time out/no-vectorize/tsvc/ControlFlow-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+ControlFlow-flt: round 1/30 done, ~6 min left
+ControlFlow-flt: round 2/30 done, ~5 min left
+ControlFlow-flt: round 3/30 done, ~5 min left
+ControlFlow-flt: round 4/30 done, ~5 min left
+ControlFlow-flt: round 5/30 done, ~5 min left
+ControlFlow-flt: round 6/30 done, ~4 min left
+ControlFlow-flt: round 7/30 done, ~4 min left
+ControlFlow-flt: round 8/30 done, ~4 min left
+ControlFlow-flt: round 9/30 done, ~4 min left
+ControlFlow-flt: round 10/30 done, ~4 min left
+ControlFlow-flt: round 11/30 done, ~4 min left
+ControlFlow-flt: round 12/30 done, ~3 min left
+ControlFlow-flt: round 13/30 done, ~3 min left
+ControlFlow-flt: round 14/30 done, ~3 min left
+ControlFlow-flt: round 15/30 done, ~3 min left
+ControlFlow-flt: round 16/30 done, ~3 min left
+ControlFlow-flt: round 17/30 done, ~2 min left
+ControlFlow-flt: round 18/30 done, ~2 min left
+ControlFlow-flt: round 19/30 done, ~2 min left
+ControlFlow-flt: round 20/30 done, ~2 min left
+ControlFlow-flt: round 21/30 done, ~2 min left
+ControlFlow-flt: round 22/30 done, ~1 min left
+ControlFlow-flt: round 23/30 done, ~1 min left
+ControlFlow-flt: round 24/30 done, ~1 min left
+ControlFlow-flt: round 25/30 done, ~1 min left
+ControlFlow-flt: round 26/30 done, ~1 min left
+ControlFlow-flt: round 27/30 done, ~1 min left
+ControlFlow-flt: round 28/30 done, ~0 min left
+ControlFlow-flt: round 29/30 done, ~0 min left
+ControlFlow-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/runs-final.csv
++ [ControlFlow-flt] ua tsvc report out/no-vectorize/tsvc/ControlFlow-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/summary-final.csv
+ControlFlow-flt: 22 tests; O3 total median 1.4591 s over 30 runs
+ decisions-ithemal-147: total 1.114 x O3 [1.094, 1.142]  geomean over tests 1.0677  .text 60806 B
+     decisions-ithemal: total 0.988 x O3 [0.969, 1.094]  geomean over tests 0.9604  .text 118374 B
+         decisions-mca: total 1.141 x O3 [1.097, 1.191]  geomean over tests 1.0523  .text 44070 B
+      decisions-oracle: total 0.940 x O3 [0.923, 0.972]  geomean over tests 0.9200  .text 72758 B
+    decisions-uica-skl: total 1.091 x O3 [1.065, 1.191]  geomean over tests 1.0244  .text 51014 B
+        decisions-uica: total 1.101 x O3 [1.059, 1.186]  geomean over tests 1.0162  .text 48646 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlFlow-flt/oracle/summary-final.csv
+TIMED OK [ControlFlow-flt]
++ [ControlLoops-dbl] same out/no-vectorize/tsvc/ControlLoops-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/ControlLoops-dbl/loops.json
++ [ControlLoops-dbl] ua tsvc build out/no-vectorize/tsvc/ControlLoops-dbl --decisions out/no-vectorize/tsvc/ControlLoops-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/ControlLoops-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/ControlLoops-dbl/decisions-mca.txt out/no-vectorize/tsvc/ControlLoops-dbl/decisions-oracle.txt out/no-vectorize/tsvc/ControlLoops-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/ControlLoops-dbl/decisions-uica.txt
+ControlLoops-dbl: 14 kernel loops in 13 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/O3: .text=61942 B  opt=0.36s llc=0.47s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U1: .text=60294 B  opt=0.36s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U2: .text=60806 B  opt=0.38s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U4: .text=61814 B  opt=0.37s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U8: .text=63734 B  opt=0.69s llc=0.81s link=0.09s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/U16: .text=67622 B  opt=0.38s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/decisions-ithemal-147: .text=53030 B  opt=0.25s llc=0.35s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/decisions-ithemal: .text=96134 B  opt=0.36s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/decisions-mca: .text=33878 B  opt=0.19s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/decisions-oracle: .text=62950 B  opt=0.31s llc=0.44s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/decisions-uica-skl: .text=35302 B  opt=0.22s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/bin/decisions-uica: .text=34038 B  opt=0.23s llc=0.27s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/configs.csv
++ [ControlLoops-dbl] ua tsvc check out/no-vectorize/tsvc/ControlLoops-dbl
+check: 12/12 configs match ControlLoops-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/check.csv
++ [ControlLoops-dbl] ua tsvc time out/no-vectorize/tsvc/ControlLoops-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+ControlLoops-dbl: round 1/30 done, ~8 min left
+ControlLoops-dbl: round 2/30 done, ~7 min left
+ControlLoops-dbl: round 3/30 done, ~7 min left
+ControlLoops-dbl: round 4/30 done, ~7 min left
+ControlLoops-dbl: round 5/30 done, ~7 min left
+ControlLoops-dbl: round 6/30 done, ~6 min left
+ControlLoops-dbl: round 7/30 done, ~6 min left
+ControlLoops-dbl: round 8/30 done, ~6 min left
+ControlLoops-dbl: round 9/30 done, ~6 min left
+ControlLoops-dbl: round 10/30 done, ~5 min left
+ControlLoops-dbl: round 11/30 done, ~5 min left
+ControlLoops-dbl: round 12/30 done, ~5 min left
+ControlLoops-dbl: round 13/30 done, ~4 min left
+ControlLoops-dbl: round 14/30 done, ~4 min left
+ControlLoops-dbl: round 15/30 done, ~4 min left
+ControlLoops-dbl: round 16/30 done, ~4 min left
+ControlLoops-dbl: round 17/30 done, ~3 min left
+ControlLoops-dbl: round 18/30 done, ~3 min left
+ControlLoops-dbl: round 19/30 done, ~3 min left
+ControlLoops-dbl: round 20/30 done, ~3 min left
+ControlLoops-dbl: round 21/30 done, ~2 min left
+ControlLoops-dbl: round 22/30 done, ~2 min left
+ControlLoops-dbl: round 23/30 done, ~2 min left
+ControlLoops-dbl: round 24/30 done, ~2 min left
+ControlLoops-dbl: round 25/30 done, ~1 min left
+ControlLoops-dbl: round 26/30 done, ~1 min left
+ControlLoops-dbl: round 27/30 done, ~1 min left
+ControlLoops-dbl: round 28/30 done, ~1 min left
+ControlLoops-dbl: round 29/30 done, ~0 min left
+ControlLoops-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/runs-final.csv
++ [ControlLoops-dbl] ua tsvc report out/no-vectorize/tsvc/ControlLoops-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/summary-final.csv
+ControlLoops-dbl: 13 tests; O3 total median 2.1307 s over 30 runs
+ decisions-ithemal-147: total 1.033 x O3 [0.996, 1.088]  geomean over tests 1.0803  .text 53030 B
+     decisions-ithemal: total 1.009 x O3 [0.964, 1.079]  geomean over tests 1.0258  .text 96134 B
+         decisions-mca: total 1.066 x O3 [1.008, 1.095]  geomean over tests 1.0634  .text 33878 B
+      decisions-oracle: total 0.994 x O3 [0.959, 1.062]  geomean over tests 0.9696  .text 62950 B
+    decisions-uica-skl: total 1.009 x O3 [0.978, 1.085]  geomean over tests 1.0394  .text 35302 B
+        decisions-uica: total 1.075 x O3 [1.000, 1.097]  geomean over tests 1.0403  .text 34038 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-dbl/oracle/summary-final.csv
+TIMED OK [ControlLoops-dbl]
++ [ControlLoops-flt] same out/no-vectorize/tsvc/ControlLoops-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/ControlLoops-flt/loops.json
++ [ControlLoops-flt] ua tsvc build out/no-vectorize/tsvc/ControlLoops-flt --decisions out/no-vectorize/tsvc/ControlLoops-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/ControlLoops-flt/decisions-ithemal.txt out/no-vectorize/tsvc/ControlLoops-flt/decisions-mca.txt out/no-vectorize/tsvc/ControlLoops-flt/decisions-oracle.txt out/no-vectorize/tsvc/ControlLoops-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/ControlLoops-flt/decisions-uica.txt
+ControlLoops-flt: 14 kernel loops in 13 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/O3: .text=59334 B  opt=0.40s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U1: .text=57686 B  opt=0.34s llc=0.42s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U2: .text=58214 B  opt=0.33s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U4: .text=59190 B  opt=0.36s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U8: .text=61174 B  opt=0.34s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/U16: .text=64998 B  opt=0.67s llc=0.44s link=0.09s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/decisions-ithemal-147: .text=54454 B  opt=0.30s llc=0.37s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/decisions-ithemal: .text=93942 B  opt=0.37s llc=0.56s link=0.09s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/decisions-mca: .text=32902 B  opt=0.18s llc=0.21s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/decisions-oracle: .text=59846 B  opt=0.33s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/decisions-uica-skl: .text=34550 B  opt=0.23s llc=0.27s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/bin/decisions-uica: .text=33206 B  opt=0.22s llc=0.24s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/configs.csv
++ [ControlLoops-flt] ua tsvc check out/no-vectorize/tsvc/ControlLoops-flt
+check: 12/12 configs match ControlLoops-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/check.csv
++ [ControlLoops-flt] ua tsvc time out/no-vectorize/tsvc/ControlLoops-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+ControlLoops-flt: round 1/30 done, ~12 min left
+ControlLoops-flt: round 2/30 done, ~12 min left
+ControlLoops-flt: round 3/30 done, ~11 min left
+ControlLoops-flt: round 4/30 done, ~11 min left
+ControlLoops-flt: round 5/30 done, ~10 min left
+ControlLoops-flt: round 6/30 done, ~10 min left
+ControlLoops-flt: round 7/30 done, ~10 min left
+ControlLoops-flt: round 8/30 done, ~9 min left
+ControlLoops-flt: round 9/30 done, ~9 min left
+ControlLoops-flt: round 10/30 done, ~8 min left
+ControlLoops-flt: round 11/30 done, ~8 min left
+ControlLoops-flt: round 12/30 done, ~7 min left
+ControlLoops-flt: round 13/30 done, ~7 min left
+ControlLoops-flt: round 14/30 done, ~7 min left
+ControlLoops-flt: round 15/30 done, ~6 min left
+ControlLoops-flt: round 16/30 done, ~6 min left
+ControlLoops-flt: round 17/30 done, ~5 min left
+ControlLoops-flt: round 18/30 done, ~5 min left
+ControlLoops-flt: round 19/30 done, ~5 min left
+ControlLoops-flt: round 20/30 done, ~4 min left
+ControlLoops-flt: round 21/30 done, ~4 min left
+ControlLoops-flt: round 22/30 done, ~3 min left
+ControlLoops-flt: round 23/30 done, ~3 min left
+ControlLoops-flt: round 24/30 done, ~2 min left
+ControlLoops-flt: round 25/30 done, ~2 min left
+ControlLoops-flt: round 26/30 done, ~2 min left
+ControlLoops-flt: round 27/30 done, ~1 min left
+ControlLoops-flt: round 28/30 done, ~1 min left
+ControlLoops-flt: round 29/30 done, ~0 min left
+ControlLoops-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/runs-final.csv
++ [ControlLoops-flt] ua tsvc report out/no-vectorize/tsvc/ControlLoops-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/summary-final.csv
+ControlLoops-flt: 13 tests; O3 total median 3.5110 s over 30 runs
+ decisions-ithemal-147: total 1.040 x O3 [0.989, 1.085]  geomean over tests 1.1020  .text 54454 B
+     decisions-ithemal: total 1.021 x O3 [0.971, 1.072]  geomean over tests 1.0849  .text 93942 B
+         decisions-mca: total 1.032 x O3 [0.986, 1.082]  geomean over tests 1.1003  .text 32902 B
+      decisions-oracle: total 0.993 x O3 [0.938, 1.057]  geomean over tests 0.9853  .text 59846 B
+    decisions-uica-skl: total 0.999 x O3 [0.943, 1.059]  geomean over tests 1.0640  .text 34550 B
+        decisions-uica: total 0.975 x O3 [0.936, 1.036]  geomean over tests 1.0608  .text 33206 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/ControlLoops-flt/oracle/summary-final.csv
+TIMED OK [ControlLoops-flt]
++ [CrossingThresholds-dbl] same out/no-vectorize/tsvc/CrossingThresholds-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/CrossingThresholds-dbl/loops.json
++ [CrossingThresholds-dbl] ua tsvc build out/no-vectorize/tsvc/CrossingThresholds-dbl --decisions out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-mca.txt out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-oracle.txt out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/CrossingThresholds-dbl/decisions-uica.txt
+CrossingThresholds-dbl: 9 kernel loops in 8 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/O3: .text=59590 B  opt=0.33s llc=0.47s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U1: .text=59158 B  opt=0.32s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U2: .text=59270 B  opt=0.33s llc=0.78s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U4: .text=59574 B  opt=0.69s llc=0.47s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U8: .text=60326 B  opt=0.35s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/U16: .text=62214 B  opt=0.37s llc=0.47s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/decisions-ithemal-147: .text=51622 B  opt=0.25s llc=0.34s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/decisions-ithemal: .text=90934 B  opt=0.34s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/decisions-mca: .text=33270 B  opt=0.21s llc=0.21s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/decisions-oracle: .text=60038 B  opt=0.33s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/decisions-uica-skl: .text=34838 B  opt=0.51s llc=0.30s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/bin/decisions-uica: .text=34086 B  opt=0.53s llc=0.30s link=0.07s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/configs.csv
++ [CrossingThresholds-dbl] ua tsvc check out/no-vectorize/tsvc/CrossingThresholds-dbl
+check: 12/12 configs match CrossingThresholds-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/check.csv
++ [CrossingThresholds-dbl] ua tsvc time out/no-vectorize/tsvc/CrossingThresholds-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+CrossingThresholds-dbl: round 1/30 done, ~6 min left
+CrossingThresholds-dbl: round 2/30 done, ~6 min left
+CrossingThresholds-dbl: round 3/30 done, ~6 min left
+CrossingThresholds-dbl: round 4/30 done, ~6 min left
+CrossingThresholds-dbl: round 5/30 done, ~5 min left
+CrossingThresholds-dbl: round 6/30 done, ~5 min left
+CrossingThresholds-dbl: round 7/30 done, ~5 min left
+CrossingThresholds-dbl: round 8/30 done, ~5 min left
+CrossingThresholds-dbl: round 9/30 done, ~5 min left
+CrossingThresholds-dbl: round 10/30 done, ~4 min left
+CrossingThresholds-dbl: round 11/30 done, ~4 min left
+CrossingThresholds-dbl: round 12/30 done, ~4 min left
+CrossingThresholds-dbl: round 13/30 done, ~4 min left
+CrossingThresholds-dbl: round 14/30 done, ~4 min left
+CrossingThresholds-dbl: round 15/30 done, ~3 min left
+CrossingThresholds-dbl: round 16/30 done, ~3 min left
+CrossingThresholds-dbl: round 17/30 done, ~3 min left
+CrossingThresholds-dbl: round 18/30 done, ~3 min left
+CrossingThresholds-dbl: round 19/30 done, ~2 min left
+CrossingThresholds-dbl: round 20/30 done, ~2 min left
+CrossingThresholds-dbl: round 21/30 done, ~2 min left
+CrossingThresholds-dbl: round 22/30 done, ~2 min left
+CrossingThresholds-dbl: round 23/30 done, ~2 min left
+CrossingThresholds-dbl: round 24/30 done, ~1 min left
+CrossingThresholds-dbl: round 25/30 done, ~1 min left
+CrossingThresholds-dbl: round 26/30 done, ~1 min left
+CrossingThresholds-dbl: round 27/30 done, ~1 min left
+CrossingThresholds-dbl: round 28/30 done, ~0 min left
+CrossingThresholds-dbl: round 29/30 done, ~0 min left
+CrossingThresholds-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/runs-final.csv
++ [CrossingThresholds-dbl] ua tsvc report out/no-vectorize/tsvc/CrossingThresholds-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/summary-final.csv
+CrossingThresholds-dbl: 8 tests; O3 total median 1.7815 s over 30 runs
+ decisions-ithemal-147: total 0.999 x O3 [0.922, 1.052]  geomean over tests 0.9965  .text 51622 B
+     decisions-ithemal: total 1.008 x O3 [0.919, 1.066]  geomean over tests 0.9847  .text 90934 B
+         decisions-mca: total 1.186 x O3 [1.094, 1.272]  geomean over tests 1.1618  .text 33270 B
+      decisions-oracle: total 0.979 x O3 [0.902, 1.041]  geomean over tests 0.9780  .text 60038 B
+    decisions-uica-skl: total 0.988 x O3 [0.911, 1.050]  geomean over tests 0.9910  .text 34838 B
+        decisions-uica: total 0.971 x O3 [0.897, 0.987]  geomean over tests 0.9821  .text 34086 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-dbl/oracle/summary-final.csv
+TIMED OK [CrossingThresholds-dbl]
++ [CrossingThresholds-flt] same out/no-vectorize/tsvc/CrossingThresholds-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/CrossingThresholds-flt/loops.json
++ [CrossingThresholds-flt] ua tsvc build out/no-vectorize/tsvc/CrossingThresholds-flt --decisions out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-ithemal.txt out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-mca.txt out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-oracle.txt out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/CrossingThresholds-flt/decisions-uica.txt
+CrossingThresholds-flt: 9 kernel loops in 8 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/O3: .text=56934 B  opt=0.35s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U1: .text=56486 B  opt=0.36s llc=0.42s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U2: .text=56614 B  opt=0.34s llc=0.77s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U4: .text=56886 B  opt=0.35s llc=0.72s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U8: .text=57670 B  opt=0.36s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/U16: .text=59510 B  opt=0.33s llc=0.42s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/decisions-ithemal-147: .text=52982 B  opt=0.26s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/decisions-ithemal: .text=89222 B  opt=0.34s llc=0.58s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/decisions-mca: .text=32406 B  opt=0.21s llc=0.23s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/decisions-oracle: .text=57798 B  opt=0.34s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/decisions-uica-skl: .text=33958 B  opt=0.22s llc=0.56s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/bin/decisions-uica: .text=33174 B  opt=0.23s llc=0.54s link=0.06s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/configs.csv
++ [CrossingThresholds-flt] ua tsvc check out/no-vectorize/tsvc/CrossingThresholds-flt
+check: 12/12 configs match CrossingThresholds-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/check.csv
++ [CrossingThresholds-flt] ua tsvc time out/no-vectorize/tsvc/CrossingThresholds-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+CrossingThresholds-flt: round 1/30 done, ~5 min left
+CrossingThresholds-flt: round 2/30 done, ~5 min left
+CrossingThresholds-flt: round 3/30 done, ~5 min left
+CrossingThresholds-flt: round 4/30 done, ~5 min left
+CrossingThresholds-flt: round 5/30 done, ~5 min left
+CrossingThresholds-flt: round 6/30 done, ~5 min left
+CrossingThresholds-flt: round 7/30 done, ~4 min left
+CrossingThresholds-flt: round 8/30 done, ~4 min left
+CrossingThresholds-flt: round 9/30 done, ~4 min left
+CrossingThresholds-flt: round 10/30 done, ~4 min left
+CrossingThresholds-flt: round 11/30 done, ~4 min left
+CrossingThresholds-flt: round 12/30 done, ~3 min left
+CrossingThresholds-flt: round 13/30 done, ~3 min left
+CrossingThresholds-flt: round 14/30 done, ~3 min left
+CrossingThresholds-flt: round 15/30 done, ~3 min left
+CrossingThresholds-flt: round 16/30 done, ~3 min left
+CrossingThresholds-flt: round 17/30 done, ~2 min left
+CrossingThresholds-flt: round 18/30 done, ~2 min left
+CrossingThresholds-flt: round 19/30 done, ~2 min left
+CrossingThresholds-flt: round 20/30 done, ~2 min left
+CrossingThresholds-flt: round 21/30 done, ~2 min left
+CrossingThresholds-flt: round 22/30 done, ~2 min left
+CrossingThresholds-flt: round 23/30 done, ~1 min left
+CrossingThresholds-flt: round 24/30 done, ~1 min left
+CrossingThresholds-flt: round 25/30 done, ~1 min left
+CrossingThresholds-flt: round 26/30 done, ~1 min left
+CrossingThresholds-flt: round 27/30 done, ~1 min left
+CrossingThresholds-flt: round 28/30 done, ~0 min left
+CrossingThresholds-flt: round 29/30 done, ~0 min left
+CrossingThresholds-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/runs-final.csv
++ [CrossingThresholds-flt] ua tsvc report out/no-vectorize/tsvc/CrossingThresholds-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/summary-final.csv
+CrossingThresholds-flt: 8 tests; O3 total median 1.5318 s over 30 runs
+ decisions-ithemal-147: total 1.027 x O3 [0.967, 1.096]  geomean over tests 1.0151  .text 52982 B
+     decisions-ithemal: total 0.985 x O3 [0.928, 1.073]  geomean over tests 0.9700  .text 89222 B
+         decisions-mca: total 1.070 x O3 [1.007, 1.089]  geomean over tests 1.1022  .text 32406 B
+      decisions-oracle: total 0.981 x O3 [0.928, 1.075]  geomean over tests 0.9553  .text 57798 B
+    decisions-uica-skl: total 0.985 x O3 [0.933, 1.076]  geomean over tests 0.9674  .text 33958 B
+        decisions-uica: total 0.984 x O3 [0.924, 1.000]  geomean over tests 0.9669  .text 33174 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/CrossingThresholds-flt/oracle/summary-final.csv
+TIMED OK [CrossingThresholds-flt]
++ [Equivalencing-dbl] same out/no-vectorize/tsvc/Equivalencing-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Equivalencing-dbl/loops.json
++ [Equivalencing-dbl] ua tsvc build out/no-vectorize/tsvc/Equivalencing-dbl --decisions out/no-vectorize/tsvc/Equivalencing-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/Equivalencing-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/Equivalencing-dbl/decisions-mca.txt out/no-vectorize/tsvc/Equivalencing-dbl/decisions-oracle.txt out/no-vectorize/tsvc/Equivalencing-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/Equivalencing-dbl/decisions-uica.txt
+Equivalencing-dbl: 10 kernel loops in 5 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/O3: .text=58342 B  opt=0.33s llc=0.65s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U1: .text=56918 B  opt=0.62s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U2: .text=57158 B  opt=0.31s llc=0.39s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U4: .text=57478 B  opt=0.34s llc=0.42s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U8: .text=58150 B  opt=0.32s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/U16: .text=59558 B  opt=0.33s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/decisions-ithemal-147: .text=49798 B  opt=0.23s llc=0.29s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/decisions-ithemal: .text=88710 B  opt=0.32s llc=0.56s link=0.35s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/decisions-mca: .text=31366 B  opt=0.20s llc=0.22s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/decisions-oracle: .text=59318 B  opt=0.65s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/decisions-uica-skl: .text=30406 B  opt=0.23s llc=0.24s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/bin/decisions-uica: .text=30070 B  opt=0.21s llc=0.27s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/configs.csv
++ [Equivalencing-dbl] ua tsvc check out/no-vectorize/tsvc/Equivalencing-dbl
+check: 12/12 configs match Equivalencing-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/check.csv
++ [Equivalencing-dbl] ua tsvc time out/no-vectorize/tsvc/Equivalencing-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Equivalencing-dbl: round 1/30 done, ~3 min left
+Equivalencing-dbl: round 2/30 done, ~3 min left
+Equivalencing-dbl: round 3/30 done, ~3 min left
+Equivalencing-dbl: round 4/30 done, ~3 min left
+Equivalencing-dbl: round 5/30 done, ~3 min left
+Equivalencing-dbl: round 6/30 done, ~3 min left
+Equivalencing-dbl: round 7/30 done, ~3 min left
+Equivalencing-dbl: round 8/30 done, ~2 min left
+Equivalencing-dbl: round 9/30 done, ~2 min left
+Equivalencing-dbl: round 10/30 done, ~2 min left
+Equivalencing-dbl: round 11/30 done, ~2 min left
+Equivalencing-dbl: round 12/30 done, ~2 min left
+Equivalencing-dbl: round 13/30 done, ~2 min left
+Equivalencing-dbl: round 14/30 done, ~2 min left
+Equivalencing-dbl: round 15/30 done, ~2 min left
+Equivalencing-dbl: round 16/30 done, ~2 min left
+Equivalencing-dbl: round 17/30 done, ~1 min left
+Equivalencing-dbl: round 18/30 done, ~1 min left
+Equivalencing-dbl: round 19/30 done, ~1 min left
+Equivalencing-dbl: round 20/30 done, ~1 min left
+Equivalencing-dbl: round 21/30 done, ~1 min left
+Equivalencing-dbl: round 22/30 done, ~1 min left
+Equivalencing-dbl: round 23/30 done, ~1 min left
+Equivalencing-dbl: round 24/30 done, ~1 min left
+Equivalencing-dbl: round 25/30 done, ~1 min left
+Equivalencing-dbl: round 26/30 done, ~0 min left
+Equivalencing-dbl: round 27/30 done, ~0 min left
+Equivalencing-dbl: round 28/30 done, ~0 min left
+Equivalencing-dbl: round 29/30 done, ~0 min left
+Equivalencing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/runs-final.csv
++ [Equivalencing-dbl] ua tsvc report out/no-vectorize/tsvc/Equivalencing-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/summary-final.csv
+Equivalencing-dbl: 5 tests; O3 total median 0.9182 s over 30 runs
+ decisions-ithemal-147: total 1.097 x O3 [1.057, 1.131]  geomean over tests 1.0969  .text 49798 B
+     decisions-ithemal: total 0.968 x O3 [0.934, 1.064]  geomean over tests 0.9647  .text 88710 B
+         decisions-mca: total 0.974 x O3 [0.941, 0.990]  geomean over tests 0.9825  .text 31366 B
+      decisions-oracle: total 0.956 x O3 [0.927, 0.978]  geomean over tests 0.9655  .text 59318 B
+    decisions-uica-skl: total 0.999 x O3 [0.961, 1.021]  geomean over tests 1.0034  .text 30406 B
+        decisions-uica: total 1.001 x O3 [0.970, 1.026]  geomean over tests 1.0035  .text 30070 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-dbl/oracle/summary-final.csv
+TIMED OK [Equivalencing-dbl]
++ [Equivalencing-flt] same out/no-vectorize/tsvc/Equivalencing-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Equivalencing-flt/loops.json
++ [Equivalencing-flt] ua tsvc build out/no-vectorize/tsvc/Equivalencing-flt --decisions out/no-vectorize/tsvc/Equivalencing-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/Equivalencing-flt/decisions-ithemal.txt out/no-vectorize/tsvc/Equivalencing-flt/decisions-mca.txt out/no-vectorize/tsvc/Equivalencing-flt/decisions-oracle.txt out/no-vectorize/tsvc/Equivalencing-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/Equivalencing-flt/decisions-uica.txt
+Equivalencing-flt: 10 kernel loops in 5 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/O3: .text=55574 B  opt=0.37s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U1: .text=54182 B  opt=0.32s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U2: .text=54342 B  opt=0.34s llc=0.42s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U4: .text=54678 B  opt=0.34s llc=0.40s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U8: .text=55398 B  opt=0.64s llc=0.45s link=0.39s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/U16: .text=56710 B  opt=0.35s llc=0.41s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/decisions-ithemal-147: .text=51014 B  opt=0.27s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/decisions-ithemal: .text=86518 B  opt=0.34s llc=0.54s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/decisions-mca: .text=30582 B  opt=0.17s llc=0.21s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/decisions-oracle: .text=55574 B  opt=0.31s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/decisions-uica-skl: .text=29542 B  opt=0.18s llc=0.22s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/bin/decisions-uica: .text=29302 B  opt=0.22s llc=0.23s link=0.04s
+12 configs, 11 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/configs.csv
++ [Equivalencing-flt] ua tsvc check out/no-vectorize/tsvc/Equivalencing-flt
+check: 11/11 configs match Equivalencing-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/check.csv
++ [Equivalencing-flt] ua tsvc time out/no-vectorize/tsvc/Equivalencing-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Equivalencing-flt: round 1/30 done, ~2 min left
+Equivalencing-flt: round 2/30 done, ~2 min left
+Equivalencing-flt: round 3/30 done, ~2 min left
+Equivalencing-flt: round 4/30 done, ~2 min left
+Equivalencing-flt: round 5/30 done, ~2 min left
+Equivalencing-flt: round 6/30 done, ~2 min left
+Equivalencing-flt: round 7/30 done, ~2 min left
+Equivalencing-flt: round 8/30 done, ~2 min left
+Equivalencing-flt: round 9/30 done, ~2 min left
+Equivalencing-flt: round 10/30 done, ~2 min left
+Equivalencing-flt: round 11/30 done, ~2 min left
+Equivalencing-flt: round 12/30 done, ~1 min left
+Equivalencing-flt: round 13/30 done, ~1 min left
+Equivalencing-flt: round 14/30 done, ~1 min left
+Equivalencing-flt: round 15/30 done, ~1 min left
+Equivalencing-flt: round 16/30 done, ~1 min left
+Equivalencing-flt: round 17/30 done, ~1 min left
+Equivalencing-flt: round 18/30 done, ~1 min left
+Equivalencing-flt: round 19/30 done, ~1 min left
+Equivalencing-flt: round 20/30 done, ~1 min left
+Equivalencing-flt: round 21/30 done, ~1 min left
+Equivalencing-flt: round 22/30 done, ~1 min left
+Equivalencing-flt: round 23/30 done, ~1 min left
+Equivalencing-flt: round 24/30 done, ~0 min left
+Equivalencing-flt: round 25/30 done, ~0 min left
+Equivalencing-flt: round 26/30 done, ~0 min left
+Equivalencing-flt: round 27/30 done, ~0 min left
+Equivalencing-flt: round 28/30 done, ~0 min left
+Equivalencing-flt: round 29/30 done, ~0 min left
+Equivalencing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/runs-final.csv
++ [Equivalencing-flt] ua tsvc report out/no-vectorize/tsvc/Equivalencing-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/summary-final.csv
+Equivalencing-flt: 5 tests; O3 total median 0.7301 s over 30 runs
+ decisions-ithemal-147: total 1.181 x O3 [1.137, 1.205]  geomean over tests 1.1665  .text 51014 B
+     decisions-ithemal: total 1.064 x O3 [1.033, 1.080]  geomean over tests 1.0524  .text 86518 B
+         decisions-mca: total 1.052 x O3 [1.018, 1.079]  geomean over tests 1.0375  .text 30582 B
+      decisions-oracle: total 1.000 x O3 [0.972, 1.029]  geomean over tests 1.0000  .text 55574 B  (= O3)
+    decisions-uica-skl: total 1.071 x O3 [1.038, 1.162]  geomean over tests 1.0537  .text 29542 B
+        decisions-uica: total 1.048 x O3 [1.020, 1.185]  geomean over tests 1.0526  .text 29302 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Equivalencing-flt/oracle/summary-final.csv
+TIMED OK [Equivalencing-flt]
++ [Expansion-dbl] same out/no-vectorize/tsvc/Expansion-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Expansion-dbl/loops.json
++ [Expansion-dbl] ua tsvc build out/no-vectorize/tsvc/Expansion-dbl --decisions out/no-vectorize/tsvc/Expansion-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/Expansion-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/Expansion-dbl/decisions-mca.txt out/no-vectorize/tsvc/Expansion-dbl/decisions-oracle.txt out/no-vectorize/tsvc/Expansion-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/Expansion-dbl/decisions-uica.txt
+Expansion-dbl: 12 kernel loops in 12 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/O3: .text=62310 B  opt=0.37s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U1: .text=61110 B  opt=0.34s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U2: .text=61574 B  opt=0.36s llc=0.75s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U4: .text=62726 B  opt=0.63s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U8: .text=64998 B  opt=0.36s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/U16: .text=69622 B  opt=0.33s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/decisions-ithemal-147: .text=54134 B  opt=0.24s llc=0.36s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/decisions-ithemal: .text=97526 B  opt=0.36s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/decisions-mca: .text=36582 B  opt=0.19s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/decisions-oracle: .text=63030 B  opt=0.39s llc=0.47s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/decisions-uica-skl: .text=39510 B  opt=0.24s llc=0.59s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/bin/decisions-uica: .text=39078 B  opt=0.25s llc=0.30s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/configs.csv
++ [Expansion-dbl] ua tsvc check out/no-vectorize/tsvc/Expansion-dbl
+check: 12/12 configs match Expansion-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/check.csv
++ [Expansion-dbl] ua tsvc time out/no-vectorize/tsvc/Expansion-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Expansion-dbl: round 1/30 done, ~6 min left
+Expansion-dbl: round 2/30 done, ~6 min left
+Expansion-dbl: round 3/30 done, ~6 min left
+Expansion-dbl: round 4/30 done, ~6 min left
+Expansion-dbl: round 5/30 done, ~5 min left
+Expansion-dbl: round 6/30 done, ~5 min left
+Expansion-dbl: round 7/30 done, ~5 min left
+Expansion-dbl: round 8/30 done, ~5 min left
+Expansion-dbl: round 9/30 done, ~4 min left
+Expansion-dbl: round 10/30 done, ~4 min left
+Expansion-dbl: round 11/30 done, ~4 min left
+Expansion-dbl: round 12/30 done, ~4 min left
+Expansion-dbl: round 13/30 done, ~4 min left
+Expansion-dbl: round 14/30 done, ~3 min left
+Expansion-dbl: round 15/30 done, ~3 min left
+Expansion-dbl: round 16/30 done, ~3 min left
+Expansion-dbl: round 17/30 done, ~3 min left
+Expansion-dbl: round 18/30 done, ~3 min left
+Expansion-dbl: round 19/30 done, ~2 min left
+Expansion-dbl: round 20/30 done, ~2 min left
+Expansion-dbl: round 21/30 done, ~2 min left
+Expansion-dbl: round 22/30 done, ~2 min left
+Expansion-dbl: round 23/30 done, ~1 min left
+Expansion-dbl: round 24/30 done, ~1 min left
+Expansion-dbl: round 25/30 done, ~1 min left
+Expansion-dbl: round 26/30 done, ~1 min left
+Expansion-dbl: round 27/30 done, ~1 min left
+Expansion-dbl: round 28/30 done, ~0 min left
+Expansion-dbl: round 29/30 done, ~0 min left
+Expansion-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/runs-final.csv
++ [Expansion-dbl] ua tsvc report out/no-vectorize/tsvc/Expansion-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/summary-final.csv
+Expansion-dbl: 12 tests; O3 total median 1.6978 s over 30 runs
+ decisions-ithemal-147: total 1.042 x O3 [0.958, 1.097]  geomean over tests 1.0280  .text 54134 B
+     decisions-ithemal: total 0.996 x O3 [0.917, 1.027]  geomean over tests 0.9986  .text 97526 B
+         decisions-mca: total 1.066 x O3 [0.979, 1.159]  geomean over tests 1.0281  .text 36582 B
+      decisions-oracle: total 1.000 x O3 [0.923, 1.053]  geomean over tests 1.0002  .text 63030 B
+    decisions-uica-skl: total 1.016 x O3 [0.935, 1.100]  geomean over tests 1.0017  .text 39510 B
+        decisions-uica: total 1.008 x O3 [0.927, 1.049]  geomean over tests 1.0041  .text 39078 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-dbl/oracle/summary-final.csv
+TIMED OK [Expansion-dbl]
++ [Expansion-flt] same out/no-vectorize/tsvc/Expansion-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Expansion-flt/loops.json
++ [Expansion-flt] ua tsvc build out/no-vectorize/tsvc/Expansion-flt --decisions out/no-vectorize/tsvc/Expansion-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/Expansion-flt/decisions-ithemal.txt out/no-vectorize/tsvc/Expansion-flt/decisions-mca.txt out/no-vectorize/tsvc/Expansion-flt/decisions-oracle.txt out/no-vectorize/tsvc/Expansion-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/Expansion-flt/decisions-uica.txt
+Expansion-flt: 12 kernel loops in 12 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/O3: .text=59654 B  opt=0.36s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U1: .text=58438 B  opt=0.35s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U2: .text=58870 B  opt=0.33s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U4: .text=60038 B  opt=0.35s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U8: .text=62326 B  opt=0.35s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/U16: .text=66822 B  opt=0.39s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/decisions-ithemal-147: .text=55238 B  opt=0.58s llc=0.61s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/decisions-ithemal: .text=95382 B  opt=0.42s llc=0.59s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/decisions-mca: .text=35734 B  opt=0.20s llc=0.22s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/decisions-oracle: .text=61206 B  opt=0.35s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/decisions-uica-skl: .text=38694 B  opt=0.22s llc=0.29s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/bin/decisions-uica: .text=38230 B  opt=0.24s llc=0.27s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/configs.csv
++ [Expansion-flt] ua tsvc check out/no-vectorize/tsvc/Expansion-flt
+check: 12/12 configs match Expansion-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/check.csv
++ [Expansion-flt] ua tsvc time out/no-vectorize/tsvc/Expansion-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Expansion-flt: round 1/30 done, ~5 min left
+Expansion-flt: round 2/30 done, ~5 min left
+Expansion-flt: round 3/30 done, ~5 min left
+Expansion-flt: round 4/30 done, ~5 min left
+Expansion-flt: round 5/30 done, ~4 min left
+Expansion-flt: round 6/30 done, ~4 min left
+Expansion-flt: round 7/30 done, ~4 min left
+Expansion-flt: round 8/30 done, ~4 min left
+Expansion-flt: round 9/30 done, ~4 min left
+Expansion-flt: round 10/30 done, ~4 min left
+Expansion-flt: round 11/30 done, ~3 min left
+Expansion-flt: round 12/30 done, ~3 min left
+Expansion-flt: round 13/30 done, ~3 min left
+Expansion-flt: round 14/30 done, ~3 min left
+Expansion-flt: round 15/30 done, ~3 min left
+Expansion-flt: round 16/30 done, ~2 min left
+Expansion-flt: round 17/30 done, ~2 min left
+Expansion-flt: round 18/30 done, ~2 min left
+Expansion-flt: round 19/30 done, ~2 min left
+Expansion-flt: round 20/30 done, ~2 min left
+Expansion-flt: round 21/30 done, ~2 min left
+Expansion-flt: round 22/30 done, ~1 min left
+Expansion-flt: round 23/30 done, ~1 min left
+Expansion-flt: round 24/30 done, ~1 min left
+Expansion-flt: round 25/30 done, ~1 min left
+Expansion-flt: round 26/30 done, ~1 min left
+Expansion-flt: round 27/30 done, ~1 min left
+Expansion-flt: round 28/30 done, ~0 min left
+Expansion-flt: round 29/30 done, ~0 min left
+Expansion-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/runs-final.csv
++ [Expansion-flt] ua tsvc report out/no-vectorize/tsvc/Expansion-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/summary-final.csv
+Expansion-flt: 12 tests; O3 total median 1.4277 s over 30 runs
+ decisions-ithemal-147: total 1.021 x O3 [1.009, 1.103]  geomean over tests 1.0203  .text 55238 B
+     decisions-ithemal: total 1.006 x O3 [0.995, 1.023]  geomean over tests 1.0105  .text 95382 B
+         decisions-mca: total 1.039 x O3 [1.015, 1.061]  geomean over tests 1.0194  .text 35734 B
+      decisions-oracle: total 1.001 x O3 [0.979, 1.094]  geomean over tests 0.9940  .text 61206 B
+    decisions-uica-skl: total 1.009 x O3 [0.998, 1.062]  geomean over tests 1.0070  .text 38694 B
+        decisions-uica: total 1.042 x O3 [1.000, 1.130]  geomean over tests 1.0132  .text 38230 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Expansion-flt/oracle/summary-final.csv
+TIMED OK [Expansion-flt]
++ [GlobalDataFlow-dbl] same out/no-vectorize/tsvc/GlobalDataFlow-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/GlobalDataFlow-dbl/loops.json
++ [GlobalDataFlow-dbl] ua tsvc build out/no-vectorize/tsvc/GlobalDataFlow-dbl --decisions out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-mca.txt out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-oracle.txt out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/GlobalDataFlow-dbl/decisions-uica.txt
+GlobalDataFlow-dbl: 11 kernel loops in 10 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/O3: .text=61478 B  opt=0.35s llc=0.47s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U1: .text=59990 B  opt=0.35s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U2: .text=60550 B  opt=0.35s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U4: .text=61910 B  opt=0.34s llc=0.70s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U8: .text=64342 B  opt=0.63s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/U16: .text=69190 B  opt=0.36s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/decisions-ithemal-147: .text=52550 B  opt=0.26s llc=0.37s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/decisions-ithemal: .text=93974 B  opt=0.34s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/decisions-mca: .text=35030 B  opt=0.20s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/decisions-oracle: .text=62038 B  opt=0.35s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/decisions-uica-skl: .text=36006 B  opt=0.23s llc=0.24s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/bin/decisions-uica: .text=34982 B  opt=0.27s llc=0.59s link=0.07s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/configs.csv
++ [GlobalDataFlow-dbl] ua tsvc check out/no-vectorize/tsvc/GlobalDataFlow-dbl
+check: 12/12 configs match GlobalDataFlow-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/check.csv
++ [GlobalDataFlow-dbl] ua tsvc time out/no-vectorize/tsvc/GlobalDataFlow-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+GlobalDataFlow-dbl: round 1/30 done, ~6 min left
+GlobalDataFlow-dbl: round 2/30 done, ~6 min left
+GlobalDataFlow-dbl: round 3/30 done, ~5 min left
+GlobalDataFlow-dbl: round 4/30 done, ~5 min left
+GlobalDataFlow-dbl: round 5/30 done, ~5 min left
+GlobalDataFlow-dbl: round 6/30 done, ~5 min left
+GlobalDataFlow-dbl: round 7/30 done, ~5 min left
+GlobalDataFlow-dbl: round 8/30 done, ~5 min left
+GlobalDataFlow-dbl: round 9/30 done, ~4 min left
+GlobalDataFlow-dbl: round 10/30 done, ~4 min left
+GlobalDataFlow-dbl: round 11/30 done, ~4 min left
+GlobalDataFlow-dbl: round 12/30 done, ~4 min left
+GlobalDataFlow-dbl: round 13/30 done, ~3 min left
+GlobalDataFlow-dbl: round 14/30 done, ~3 min left
+GlobalDataFlow-dbl: round 15/30 done, ~3 min left
+GlobalDataFlow-dbl: round 16/30 done, ~3 min left
+GlobalDataFlow-dbl: round 17/30 done, ~3 min left
+GlobalDataFlow-dbl: round 18/30 done, ~2 min left
+GlobalDataFlow-dbl: round 19/30 done, ~2 min left
+GlobalDataFlow-dbl: round 20/30 done, ~2 min left
+GlobalDataFlow-dbl: round 21/30 done, ~2 min left
+GlobalDataFlow-dbl: round 22/30 done, ~2 min left
+GlobalDataFlow-dbl: round 23/30 done, ~1 min left
+GlobalDataFlow-dbl: round 24/30 done, ~1 min left
+GlobalDataFlow-dbl: round 25/30 done, ~1 min left
+GlobalDataFlow-dbl: round 26/30 done, ~1 min left
+GlobalDataFlow-dbl: round 27/30 done, ~1 min left
+GlobalDataFlow-dbl: round 28/30 done, ~0 min left
+GlobalDataFlow-dbl: round 29/30 done, ~0 min left
+GlobalDataFlow-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/runs-final.csv
++ [GlobalDataFlow-dbl] ua tsvc report out/no-vectorize/tsvc/GlobalDataFlow-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/summary-final.csv
+GlobalDataFlow-dbl: 10 tests; O3 total median 1.6808 s over 30 runs
+ decisions-ithemal-147: total 1.077 x O3 [0.975, 1.159]  geomean over tests 1.0688  .text 52550 B
+     decisions-ithemal: total 0.966 x O3 [0.878, 0.982]  geomean over tests 0.9861  .text 93974 B
+         decisions-mca: total 0.997 x O3 [0.908, 1.028]  geomean over tests 1.0265  .text 35030 B
+      decisions-oracle: total 0.981 x O3 [0.883, 1.027]  geomean over tests 0.9877  .text 62038 B
+    decisions-uica-skl: total 0.979 x O3 [0.904, 1.070]  geomean over tests 0.9943  .text 36006 B
+        decisions-uica: total 0.984 x O3 [0.907, 1.099]  geomean over tests 0.9963  .text 34982 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-dbl/oracle/summary-final.csv
+TIMED OK [GlobalDataFlow-dbl]
++ [GlobalDataFlow-flt] same out/no-vectorize/tsvc/GlobalDataFlow-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/GlobalDataFlow-flt/loops.json
++ [GlobalDataFlow-flt] ua tsvc build out/no-vectorize/tsvc/GlobalDataFlow-flt --decisions out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-ithemal.txt out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-mca.txt out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-oracle.txt out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/GlobalDataFlow-flt/decisions-uica.txt
+GlobalDataFlow-flt: 11 kernel loops in 10 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/O3: .text=58806 B  opt=0.35s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U1: .text=57318 B  opt=0.36s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U2: .text=57894 B  opt=0.45s llc=0.68s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U4: .text=59238 B  opt=0.34s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U8: .text=61670 B  opt=0.35s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/U16: .text=66518 B  opt=0.37s llc=0.47s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/decisions-ithemal-147: .text=53910 B  opt=0.26s llc=0.34s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/decisions-ithemal: .text=91942 B  opt=0.33s llc=0.51s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/decisions-mca: .text=34102 B  opt=0.18s llc=0.22s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/decisions-oracle: .text=58422 B  opt=0.34s llc=0.84s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/decisions-uica-skl: .text=35174 B  opt=0.25s llc=0.58s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/bin/decisions-uica: .text=34134 B  opt=0.25s llc=0.27s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/configs.csv
++ [GlobalDataFlow-flt] ua tsvc check out/no-vectorize/tsvc/GlobalDataFlow-flt
+check: 12/12 configs match GlobalDataFlow-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/check.csv
++ [GlobalDataFlow-flt] ua tsvc time out/no-vectorize/tsvc/GlobalDataFlow-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+GlobalDataFlow-flt: round 1/30 done, ~5 min left
+GlobalDataFlow-flt: round 2/30 done, ~5 min left
+GlobalDataFlow-flt: round 3/30 done, ~5 min left
+GlobalDataFlow-flt: round 4/30 done, ~4 min left
+GlobalDataFlow-flt: round 5/30 done, ~4 min left
+GlobalDataFlow-flt: round 6/30 done, ~4 min left
+GlobalDataFlow-flt: round 7/30 done, ~4 min left
+GlobalDataFlow-flt: round 8/30 done, ~4 min left
+GlobalDataFlow-flt: round 9/30 done, ~4 min left
+GlobalDataFlow-flt: round 10/30 done, ~3 min left
+GlobalDataFlow-flt: round 11/30 done, ~3 min left
+GlobalDataFlow-flt: round 12/30 done, ~3 min left
+GlobalDataFlow-flt: round 13/30 done, ~3 min left
+GlobalDataFlow-flt: round 14/30 done, ~3 min left
+GlobalDataFlow-flt: round 15/30 done, ~3 min left
+GlobalDataFlow-flt: round 16/30 done, ~2 min left
+GlobalDataFlow-flt: round 17/30 done, ~2 min left
+GlobalDataFlow-flt: round 18/30 done, ~2 min left
+GlobalDataFlow-flt: round 19/30 done, ~2 min left
+GlobalDataFlow-flt: round 20/30 done, ~2 min left
+GlobalDataFlow-flt: round 21/30 done, ~2 min left
+GlobalDataFlow-flt: round 22/30 done, ~1 min left
+GlobalDataFlow-flt: round 23/30 done, ~1 min left
+GlobalDataFlow-flt: round 24/30 done, ~1 min left
+GlobalDataFlow-flt: round 25/30 done, ~1 min left
+GlobalDataFlow-flt: round 26/30 done, ~1 min left
+GlobalDataFlow-flt: round 27/30 done, ~1 min left
+GlobalDataFlow-flt: round 28/30 done, ~0 min left
+GlobalDataFlow-flt: round 29/30 done, ~0 min left
+GlobalDataFlow-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/runs-final.csv
++ [GlobalDataFlow-flt] ua tsvc report out/no-vectorize/tsvc/GlobalDataFlow-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/summary-final.csv
+GlobalDataFlow-flt: 10 tests; O3 total median 1.3732 s over 30 runs
+ decisions-ithemal-147: total 1.127 x O3 [1.068, 1.209]  geomean over tests 1.1090  .text 53910 B
+     decisions-ithemal: total 1.035 x O3 [0.983, 1.056]  geomean over tests 1.0337  .text 91942 B
+         decisions-mca: total 1.028 x O3 [0.980, 1.042]  geomean over tests 1.0495  .text 34102 B
+      decisions-oracle: total 0.967 x O3 [0.921, 0.986]  geomean over tests 0.9750  .text 58422 B
+    decisions-uica-skl: total 1.054 x O3 [0.998, 1.129]  geomean over tests 1.0158  .text 35174 B
+        decisions-uica: total 1.010 x O3 [0.962, 1.045]  geomean over tests 1.0115  .text 34134 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/GlobalDataFlow-flt/oracle/summary-final.csv
+TIMED OK [GlobalDataFlow-flt]
++ [IndirectAddressing-dbl] same out/no-vectorize/tsvc/IndirectAddressing-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/IndirectAddressing-dbl/loops.json
++ [IndirectAddressing-dbl] ua tsvc build out/no-vectorize/tsvc/IndirectAddressing-dbl --decisions out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-mca.txt out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-oracle.txt out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/IndirectAddressing-dbl/decisions-uica.txt
+IndirectAddressing-dbl: 7 kernel loops in 7 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/O3: .text=58694 B  opt=0.35s llc=0.45s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U1: .text=57878 B  opt=0.33s llc=0.76s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U2: .text=58198 B  opt=0.32s llc=0.70s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U4: .text=58710 B  opt=0.35s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U8: .text=59638 B  opt=0.35s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/U16: .text=61478 B  opt=0.34s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/decisions-ithemal-147: .text=50406 B  opt=0.27s llc=0.31s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/decisions-ithemal: .text=90678 B  opt=0.33s llc=0.52s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/decisions-mca: .text=31846 B  opt=0.18s llc=0.23s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/decisions-oracle: .text=59574 B  opt=0.71s llc=0.46s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/decisions-uica-skl: .text=32278 B  opt=0.48s llc=0.26s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/bin/decisions-uica: .text=31494 B  opt=0.21s llc=0.25s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/configs.csv
++ [IndirectAddressing-dbl] ua tsvc check out/no-vectorize/tsvc/IndirectAddressing-dbl
+check: 12/12 configs match IndirectAddressing-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/check.csv
++ [IndirectAddressing-dbl] ua tsvc time out/no-vectorize/tsvc/IndirectAddressing-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+IndirectAddressing-dbl: round 1/30 done, ~7 min left
+IndirectAddressing-dbl: round 2/30 done, ~7 min left
+IndirectAddressing-dbl: round 3/30 done, ~6 min left
+IndirectAddressing-dbl: round 4/30 done, ~6 min left
+IndirectAddressing-dbl: round 5/30 done, ~6 min left
+IndirectAddressing-dbl: round 6/30 done, ~6 min left
+IndirectAddressing-dbl: round 7/30 done, ~5 min left
+IndirectAddressing-dbl: round 8/30 done, ~5 min left
+IndirectAddressing-dbl: round 9/30 done, ~5 min left
+IndirectAddressing-dbl: round 10/30 done, ~5 min left
+IndirectAddressing-dbl: round 11/30 done, ~4 min left
+IndirectAddressing-dbl: round 12/30 done, ~4 min left
+IndirectAddressing-dbl: round 13/30 done, ~4 min left
+IndirectAddressing-dbl: round 14/30 done, ~4 min left
+IndirectAddressing-dbl: round 15/30 done, ~4 min left
+IndirectAddressing-dbl: round 16/30 done, ~3 min left
+IndirectAddressing-dbl: round 17/30 done, ~3 min left
+IndirectAddressing-dbl: round 18/30 done, ~3 min left
+IndirectAddressing-dbl: round 19/30 done, ~3 min left
+IndirectAddressing-dbl: round 20/30 done, ~2 min left
+IndirectAddressing-dbl: round 21/30 done, ~2 min left
+IndirectAddressing-dbl: round 22/30 done, ~2 min left
+IndirectAddressing-dbl: round 23/30 done, ~2 min left
+IndirectAddressing-dbl: round 24/30 done, ~1 min left
+IndirectAddressing-dbl: round 25/30 done, ~1 min left
+IndirectAddressing-dbl: round 26/30 done, ~1 min left
+IndirectAddressing-dbl: round 27/30 done, ~1 min left
+IndirectAddressing-dbl: round 28/30 done, ~0 min left
+IndirectAddressing-dbl: round 29/30 done, ~0 min left
+IndirectAddressing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/runs-final.csv
++ [IndirectAddressing-dbl] ua tsvc report out/no-vectorize/tsvc/IndirectAddressing-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/summary-final.csv
+IndirectAddressing-dbl: 7 tests; O3 total median 1.8915 s over 30 runs
+ decisions-ithemal-147: total 1.071 x O3 [1.038, 1.134]  geomean over tests 1.0590  .text 50406 B
+     decisions-ithemal: total 0.992 x O3 [0.970, 1.017]  geomean over tests 0.9848  .text 90678 B
+         decisions-mca: total 1.136 x O3 [1.068, 1.178]  geomean over tests 1.0546  .text 31846 B
+      decisions-oracle: total 0.984 x O3 [0.961, 1.024]  geomean over tests 0.9745  .text 59574 B
+    decisions-uica-skl: total 1.057 x O3 [0.988, 1.094]  geomean over tests 1.0002  .text 32278 B
+        decisions-uica: total 0.990 x O3 [0.967, 1.004]  geomean over tests 0.9899  .text 31494 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-dbl/oracle/summary-final.csv
+TIMED OK [IndirectAddressing-dbl]
++ [IndirectAddressing-flt] same out/no-vectorize/tsvc/IndirectAddressing-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/IndirectAddressing-flt/loops.json
++ [IndirectAddressing-flt] ua tsvc build out/no-vectorize/tsvc/IndirectAddressing-flt --decisions out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-ithemal.txt out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-mca.txt out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-oracle.txt out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/IndirectAddressing-flt/decisions-uica.txt
+IndirectAddressing-flt: 7 kernel loops in 7 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/O3: .text=55974 B  opt=0.32s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U1: .text=55174 B  opt=0.30s llc=0.40s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U2: .text=55494 B  opt=0.35s llc=0.83s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U4: .text=55990 B  opt=0.33s llc=0.76s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U8: .text=56918 B  opt=0.33s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/U16: .text=58710 B  opt=0.33s llc=0.40s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/decisions-ithemal-147: .text=51798 B  opt=0.26s llc=0.34s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/decisions-ithemal: .text=88566 B  opt=0.36s llc=0.51s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/decisions-mca: .text=30966 B  opt=0.18s llc=0.22s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/decisions-oracle: .text=56406 B  opt=0.33s llc=0.39s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/decisions-uica-skl: .text=31814 B  opt=0.20s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/bin/decisions-uica: .text=31046 B  opt=0.49s llc=0.27s link=0.06s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/configs.csv
++ [IndirectAddressing-flt] ua tsvc check out/no-vectorize/tsvc/IndirectAddressing-flt
+check: 12/12 configs match IndirectAddressing-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/check.csv
++ [IndirectAddressing-flt] ua tsvc time out/no-vectorize/tsvc/IndirectAddressing-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+IndirectAddressing-flt: round 1/30 done, ~6 min left
+IndirectAddressing-flt: round 2/30 done, ~6 min left
+IndirectAddressing-flt: round 3/30 done, ~5 min left
+IndirectAddressing-flt: round 4/30 done, ~5 min left
+IndirectAddressing-flt: round 5/30 done, ~5 min left
+IndirectAddressing-flt: round 6/30 done, ~5 min left
+IndirectAddressing-flt: round 7/30 done, ~5 min left
+IndirectAddressing-flt: round 8/30 done, ~5 min left
+IndirectAddressing-flt: round 9/30 done, ~4 min left
+IndirectAddressing-flt: round 10/30 done, ~4 min left
+IndirectAddressing-flt: round 11/30 done, ~4 min left
+IndirectAddressing-flt: round 12/30 done, ~4 min left
+IndirectAddressing-flt: round 13/30 done, ~3 min left
+IndirectAddressing-flt: round 14/30 done, ~3 min left
+IndirectAddressing-flt: round 15/30 done, ~3 min left
+IndirectAddressing-flt: round 16/30 done, ~3 min left
+IndirectAddressing-flt: round 17/30 done, ~3 min left
+IndirectAddressing-flt: round 18/30 done, ~2 min left
+IndirectAddressing-flt: round 19/30 done, ~2 min left
+IndirectAddressing-flt: round 20/30 done, ~2 min left
+IndirectAddressing-flt: round 21/30 done, ~2 min left
+IndirectAddressing-flt: round 22/30 done, ~2 min left
+IndirectAddressing-flt: round 23/30 done, ~1 min left
+IndirectAddressing-flt: round 24/30 done, ~1 min left
+IndirectAddressing-flt: round 25/30 done, ~1 min left
+IndirectAddressing-flt: round 26/30 done, ~1 min left
+IndirectAddressing-flt: round 27/30 done, ~1 min left
+IndirectAddressing-flt: round 28/30 done, ~0 min left
+IndirectAddressing-flt: round 29/30 done, ~0 min left
+IndirectAddressing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/runs-final.csv
++ [IndirectAddressing-flt] ua tsvc report out/no-vectorize/tsvc/IndirectAddressing-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/summary-final.csv
+IndirectAddressing-flt: 7 tests; O3 total median 1.6908 s over 30 runs
+ decisions-ithemal-147: total 1.010 x O3 [0.977, 1.061]  geomean over tests 1.0053  .text 51798 B
+     decisions-ithemal: total 0.994 x O3 [0.963, 1.072]  geomean over tests 0.9955  .text 88566 B
+         decisions-mca: total 1.045 x O3 [1.009, 1.102]  geomean over tests 1.0458  .text 30966 B
+      decisions-oracle: total 0.955 x O3 [0.926, 1.034]  geomean over tests 0.9464  .text 56406 B
+    decisions-uica-skl: total 0.974 x O3 [0.939, 1.044]  geomean over tests 0.9555  .text 31814 B
+        decisions-uica: total 0.963 x O3 [0.930, 0.977]  geomean over tests 0.9572  .text 31046 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/IndirectAddressing-flt/oracle/summary-final.csv
+TIMED OK [IndirectAddressing-flt]
++ [InductionVariable-dbl] same out/no-vectorize/tsvc/InductionVariable-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/InductionVariable-dbl/loops.json
++ [InductionVariable-dbl] ua tsvc build out/no-vectorize/tsvc/InductionVariable-dbl --decisions out/no-vectorize/tsvc/InductionVariable-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/InductionVariable-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/InductionVariable-dbl/decisions-mca.txt out/no-vectorize/tsvc/InductionVariable-dbl/decisions-oracle.txt out/no-vectorize/tsvc/InductionVariable-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/InductionVariable-dbl/decisions-uica.txt
+InductionVariable-dbl: 9 kernel loops in 9 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/O3: .text=60166 B  opt=0.38s llc=0.48s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U1: .text=59446 B  opt=0.36s llc=0.47s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U2: .text=59782 B  opt=0.34s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U4: .text=60614 B  opt=0.32s llc=0.54s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U8: .text=62070 B  opt=0.34s llc=0.85s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/U16: .text=65270 B  opt=0.67s llc=0.48s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/decisions-ithemal-147: .text=51942 B  opt=0.26s llc=0.33s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/decisions-ithemal: .text=94374 B  opt=0.34s llc=0.56s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/decisions-mca: .text=34550 B  opt=0.22s llc=0.23s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/decisions-oracle: .text=60902 B  opt=0.32s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/decisions-uica-skl: .text=36166 B  opt=0.23s llc=0.26s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/bin/decisions-uica: .text=35174 B  opt=0.22s llc=0.25s link=0.06s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/configs.csv
++ [InductionVariable-dbl] ua tsvc check out/no-vectorize/tsvc/InductionVariable-dbl
+check: 12/12 configs match InductionVariable-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/check.csv
++ [InductionVariable-dbl] ua tsvc time out/no-vectorize/tsvc/InductionVariable-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+InductionVariable-dbl: round 1/30 done, ~7 min left
+InductionVariable-dbl: round 2/30 done, ~7 min left
+InductionVariable-dbl: round 3/30 done, ~7 min left
+InductionVariable-dbl: round 4/30 done, ~6 min left
+InductionVariable-dbl: round 5/30 done, ~6 min left
+InductionVariable-dbl: round 6/30 done, ~6 min left
+InductionVariable-dbl: round 7/30 done, ~6 min left
+InductionVariable-dbl: round 8/30 done, ~5 min left
+InductionVariable-dbl: round 9/30 done, ~5 min left
+InductionVariable-dbl: round 10/30 done, ~5 min left
+InductionVariable-dbl: round 11/30 done, ~5 min left
+InductionVariable-dbl: round 12/30 done, ~4 min left
+InductionVariable-dbl: round 13/30 done, ~4 min left
+InductionVariable-dbl: round 14/30 done, ~4 min left
+InductionVariable-dbl: round 15/30 done, ~4 min left
+InductionVariable-dbl: round 16/30 done, ~3 min left
+InductionVariable-dbl: round 17/30 done, ~3 min left
+InductionVariable-dbl: round 18/30 done, ~3 min left
+InductionVariable-dbl: round 19/30 done, ~3 min left
+InductionVariable-dbl: round 20/30 done, ~2 min left
+InductionVariable-dbl: round 21/30 done, ~2 min left
+InductionVariable-dbl: round 22/30 done, ~2 min left
+InductionVariable-dbl: round 23/30 done, ~2 min left
+InductionVariable-dbl: round 24/30 done, ~1 min left
+InductionVariable-dbl: round 25/30 done, ~1 min left
+InductionVariable-dbl: round 26/30 done, ~1 min left
+InductionVariable-dbl: round 27/30 done, ~1 min left
+InductionVariable-dbl: round 28/30 done, ~0 min left
+InductionVariable-dbl: round 29/30 done, ~0 min left
+InductionVariable-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/runs-final.csv
++ [InductionVariable-dbl] ua tsvc report out/no-vectorize/tsvc/InductionVariable-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/summary-final.csv
+InductionVariable-dbl: 9 tests; O3 total median 2.0253 s over 30 runs
+ decisions-ithemal-147: total 0.994 x O3 [0.949, 1.032]  geomean over tests 1.0197  .text 51942 B
+     decisions-ithemal: total 1.011 x O3 [0.921, 1.046]  geomean over tests 0.9504  .text 94374 B
+         decisions-mca: total 1.017 x O3 [0.946, 1.090]  geomean over tests 0.9913  .text 34550 B
+      decisions-oracle: total 0.946 x O3 [0.898, 1.006]  geomean over tests 0.9528  .text 60902 B
+    decisions-uica-skl: total 0.976 x O3 [0.924, 1.052]  geomean over tests 0.9632  .text 36166 B
+        decisions-uica: total 0.976 x O3 [0.922, 1.052]  geomean over tests 0.9661  .text 35174 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-dbl/oracle/summary-final.csv
+TIMED OK [InductionVariable-dbl]
++ [InductionVariable-flt] same out/no-vectorize/tsvc/InductionVariable-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/InductionVariable-flt/loops.json
++ [InductionVariable-flt] ua tsvc build out/no-vectorize/tsvc/InductionVariable-flt --decisions out/no-vectorize/tsvc/InductionVariable-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/InductionVariable-flt/decisions-ithemal.txt out/no-vectorize/tsvc/InductionVariable-flt/decisions-mca.txt out/no-vectorize/tsvc/InductionVariable-flt/decisions-oracle.txt out/no-vectorize/tsvc/InductionVariable-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/InductionVariable-flt/decisions-uica.txt
+InductionVariable-flt: 9 kernel loops in 9 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/O3: .text=57510 B  opt=0.40s llc=0.83s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U1: .text=56790 B  opt=0.35s llc=0.82s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U2: .text=57110 B  opt=0.36s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U4: .text=57926 B  opt=0.37s llc=0.49s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U8: .text=59430 B  opt=0.35s llc=0.45s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/U16: .text=62534 B  opt=0.35s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/decisions-ithemal-147: .text=53270 B  opt=0.29s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/decisions-ithemal: .text=92278 B  opt=0.35s llc=1.01s link=0.09s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/decisions-mca: .text=33702 B  opt=0.20s llc=0.55s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/decisions-oracle: .text=57542 B  opt=0.33s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/decisions-uica-skl: .text=35878 B  opt=0.21s llc=0.27s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/bin/decisions-uica: .text=34886 B  opt=0.21s llc=0.25s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/configs.csv
++ [InductionVariable-flt] ua tsvc check out/no-vectorize/tsvc/InductionVariable-flt
+check: 12/12 configs match InductionVariable-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/check.csv
++ [InductionVariable-flt] ua tsvc time out/no-vectorize/tsvc/InductionVariable-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+InductionVariable-flt: round 1/30 done, ~6 min left
+InductionVariable-flt: round 2/30 done, ~6 min left
+InductionVariable-flt: round 3/30 done, ~6 min left
+InductionVariable-flt: round 4/30 done, ~5 min left
+InductionVariable-flt: round 5/30 done, ~5 min left
+InductionVariable-flt: round 6/30 done, ~5 min left
+InductionVariable-flt: round 7/30 done, ~5 min left
+InductionVariable-flt: round 8/30 done, ~5 min left
+InductionVariable-flt: round 9/30 done, ~4 min left
+InductionVariable-flt: round 10/30 done, ~4 min left
+InductionVariable-flt: round 11/30 done, ~4 min left
+InductionVariable-flt: round 12/30 done, ~4 min left
+InductionVariable-flt: round 13/30 done, ~3 min left
+InductionVariable-flt: round 14/30 done, ~3 min left
+InductionVariable-flt: round 15/30 done, ~3 min left
+InductionVariable-flt: round 16/30 done, ~3 min left
+InductionVariable-flt: round 17/30 done, ~3 min left
+InductionVariable-flt: round 18/30 done, ~2 min left
+InductionVariable-flt: round 19/30 done, ~2 min left
+InductionVariable-flt: round 20/30 done, ~2 min left
+InductionVariable-flt: round 21/30 done, ~2 min left
+InductionVariable-flt: round 22/30 done, ~2 min left
+InductionVariable-flt: round 23/30 done, ~1 min left
+InductionVariable-flt: round 24/30 done, ~1 min left
+InductionVariable-flt: round 25/30 done, ~1 min left
+InductionVariable-flt: round 26/30 done, ~1 min left
+InductionVariable-flt: round 27/30 done, ~1 min left
+InductionVariable-flt: round 28/30 done, ~0 min left
+InductionVariable-flt: round 29/30 done, ~0 min left
+InductionVariable-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/runs-final.csv
++ [InductionVariable-flt] ua tsvc report out/no-vectorize/tsvc/InductionVariable-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/summary-final.csv
+InductionVariable-flt: 9 tests; O3 total median 1.6942 s over 30 runs
+ decisions-ithemal-147: total 1.011 x O3 [0.965, 1.081]  geomean over tests 0.9961  .text 53270 B
+     decisions-ithemal: total 0.999 x O3 [0.953, 1.071]  geomean over tests 0.9782  .text 92278 B
+         decisions-mca: total 1.025 x O3 [0.978, 1.036]  geomean over tests 1.0140  .text 33702 B
+      decisions-oracle: total 0.984 x O3 [0.941, 1.057]  geomean over tests 0.9712  .text 57542 B
+    decisions-uica-skl: total 0.985 x O3 [0.939, 1.040]  geomean over tests 0.9699  .text 35878 B
+        decisions-uica: total 0.976 x O3 [0.932, 1.017]  geomean over tests 0.9651  .text 34886 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/InductionVariable-flt/oracle/summary-final.csv
+TIMED OK [InductionVariable-flt]
++ [LinearDependence-dbl] same out/no-vectorize/tsvc/LinearDependence-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/LinearDependence-dbl/loops.json
++ [LinearDependence-dbl] ua tsvc build out/no-vectorize/tsvc/LinearDependence-dbl --decisions out/no-vectorize/tsvc/LinearDependence-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/LinearDependence-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/LinearDependence-dbl/decisions-mca.txt out/no-vectorize/tsvc/LinearDependence-dbl/decisions-oracle.txt out/no-vectorize/tsvc/LinearDependence-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/LinearDependence-dbl/decisions-uica.txt
+LinearDependence-dbl: 14 kernel loops in 14 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/O3: .text=63830 B  opt=0.41s llc=0.46s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U1: .text=62102 B  opt=0.36s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U2: .text=62406 B  opt=0.43s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U4: .text=62998 B  opt=0.40s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U8: .text=64742 B  opt=0.37s llc=0.82s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/U16: .text=68038 B  opt=0.77s llc=0.51s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/decisions-ithemal-147: .text=55046 B  opt=0.27s llc=0.35s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/decisions-ithemal: .text=96454 B  opt=0.40s llc=0.59s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/decisions-mca: .text=36662 B  opt=0.20s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/decisions-oracle: .text=64806 B  opt=0.34s llc=0.47s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/decisions-uica-skl: .text=38198 B  opt=0.26s llc=0.28s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/bin/decisions-uica: .text=36934 B  opt=0.24s llc=0.28s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/configs.csv
++ [LinearDependence-dbl] ua tsvc check out/no-vectorize/tsvc/LinearDependence-dbl
+check: 12/12 configs match LinearDependence-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/check.csv
++ [LinearDependence-dbl] ua tsvc time out/no-vectorize/tsvc/LinearDependence-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+LinearDependence-dbl: round 1/30 done, ~5 min left
+LinearDependence-dbl: round 2/30 done, ~5 min left
+LinearDependence-dbl: round 3/30 done, ~4 min left
+LinearDependence-dbl: round 4/30 done, ~4 min left
+LinearDependence-dbl: round 5/30 done, ~4 min left
+LinearDependence-dbl: round 6/30 done, ~4 min left
+LinearDependence-dbl: round 7/30 done, ~4 min left
+LinearDependence-dbl: round 8/30 done, ~4 min left
+LinearDependence-dbl: round 9/30 done, ~4 min left
+LinearDependence-dbl: round 10/30 done, ~3 min left
+LinearDependence-dbl: round 11/30 done, ~3 min left
+LinearDependence-dbl: round 12/30 done, ~3 min left
+LinearDependence-dbl: round 13/30 done, ~3 min left
+LinearDependence-dbl: round 14/30 done, ~3 min left
+LinearDependence-dbl: round 15/30 done, ~3 min left
+LinearDependence-dbl: round 16/30 done, ~2 min left
+LinearDependence-dbl: round 17/30 done, ~2 min left
+LinearDependence-dbl: round 18/30 done, ~2 min left
+LinearDependence-dbl: round 19/30 done, ~2 min left
+LinearDependence-dbl: round 20/30 done, ~2 min left
+LinearDependence-dbl: round 21/30 done, ~2 min left
+LinearDependence-dbl: round 22/30 done, ~1 min left
+LinearDependence-dbl: round 23/30 done, ~1 min left
+LinearDependence-dbl: round 24/30 done, ~1 min left
+LinearDependence-dbl: round 25/30 done, ~1 min left
+LinearDependence-dbl: round 26/30 done, ~1 min left
+LinearDependence-dbl: round 27/30 done, ~1 min left
+LinearDependence-dbl: round 28/30 done, ~0 min left
+LinearDependence-dbl: round 29/30 done, ~0 min left
+LinearDependence-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/runs-final.csv
++ [LinearDependence-dbl] ua tsvc report out/no-vectorize/tsvc/LinearDependence-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/summary-final.csv
+LinearDependence-dbl: 14 tests; O3 total median 1.3650 s over 30 runs
+ decisions-ithemal-147: total 1.004 x O3 [0.912, 1.031]  geomean over tests 1.0235  .text 55046 B
+     decisions-ithemal: total 0.976 x O3 [0.889, 0.995]  geomean over tests 0.9848  .text 96454 B
+         decisions-mca: total 1.048 x O3 [0.956, 1.117]  geomean over tests 1.0488  .text 36662 B
+      decisions-oracle: total 0.988 x O3 [0.896, 1.091]  geomean over tests 0.9914  .text 64806 B
+    decisions-uica-skl: total 0.987 x O3 [0.899, 1.015]  geomean over tests 0.9959  .text 38198 B
+        decisions-uica: total 0.993 x O3 [0.903, 1.056]  geomean over tests 0.9955  .text 36934 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-dbl/oracle/summary-final.csv
+TIMED OK [LinearDependence-dbl]
++ [LinearDependence-flt] same out/no-vectorize/tsvc/LinearDependence-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/LinearDependence-flt/loops.json
++ [LinearDependence-flt] ua tsvc build out/no-vectorize/tsvc/LinearDependence-flt --decisions out/no-vectorize/tsvc/LinearDependence-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/LinearDependence-flt/decisions-ithemal.txt out/no-vectorize/tsvc/LinearDependence-flt/decisions-mca.txt out/no-vectorize/tsvc/LinearDependence-flt/decisions-oracle.txt out/no-vectorize/tsvc/LinearDependence-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/LinearDependence-flt/decisions-uica.txt
+LinearDependence-flt: 14 kernel loops in 14 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/O3: .text=61110 B  opt=0.67s llc=0.48s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U1: .text=59478 B  opt=0.37s llc=0.46s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U2: .text=59782 B  opt=0.35s llc=0.45s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U4: .text=60406 B  opt=0.35s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U8: .text=62022 B  opt=0.36s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/U16: .text=65350 B  opt=0.37s llc=0.48s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/decisions-ithemal-147: .text=56262 B  opt=0.57s llc=0.47s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/decisions-ithemal: .text=94422 B  opt=0.66s llc=0.59s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/decisions-mca: .text=35750 B  opt=0.23s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/decisions-oracle: .text=62054 B  opt=0.36s llc=0.49s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/decisions-uica-skl: .text=37366 B  opt=0.23s llc=0.30s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/bin/decisions-uica: .text=36150 B  opt=0.24s llc=0.26s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/configs.csv
++ [LinearDependence-flt] ua tsvc check out/no-vectorize/tsvc/LinearDependence-flt
+check: 12/12 configs match LinearDependence-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/check.csv
++ [LinearDependence-flt] ua tsvc time out/no-vectorize/tsvc/LinearDependence-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+LinearDependence-flt: round 1/30 done, ~5 min left
+LinearDependence-flt: round 2/30 done, ~4 min left
+LinearDependence-flt: round 3/30 done, ~4 min left
+LinearDependence-flt: round 4/30 done, ~4 min left
+LinearDependence-flt: round 5/30 done, ~4 min left
+LinearDependence-flt: round 6/30 done, ~4 min left
+LinearDependence-flt: round 7/30 done, ~4 min left
+LinearDependence-flt: round 8/30 done, ~4 min left
+LinearDependence-flt: round 9/30 done, ~3 min left
+LinearDependence-flt: round 10/30 done, ~3 min left
+LinearDependence-flt: round 11/30 done, ~3 min left
+LinearDependence-flt: round 12/30 done, ~3 min left
+LinearDependence-flt: round 13/30 done, ~3 min left
+LinearDependence-flt: round 14/30 done, ~3 min left
+LinearDependence-flt: round 15/30 done, ~2 min left
+LinearDependence-flt: round 16/30 done, ~2 min left
+LinearDependence-flt: round 17/30 done, ~2 min left
+LinearDependence-flt: round 18/30 done, ~2 min left
+LinearDependence-flt: round 19/30 done, ~2 min left
+LinearDependence-flt: round 20/30 done, ~2 min left
+LinearDependence-flt: round 21/30 done, ~1 min left
+LinearDependence-flt: round 22/30 done, ~1 min left
+LinearDependence-flt: round 23/30 done, ~1 min left
+LinearDependence-flt: round 24/30 done, ~1 min left
+LinearDependence-flt: round 25/30 done, ~1 min left
+LinearDependence-flt: round 26/30 done, ~1 min left
+LinearDependence-flt: round 27/30 done, ~0 min left
+LinearDependence-flt: round 28/30 done, ~0 min left
+LinearDependence-flt: round 29/30 done, ~0 min left
+LinearDependence-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/runs-final.csv
++ [LinearDependence-flt] ua tsvc report out/no-vectorize/tsvc/LinearDependence-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/summary-final.csv
+LinearDependence-flt: 14 tests; O3 total median 1.2481 s over 30 runs
+ decisions-ithemal-147: total 1.222 x O3 [1.199, 1.288]  geomean over tests 1.1979  .text 56262 B
+     decisions-ithemal: total 1.020 x O3 [1.005, 1.119]  geomean over tests 1.0098  .text 94422 B
+         decisions-mca: total 1.066 x O3 [1.044, 1.098]  geomean over tests 1.0606  .text 35750 B
+      decisions-oracle: total 1.037 x O3 [0.971, 1.090]  geomean over tests 0.9833  .text 62054 B
+    decisions-uica-skl: total 1.020 x O3 [1.003, 1.133]  geomean over tests 1.0163  .text 37366 B
+        decisions-uica: total 1.012 x O3 [0.999, 1.033]  geomean over tests 1.0162  .text 36150 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LinearDependence-flt/oracle/summary-final.csv
+TIMED OK [LinearDependence-flt]
++ [LoopRerolling-dbl] same out/no-vectorize/tsvc/LoopRerolling-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/LoopRerolling-dbl/loops.json
++ [LoopRerolling-dbl] ua tsvc build out/no-vectorize/tsvc/LoopRerolling-dbl --decisions out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-mca.txt out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-oracle.txt out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/LoopRerolling-dbl/decisions-uica.txt
+LoopRerolling-dbl: 4 kernel loops in 4 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/O3: .text=57270 B  opt=0.32s llc=0.44s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U1: .text=56806 B  opt=0.64s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U2: .text=57142 B  opt=0.34s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U4: .text=57926 B  opt=0.31s llc=0.41s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U8: .text=59318 B  opt=0.31s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/U16: .text=62102 B  opt=0.37s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/decisions-ithemal-147: .text=49270 B  opt=0.22s llc=0.30s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/decisions-ithemal: .text=91286 B  opt=0.34s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/decisions-mca: .text=30822 B  opt=0.17s llc=0.20s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/decisions-oracle: .text=59142 B  opt=0.57s llc=0.43s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/decisions-uica-skl: .text=30214 B  opt=0.56s llc=0.27s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/bin/decisions-uica: .text=29574 B  opt=0.18s llc=0.21s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/configs.csv
++ [LoopRerolling-dbl] ua tsvc check out/no-vectorize/tsvc/LoopRerolling-dbl
+check: 12/12 configs match LoopRerolling-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/check.csv
++ [LoopRerolling-dbl] ua tsvc time out/no-vectorize/tsvc/LoopRerolling-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+LoopRerolling-dbl: round 1/30 done, ~9 min left
+LoopRerolling-dbl: round 2/30 done, ~9 min left
+LoopRerolling-dbl: round 3/30 done, ~8 min left
+LoopRerolling-dbl: round 4/30 done, ~8 min left
+LoopRerolling-dbl: round 5/30 done, ~8 min left
+LoopRerolling-dbl: round 6/30 done, ~7 min left
+LoopRerolling-dbl: round 7/30 done, ~7 min left
+LoopRerolling-dbl: round 8/30 done, ~7 min left
+LoopRerolling-dbl: round 9/30 done, ~6 min left
+LoopRerolling-dbl: round 10/30 done, ~6 min left
+LoopRerolling-dbl: round 11/30 done, ~6 min left
+LoopRerolling-dbl: round 12/30 done, ~5 min left
+LoopRerolling-dbl: round 13/30 done, ~5 min left
+LoopRerolling-dbl: round 14/30 done, ~5 min left
+LoopRerolling-dbl: round 15/30 done, ~5 min left
+LoopRerolling-dbl: round 16/30 done, ~4 min left
+LoopRerolling-dbl: round 17/30 done, ~4 min left
+LoopRerolling-dbl: round 18/30 done, ~4 min left
+LoopRerolling-dbl: round 19/30 done, ~3 min left
+LoopRerolling-dbl: round 20/30 done, ~3 min left
+LoopRerolling-dbl: round 21/30 done, ~3 min left
+LoopRerolling-dbl: round 22/30 done, ~2 min left
+LoopRerolling-dbl: round 23/30 done, ~2 min left
+LoopRerolling-dbl: round 24/30 done, ~2 min left
+LoopRerolling-dbl: round 25/30 done, ~2 min left
+LoopRerolling-dbl: round 26/30 done, ~1 min left
+LoopRerolling-dbl: round 27/30 done, ~1 min left
+LoopRerolling-dbl: round 28/30 done, ~1 min left
+LoopRerolling-dbl: round 29/30 done, ~0 min left
+LoopRerolling-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/runs-final.csv
++ [LoopRerolling-dbl] ua tsvc report out/no-vectorize/tsvc/LoopRerolling-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/summary-final.csv
+LoopRerolling-dbl: 4 tests; O3 total median 2.4896 s over 30 runs
+ decisions-ithemal-147: total 1.065 x O3 [0.971, 1.104]  geomean over tests 1.0136  .text 49270 B
+     decisions-ithemal: total 1.023 x O3 [0.931, 1.078]  geomean over tests 0.9735  .text 91286 B
+         decisions-mca: total 0.995 x O3 [0.936, 1.009]  geomean over tests 1.0011  .text 30822 B
+      decisions-oracle: total 0.992 x O3 [0.932, 1.073]  geomean over tests 0.9693  .text 59142 B
+    decisions-uica-skl: total 1.016 x O3 [0.940, 1.070]  geomean over tests 1.0006  .text 30214 B
+        decisions-uica: total 1.047 x O3 [0.950, 1.065]  geomean over tests 0.9972  .text 29574 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-dbl/oracle/summary-final.csv
+TIMED OK [LoopRerolling-dbl]
++ [LoopRerolling-flt] same out/no-vectorize/tsvc/LoopRerolling-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/LoopRerolling-flt/loops.json
++ [LoopRerolling-flt] ua tsvc build out/no-vectorize/tsvc/LoopRerolling-flt --decisions out/no-vectorize/tsvc/LoopRerolling-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/LoopRerolling-flt/decisions-ithemal.txt out/no-vectorize/tsvc/LoopRerolling-flt/decisions-mca.txt out/no-vectorize/tsvc/LoopRerolling-flt/decisions-oracle.txt out/no-vectorize/tsvc/LoopRerolling-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/LoopRerolling-flt/decisions-uica.txt
+LoopRerolling-flt: 4 kernel loops in 4 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/O3: .text=54486 B  opt=0.36s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U1: .text=54054 B  opt=0.34s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U2: .text=54342 B  opt=0.36s llc=0.42s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U4: .text=55030 B  opt=0.31s llc=0.73s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U8: .text=56566 B  opt=0.68s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/U16: .text=59254 B  opt=0.33s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/decisions-ithemal-147: .text=50406 B  opt=0.26s llc=0.35s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/decisions-ithemal: .text=89094 B  opt=0.33s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/decisions-mca: .text=29990 B  opt=0.18s llc=0.20s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/decisions-oracle: .text=55190 B  opt=0.32s llc=0.40s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/decisions-uica-skl: .text=29302 B  opt=0.21s llc=0.23s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/bin/decisions-uica: .text=28758 B  opt=0.22s llc=0.23s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/configs.csv
++ [LoopRerolling-flt] ua tsvc check out/no-vectorize/tsvc/LoopRerolling-flt
+check: 12/12 configs match LoopRerolling-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/check.csv
++ [LoopRerolling-flt] ua tsvc time out/no-vectorize/tsvc/LoopRerolling-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+LoopRerolling-flt: round 1/30 done, ~8 min left
+LoopRerolling-flt: round 2/30 done, ~8 min left
+LoopRerolling-flt: round 3/30 done, ~8 min left
+LoopRerolling-flt: round 4/30 done, ~7 min left
+LoopRerolling-flt: round 5/30 done, ~7 min left
+LoopRerolling-flt: round 6/30 done, ~7 min left
+LoopRerolling-flt: round 7/30 done, ~7 min left
+LoopRerolling-flt: round 8/30 done, ~6 min left
+LoopRerolling-flt: round 9/30 done, ~6 min left
+LoopRerolling-flt: round 10/30 done, ~6 min left
+LoopRerolling-flt: round 11/30 done, ~5 min left
+LoopRerolling-flt: round 12/30 done, ~5 min left
+LoopRerolling-flt: round 13/30 done, ~5 min left
+LoopRerolling-flt: round 14/30 done, ~5 min left
+LoopRerolling-flt: round 15/30 done, ~4 min left
+LoopRerolling-flt: round 16/30 done, ~4 min left
+LoopRerolling-flt: round 17/30 done, ~4 min left
+LoopRerolling-flt: round 18/30 done, ~3 min left
+LoopRerolling-flt: round 19/30 done, ~3 min left
+LoopRerolling-flt: round 20/30 done, ~3 min left
+LoopRerolling-flt: round 21/30 done, ~3 min left
+LoopRerolling-flt: round 22/30 done, ~2 min left
+LoopRerolling-flt: round 23/30 done, ~2 min left
+LoopRerolling-flt: round 24/30 done, ~2 min left
+LoopRerolling-flt: round 25/30 done, ~1 min left
+LoopRerolling-flt: round 26/30 done, ~1 min left
+LoopRerolling-flt: round 27/30 done, ~1 min left
+LoopRerolling-flt: round 28/30 done, ~1 min left
+LoopRerolling-flt: round 29/30 done, ~0 min left
+LoopRerolling-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/runs-final.csv
++ [LoopRerolling-flt] ua tsvc report out/no-vectorize/tsvc/LoopRerolling-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/summary-final.csv
+LoopRerolling-flt: 4 tests; O3 total median 2.3093 s over 30 runs
+ decisions-ithemal-147: total 1.092 x O3 [1.026, 1.142]  geomean over tests 1.0917  .text 50406 B
+     decisions-ithemal: total 1.048 x O3 [0.962, 1.081]  geomean over tests 0.9808  .text 89094 B
+         decisions-mca: total 1.019 x O3 [0.959, 1.073]  geomean over tests 1.0249  .text 29990 B
+      decisions-oracle: total 1.018 x O3 [0.941, 1.071]  geomean over tests 0.9660  .text 55190 B
+    decisions-uica-skl: total 1.039 x O3 [0.956, 1.085]  geomean over tests 1.0199  .text 29302 B
+        decisions-uica: total 1.010 x O3 [0.953, 1.095]  geomean over tests 1.0224  .text 28758 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRerolling-flt/oracle/summary-final.csv
+TIMED OK [LoopRerolling-flt]
++ [LoopRestructuring-dbl] same out/no-vectorize/tsvc/LoopRestructuring-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/LoopRestructuring-dbl/loops.json
++ [LoopRestructuring-dbl] ua tsvc build out/no-vectorize/tsvc/LoopRestructuring-dbl --decisions out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-mca.txt out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-oracle.txt out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/LoopRestructuring-dbl/decisions-uica.txt
+LoopRestructuring-dbl: 11 kernel loops in 9 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/O3: .text=61254 B  opt=0.37s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U1: .text=60646 B  opt=0.38s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U2: .text=60518 B  opt=0.33s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U4: .text=61046 B  opt=0.35s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U8: .text=62278 B  opt=0.33s llc=0.43s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/U16: .text=64582 B  opt=0.33s llc=0.47s link=0.33s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/decisions-ithemal-147: .text=52854 B  opt=0.26s llc=0.58s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/decisions-ithemal: .text=93558 B  opt=0.36s llc=0.57s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/decisions-mca: .text=34774 B  opt=0.21s llc=0.26s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/decisions-oracle: .text=61526 B  opt=0.40s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/decisions-uica-skl: .text=36006 B  opt=0.23s llc=0.27s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/bin/decisions-uica: .text=35302 B  opt=0.22s llc=0.27s link=0.06s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/configs.csv
++ [LoopRestructuring-dbl] ua tsvc check out/no-vectorize/tsvc/LoopRestructuring-dbl
+check: 12/12 configs match LoopRestructuring-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/check.csv
++ [LoopRestructuring-dbl] ua tsvc time out/no-vectorize/tsvc/LoopRestructuring-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+LoopRestructuring-dbl: round 1/30 done, ~8 min left
+LoopRestructuring-dbl: round 2/30 done, ~8 min left
+LoopRestructuring-dbl: round 3/30 done, ~8 min left
+LoopRestructuring-dbl: round 4/30 done, ~7 min left
+LoopRestructuring-dbl: round 5/30 done, ~7 min left
+LoopRestructuring-dbl: round 6/30 done, ~7 min left
+LoopRestructuring-dbl: round 7/30 done, ~6 min left
+LoopRestructuring-dbl: round 8/30 done, ~6 min left
+LoopRestructuring-dbl: round 9/30 done, ~6 min left
+LoopRestructuring-dbl: round 10/30 done, ~6 min left
+LoopRestructuring-dbl: round 11/30 done, ~5 min left
+LoopRestructuring-dbl: round 12/30 done, ~5 min left
+LoopRestructuring-dbl: round 13/30 done, ~5 min left
+LoopRestructuring-dbl: round 14/30 done, ~4 min left
+LoopRestructuring-dbl: round 15/30 done, ~4 min left
+LoopRestructuring-dbl: round 16/30 done, ~4 min left
+LoopRestructuring-dbl: round 17/30 done, ~4 min left
+LoopRestructuring-dbl: round 18/30 done, ~3 min left
+LoopRestructuring-dbl: round 19/30 done, ~3 min left
+LoopRestructuring-dbl: round 20/30 done, ~3 min left
+LoopRestructuring-dbl: round 21/30 done, ~3 min left
+LoopRestructuring-dbl: round 22/30 done, ~2 min left
+LoopRestructuring-dbl: round 23/30 done, ~2 min left
+LoopRestructuring-dbl: round 24/30 done, ~2 min left
+LoopRestructuring-dbl: round 25/30 done, ~1 min left
+LoopRestructuring-dbl: round 26/30 done, ~1 min left
+LoopRestructuring-dbl: round 27/30 done, ~1 min left
+LoopRestructuring-dbl: round 28/30 done, ~1 min left
+LoopRestructuring-dbl: round 29/30 done, ~0 min left
+LoopRestructuring-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/runs-final.csv
++ [LoopRestructuring-dbl] ua tsvc report out/no-vectorize/tsvc/LoopRestructuring-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/summary-final.csv
+LoopRestructuring-dbl: 9 tests; O3 total median 2.3167 s over 30 runs
+ decisions-ithemal-147: total 1.020 x O3 [0.972, 1.130]  geomean over tests 1.0039  .text 52854 B
+     decisions-ithemal: total 0.998 x O3 [0.945, 1.070]  geomean over tests 0.9453  .text 93558 B
+         decisions-mca: total 1.006 x O3 [0.953, 1.071]  geomean over tests 0.9999  .text 34774 B
+      decisions-oracle: total 0.980 x O3 [0.936, 1.056]  geomean over tests 0.9422  .text 61526 B
+    decisions-uica-skl: total 1.013 x O3 [0.950, 1.065]  geomean over tests 0.9495  .text 36006 B
+        decisions-uica: total 0.993 x O3 [0.947, 1.087]  geomean over tests 0.9517  .text 35302 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-dbl/oracle/summary-final.csv
+TIMED OK [LoopRestructuring-dbl]
++ [LoopRestructuring-flt] same out/no-vectorize/tsvc/LoopRestructuring-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/LoopRestructuring-flt/loops.json
++ [LoopRestructuring-flt] ua tsvc build out/no-vectorize/tsvc/LoopRestructuring-flt --decisions out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-ithemal.txt out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-mca.txt out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-oracle.txt out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/LoopRestructuring-flt/decisions-uica.txt
+LoopRestructuring-flt: 11 kernel loops in 9 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/O3: .text=58566 B  opt=0.37s llc=0.50s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U1: .text=57974 B  opt=0.39s llc=0.43s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U2: .text=57846 B  opt=0.36s llc=0.43s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U4: .text=58358 B  opt=0.35s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U8: .text=59574 B  opt=0.33s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/U16: .text=61862 B  opt=0.36s llc=0.75s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/decisions-ithemal-147: .text=54326 B  opt=0.30s llc=0.68s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/decisions-ithemal: .text=91958 B  opt=0.37s llc=0.57s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/decisions-mca: .text=33942 B  opt=0.20s llc=0.23s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/decisions-oracle: .text=59030 B  opt=0.36s llc=0.45s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/decisions-uica-skl: .text=35190 B  opt=0.23s llc=0.28s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/bin/decisions-uica: .text=34470 B  opt=0.23s llc=0.27s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/configs.csv
++ [LoopRestructuring-flt] ua tsvc check out/no-vectorize/tsvc/LoopRestructuring-flt
+check: 12/12 configs match LoopRestructuring-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/check.csv
++ [LoopRestructuring-flt] ua tsvc time out/no-vectorize/tsvc/LoopRestructuring-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+LoopRestructuring-flt: round 1/30 done, ~7 min left
+LoopRestructuring-flt: round 2/30 done, ~7 min left
+LoopRestructuring-flt: round 3/30 done, ~7 min left
+LoopRestructuring-flt: round 4/30 done, ~6 min left
+LoopRestructuring-flt: round 5/30 done, ~6 min left
+LoopRestructuring-flt: round 6/30 done, ~6 min left
+LoopRestructuring-flt: round 7/30 done, ~6 min left
+LoopRestructuring-flt: round 8/30 done, ~5 min left
+LoopRestructuring-flt: round 9/30 done, ~5 min left
+LoopRestructuring-flt: round 10/30 done, ~5 min left
+LoopRestructuring-flt: round 11/30 done, ~5 min left
+LoopRestructuring-flt: round 12/30 done, ~4 min left
+LoopRestructuring-flt: round 13/30 done, ~4 min left
+LoopRestructuring-flt: round 14/30 done, ~4 min left
+LoopRestructuring-flt: round 15/30 done, ~4 min left
+LoopRestructuring-flt: round 16/30 done, ~3 min left
+LoopRestructuring-flt: round 17/30 done, ~3 min left
+LoopRestructuring-flt: round 18/30 done, ~3 min left
+LoopRestructuring-flt: round 19/30 done, ~3 min left
+LoopRestructuring-flt: round 20/30 done, ~2 min left
+LoopRestructuring-flt: round 21/30 done, ~2 min left
+LoopRestructuring-flt: round 22/30 done, ~2 min left
+LoopRestructuring-flt: round 23/30 done, ~2 min left
+LoopRestructuring-flt: round 24/30 done, ~1 min left
+LoopRestructuring-flt: round 25/30 done, ~1 min left
+LoopRestructuring-flt: round 26/30 done, ~1 min left
+LoopRestructuring-flt: round 27/30 done, ~1 min left
+LoopRestructuring-flt: round 28/30 done, ~0 min left
+LoopRestructuring-flt: round 29/30 done, ~0 min left
+LoopRestructuring-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/runs-final.csv
++ [LoopRestructuring-flt] ua tsvc report out/no-vectorize/tsvc/LoopRestructuring-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/summary-final.csv
+LoopRestructuring-flt: 9 tests; O3 total median 2.1669 s over 30 runs
+ decisions-ithemal-147: total 0.943 x O3 [0.873, 1.043]  geomean over tests 1.0035  .text 54326 B
+     decisions-ithemal: total 0.926 x O3 [0.858, 1.038]  geomean over tests 0.9527  .text 91958 B
+         decisions-mca: total 0.940 x O3 [0.870, 1.079]  geomean over tests 1.0048  .text 33942 B
+      decisions-oracle: total 0.913 x O3 [0.846, 1.030]  geomean over tests 0.9447  .text 59030 B
+    decisions-uica-skl: total 0.926 x O3 [0.857, 1.001]  geomean over tests 0.9534  .text 35190 B
+        decisions-uica: total 0.924 x O3 [0.855, 1.028]  geomean over tests 0.9536  .text 34470 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/LoopRestructuring-flt/oracle/summary-final.csv
+TIMED OK [LoopRestructuring-flt]
++ [NodeSplitting-dbl] same out/no-vectorize/tsvc/NodeSplitting-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/NodeSplitting-dbl/loops.json
++ [NodeSplitting-dbl] ua tsvc build out/no-vectorize/tsvc/NodeSplitting-dbl --decisions out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-mca.txt out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-oracle.txt out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/NodeSplitting-dbl/decisions-uica.txt
+NodeSplitting-dbl: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/O3: .text=58454 B  opt=0.36s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U1: .text=57830 B  opt=0.61s llc=0.44s link=0.10s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U2: .text=58214 B  opt=0.33s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U4: .text=58790 B  opt=0.33s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U8: .text=60054 B  opt=0.31s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/U16: .text=62582 B  opt=0.31s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/decisions-ithemal-147: .text=50518 B  opt=0.22s llc=0.31s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/decisions-ithemal: .text=91766 B  opt=0.37s llc=0.59s link=0.10s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/decisions-mca: .text=33862 B  opt=0.22s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/decisions-oracle: .text=59142 B  opt=0.39s llc=0.72s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/decisions-uica-skl: .text=34054 B  opt=0.22s llc=0.25s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/bin/decisions-uica: .text=33174 B  opt=0.21s llc=0.25s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/configs.csv
++ [NodeSplitting-dbl] ua tsvc check out/no-vectorize/tsvc/NodeSplitting-dbl
+check: 12/12 configs match NodeSplitting-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/check.csv
++ [NodeSplitting-dbl] ua tsvc time out/no-vectorize/tsvc/NodeSplitting-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+NodeSplitting-dbl: round 1/30 done, ~6 min left
+NodeSplitting-dbl: round 2/30 done, ~6 min left
+NodeSplitting-dbl: round 3/30 done, ~6 min left
+NodeSplitting-dbl: round 4/30 done, ~6 min left
+NodeSplitting-dbl: round 5/30 done, ~5 min left
+NodeSplitting-dbl: round 6/30 done, ~5 min left
+NodeSplitting-dbl: round 7/30 done, ~5 min left
+NodeSplitting-dbl: round 8/30 done, ~5 min left
+NodeSplitting-dbl: round 9/30 done, ~5 min left
+NodeSplitting-dbl: round 10/30 done, ~4 min left
+NodeSplitting-dbl: round 11/30 done, ~4 min left
+NodeSplitting-dbl: round 12/30 done, ~4 min left
+NodeSplitting-dbl: round 13/30 done, ~4 min left
+NodeSplitting-dbl: round 14/30 done, ~3 min left
+NodeSplitting-dbl: round 15/30 done, ~3 min left
+NodeSplitting-dbl: round 16/30 done, ~3 min left
+NodeSplitting-dbl: round 17/30 done, ~3 min left
+NodeSplitting-dbl: round 18/30 done, ~3 min left
+NodeSplitting-dbl: round 19/30 done, ~2 min left
+NodeSplitting-dbl: round 20/30 done, ~2 min left
+NodeSplitting-dbl: round 21/30 done, ~2 min left
+NodeSplitting-dbl: round 22/30 done, ~2 min left
+NodeSplitting-dbl: round 23/30 done, ~2 min left
+NodeSplitting-dbl: round 24/30 done, ~1 min left
+NodeSplitting-dbl: round 25/30 done, ~1 min left
+NodeSplitting-dbl: round 26/30 done, ~1 min left
+NodeSplitting-dbl: round 27/30 done, ~1 min left
+NodeSplitting-dbl: round 28/30 done, ~0 min left
+NodeSplitting-dbl: round 29/30 done, ~0 min left
+NodeSplitting-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/runs-final.csv
++ [NodeSplitting-dbl] ua tsvc report out/no-vectorize/tsvc/NodeSplitting-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/summary-final.csv
+NodeSplitting-dbl: 6 tests; O3 total median 1.9436 s over 30 runs
+ decisions-ithemal-147: total 0.946 x O3 [0.912, 1.025]  geomean over tests 1.0043  .text 50518 B
+     decisions-ithemal: total 0.911 x O3 [0.881, 0.981]  geomean over tests 0.9639  .text 91766 B
+         decisions-mca: total 0.900 x O3 [0.871, 0.992]  geomean over tests 0.9513  .text 33862 B
+      decisions-oracle: total 0.903 x O3 [0.875, 1.044]  geomean over tests 0.9526  .text 59142 B
+    decisions-uica-skl: total 0.895 x O3 [0.865, 0.970]  geomean over tests 0.9448  .text 34054 B
+        decisions-uica: total 0.897 x O3 [0.868, 0.967]  geomean over tests 0.9466  .text 33174 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-dbl/oracle/summary-final.csv
+TIMED OK [NodeSplitting-dbl]
++ [NodeSplitting-flt] same out/no-vectorize/tsvc/NodeSplitting-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/NodeSplitting-flt/loops.json
++ [NodeSplitting-flt] ua tsvc build out/no-vectorize/tsvc/NodeSplitting-flt --decisions out/no-vectorize/tsvc/NodeSplitting-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/NodeSplitting-flt/decisions-ithemal.txt out/no-vectorize/tsvc/NodeSplitting-flt/decisions-mca.txt out/no-vectorize/tsvc/NodeSplitting-flt/decisions-oracle.txt out/no-vectorize/tsvc/NodeSplitting-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/NodeSplitting-flt/decisions-uica.txt
+NodeSplitting-flt: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/O3: .text=55846 B  opt=0.36s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U1: .text=55238 B  opt=0.35s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U2: .text=55590 B  opt=0.35s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U4: .text=56198 B  opt=0.31s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U8: .text=57462 B  opt=0.32s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/U16: .text=59974 B  opt=0.37s llc=0.85s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/decisions-ithemal-147: .text=51878 B  opt=0.58s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/decisions-ithemal: .text=89814 B  opt=0.34s llc=0.58s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/decisions-mca: .text=33014 B  opt=0.19s llc=0.20s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/decisions-oracle: .text=56678 B  opt=0.34s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/decisions-uica-skl: .text=33318 B  opt=0.20s llc=0.23s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/bin/decisions-uica: .text=32342 B  opt=0.20s llc=0.25s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/configs.csv
++ [NodeSplitting-flt] ua tsvc check out/no-vectorize/tsvc/NodeSplitting-flt
+check: 12/12 configs match NodeSplitting-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/check.csv
++ [NodeSplitting-flt] ua tsvc time out/no-vectorize/tsvc/NodeSplitting-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+NodeSplitting-flt: round 1/30 done, ~6 min left
+NodeSplitting-flt: round 2/30 done, ~5 min left
+NodeSplitting-flt: round 3/30 done, ~5 min left
+NodeSplitting-flt: round 4/30 done, ~5 min left
+NodeSplitting-flt: round 5/30 done, ~5 min left
+NodeSplitting-flt: round 6/30 done, ~5 min left
+NodeSplitting-flt: round 7/30 done, ~4 min left
+NodeSplitting-flt: round 8/30 done, ~4 min left
+NodeSplitting-flt: round 9/30 done, ~4 min left
+NodeSplitting-flt: round 10/30 done, ~4 min left
+NodeSplitting-flt: round 11/30 done, ~4 min left
+NodeSplitting-flt: round 12/30 done, ~3 min left
+NodeSplitting-flt: round 13/30 done, ~3 min left
+NodeSplitting-flt: round 14/30 done, ~3 min left
+NodeSplitting-flt: round 15/30 done, ~3 min left
+NodeSplitting-flt: round 16/30 done, ~3 min left
+NodeSplitting-flt: round 17/30 done, ~2 min left
+NodeSplitting-flt: round 18/30 done, ~2 min left
+NodeSplitting-flt: round 19/30 done, ~2 min left
+NodeSplitting-flt: round 20/30 done, ~2 min left
+NodeSplitting-flt: round 21/30 done, ~2 min left
+NodeSplitting-flt: round 22/30 done, ~2 min left
+NodeSplitting-flt: round 23/30 done, ~1 min left
+NodeSplitting-flt: round 24/30 done, ~1 min left
+NodeSplitting-flt: round 25/30 done, ~1 min left
+NodeSplitting-flt: round 26/30 done, ~1 min left
+NodeSplitting-flt: round 27/30 done, ~1 min left
+NodeSplitting-flt: round 28/30 done, ~0 min left
+NodeSplitting-flt: round 29/30 done, ~0 min left
+NodeSplitting-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/runs-final.csv
++ [NodeSplitting-flt] ua tsvc report out/no-vectorize/tsvc/NodeSplitting-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/summary-final.csv
+NodeSplitting-flt: 6 tests; O3 total median 1.6162 s over 30 runs
+ decisions-ithemal-147: total 0.994 x O3 [0.922, 1.046]  geomean over tests 0.9987  .text 51878 B
+     decisions-ithemal: total 0.955 x O3 [0.890, 0.978]  geomean over tests 0.9528  .text 89814 B
+         decisions-mca: total 0.975 x O3 [0.903, 1.024]  geomean over tests 0.9650  .text 33014 B
+      decisions-oracle: total 0.964 x O3 [0.892, 1.046]  geomean over tests 0.9447  .text 56678 B
+    decisions-uica-skl: total 0.944 x O3 [0.877, 0.970]  geomean over tests 0.9412  .text 33318 B
+        decisions-uica: total 0.964 x O3 [0.893, 1.030]  geomean over tests 0.9373  .text 32342 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/NodeSplitting-flt/oracle/summary-final.csv
+TIMED OK [NodeSplitting-flt]
++ [Packing-dbl] same out/no-vectorize/tsvc/Packing-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Packing-dbl/loops.json
++ [Packing-dbl] ua tsvc build out/no-vectorize/tsvc/Packing-dbl --decisions out/no-vectorize/tsvc/Packing-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/Packing-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/Packing-dbl/decisions-mca.txt out/no-vectorize/tsvc/Packing-dbl/decisions-oracle.txt out/no-vectorize/tsvc/Packing-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/Packing-dbl/decisions-uica.txt
+Packing-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/O3: .text=56822 B  opt=0.34s llc=0.46s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U1: .text=56390 B  opt=0.32s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U2: .text=56486 B  opt=0.30s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U4: .text=56774 B  opt=0.31s llc=0.41s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U8: .text=57494 B  opt=0.63s llc=0.42s link=0.29s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/U16: .text=58790 B  opt=0.34s llc=0.40s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/decisions-ithemal-147: .text=48710 B  opt=0.21s llc=0.28s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/decisions-ithemal: .text=87894 B  opt=0.35s llc=0.50s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/decisions-mca: .text=30310 B  opt=0.16s llc=0.19s link=0.04s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/decisions-oracle: .text=57398 B  opt=0.30s llc=0.40s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/decisions-uica-skl: .text=29270 B  opt=0.18s llc=0.22s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/bin/decisions-uica: .text=28774 B  opt=0.19s llc=0.21s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/configs.csv
++ [Packing-dbl] ua tsvc check out/no-vectorize/tsvc/Packing-dbl
+check: 12/12 configs match Packing-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/check.csv
++ [Packing-dbl] ua tsvc time out/no-vectorize/tsvc/Packing-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Packing-dbl: round 1/30 done, ~7 min left
+Packing-dbl: round 2/30 done, ~7 min left
+Packing-dbl: round 3/30 done, ~7 min left
+Packing-dbl: round 4/30 done, ~6 min left
+Packing-dbl: round 5/30 done, ~6 min left
+Packing-dbl: round 6/30 done, ~6 min left
+Packing-dbl: round 7/30 done, ~6 min left
+Packing-dbl: round 8/30 done, ~5 min left
+Packing-dbl: round 9/30 done, ~5 min left
+Packing-dbl: round 10/30 done, ~5 min left
+Packing-dbl: round 11/30 done, ~5 min left
+Packing-dbl: round 12/30 done, ~4 min left
+Packing-dbl: round 13/30 done, ~4 min left
+Packing-dbl: round 14/30 done, ~4 min left
+Packing-dbl: round 15/30 done, ~4 min left
+Packing-dbl: round 16/30 done, ~3 min left
+Packing-dbl: round 17/30 done, ~3 min left
+Packing-dbl: round 18/30 done, ~3 min left
+Packing-dbl: round 19/30 done, ~3 min left
+Packing-dbl: round 20/30 done, ~2 min left
+Packing-dbl: round 21/30 done, ~2 min left
+Packing-dbl: round 22/30 done, ~2 min left
+Packing-dbl: round 23/30 done, ~2 min left
+Packing-dbl: round 24/30 done, ~1 min left
+Packing-dbl: round 25/30 done, ~1 min left
+Packing-dbl: round 26/30 done, ~1 min left
+Packing-dbl: round 27/30 done, ~1 min left
+Packing-dbl: round 28/30 done, ~0 min left
+Packing-dbl: round 29/30 done, ~0 min left
+Packing-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/runs-final.csv
++ [Packing-dbl] ua tsvc report out/no-vectorize/tsvc/Packing-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/summary-final.csv
+Packing-dbl: 3 tests; O3 total median 1.8667 s over 30 runs
+ decisions-ithemal-147: total 1.140 x O3 [1.090, 1.203]  geomean over tests 1.1481  .text 48710 B
+     decisions-ithemal: total 1.026 x O3 [0.925, 1.075]  geomean over tests 0.9877  .text 87894 B
+         decisions-mca: total 1.176 x O3 [1.120, 1.250]  geomean over tests 1.1592  .text 30310 B
+      decisions-oracle: total 0.964 x O3 [0.918, 1.026]  geomean over tests 0.9876  .text 57398 B
+    decisions-uica-skl: total 1.154 x O3 [1.104, 1.209]  geomean over tests 1.1581  .text 29270 B
+        decisions-uica: total 1.161 x O3 [1.109, 1.245]  geomean over tests 1.1571  .text 28774 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-dbl/oracle/summary-final.csv
+TIMED OK [Packing-dbl]
++ [Packing-flt] same out/no-vectorize/tsvc/Packing-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Packing-flt/loops.json
++ [Packing-flt] ua tsvc build out/no-vectorize/tsvc/Packing-flt --decisions out/no-vectorize/tsvc/Packing-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/Packing-flt/decisions-ithemal.txt out/no-vectorize/tsvc/Packing-flt/decisions-mca.txt out/no-vectorize/tsvc/Packing-flt/decisions-oracle.txt out/no-vectorize/tsvc/Packing-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/Packing-flt/decisions-uica.txt
+Packing-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/O3: .text=54054 B  opt=0.31s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U1: .text=53622 B  opt=0.31s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U2: .text=53718 B  opt=0.31s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U4: .text=54006 B  opt=0.30s llc=0.37s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U8: .text=54726 B  opt=0.29s llc=0.37s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/U16: .text=56022 B  opt=0.32s llc=0.39s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/decisions-ithemal-147: .text=49910 B  opt=0.30s llc=0.35s link=0.39s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/decisions-ithemal: .text=85782 B  opt=0.34s llc=0.81s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/decisions-mca: .text=29462 B  opt=0.20s llc=0.20s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/decisions-oracle: .text=53958 B  opt=0.30s llc=0.38s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/decisions-uica-skl: .text=28374 B  opt=0.18s llc=0.21s link=0.04s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/bin/decisions-uica: .text=27942 B  opt=0.20s llc=0.23s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/configs.csv
++ [Packing-flt] ua tsvc check out/no-vectorize/tsvc/Packing-flt
+check: 12/12 configs match Packing-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/check.csv
++ [Packing-flt] ua tsvc time out/no-vectorize/tsvc/Packing-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Packing-flt: round 1/30 done, ~7 min left
+Packing-flt: round 2/30 done, ~7 min left
+Packing-flt: round 3/30 done, ~6 min left
+Packing-flt: round 4/30 done, ~6 min left
+Packing-flt: round 5/30 done, ~6 min left
+Packing-flt: round 6/30 done, ~6 min left
+Packing-flt: round 7/30 done, ~5 min left
+Packing-flt: round 8/30 done, ~5 min left
+Packing-flt: round 9/30 done, ~5 min left
+Packing-flt: round 10/30 done, ~5 min left
+Packing-flt: round 11/30 done, ~4 min left
+Packing-flt: round 12/30 done, ~4 min left
+Packing-flt: round 13/30 done, ~4 min left
+Packing-flt: round 14/30 done, ~4 min left
+Packing-flt: round 15/30 done, ~4 min left
+Packing-flt: round 16/30 done, ~3 min left
+Packing-flt: round 17/30 done, ~3 min left
+Packing-flt: round 18/30 done, ~3 min left
+Packing-flt: round 19/30 done, ~3 min left
+Packing-flt: round 20/30 done, ~2 min left
+Packing-flt: round 21/30 done, ~2 min left
+Packing-flt: round 22/30 done, ~2 min left
+Packing-flt: round 23/30 done, ~2 min left
+Packing-flt: round 24/30 done, ~1 min left
+Packing-flt: round 25/30 done, ~1 min left
+Packing-flt: round 26/30 done, ~1 min left
+Packing-flt: round 27/30 done, ~1 min left
+Packing-flt: round 28/30 done, ~0 min left
+Packing-flt: round 29/30 done, ~0 min left
+Packing-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/runs-final.csv
++ [Packing-flt] ua tsvc report out/no-vectorize/tsvc/Packing-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/summary-final.csv
+Packing-flt: 3 tests; O3 total median 1.7407 s over 30 runs
+ decisions-ithemal-147: total 1.233 x O3 [1.164, 1.299]  geomean over tests 1.1980  .text 49910 B
+     decisions-ithemal: total 0.988 x O3 [0.939, 1.011]  geomean over tests 0.9980  .text 85782 B
+         decisions-mca: total 1.237 x O3 [1.159, 1.307]  geomean over tests 1.1982  .text 29462 B
+      decisions-oracle: total 0.966 x O3 [0.910, 1.016]  geomean over tests 0.9798  .text 53958 B
+    decisions-uica-skl: total 1.231 x O3 [1.162, 1.309]  geomean over tests 1.1938  .text 28374 B
+        decisions-uica: total 1.294 x O3 [1.214, 1.337]  geomean over tests 1.2108  .text 27942 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Packing-flt/oracle/summary-final.csv
+TIMED OK [Packing-flt]
++ [Recurrences-dbl] same out/no-vectorize/tsvc/Recurrences-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Recurrences-dbl/loops.json
++ [Recurrences-dbl] ua tsvc build out/no-vectorize/tsvc/Recurrences-dbl --decisions out/no-vectorize/tsvc/Recurrences-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/Recurrences-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/Recurrences-dbl/decisions-mca.txt out/no-vectorize/tsvc/Recurrences-dbl/decisions-oracle.txt out/no-vectorize/tsvc/Recurrences-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/Recurrences-dbl/decisions-uica.txt
+Recurrences-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/O3: .text=56678 B  opt=0.32s llc=0.43s link=0.40s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U1: .text=56262 B  opt=0.38s llc=0.75s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U2: .text=56406 B  opt=0.32s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U4: .text=56630 B  opt=0.33s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U8: .text=57046 B  opt=0.31s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/U16: .text=57862 B  opt=0.31s llc=0.42s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/decisions-ithemal-147: .text=48854 B  opt=0.21s llc=0.32s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/decisions-ithemal: .text=87046 B  opt=0.30s llc=0.49s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/decisions-mca: .text=30182 B  opt=0.17s llc=0.21s link=0.20s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/decisions-oracle: .text=56678 B  opt=0.33s llc=0.67s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/decisions-uica-skl: .text=29238 B  opt=0.19s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/bin/decisions-uica: .text=28646 B  opt=0.19s llc=0.25s link=0.04s
+12 configs, 11 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/configs.csv
++ [Recurrences-dbl] ua tsvc check out/no-vectorize/tsvc/Recurrences-dbl
+check: 11/11 configs match Recurrences-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/check.csv
++ [Recurrences-dbl] ua tsvc time out/no-vectorize/tsvc/Recurrences-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Recurrences-dbl: round 1/30 done, ~7 min left
+Recurrences-dbl: round 2/30 done, ~7 min left
+Recurrences-dbl: round 3/30 done, ~6 min left
+Recurrences-dbl: round 4/30 done, ~6 min left
+Recurrences-dbl: round 5/30 done, ~6 min left
+Recurrences-dbl: round 6/30 done, ~6 min left
+Recurrences-dbl: round 7/30 done, ~5 min left
+Recurrences-dbl: round 8/30 done, ~5 min left
+Recurrences-dbl: round 9/30 done, ~5 min left
+Recurrences-dbl: round 10/30 done, ~5 min left
+Recurrences-dbl: round 11/30 done, ~4 min left
+Recurrences-dbl: round 12/30 done, ~4 min left
+Recurrences-dbl: round 13/30 done, ~4 min left
+Recurrences-dbl: round 14/30 done, ~4 min left
+Recurrences-dbl: round 15/30 done, ~4 min left
+Recurrences-dbl: round 16/30 done, ~3 min left
+Recurrences-dbl: round 17/30 done, ~3 min left
+Recurrences-dbl: round 18/30 done, ~3 min left
+Recurrences-dbl: round 19/30 done, ~3 min left
+Recurrences-dbl: round 20/30 done, ~2 min left
+Recurrences-dbl: round 21/30 done, ~2 min left
+Recurrences-dbl: round 22/30 done, ~2 min left
+Recurrences-dbl: round 23/30 done, ~2 min left
+Recurrences-dbl: round 24/30 done, ~1 min left
+Recurrences-dbl: round 25/30 done, ~1 min left
+Recurrences-dbl: round 26/30 done, ~1 min left
+Recurrences-dbl: round 27/30 done, ~1 min left
+Recurrences-dbl: round 28/30 done, ~0 min left
+Recurrences-dbl: round 29/30 done, ~0 min left
+Recurrences-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/runs-final.csv
++ [Recurrences-dbl] ua tsvc report out/no-vectorize/tsvc/Recurrences-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/summary-final.csv
+Recurrences-dbl: 3 tests; O3 total median 2.2406 s over 30 runs
+ decisions-ithemal-147: total 0.999 x O3 [0.899, 1.058]  geomean over tests 1.0007  .text 48854 B
+     decisions-ithemal: total 1.009 x O3 [0.912, 1.074]  geomean over tests 1.0024  .text 87046 B
+         decisions-mca: total 0.997 x O3 [0.896, 1.031]  geomean over tests 0.9998  .text 30182 B
+      decisions-oracle: total 1.000 x O3 [0.909, 1.106]  geomean over tests 1.0000  .text 56678 B  (= O3)
+    decisions-uica-skl: total 0.999 x O3 [0.915, 1.100]  geomean over tests 0.9987  .text 29238 B
+        decisions-uica: total 1.035 x O3 [0.918, 1.078]  geomean over tests 1.0021  .text 28646 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/summary-final.csv
+TIMED OK [Recurrences-dbl]
++ [Recurrences-flt] same out/no-vectorize/tsvc/Recurrences-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Recurrences-flt/loops.json
++ [Recurrences-flt] ua tsvc build out/no-vectorize/tsvc/Recurrences-flt --decisions out/no-vectorize/tsvc/Recurrences-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/Recurrences-flt/decisions-ithemal.txt out/no-vectorize/tsvc/Recurrences-flt/decisions-mca.txt out/no-vectorize/tsvc/Recurrences-flt/decisions-oracle.txt out/no-vectorize/tsvc/Recurrences-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/Recurrences-flt/decisions-uica.txt
+Recurrences-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/O3: .text=53942 B  opt=0.32s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U1: .text=53526 B  opt=0.31s llc=0.42s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U2: .text=53654 B  opt=0.31s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U4: .text=53894 B  opt=0.33s llc=0.43s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U8: .text=54294 B  opt=0.31s llc=0.71s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/U16: .text=55062 B  opt=0.33s llc=0.67s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/decisions-ithemal-147: .text=49910 B  opt=0.25s llc=0.36s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/decisions-ithemal: .text=84902 B  opt=0.32s llc=0.54s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/decisions-mca: .text=29318 B  opt=0.18s llc=0.26s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/decisions-oracle: .text=53942 B  opt=0.30s llc=0.39s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/decisions-uica-skl: .text=28358 B  opt=0.19s llc=0.21s link=0.04s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/bin/decisions-uica: .text=27798 B  opt=0.18s llc=0.21s link=0.04s
+12 configs, 11 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/configs.csv
++ [Recurrences-flt] ua tsvc check out/no-vectorize/tsvc/Recurrences-flt
+check: 11/11 configs match Recurrences-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/check.csv
++ [Recurrences-flt] ua tsvc time out/no-vectorize/tsvc/Recurrences-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Recurrences-flt: round 1/30 done, ~7 min left
+Recurrences-flt: round 2/30 done, ~7 min left
+Recurrences-flt: round 3/30 done, ~6 min left
+Recurrences-flt: round 4/30 done, ~6 min left
+Recurrences-flt: round 5/30 done, ~6 min left
+Recurrences-flt: round 6/30 done, ~6 min left
+Recurrences-flt: round 7/30 done, ~5 min left
+Recurrences-flt: round 8/30 done, ~5 min left
+Recurrences-flt: round 9/30 done, ~5 min left
+Recurrences-flt: round 10/30 done, ~5 min left
+Recurrences-flt: round 11/30 done, ~4 min left
+Recurrences-flt: round 12/30 done, ~4 min left
+Recurrences-flt: round 13/30 done, ~4 min left
+Recurrences-flt: round 14/30 done, ~4 min left
+Recurrences-flt: round 15/30 done, ~4 min left
+Recurrences-flt: round 16/30 done, ~3 min left
+Recurrences-flt: round 17/30 done, ~3 min left
+Recurrences-flt: round 18/30 done, ~3 min left
+Recurrences-flt: round 19/30 done, ~3 min left
+Recurrences-flt: round 20/30 done, ~2 min left
+Recurrences-flt: round 21/30 done, ~2 min left
+Recurrences-flt: round 22/30 done, ~2 min left
+Recurrences-flt: round 23/30 done, ~2 min left
+Recurrences-flt: round 24/30 done, ~1 min left
+Recurrences-flt: round 25/30 done, ~1 min left
+Recurrences-flt: round 26/30 done, ~1 min left
+Recurrences-flt: round 27/30 done, ~1 min left
+Recurrences-flt: round 28/30 done, ~0 min left
+Recurrences-flt: round 29/30 done, ~0 min left
+Recurrences-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/runs-final.csv
++ [Recurrences-flt] ua tsvc report out/no-vectorize/tsvc/Recurrences-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/summary-final.csv
+Recurrences-flt: 3 tests; O3 total median 2.2451 s over 30 runs
+ decisions-ithemal-147: total 1.000 x O3 [0.933, 1.059]  geomean over tests 0.9967  .text 49910 B
+     decisions-ithemal: total 1.000 x O3 [0.935, 1.062]  geomean over tests 0.9996  .text 84902 B
+         decisions-mca: total 1.047 x O3 [0.945, 1.063]  geomean over tests 0.9998  .text 29318 B
+      decisions-oracle: total 1.000 x O3 [0.933, 1.072]  geomean over tests 1.0000  .text 53942 B  (= O3)
+    decisions-uica-skl: total 0.996 x O3 [0.931, 1.059]  geomean over tests 0.9976  .text 28358 B
+        decisions-uica: total 0.999 x O3 [0.934, 1.076]  geomean over tests 0.9990  .text 27798 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-flt/oracle/summary-final.csv
+TIMED OK [Recurrences-flt]
++ [Reductions-dbl] same out/no-vectorize/tsvc/Reductions-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Reductions-dbl/loops.json
++ [Reductions-dbl] ua tsvc build out/no-vectorize/tsvc/Reductions-dbl --decisions out/no-vectorize/tsvc/Reductions-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/Reductions-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/Reductions-dbl/decisions-mca.txt out/no-vectorize/tsvc/Reductions-dbl/decisions-oracle.txt out/no-vectorize/tsvc/Reductions-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/Reductions-dbl/decisions-uica.txt
+Reductions-dbl: 16 kernel loops in 15 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/O3: .text=62870 B  opt=0.38s llc=0.50s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U1: .text=61158 B  opt=0.59s llc=0.68s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U2: .text=61702 B  opt=0.38s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U4: .text=63142 B  opt=0.36s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U8: .text=65862 B  opt=0.34s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/U16: .text=71590 B  opt=0.39s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/decisions-ithemal-147: .text=54502 B  opt=0.27s llc=0.33s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/decisions-ithemal: .text=94166 B  opt=0.35s llc=0.53s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/decisions-mca: .text=35174 B  opt=0.47s llc=0.26s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/decisions-oracle: .text=61990 B  opt=0.64s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/decisions-uica-skl: .text=34742 B  opt=0.23s llc=0.25s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/bin/decisions-uica: .text=39622 B  opt=0.24s llc=0.26s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/configs.csv
++ [Reductions-dbl] ua tsvc check out/no-vectorize/tsvc/Reductions-dbl
+check: 12/12 configs match Reductions-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/check.csv
++ [Reductions-dbl] ua tsvc time out/no-vectorize/tsvc/Reductions-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Reductions-dbl: round 1/30 done, ~10 min left
+Reductions-dbl: round 2/30 done, ~9 min left
+Reductions-dbl: round 3/30 done, ~9 min left
+Reductions-dbl: round 4/30 done, ~9 min left
+Reductions-dbl: round 5/30 done, ~8 min left
+Reductions-dbl: round 6/30 done, ~8 min left
+Reductions-dbl: round 7/30 done, ~8 min left
+Reductions-dbl: round 8/30 done, ~7 min left
+Reductions-dbl: round 9/30 done, ~7 min left
+Reductions-dbl: round 10/30 done, ~7 min left
+Reductions-dbl: round 11/30 done, ~6 min left
+Reductions-dbl: round 12/30 done, ~6 min left
+Reductions-dbl: round 13/30 done, ~6 min left
+Reductions-dbl: round 14/30 done, ~5 min left
+Reductions-dbl: round 15/30 done, ~5 min left
+Reductions-dbl: round 16/30 done, ~5 min left
+Reductions-dbl: round 17/30 done, ~4 min left
+Reductions-dbl: round 18/30 done, ~4 min left
+Reductions-dbl: round 19/30 done, ~4 min left
+Reductions-dbl: round 20/30 done, ~3 min left
+Reductions-dbl: round 21/30 done, ~3 min left
+Reductions-dbl: round 22/30 done, ~3 min left
+Reductions-dbl: round 23/30 done, ~2 min left
+Reductions-dbl: round 24/30 done, ~2 min left
+Reductions-dbl: round 25/30 done, ~2 min left
+Reductions-dbl: round 26/30 done, ~1 min left
+Reductions-dbl: round 27/30 done, ~1 min left
+Reductions-dbl: round 28/30 done, ~1 min left
+Reductions-dbl: round 29/30 done, ~0 min left
+Reductions-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/runs-final.csv
++ [Reductions-dbl] ua tsvc report out/no-vectorize/tsvc/Reductions-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/summary-final.csv
+Reductions-dbl: 15 tests; O3 total median 2.7904 s over 30 runs
+ decisions-ithemal-147: total 1.021 x O3 [0.959, 1.075]  geomean over tests 1.0009  .text 54502 B
+     decisions-ithemal: total 0.984 x O3 [0.932, 1.056]  geomean over tests 0.9997  .text 94166 B
+         decisions-mca: total 0.964 x O3 [0.928, 1.049]  geomean over tests 0.9800  .text 35174 B
+      decisions-oracle: total 1.001 x O3 [0.941, 1.062]  geomean over tests 0.9773  .text 61990 B
+    decisions-uica-skl: total 0.970 x O3 [0.931, 1.039]  geomean over tests 1.0010  .text 34742 B
+        decisions-uica: total 0.957 x O3 [0.921, 1.020]  geomean over tests 0.9796  .text 39622 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-dbl/oracle/summary-final.csv
+TIMED OK [Reductions-dbl]
++ [Reductions-flt] same out/no-vectorize/tsvc/Reductions-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Reductions-flt/loops.json
++ [Reductions-flt] ua tsvc build out/no-vectorize/tsvc/Reductions-flt --decisions out/no-vectorize/tsvc/Reductions-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/Reductions-flt/decisions-ithemal.txt out/no-vectorize/tsvc/Reductions-flt/decisions-mca.txt out/no-vectorize/tsvc/Reductions-flt/decisions-oracle.txt out/no-vectorize/tsvc/Reductions-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/Reductions-flt/decisions-uica.txt
+Reductions-flt: 16 kernel loops in 15 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/O3: .text=60198 B  opt=0.33s llc=0.46s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U1: .text=58502 B  opt=0.64s llc=0.83s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U2: .text=59142 B  opt=0.35s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U4: .text=60662 B  opt=0.44s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U8: .text=63766 B  opt=0.36s llc=0.45s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/U16: .text=70070 B  opt=0.36s llc=0.52s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/decisions-ithemal-147: .text=55590 B  opt=0.31s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/decisions-ithemal: .text=91702 B  opt=0.35s llc=0.56s link=0.11s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/decisions-mca: .text=34438 B  opt=0.22s llc=0.29s link=0.37s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/decisions-oracle: .text=59958 B  opt=0.36s llc=0.47s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/decisions-uica-skl: .text=33894 B  opt=0.25s llc=0.26s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/bin/decisions-uica: .text=33062 B  opt=0.22s llc=0.26s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/configs.csv
++ [Reductions-flt] ua tsvc check out/no-vectorize/tsvc/Reductions-flt
+check: 12/12 configs match Reductions-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/check.csv
++ [Reductions-flt] ua tsvc time out/no-vectorize/tsvc/Reductions-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Reductions-flt: round 1/30 done, ~17 min left
+Reductions-flt: round 2/30 done, ~16 min left
+Reductions-flt: round 3/30 done, ~16 min left
+Reductions-flt: round 4/30 done, ~15 min left
+Reductions-flt: round 5/30 done, ~15 min left
+Reductions-flt: round 6/30 done, ~14 min left
+Reductions-flt: round 7/30 done, ~13 min left
+Reductions-flt: round 8/30 done, ~13 min left
+Reductions-flt: round 9/30 done, ~12 min left
+Reductions-flt: round 10/30 done, ~12 min left
+Reductions-flt: round 11/30 done, ~11 min left
+Reductions-flt: round 12/30 done, ~10 min left
+Reductions-flt: round 13/30 done, ~10 min left
+Reductions-flt: round 14/30 done, ~9 min left
+Reductions-flt: round 15/30 done, ~9 min left
+Reductions-flt: round 16/30 done, ~8 min left
+Reductions-flt: round 17/30 done, ~8 min left
+Reductions-flt: round 18/30 done, ~7 min left
+Reductions-flt: round 19/30 done, ~6 min left
+Reductions-flt: round 20/30 done, ~6 min left
+Reductions-flt: round 21/30 done, ~5 min left
+Reductions-flt: round 22/30 done, ~5 min left
+Reductions-flt: round 23/30 done, ~4 min left
+Reductions-flt: round 24/30 done, ~3 min left
+Reductions-flt: round 25/30 done, ~3 min left
+Reductions-flt: round 26/30 done, ~2 min left
+Reductions-flt: round 27/30 done, ~2 min left
+Reductions-flt: round 28/30 done, ~1 min left
+Reductions-flt: round 29/30 done, ~1 min left
+Reductions-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/runs-final.csv
++ [Reductions-flt] ua tsvc report out/no-vectorize/tsvc/Reductions-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/summary-final.csv
+Reductions-flt: 15 tests; O3 total median 4.9975 s over 30 runs
+ decisions-ithemal-147: total 0.999 x O3 [0.976, 1.018]  geomean over tests 0.9997  .text 55590 B
+     decisions-ithemal: total 1.000 x O3 [0.983, 1.017]  geomean over tests 1.0008  .text 91702 B
+         decisions-mca: total 0.999 x O3 [0.981, 1.018]  geomean over tests 0.9892  .text 34438 B
+      decisions-oracle: total 1.004 x O3 [0.991, 1.018]  geomean over tests 0.9903  .text 59958 B
+    decisions-uica-skl: total 1.000 x O3 [0.979, 1.020]  geomean over tests 0.9999  .text 33894 B
+        decisions-uica: total 0.998 x O3 [0.978, 1.015]  geomean over tests 0.9889  .text 33062 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Reductions-flt/oracle/summary-final.csv
+TIMED OK [Reductions-flt]
++ [Searching-dbl] same out/no-vectorize/tsvc/Searching-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Searching-dbl/loops.json
++ [Searching-dbl] ua tsvc build out/no-vectorize/tsvc/Searching-dbl --decisions out/no-vectorize/tsvc/Searching-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/Searching-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/Searching-dbl/decisions-mca.txt out/no-vectorize/tsvc/Searching-dbl/decisions-oracle.txt out/no-vectorize/tsvc/Searching-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/Searching-dbl/decisions-uica.txt
+Searching-dbl: 2 kernel loops in 2 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/O3: .text=55942 B  opt=0.33s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U1: .text=55638 B  opt=0.30s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U2: .text=55654 B  opt=0.29s llc=0.37s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U4: .text=55734 B  opt=0.30s llc=0.37s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U8: .text=55878 B  opt=0.34s llc=0.37s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/U16: .text=56182 B  opt=0.29s llc=0.40s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/decisions-ithemal-147: .text=48278 B  opt=0.23s llc=0.32s link=0.50s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/decisions-ithemal: .text=85366 B  opt=0.35s llc=0.82s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/decisions-mca: .text=30150 B  opt=0.18s llc=0.21s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/decisions-oracle: .text=55942 B  opt=0.29s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/decisions-uica-skl: .text=28822 B  opt=0.17s llc=0.21s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/bin/decisions-uica: .text=28486 B  opt=0.20s llc=0.23s link=0.05s
+12 configs, 11 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/configs.csv
++ [Searching-dbl] ua tsvc check out/no-vectorize/tsvc/Searching-dbl
+check: 11/11 configs match Searching-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/check.csv
++ [Searching-dbl] ua tsvc time out/no-vectorize/tsvc/Searching-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Searching-dbl: round 1/30 done, ~7 min left
+Searching-dbl: round 2/30 done, ~7 min left
+Searching-dbl: round 3/30 done, ~6 min left
+Searching-dbl: round 4/30 done, ~6 min left
+Searching-dbl: round 5/30 done, ~6 min left
+Searching-dbl: round 6/30 done, ~6 min left
+Searching-dbl: round 7/30 done, ~5 min left
+Searching-dbl: round 8/30 done, ~5 min left
+Searching-dbl: round 9/30 done, ~5 min left
+Searching-dbl: round 10/30 done, ~5 min left
+Searching-dbl: round 11/30 done, ~5 min left
+Searching-dbl: round 12/30 done, ~4 min left
+Searching-dbl: round 13/30 done, ~4 min left
+Searching-dbl: round 14/30 done, ~4 min left
+Searching-dbl: round 15/30 done, ~4 min left
+Searching-dbl: round 16/30 done, ~3 min left
+Searching-dbl: round 17/30 done, ~3 min left
+Searching-dbl: round 18/30 done, ~3 min left
+Searching-dbl: round 19/30 done, ~3 min left
+Searching-dbl: round 20/30 done, ~2 min left
+Searching-dbl: round 21/30 done, ~2 min left
+Searching-dbl: round 22/30 done, ~2 min left
+Searching-dbl: round 23/30 done, ~2 min left
+Searching-dbl: round 24/30 done, ~1 min left
+Searching-dbl: round 25/30 done, ~1 min left
+Searching-dbl: round 26/30 done, ~1 min left
+Searching-dbl: round 27/30 done, ~1 min left
+Searching-dbl: round 28/30 done, ~0 min left
+Searching-dbl: round 29/30 done, ~0 min left
+Searching-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/runs-final.csv
++ [Searching-dbl] ua tsvc report out/no-vectorize/tsvc/Searching-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/summary-final.csv
+Searching-dbl: 2 tests; O3 total median 2.1827 s over 30 runs
+ decisions-ithemal-147: total 1.028 x O3 [0.975, 1.099]  geomean over tests 1.0236  .text 48278 B
+     decisions-ithemal: total 0.995 x O3 [0.937, 1.060]  geomean over tests 0.9798  .text 85366 B
+         decisions-mca: total 1.132 x O3 [1.061, 1.182]  geomean over tests 1.0656  .text 30150 B
+      decisions-oracle: total 1.000 x O3 [0.949, 1.052]  geomean over tests 1.0000  .text 55942 B  (= O3)
+    decisions-uica-skl: total 1.071 x O3 [1.014, 1.104]  geomean over tests 1.0824  .text 28822 B
+        decisions-uica: total 1.071 x O3 [1.015, 1.136]  geomean over tests 1.0840  .text 28486 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-dbl/oracle/summary-final.csv
+TIMED OK [Searching-dbl]
++ [Searching-flt] same out/no-vectorize/tsvc/Searching-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Searching-flt/loops.json
++ [Searching-flt] ua tsvc build out/no-vectorize/tsvc/Searching-flt --decisions out/no-vectorize/tsvc/Searching-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/Searching-flt/decisions-ithemal.txt out/no-vectorize/tsvc/Searching-flt/decisions-mca.txt out/no-vectorize/tsvc/Searching-flt/decisions-oracle.txt out/no-vectorize/tsvc/Searching-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/Searching-flt/decisions-uica.txt
+Searching-flt: 2 kernel loops in 2 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/O3: .text=53158 B  opt=0.34s llc=0.40s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U1: .text=52854 B  opt=0.30s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U2: .text=52870 B  opt=0.29s llc=0.41s link=0.39s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U4: .text=52950 B  opt=0.33s llc=0.67s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U8: .text=53110 B  opt=0.35s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/U16: .text=53398 B  opt=0.31s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/decisions-ithemal-147: .text=49462 B  opt=0.25s llc=0.34s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/decisions-ithemal: .text=83238 B  opt=0.32s llc=0.54s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/decisions-mca: .text=29318 B  opt=0.17s llc=0.19s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/decisions-oracle: .text=53078 B  opt=0.32s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/decisions-uica-skl: .text=27894 B  opt=0.19s llc=0.23s link=0.04s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/bin/decisions-uica: .text=27654 B  opt=0.19s llc=0.55s link=0.07s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/configs.csv
++ [Searching-flt] ua tsvc check out/no-vectorize/tsvc/Searching-flt
+check: 12/12 configs match Searching-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/check.csv
++ [Searching-flt] ua tsvc time out/no-vectorize/tsvc/Searching-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Searching-flt: round 1/30 done, ~8 min left
+Searching-flt: round 2/30 done, ~8 min left
+Searching-flt: round 3/30 done, ~7 min left
+Searching-flt: round 4/30 done, ~7 min left
+Searching-flt: round 5/30 done, ~7 min left
+Searching-flt: round 6/30 done, ~7 min left
+Searching-flt: round 7/30 done, ~6 min left
+Searching-flt: round 8/30 done, ~6 min left
+Searching-flt: round 9/30 done, ~6 min left
+Searching-flt: round 10/30 done, ~5 min left
+Searching-flt: round 11/30 done, ~5 min left
+Searching-flt: round 12/30 done, ~5 min left
+Searching-flt: round 13/30 done, ~5 min left
+Searching-flt: round 14/30 done, ~4 min left
+Searching-flt: round 15/30 done, ~4 min left
+Searching-flt: round 16/30 done, ~4 min left
+Searching-flt: round 17/30 done, ~4 min left
+Searching-flt: round 18/30 done, ~3 min left
+Searching-flt: round 19/30 done, ~3 min left
+Searching-flt: round 20/30 done, ~3 min left
+Searching-flt: round 21/30 done, ~2 min left
+Searching-flt: round 22/30 done, ~2 min left
+Searching-flt: round 23/30 done, ~2 min left
+Searching-flt: round 24/30 done, ~2 min left
+Searching-flt: round 25/30 done, ~1 min left
+Searching-flt: round 26/30 done, ~1 min left
+Searching-flt: round 27/30 done, ~1 min left
+Searching-flt: round 28/30 done, ~1 min left
+Searching-flt: round 29/30 done, ~0 min left
+Searching-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/runs-final.csv
++ [Searching-flt] ua tsvc report out/no-vectorize/tsvc/Searching-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/summary-final.csv
+Searching-flt: 2 tests; O3 total median 2.2599 s over 30 runs
+ decisions-ithemal-147: total 0.957 x O3 [0.926, 1.025]  geomean over tests 0.9886  .text 49462 B
+     decisions-ithemal: total 0.998 x O3 [0.928, 1.052]  geomean over tests 0.9844  .text 83238 B
+         decisions-mca: total 1.054 x O3 [1.015, 1.132]  geomean over tests 1.0556  .text 29318 B
+      decisions-oracle: total 0.942 x O3 [0.912, 1.015]  geomean over tests 0.9734  .text 53078 B
+    decisions-uica-skl: total 1.062 x O3 [1.002, 1.143]  geomean over tests 1.0842  .text 27894 B
+        decisions-uica: total 1.053 x O3 [1.004, 1.127]  geomean over tests 1.0805  .text 27654 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Searching-flt/oracle/summary-final.csv
+TIMED OK [Searching-flt]
++ [StatementReordering-dbl] same out/no-vectorize/tsvc/StatementReordering-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/StatementReordering-dbl/loops.json
++ [StatementReordering-dbl] ua tsvc build out/no-vectorize/tsvc/StatementReordering-dbl --decisions out/no-vectorize/tsvc/StatementReordering-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/StatementReordering-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/StatementReordering-dbl/decisions-mca.txt out/no-vectorize/tsvc/StatementReordering-dbl/decisions-oracle.txt out/no-vectorize/tsvc/StatementReordering-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/StatementReordering-dbl/decisions-uica.txt
+StatementReordering-dbl: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/O3: .text=56726 B  opt=0.34s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U1: .text=56358 B  opt=0.29s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U2: .text=56518 B  opt=0.36s llc=0.39s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U4: .text=56822 B  opt=0.31s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U8: .text=57366 B  opt=0.31s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/U16: .text=58518 B  opt=0.32s llc=0.56s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/decisions-ithemal-147: .text=48854 B  opt=0.62s llc=0.34s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/decisions-ithemal: .text=87702 B  opt=0.65s llc=0.51s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/decisions-mca: .text=30310 B  opt=0.16s llc=0.19s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/decisions-oracle: .text=56726 B  opt=0.29s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/decisions-uica-skl: .text=31174 B  opt=0.20s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/bin/decisions-uica: .text=30534 B  opt=0.20s llc=0.23s link=0.06s
+12 configs, 11 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/configs.csv
++ [StatementReordering-dbl] ua tsvc check out/no-vectorize/tsvc/StatementReordering-dbl
+check: 11/11 configs match StatementReordering-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/check.csv
++ [StatementReordering-dbl] ua tsvc time out/no-vectorize/tsvc/StatementReordering-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+StatementReordering-dbl: round 1/30 done, ~6 min left
+StatementReordering-dbl: round 2/30 done, ~5 min left
+StatementReordering-dbl: round 3/30 done, ~5 min left
+StatementReordering-dbl: round 4/30 done, ~5 min left
+StatementReordering-dbl: round 5/30 done, ~5 min left
+StatementReordering-dbl: round 6/30 done, ~5 min left
+StatementReordering-dbl: round 7/30 done, ~4 min left
+StatementReordering-dbl: round 8/30 done, ~4 min left
+StatementReordering-dbl: round 9/30 done, ~4 min left
+StatementReordering-dbl: round 10/30 done, ~4 min left
+StatementReordering-dbl: round 11/30 done, ~4 min left
+StatementReordering-dbl: round 12/30 done, ~3 min left
+StatementReordering-dbl: round 13/30 done, ~3 min left
+StatementReordering-dbl: round 14/30 done, ~3 min left
+StatementReordering-dbl: round 15/30 done, ~3 min left
+StatementReordering-dbl: round 16/30 done, ~3 min left
+StatementReordering-dbl: round 17/30 done, ~2 min left
+StatementReordering-dbl: round 18/30 done, ~2 min left
+StatementReordering-dbl: round 19/30 done, ~2 min left
+StatementReordering-dbl: round 20/30 done, ~2 min left
+StatementReordering-dbl: round 21/30 done, ~2 min left
+StatementReordering-dbl: round 22/30 done, ~2 min left
+StatementReordering-dbl: round 23/30 done, ~1 min left
+StatementReordering-dbl: round 24/30 done, ~1 min left
+StatementReordering-dbl: round 25/30 done, ~1 min left
+StatementReordering-dbl: round 26/30 done, ~1 min left
+StatementReordering-dbl: round 27/30 done, ~1 min left
+StatementReordering-dbl: round 28/30 done, ~0 min left
+StatementReordering-dbl: round 29/30 done, ~0 min left
+StatementReordering-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/runs-final.csv
++ [StatementReordering-dbl] ua tsvc report out/no-vectorize/tsvc/StatementReordering-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/summary-final.csv
+StatementReordering-dbl: 3 tests; O3 total median 1.7862 s over 30 runs
+ decisions-ithemal-147: total 1.084 x O3 [1.027, 1.133]  geomean over tests 1.0492  .text 48854 B
+     decisions-ithemal: total 1.020 x O3 [0.976, 1.108]  geomean over tests 1.0077  .text 87702 B
+         decisions-mca: total 1.018 x O3 [0.960, 1.037]  geomean over tests 1.0174  .text 30310 B
+      decisions-oracle: total 1.000 x O3 [0.950, 1.050]  geomean over tests 1.0000  .text 56726 B  (= O3)
+    decisions-uica-skl: total 1.064 x O3 [0.994, 1.125]  geomean over tests 1.0160  .text 31174 B
+        decisions-uica: total 1.009 x O3 [0.957, 1.062]  geomean over tests 1.0039  .text 30534 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-dbl/oracle/summary-final.csv
+TIMED OK [StatementReordering-dbl]
++ [StatementReordering-flt] same out/no-vectorize/tsvc/StatementReordering-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/StatementReordering-flt/loops.json
++ [StatementReordering-flt] ua tsvc build out/no-vectorize/tsvc/StatementReordering-flt --decisions out/no-vectorize/tsvc/StatementReordering-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/StatementReordering-flt/decisions-ithemal.txt out/no-vectorize/tsvc/StatementReordering-flt/decisions-mca.txt out/no-vectorize/tsvc/StatementReordering-flt/decisions-oracle.txt out/no-vectorize/tsvc/StatementReordering-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/StatementReordering-flt/decisions-uica.txt
+StatementReordering-flt: 3 kernel loops in 3 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/O3: .text=54006 B  opt=0.35s llc=0.82s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U1: .text=53670 B  opt=0.32s llc=0.37s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U2: .text=53798 B  opt=0.30s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U4: .text=54134 B  opt=0.35s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U8: .text=54646 B  opt=0.31s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/U16: .text=55798 B  opt=0.28s llc=0.39s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/decisions-ithemal-147: .text=50102 B  opt=0.25s llc=0.32s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/decisions-ithemal: .text=85638 B  opt=0.30s llc=0.83s link=0.10s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/decisions-mca: .text=29446 B  opt=0.18s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/decisions-oracle: .text=54006 B  opt=0.33s llc=0.38s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/decisions-uica-skl: .text=30630 B  opt=0.20s llc=0.22s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/bin/decisions-uica: .text=30006 B  opt=0.20s llc=0.26s link=0.05s
+12 configs, 11 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/configs.csv
++ [StatementReordering-flt] ua tsvc check out/no-vectorize/tsvc/StatementReordering-flt
+check: 11/11 configs match StatementReordering-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/check.csv
++ [StatementReordering-flt] ua tsvc time out/no-vectorize/tsvc/StatementReordering-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+StatementReordering-flt: round 1/30 done, ~5 min left
+StatementReordering-flt: round 2/30 done, ~4 min left
+StatementReordering-flt: round 3/30 done, ~4 min left
+StatementReordering-flt: round 4/30 done, ~4 min left
+StatementReordering-flt: round 5/30 done, ~4 min left
+StatementReordering-flt: round 6/30 done, ~4 min left
+StatementReordering-flt: round 7/30 done, ~4 min left
+StatementReordering-flt: round 8/30 done, ~3 min left
+StatementReordering-flt: round 9/30 done, ~3 min left
+StatementReordering-flt: round 10/30 done, ~3 min left
+StatementReordering-flt: round 11/30 done, ~3 min left
+StatementReordering-flt: round 12/30 done, ~3 min left
+StatementReordering-flt: round 13/30 done, ~3 min left
+StatementReordering-flt: round 14/30 done, ~3 min left
+StatementReordering-flt: round 15/30 done, ~2 min left
+StatementReordering-flt: round 16/30 done, ~2 min left
+StatementReordering-flt: round 17/30 done, ~2 min left
+StatementReordering-flt: round 18/30 done, ~2 min left
+StatementReordering-flt: round 19/30 done, ~2 min left
+StatementReordering-flt: round 20/30 done, ~2 min left
+StatementReordering-flt: round 21/30 done, ~1 min left
+StatementReordering-flt: round 22/30 done, ~1 min left
+StatementReordering-flt: round 23/30 done, ~1 min left
+StatementReordering-flt: round 24/30 done, ~1 min left
+StatementReordering-flt: round 25/30 done, ~1 min left
+StatementReordering-flt: round 26/30 done, ~1 min left
+StatementReordering-flt: round 27/30 done, ~0 min left
+StatementReordering-flt: round 28/30 done, ~0 min left
+StatementReordering-flt: round 29/30 done, ~0 min left
+StatementReordering-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/runs-final.csv
++ [StatementReordering-flt] ua tsvc report out/no-vectorize/tsvc/StatementReordering-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/summary-final.csv
+StatementReordering-flt: 3 tests; O3 total median 1.5033 s over 30 runs
+ decisions-ithemal-147: total 1.011 x O3 [0.909, 1.029]  geomean over tests 1.0184  .text 50102 B
+     decisions-ithemal: total 1.000 x O3 [0.902, 1.101]  geomean over tests 0.9891  .text 85638 B
+         decisions-mca: total 1.000 x O3 [0.896, 1.090]  geomean over tests 0.9989  .text 29446 B
+      decisions-oracle: total 1.000 x O3 [0.900, 1.106]  geomean over tests 1.0000  .text 54006 B  (= O3)
+    decisions-uica-skl: total 0.992 x O3 [0.889, 1.038]  geomean over tests 0.9880  .text 30630 B
+        decisions-uica: total 0.991 x O3 [0.891, 1.043]  geomean over tests 0.9882  .text 30006 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/StatementReordering-flt/oracle/summary-final.csv
+TIMED OK [StatementReordering-flt]
++ [Symbolics-dbl] same out/no-vectorize/tsvc/Symbolics-dbl/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Symbolics-dbl/loops.json
++ [Symbolics-dbl] ua tsvc build out/no-vectorize/tsvc/Symbolics-dbl --decisions out/no-vectorize/tsvc/Symbolics-dbl/decisions-ithemal-147.txt out/no-vectorize/tsvc/Symbolics-dbl/decisions-ithemal.txt out/no-vectorize/tsvc/Symbolics-dbl/decisions-mca.txt out/no-vectorize/tsvc/Symbolics-dbl/decisions-oracle.txt out/no-vectorize/tsvc/Symbolics-dbl/decisions-uica-skl.txt out/no-vectorize/tsvc/Symbolics-dbl/decisions-uica.txt
+Symbolics-dbl: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/O3: .text=58454 B  opt=0.35s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U1: .text=57958 B  opt=0.34s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U2: .text=58102 B  opt=0.70s llc=0.75s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U4: .text=58582 B  opt=0.33s llc=0.40s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U8: .text=59446 B  opt=0.33s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/U16: .text=61318 B  opt=0.35s llc=0.43s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/decisions-ithemal-147: .text=50502 B  opt=0.24s llc=0.31s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/decisions-ithemal: .text=90502 B  opt=0.32s llc=0.55s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/decisions-mca: .text=32246 B  opt=0.17s llc=0.21s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/decisions-oracle: .text=58630 B  opt=0.30s llc=0.42s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/decisions-uica-skl: .text=31862 B  opt=0.59s llc=0.27s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/bin/decisions-uica: .text=30982 B  opt=0.57s llc=0.27s link=0.07s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/configs.csv
++ [Symbolics-dbl] ua tsvc check out/no-vectorize/tsvc/Symbolics-dbl
+check: 12/12 configs match Symbolics-dbl.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/check.csv
++ [Symbolics-dbl] ua tsvc time out/no-vectorize/tsvc/Symbolics-dbl --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Symbolics-dbl: round 1/30 done, ~6 min left
+Symbolics-dbl: round 2/30 done, ~5 min left
+Symbolics-dbl: round 3/30 done, ~5 min left
+Symbolics-dbl: round 4/30 done, ~5 min left
+Symbolics-dbl: round 5/30 done, ~5 min left
+Symbolics-dbl: round 6/30 done, ~5 min left
+Symbolics-dbl: round 7/30 done, ~4 min left
+Symbolics-dbl: round 8/30 done, ~4 min left
+Symbolics-dbl: round 9/30 done, ~4 min left
+Symbolics-dbl: round 10/30 done, ~4 min left
+Symbolics-dbl: round 11/30 done, ~4 min left
+Symbolics-dbl: round 12/30 done, ~3 min left
+Symbolics-dbl: round 13/30 done, ~3 min left
+Symbolics-dbl: round 14/30 done, ~3 min left
+Symbolics-dbl: round 15/30 done, ~3 min left
+Symbolics-dbl: round 16/30 done, ~3 min left
+Symbolics-dbl: round 17/30 done, ~3 min left
+Symbolics-dbl: round 18/30 done, ~2 min left
+Symbolics-dbl: round 19/30 done, ~2 min left
+Symbolics-dbl: round 20/30 done, ~2 min left
+Symbolics-dbl: round 21/30 done, ~2 min left
+Symbolics-dbl: round 22/30 done, ~2 min left
+Symbolics-dbl: round 23/30 done, ~1 min left
+Symbolics-dbl: round 24/30 done, ~1 min left
+Symbolics-dbl: round 25/30 done, ~1 min left
+Symbolics-dbl: round 26/30 done, ~1 min left
+Symbolics-dbl: round 27/30 done, ~1 min left
+Symbolics-dbl: round 28/30 done, ~0 min left
+Symbolics-dbl: round 29/30 done, ~0 min left
+Symbolics-dbl: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/runs-final.csv
++ [Symbolics-dbl] ua tsvc report out/no-vectorize/tsvc/Symbolics-dbl --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/summary-final.csv
+Symbolics-dbl: 6 tests; O3 total median 1.5534 s over 30 runs
+ decisions-ithemal-147: total 1.094 x O3 [1.070, 1.186]  geomean over tests 1.0556  .text 50502 B
+     decisions-ithemal: total 0.991 x O3 [0.975, 1.089]  geomean over tests 1.0098  .text 90502 B
+         decisions-mca: total 1.020 x O3 [0.995, 1.146]  geomean over tests 1.0276  .text 32246 B
+      decisions-oracle: total 1.020 x O3 [0.991, 1.113]  geomean over tests 1.0039  .text 58630 B
+    decisions-uica-skl: total 0.982 x O3 [0.963, 1.000]  geomean over tests 0.9826  .text 31862 B
+        decisions-uica: total 1.024 x O3 [0.997, 1.082]  geomean over tests 1.0430  .text 30982 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-dbl/oracle/summary-final.csv
+TIMED OK [Symbolics-dbl]
++ [Symbolics-flt] same out/no-vectorize/tsvc/Symbolics-flt/loops.json /tmp/rmurra04/proj-novec/results/2026-12-14-no-vectorize/mac/tsvc/Symbolics-flt/loops.json
++ [Symbolics-flt] ua tsvc build out/no-vectorize/tsvc/Symbolics-flt --decisions out/no-vectorize/tsvc/Symbolics-flt/decisions-ithemal-147.txt out/no-vectorize/tsvc/Symbolics-flt/decisions-ithemal.txt out/no-vectorize/tsvc/Symbolics-flt/decisions-mca.txt out/no-vectorize/tsvc/Symbolics-flt/decisions-oracle.txt out/no-vectorize/tsvc/Symbolics-flt/decisions-uica-skl.txt out/no-vectorize/tsvc/Symbolics-flt/decisions-uica.txt
+Symbolics-flt: 6 kernel loops in 6 tests
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/O3: .text=55734 B  opt=0.66s llc=0.46s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U1: .text=55238 B  opt=0.33s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U2: .text=55382 B  opt=0.32s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U4: .text=55846 B  opt=0.36s llc=0.41s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U8: .text=56710 B  opt=0.34s llc=0.44s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/U16: .text=58534 B  opt=0.33s llc=0.44s link=0.06s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/decisions-ithemal-147: .text=51750 B  opt=0.28s llc=0.75s link=0.08s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/decisions-ithemal: .text=88374 B  opt=0.38s llc=0.90s link=0.07s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/decisions-mca: .text=31382 B  opt=0.20s llc=0.22s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/decisions-oracle: .text=56006 B  opt=0.32s llc=0.39s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/decisions-uica-skl: .text=30998 B  opt=0.20s llc=0.24s link=0.05s
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/bin/decisions-uica: .text=30150 B  opt=0.21s llc=0.28s link=0.05s
+12 configs, 12 distinct executables
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/configs.csv
++ [Symbolics-flt] ua tsvc check out/no-vectorize/tsvc/Symbolics-flt
+check: 12/12 configs match Symbolics-flt.reference_output
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/check.csv
++ [Symbolics-flt] ua tsvc time out/no-vectorize/tsvc/Symbolics-flt --rounds 30 --cpu 3 --only ^(O3|decisions-.*)$ --runs runs-final.csv
+Symbolics-flt: round 1/30 done, ~5 min left
+Symbolics-flt: round 2/30 done, ~5 min left
+Symbolics-flt: round 3/30 done, ~4 min left
+Symbolics-flt: round 4/30 done, ~4 min left
+Symbolics-flt: round 5/30 done, ~4 min left
+Symbolics-flt: round 6/30 done, ~4 min left
+Symbolics-flt: round 7/30 done, ~4 min left
+Symbolics-flt: round 8/30 done, ~4 min left
+Symbolics-flt: round 9/30 done, ~3 min left
+Symbolics-flt: round 10/30 done, ~3 min left
+Symbolics-flt: round 11/30 done, ~3 min left
+Symbolics-flt: round 12/30 done, ~3 min left
+Symbolics-flt: round 13/30 done, ~3 min left
+Symbolics-flt: round 14/30 done, ~3 min left
+Symbolics-flt: round 15/30 done, ~2 min left
+Symbolics-flt: round 16/30 done, ~2 min left
+Symbolics-flt: round 17/30 done, ~2 min left
+Symbolics-flt: round 18/30 done, ~2 min left
+Symbolics-flt: round 19/30 done, ~2 min left
+Symbolics-flt: round 20/30 done, ~2 min left
+Symbolics-flt: round 21/30 done, ~1 min left
+Symbolics-flt: round 22/30 done, ~1 min left
+Symbolics-flt: round 23/30 done, ~1 min left
+Symbolics-flt: round 24/30 done, ~1 min left
+Symbolics-flt: round 25/30 done, ~1 min left
+Symbolics-flt: round 26/30 done, ~1 min left
+Symbolics-flt: round 27/30 done, ~0 min left
+Symbolics-flt: round 28/30 done, ~0 min left
+Symbolics-flt: round 29/30 done, ~0 min left
+Symbolics-flt: round 30/30 done, ~0 min left
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/runs-final.csv
++ [Symbolics-flt] ua tsvc report out/no-vectorize/tsvc/Symbolics-flt --runs runs-final.csv
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/summary-final.csv
+Symbolics-flt: 6 tests; O3 total median 1.2704 s over 30 runs
+ decisions-ithemal-147: total 1.202 x O3 [1.116, 1.312]  geomean over tests 1.1724  .text 51750 B
+     decisions-ithemal: total 1.061 x O3 [0.981, 1.110]  geomean over tests 1.0684  .text 88374 B
+         decisions-mca: total 1.046 x O3 [0.970, 1.073]  geomean over tests 1.0404  .text 31382 B
+      decisions-oracle: total 0.990 x O3 [0.919, 1.026]  geomean over tests 0.9889  .text 56006 B
+    decisions-uica-skl: total 1.058 x O3 [0.994, 1.180]  geomean over tests 1.0373  .text 30998 B
+        decisions-uica: total 1.073 x O3 [0.995, 1.104]  geomean over tests 1.0856  .text 30150 B
+/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Symbolics-flt/oracle/summary-final.csv
+TIMED OK [Symbolics-flt]
+DONE

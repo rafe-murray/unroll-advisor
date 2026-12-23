@@ -1,0 +1,30 @@
+{
+  "bench": {
+    "name": "GlobalDataFlow-flt",
+    "srcs": [
+      "/tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC/GlobalDataFlow-flt/tsc.c"
+    ],
+    "extra": [
+      "/tmp/rmurra04/proj-tsvc/third_party/llvm-test-suite-682520a/MultiSource/Benchmarks/TSVC/GlobalDataFlow-flt/dummy.c",
+      "/tmp/rmurra04/proj-novec/advisor/harness/tsvc_clock.c"
+    ],
+    "cflags": [
+      "-std=c99",
+      "-DUSE_CLOCK",
+      "-Dclock=ua_tsvc_clock",
+      "-fno-vectorize"
+    ],
+    "ldflags": [
+      "-lm"
+    ]
+  },
+  "target": "x86_64-unknown-linux-gnu",
+  "mcpu": "cascadelake",
+  "factors": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ]
+}

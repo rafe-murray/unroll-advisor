@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,56678,f550e321e73722161132b45a2da5ba6eee1291f7bbc8d5588a0c579fbbacf492,
+U1,,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/decisions/U1.txt,oracle/bin/U1,56262,01a1a68176a4d7c821107ab6bd5500ea6a03888506d2240b10c56fbfa20a6e7a,
+U2,,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/decisions/U2.txt,oracle/bin/U2,56406,524173e8925c85e5bf7c6fcb2088d3574253bec60a09abbdea357d7c17d0e807,
+U4,,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/decisions/U4.txt,oracle/bin/U4,56630,4c3569c7c076a0965beb3fba2fd4fd2ab93a8d56ea4bbdfdf736a25ee5e7aa5c,
+U8,,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/decisions/U8.txt,oracle/bin/U8,57046,f1920830477739ca945027b079b77dc466b92d98ee19fc951080133f6bdfcffc,
+U16,,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/oracle/decisions/U16.txt,oracle/bin/U16,57862,b8c7950c39d5c7a981254cd6516db26a72059e3f16de80f10aeb04fb295d5398,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,48854,1f978ecf55fad817a488257f525c2543eca9414598db23ed738f53a290ce995d,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/decisions-ithemal.txt,oracle/bin/decisions-ithemal,87046,e376d18cf3c727baa35200518ca5d81d55b1a38df79e2bccfc00c619ee36c57e,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/decisions-mca.txt,oracle/bin/decisions-mca,30182,7c58bb2503dcc90f9afab55a7c91732919c8f39fdb2b61adf31c77128ed3dba4,
+decisions-oracle,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/decisions-oracle.txt,,56678,f550e321e73722161132b45a2da5ba6eee1291f7bbc8d5588a0c579fbbacf492,O3
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,29238,af745783b2b44e287100c1229d2be7f583de8adf6f42a0f7aab879a69a10112c,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/tsvc/Recurrences-dbl/decisions-uica.txt,oracle/bin/decisions-uica,28646,5d9aa8acb04b416c561e014b884097c268004da64da4a810682824fd6fde871b,

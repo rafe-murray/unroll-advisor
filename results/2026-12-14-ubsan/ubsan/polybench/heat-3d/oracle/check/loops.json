@@ -1,0 +1,38 @@
+[
+  {
+    "blocks": 19,
+    "function": "init_array",
+    "id": 0,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/heat-3d/heat-3d.c",
+      "line": 34
+    }
+  },
+  {
+    "blocks": 77,
+    "function": "kernel_heat_3d",
+    "id": 1,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/heat-3d/heat-3d.c",
+      "line": 75
+    }
+  },
+  {
+    "blocks": 77,
+    "function": "kernel_heat_3d",
+    "id": 2,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/heat-3d/heat-3d.c",
+      "line": 85
+    }
+  },
+  {
+    "blocks": 20,
+    "function": "print_array",
+    "id": 3,
+    "loc": {
+      "file": "polybench-c-4.2.1-beta/stencils/heat-3d/heat-3d.c",
+      "line": 52
+    }
+  }
+]

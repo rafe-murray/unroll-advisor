@@ -1,0 +1,13 @@
+config,loop,U,combo,decisions,exe,text_bytes,asm_sha256,same_as
+O3,,,,,oracle/bin/O3,1656,4e68a3f8732a7b40560f847287daa7473e3108257df9613e86bad09f079d07f4,
+nounroll,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/oracle/decisions/nounroll.txt,oracle/bin/nounroll,1288,225130b16f684c1200e5f5b260f86cebe428cc8c10e9de7e2b748b0fc510dd17,
+L2-U1,2,1,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/oracle/decisions/L2-U1.txt,oracle/bin/L2-U1,1368,0ca497e3d7bcba9fd9fa766750a2d5ca70c708880c31133a443b378a2c64f391,
+L2-U2,2,2,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/oracle/decisions/L2-U2.txt,oracle/bin/L2-U2,1464,b7d29dcf78e6e7d35a067b00e0609a78e39a7f76a9b3ae1b396a0907c84d886e,
+L2-U4,2,4,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/oracle/decisions/L2-U4.txt,,1656,4e68a3f8732a7b40560f847287daa7473e3108257df9613e86bad09f079d07f4,O3
+L2-U8,2,8,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/oracle/decisions/L2-U8.txt,oracle/bin/L2-U8,1768,dbf862ce0537ab7102bedd930089c70efa0850fac5886e2f1e824bef310fa185,
+L2-U16,2,16,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/oracle/decisions/L2-U16.txt,oracle/bin/L2-U16,1960,2639c6e028539650459895e33eaab4cdb785b4fd8e9315401ae5a9dba9e440f8,
+decisions-ithemal-147,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/decisions-ithemal-147.txt,oracle/bin/decisions-ithemal-147,1576,80d6d724e721ed1e8cb2bca3224efa9c69030388b6331233d012edc9efc16e13,
+decisions-ithemal,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/decisions-ithemal.txt,oracle/bin/decisions-ithemal,1880,94981b0aaca418861ffa180d84415379f2faf44b2a9363d11300df3b2598c0ce,
+decisions-mca,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/decisions-mca.txt,oracle/bin/decisions-mca,2664,6b25b68c9f999e77b657b90e9eb980a8702decaa7fca0a2999466c142bae7d8e,
+decisions-uica-skl,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/decisions-uica-skl.txt,oracle/bin/decisions-uica-skl,1688,438bf1da912794b11a99c2b34676aa5f193f37f01f71a9ed1af2734865bc69a2,
+decisions-uica,,,,/tmp/rmurra04/proj-novec/advisor/out/no-vectorize/polybench/nussinov/decisions-uica.txt,,1688,438bf1da912794b11a99c2b34676aa5f193f37f01f71a9ed1af2734865bc69a2,decisions-uica-skl
