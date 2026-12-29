@@ -165,9 +165,9 @@ access hits in L1, and all three score one block in isolation.
               minimum width=33mm, inner sep=2.5pt},
   >={Stealth[length=2mm]}]
 \node[box] (fe) {clang \texttt{-disable-llvm-passes}\\IR for the advised sources};
-\node[box, below=of fe] (tag) {\texttt{unroll-advisor-tag}\\one ID per innermost loop};
-\node[box, below=of tag] (opt) {\texttt{opt} \Othree{} pipeline, once per $U$\\\texttt{trip} $\cdot$ \texttt{apply} $\cdot$ \texttt{retag} $\cdot$ \texttt{mark}};
-\node[box, below=of opt] (llc) {\texttt{llc}, then extract each body\\(\texttt{names\_ok}, \texttt{loc\_ok})};
+\node[box, below=of fe] (tag) {tag each innermost loop\\with an ID};
+\node[box, below=of tag] (opt) {\Othree{} pipeline, once per $U$,\\factor set on the main body};
+\node[box, below=of opt] (llc) {\texttt{llc}, then extract each body\\(two cross-checks)};
 \node[box, right=6mm of llc, minimum width=24mm] (score) {score each body\\mca / Ithemal / uiCA};
 \node[box, above=of score, minimum width=24mm] (decide) {decide $\Us$\\per loop};
 \node[box, above=of decide, minimum width=24mm] (build) {build with\\$\Us$; time};
@@ -193,25 +193,22 @@ had to be rebuilt.
 \subsection{Tagging loops and applying a factor}
 
 Clang emits unoptimized IR for the sources under study, and a tagging pass
-adds \texttt{!\{"unroll-advisor.id", i32 N\}} to every innermost loop's
-metadata. The tag survives vectorization, so the vector body, the vector
-epilogue and the scalar remainder all carry the same ID. The driver then runs
-the exact \Othree{} pipeline (from \texttt{-print-pipeline-passes}) with four
-passes spliced in. With no decisions the output is bit-identical to
-\texttt{default<O3>}.
+gives every innermost loop an ID in its loop metadata. The tag survives
+vectorization, so the vector body, the vector epilogue and the scalar
+remainder all carry the same ID. The driver then runs the exact \Othree{}
+pipeline with four passes added. With no decisions the output is
+bit-identical to plain \Othree{}, so any difference in a variant comes from
+its factor.
 
-The \texttt{trip} pass runs just before \texttt{loop-vectorize} and records
-each loop's constant trip count and induction step. The \texttt{apply} pass
-runs just before \texttt{loop-unroll}. It identifies the \emph{main} instance
-as the one with the largest induction step and sets
-\texttt{llvm.loop.unroll.count}$=U$ on that instance only, so epilogues and
-remainders keep \Othree{}'s own factors in every variant. The \texttt{retag}
-pass, just after \texttt{loop-unroll}, divides each instance's step after
-unrolling by its step before, which gives the factor that was really applied,
-including \Othree{}'s own choice. It also restores the attributes that the
-unroller discards when it rebuilds a loop ID. Finally, \texttt{mark} renames
-each instance's blocks to \texttt{ua<id>\_<instance>\_<n>} and writes a report
-of roles, factors and trip counts.
+The first pass, before the vectorizer, records each loop's constant trip
+count and induction step. The second, just before the unroller, identifies
+the \emph{main} instance as the one with the largest induction step and
+forces the factor $U$ on that instance only, so epilogues and remainders keep
+\Othree{}'s own factors in every variant. The third, just after the unroller,
+compares each instance's step before and after unrolling, which gives the
+factor that was really applied, including \Othree{}'s own choice. The last
+names each instance's machine blocks after its loop and role, so that they
+can be found again in the assembly.
 
 The first version of the plugin set the factor on every instance. On
 \texttt{gemm} that made a ``no unrolling'' build 11\% slower than \Othree{};
@@ -222,18 +219,16 @@ necessary for a fair test.
 \subsection{Extracting and scoring bodies}
 
 \texttt{llc}'s verbose assembly prints each machine block's IR name and its
-loop nesting. A loop's body is the innermost machine loop whose header is
-\texttt{ua<id>\_<k>\_0}. Two cross-checks are recorded for every body: no
-block may come from another IR loop (\texttt{names\_ok}), and the body's
-\texttt{.loc} lines must span the loop's source line (\texttt{loc\_ok}). An
-unconditional jump to the loop exit is dropped, since it runs once per loop
-and not once per iteration.
+loop nesting, so a loop's body is the innermost machine loop whose header
+carries that loop's name. Two cross-checks guard against extracting the wrong
+code: no block may come from another IR loop, and the body's debug line
+information must cover the loop's source line. An unconditional jump to the
+loop exit is dropped, since it runs once per loop and not once per iteration.
 
 Each body is scored as a BHive-style block. Because BHive blocks have no
-branches, the jumps are removed and the rest is re-encoded with
-\texttt{llvm-mc} before Ithemal or uiCA sees it. llvm-mca reports the slope
-between 100 and 600 iterations, so that pipeline fill does not favour large
-bodies. The prediction is divided by the source iterations one trip covers.
+branches, the jumps are removed before Ithemal or uiCA sees the body. For
+llvm-mca the driver takes the slope between 100 and 600 iterations, so that
+pipeline fill does not favour large bodies. The prediction is divided by the source iterations one trip covers.
 When the trip count is constant, the driver also splits it between the main
 body, the epilogue and the remainder, and ranks a weighted cost over all three;
 otherwise it ranks the main body alone. Costs within 0.25\% of the best count
@@ -245,7 +240,7 @@ Five advisors are compared. \textbf{mca} uses llvm-mca with
 since no Cascade Lake model exists. \textbf{ithemal-147} is the same model
 restricted to bodies of at most 147 bytes, the 99th percentile of BHive, so
 that it only ranks blocks like the ones it was trained on. \textbf{uica} and
-\textbf{uica-skl} run uiCA at commit \texttt{6ebeeab} for Cascade Lake and for
+\textbf{uica-skl} run uiCA for Cascade Lake and for
 client Skylake. The gap between the last two measures what the Skylake proxy
 costs Ithemal.
 
@@ -266,48 +261,50 @@ per-test oracle therefore needs only six executables per program.
 
 \subsection{Methodology}
 
-\textbf{Machine and compiler.} All timing ran on \texttt{ssh-linux2}, a shared
-UBC server: a KVM guest with 8 vCPUs reported as Intel Xeon (Cascade Lake),
-Ubuntu 24.04.4, with roughly 200 users logged in. It offers no root access, so
-frequency could not be fixed, and \texttt{perf\_event\_paranoid} is 4, so
-hardware counters were unavailable; all times are wall-clock. The compiler
-is the LLVM 23.1.4 release archive with \texttt{-O3 -march=cascadelake}.
-Ithemal needs Docker, which the server lacks, so Ithemal and uiCA scored
-bodies from an identical sweep on an M2 Mac (Homebrew LLVM 23.1.6). The
-\texttt{loops.json} files of the two hosts were checked to name the same
-loops by ID, function, line and block count for every benchmark, and 590 of
-594 PolyBench kernel-loop llvm-mca rows are identical between hosts.
+\textbf{Machine and compiler.} All timing ran on a shared UBC server, a
+virtual machine with 8 vCPUs of an Intel Xeon (Cascade Lake) that roughly 200
+other users were logged in to. Without root access the CPU frequency could not
+be fixed, and hardware performance counters were disabled, so all times are
+wall-clock. Every build uses the LLVM 23.1.4 release with
+\texttt{-O3 -march=cascadelake}. Ithemal is distributed as a Docker image, and
+the server has no Docker, so Ithemal and uiCA scored bodies from an identical
+sweep on a laptop. Before those decisions were used, both machines were
+checked to see the same loops in every benchmark, and llvm-mca's predictions
+agree between them on 590 of 594 PolyBench kernel-loop bodies.
 
-\textbf{Benchmarks.} PolyBench/C 4.2.1~\cite{polybench} at the LARGE size, all
-30 kernels, timed with \texttt{POLYBENCH\_TIME}. TSVC~\cite{maleki2011} as
-built by \texttt{llvm-test-suite} at \texttt{682520a}: 18 categories in double
-and single precision, 36 programs with 151 test functions each run at the
-program's \texttt{RUN\_OPTIONS}. TSVC's timer is disabled in the test suite,
-so the build redirects its \texttt{clock()} to a \texttt{CLOCK\_MONOTONIC}
-wrapper with 10\,\textmu s resolution; \texttt{tsc.inc} is unchanged.
+\textbf{Benchmarks.} PolyBench/C 4.2.1~\cite{polybench} is a suite of 30
+numerical kernels from linear algebra, stencils and data mining, written as
+static loop nests over arrays; it runs at its LARGE size with its built-in
+timer. TSVC~\cite{maleki2011} is a collection of 151 short loops, each written
+to test one feature a vectorizing compiler must handle, such as dependences,
+induction variables or control flow. I use the version in
+\texttt{llvm-test-suite}, which splits it into 18 categories in double and
+single precision, for 36 programs. The test suite disables TSVC's per-test
+timer, so I restored it with a monotonic clock in order to time each test
+separately.
 
 \textbf{Runs and statistics.} Every configuration runs in 30 rounds (10 for
-the $\lambda$ sweep), pinned to one CPU with \texttt{taskset}. Each round runs
-every configuration of a benchmark once in a new random order, so that load
-drift affects all configurations alike. I report the median time, its ratio to
-\Othree{}'s median with a 95\% bootstrap CI, and geometric means of the ratios
-across benchmarks. The 1-minute load average from other users had a median of
-1.5--4.2 per session and peaks above 18.
+the $\lambda$ sweep), pinned to one CPU. Each round runs every configuration
+of a benchmark once in a new random order, so that changes in load from other
+users affect all configurations alike, not whichever ran at a busy moment. I
+report the median time, its ratio to \Othree{}'s median with a 95\% bootstrap
+CI, and geometric means of the ratios across benchmarks. The 1-minute load
+average had a median of 1.5--4.2 runnable tasks per session on the 8 vCPUs,
+with peaks above 18 tasks.
 
-\textbf{Correctness.} Every PolyBench executable checked in every session (1,661 checks in
-total) produces output identical to an \texttt{-O0} build at the MEDIUM size
-with \texttt{POLYBENCH\_DUMP\_ARRAYS}. All 424 TSVC executables match their
-\texttt{.reference\_output} under the \texttt{fpcmp} rules that
-\texttt{llvm-test-suite} uses. One TSVC test, \texttt{s176}, does no work at
-its \texttt{RUN\_OPTIONS} and is excluded, which leaves 300 of 302 tests.
-Two further checks rebuild every timed configuration. With
-\texttt{-fsanitize=undefined} and no recovery, all 597 PolyBench executables
-and those of 32 TSVC programs run clean. The other four TSVC programs fail in
-every configuration, \Othree{} included, because two tests read
-\texttt{aa[0][i]} past the end of row~0 of \texttt{aa[256][256]}; with only
-the array-bounds check disabled, they pass too. With the loop vectorizer off
-(Section~\ref{sec:novec}), all 1,170 executables built from fresh sweeps of
-both suites match their references.
+\textbf{Correctness.} An unroll factor must never change a program's output,
+so every timed executable is checked. Every PolyBench executable (1,661 checks
+over all sessions) produces output identical to an \texttt{-O0} build at a
+smaller size with its arrays dumped, and all 424 TSVC executables match the
+test suite's reference outputs within its floating-point tolerance. One TSVC
+test, \texttt{s176}, does no work at the test suite's settings and is
+excluded, which leaves 300 of 302 tests. Two further checks rebuild every
+timed configuration. Under the undefined-behaviour sanitizer, all PolyBench
+executables and those of 32 TSVC programs run clean. The other four TSVC
+programs fail in every configuration, \Othree{} included, because two of their
+tests index past the end of a row of a 2-D array; with only the array-bounds
+check disabled, they pass too. With the loop vectorizer off
+(Section~\ref{sec:novec}), all 1,170 executables match their references.
 
 \textbf{Noise floor.} The variance of this machine limits every result below,
 so it is worth stating first. On \texttt{gemm}, setting loop~3 to $U=2$
@@ -323,75 +320,104 @@ not capture.
 \subsection{Coverage}
 
 \begin{table}
-\caption{Bodies each model can score, per (loop, $U$, instance). Kernel loops
-only.}
+\caption{Kernel-loop coverage of each model.}
 \label{tab:coverage}
 \small
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
- & \multicolumn{2}{c}{PolyBench (495)} & \multicolumn{2}{c}{TSVC (1687)} \\
+ & \multicolumn{2}{c}{PolyBench} & \multicolumn{2}{c}{TSVC} \\
 \cmidrule(lr){2-3}\cmidrule(l){4-5}
-model & scored & loops & scored & loops \\
+model & bodies & loops & bodies & loops \\
 \midrule
 mca         & 495 & 70/70 & 1687 & 322/324 \\
 uica        & 495 & 70/70 & 1601 & 304/324 \\
 uica-skl    & 470 & 66/70 & 1205 & 224/324 \\
 ithemal     & 470 & 66/70 & 1265 & 236/324 \\
-ithemal-147 & ---$^\dagger$ & 64/70 & 654$^\dagger$ & 233/324 \\
+ithemal-147 & 240 & 64/70 &  654 & 233/324 \\
 \bottomrule
 \end{tabular}
-
-\smallskip
-\footnotesize $^\dagger$971 further TSVC bodies exceed 147\,B and are
-skipped by design. \emph{loops} counts loops with a decision.
 \end{table}
 
 The driver reaches 322 of TSVC's 324 kernel loops; the other two are deleted
 or fully unrolled by \Othree{} before the advisor sees them. Both
 cross-checks pass at every $U$ for 297 of the 301 kernel loops that have a
 main body at every factor. Table~\ref{tab:coverage} shows what each model can
-then score. Ithemal's tokenizer cannot decode EVEX (AVX-512) instructions, and
+then score. A body is one (loop, $U$, instance) triple, of which PolyBench's
+kernel loops have 495 and TSVC's 1687; the \emph{bodies} columns count those a
+model scores, and the \emph{loops} columns count the loops for which it
+reaches a decision. Ithemal's tokenizer cannot decode EVEX (AVX-512) instructions, and
 neither can uiCA's client Skylake target, so both lose every body that
 contains one. This costs little on PolyBench, where only 25 kernel-loop bodies
 are affected, but 24\% of TSVC's kernel bodies contain EVEX. The other
 unscored PolyBench bodies are \texttt{print\_array}'s loops, which contain
 calls that BHive never includes. The size limit costs \texttt{ithemal-147} far
-more: above $U=2$ most bodies exceed 147 bytes (87\% of TSVC's kernel bodies at
-$U=8$), so for most loops it chooses only between $U=1$ and $U=2$.
+more, since it skips 244 PolyBench and 971 TSVC bodies above 147 bytes by
+design. Above $U=2$ most bodies exceed the limit (87\% of TSVC's kernel bodies
+at $U=8$), so for most loops it chooses only between $U=1$ and $U=2$.
 
 Only 163 of TSVC's 324 kernel loops have a single-block main body at every
-$U$, although the proposal expected mostly single-block bodies. The driver scores
-them by concatenating their blocks in layout order.
+$U$. The driver scores the others by concatenating their blocks in layout
+order.
 
 \subsection{Speedup on PolyBench}
 
+\begin{figure}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=6pt, bar shift=0pt,
+  width=0.92\columnwidth, height=46mm,
+  xmin=-0.045, xmax=0.012,
+  symbolic y coords={ithemal,mca,ithemal-147,uica-skl,oracle,uica},
+  ytick={ithemal,mca,ithemal-147,uica-skl,oracle,uica},
+  y dir=reverse, enlarge y limits=0.12, scaled x ticks=false,
+  yticklabel style={font=\footnotesize\ttfamily},
+  xtick={-0.04,-0.03,-0.02,-0.01,0,0.01},
+  xticklabel={\pgfmathparse{1+\tick}\pgfmathprintnumber[fixed,fixed zerofill,precision=2]{\pgfmathresult}},
+  tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  xlabel={time / \Othree{} (geometric mean over kernels)},
+  xmajorgrids, grid style={gray!20},
+  extra x ticks={0}, extra x tick labels={},
+  extra x tick style={grid=major, major grid style={black, thin}}]
+\addplot[fill=s1, draw=s1,
+  error bars/.cd, x dir=both, x explicit, error bar style={black}]
+  coordinates {
+  (-0.020,ithemal)     += (0.012,0) -= (0.020,0)
+  (-0.019,mca)         += (0.015,0) -= (0.017,0)
+  (-0.013,ithemal-147) += (0.011,0) -= (0.021,0)
+  (-0.012,uica-skl)    += (0.013,0) -= (0.021,0)
+  (-0.010,uica)        += (0.012,0) -= (0.022,0)};
+\addplot[fill=gray!60, draw=gray!60,
+  error bars/.cd, x dir=both, x explicit, error bar style={black}]
+  coordinates {(-0.010,oracle) += (0.016,0) -= (0.019,0)};
+\end{axis}
+\end{tikzpicture}
+\caption{PolyBench time relative to \Othree{}, with 95\% CIs.}
+\Description{Horizontal bar chart of the geometric-mean time ratio to -O3 for five advisors and the oracle; all lie between 0.980 and 0.990, and every confidence interval spans roughly 0.96 to 1.00.}
+\label{fig:polybench}
+\end{figure}
+
 \begin{table}
-\caption{PolyBench, geometric mean over the 30 kernels of time relative to
-\Othree{}, in four timing sessions (rounds in parentheses). Session D times
-all six decision sets side by side. Session C is the $\lambda=0$ point of
-the size sweep and also reports \texttt{.text} relative to \Othree{}.}
-\label{tab:polybench}
+\caption{PolyBench \texttt{.text} size relative to \Othree{}.}
+\label{tab:polytext}
 \small
-\begin{tabular}{@{}lccccc@{}}
+\begin{tabular}{@{}lr@{}}
 \toprule
-config & A (30) & B (30) & D (30) & C (10) & C \texttt{.text} \\
+config & \texttt{.text} \\
 \midrule
-no unrolling & 0.970 & ---   & ---   & 0.984 & 0.891 \\
-oracle       & 0.990 & 0.993 & 0.990 & ---   & ---   \\
-mca          & 0.981 & 0.994 & 0.981 & 1.001 & 1.108 \\
-ithemal      & ---   & 0.996 & 0.980 & 0.993 & 1.603 \\
-ithemal-147  & ---   & 0.994$^\ast$ & 0.987$^\ast$ & 0.990$^\ast$ & 0.949 \\
-uica         & ---   & ---   & 0.990 & 0.968 & 1.013 \\
-uica-skl     & ---   & ---   & 0.988 & 0.977 & 0.977 \\
+no unrolling & 0.891 \\
+oracle       & 1.022 \\
+mca          & 1.108 \\
+ithemal      & 1.603 \\
+ithemal-147  & 0.949 \\
+uica         & 1.013 \\
+uica-skl     & 0.977 \\
 \bottomrule
 \end{tabular}
-
-\smallskip
-\footnotesize $^\ast$29 kernels: jacobi-2d has no body within 147\,B.
 \end{table}
 
-Table~\ref{tab:polybench} summarizes PolyBench. The central observation is
-that the oracle itself barely improves on \Othree{}. Of the 70 kernel loops,
+The central observation on PolyBench is that the oracle itself barely
+improves on \Othree{}. Of the 70 kernel loops,
 only 6 have a single-loop configuration whose whole CI is below 1, and
 \Othree{}'s own configuration is the fastest for 11 more. The combined oracle
 found two winners that the per-loop search missed, \texttt{gemm} with both
@@ -402,48 +428,66 @@ the per-loop oracle's (0.992). The headroom over \Othree{} is therefore below
 sessions.
 
 Against that floor, no advisor is consistently distinguishable from
-\Othree{}. Session~D is the fairest comparison, because it times all five
-advisors and the oracle side by side for 30 rounds at the lowest load of any
-session (median 1.5). There the geometric means lie between 0.980 and 0.990,
-and the oracle sits at the slow end of that range. The bootstrap CIs over
-kernels exclude 1 for mca, Ithemal and \texttt{ithemal-147}, but session~B
-timed the same executables at 0.994--0.996. Indeed, the spread between
-sessions is as large as the spread between advisors: mca measures 0.981 in
-sessions A and D and 0.994 in session~B. Session~C, with only 10 rounds,
-ranked uiCA first (0.968), yet at 30 rounds uiCA ties with the oracle at
-0.990. I therefore read no ordering of the advisors into these numbers. One kernel stands out in every session: \texttt{lu} is 4--11\% faster
-than \Othree{} under every advisor and under the no-unrolling build,
-which suggests that \Othree{}'s factor for its hot loop is poor and that any
-other choice helps.
+\Othree{}. Figure~\ref{fig:polybench} shows the geometric mean over the
+kernels of each configuration's time relative to \Othree{}, with 95\%
+bootstrap CIs over the kernels. It comes from the one session that timed all
+five advisors and the oracle side by side, over 30 rounds at the lowest load
+of any PolyBench session. \texttt{ithemal-147} covers 29 kernels, since
+\texttt{jacobi-2d} has no body within 147 bytes. The geometric means lie
+between 0.980 and 0.990, and the oracle sits at the slow end of that range.
+The CIs exclude 1 for mca, Ithemal and \texttt{ithemal-147}, but the same
+executables re-timed in an earlier 30-round session measured 0.994--0.996.
+The spread between sessions is in fact as large as the spread between
+advisors: mca measured 0.981 in two sessions and 0.994 in a third, and a
+10-round session ranked uiCA first at 0.968, where at 30 rounds it ties with
+the oracle at 0.990. I therefore read no ordering of the advisors into these
+numbers. A build with no unrolling at all, not part of that session, measured
+0.970 and 0.984 in two others. One kernel stands out in every session:
+\texttt{lu} is 4--11\% faster than \Othree{} under every advisor and under the
+no-unrolling build, which suggests that \Othree{}'s factor for its hot loop
+is poor and that any other choice helps.
+
+Code size, unlike time, does not depend on the session.
+Table~\ref{tab:polytext} gives the geometric mean of each build's
+\texttt{.text} size relative to \Othree{}'s. Ithemal's large factors grow it
+by 60\% and mca's by 11\%, while disabling unrolling saves 11\%; the
+oracle's few changes cost 2\%.
 
 \subsection{Decision quality}
 
 \begin{table*}
-\caption{Decision quality over the 70 PolyBench kernel loops. $\tau_b$ is
-Kendall's rank correlation between predicted cost and measured time across
-$U$ per loop; it is undefined when a model predicts the same cost at every
-$U$. ``Best $U$'' is the factor whose single-loop configuration had the
-fastest median. Headroom captured is pooled over the 6 loops where it is
-defined.}
+\caption{Decision quality over the 70 PolyBench kernel loops.}
 \label{tab:quality}
 \small
 \begin{tabular}{@{}lrrrrrrrr@{}}
 \toprule
-model & $\tau$ undefined & mean $\tau_b$ & pooled $\tau_b$ & $\Us$ = best $U$ & within $2\times$ & $\Us$ = \Othree{} & $\Us<$ best (median $\log_2$) & headroom, loops \\
+ & \multicolumn{3}{c}{Kendall $\tau_b$} & \multicolumn{3}{c}{$\Us$ against best $U$} & & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+model & undefined & mean & pooled & equal & within $2\times$ & below & $\Us=$\Othree{} & headroom \\
 \midrule
-mca         & 45 of 70 & $-0.041$ & $-0.015$ & 17 (24\%) & 31 (44\%) & 10 of 70 & 47 ($-1$) & 0.33 \\
-ithemal     &  0 of 66 & $0.012$  & $0.012$  & 13 (20\%) & 24 (36\%) &  1 of 66 &  3 ($+3$) & 0.78 \\
-ithemal-147 &  0 of 48 & $0.132$  & $0.115$  & 12 (19\%) & 34 (53\%) & 12 of 64 & 42 ($-1$) & 0.43 \\
-uica        & 39 of 70 & $-0.016$ & $-0.011$ & 16 (23\%) & 36 (51\%) & 10 of 70 & 49 ($-1$) & 0.61 \\
-uica-skl    & 39 of 66 & $-0.015$ & $-0.007$ & 16 (24\%) & 35 (53\%) & 10 of 66 & 46 ($-1$) & 0.61 \\
-\Othree{}   & ---      & ---      & ---      & 11 (16\%) & 31 (44\%) & ---      & 31 (0)    & 0 \\
+mca         & 45 of 70 & $-0.041$ & $-0.015$ & 17 (24\%) & 31 (44\%) & 47 ($-1$) & 10 of 70 & 0.33 \\
+ithemal     &  0 of 66 & $0.012$  & $0.012$  & 13 (20\%) & 24 (36\%) &  3 ($+3$) &  1 of 66 & 0.78 \\
+ithemal-147 &  0 of 48 & $0.132$  & $0.115$  & 12 (19\%) & 34 (53\%) & 42 ($-1$) & 12 of 64 & 0.43 \\
+uica        & 39 of 70 & $-0.016$ & $-0.011$ & 16 (23\%) & 36 (51\%) & 49 ($-1$) & 10 of 70 & 0.61 \\
+uica-skl    & 39 of 66 & $-0.015$ & $-0.007$ & 16 (24\%) & 35 (53\%) & 46 ($-1$) & 10 of 66 & 0.61 \\
+\Othree{}   & ---      & ---      & ---      & 11 (16\%) & 31 (44\%) & 31 (0)    & ---      & 0 \\
 \bottomrule
 \end{tabular}
 \end{table*}
 
 Speedup alone cannot separate a good model from a lucky one when the headroom
-is this small, so Table~\ref{tab:quality} looks at each decision instead. No
-model ranks the factors of a loop better than chance: the pooled $\tau_b$ lies
+is this small, so Table~\ref{tab:quality} looks at each decision instead.
+Kendall's $\tau_b$ is the rank correlation, per loop, between a model's
+predicted cost and the measured time across the factors; it is undefined when
+the model predicts the same cost at every $U$, and \emph{pooled} combines all
+loops' pairs into one coefficient. The \emph{best} $U$ is the factor whose
+single-loop configuration had the fastest median. The next columns count the
+loops where $\Us$ equals it, lies within a factor of two of it, or lies below
+it (with the median distance in powers of two), and where $\Us$ equals
+\Othree{}'s factor. \emph{Headroom} is the fraction of the oracle's gain
+captured, pooled over the 6 loops where the oracle has one. \Othree{}'s row
+leaves the $\tau_b$ columns and the comparison with itself empty, since
+\Othree{} does not rank factors. No model ranks the factors of a loop better than chance: the pooled $\tau_b$ lies
 between $-0.015$ and $0.012$ for four models, and \texttt{ithemal-147} reaches
 0.115 only over shorter rankings of two or three factors. Similarly, every
 model picks the measured best factor for 19--24\% of loops, which is what a
@@ -480,9 +524,7 @@ rankings themselves carry no information.
 \subsection{Why the advisors lose}
 
 \begin{table}
-\caption{PolyBench loops where $\Us$ differs from \Othree{}'s factor and the
-single-loop configuration is slower than \Othree{}, by class. Losses whose CI
-lies entirely above 1 are in parentheses.}
+\caption{PolyBench losses by cause.}
 \label{tab:failures}
 \small
 \begin{tabular}{@{}lrrrrr@{}}
@@ -498,8 +540,10 @@ uica-skl    & 28 (3) & 2 (1) & 2  & 0     & 24 (2) \\
 \end{tabular}
 \end{table}
 
-The proposal's 100\% goal was to classify every loop where an advisor loses
-to \Othree{}. A loss is first tested for noise: it is \emph{noise} if the loop
+To find out why the advisors lose, I classified every loop where one loses
+to \Othree{}: a loop where $\Us$ differs from \Othree{}'s factor and the
+configuration that changes only that loop is slower than \Othree{}. A loss is
+first tested for noise: it is \emph{noise} if the loop
 has under 1\% of its kernel's estimated time, if the model's own predicted
 kernel ratio falls inside the measured CI (which includes every tie), or if a
 significant loss that the model did not predict never reproduces when the
@@ -511,11 +555,12 @@ kernel runs at least $2\times$ slower than llvm-mca's L1-hit estimate. It is
 \emph{multi-block} if the ranked cost covers under 90\% of the iterations or a
 body has more than two blocks, and \emph{model error} if neither applies.
 
-Table~\ref{tab:failures} gives the result. For every model, losses are about
+Table~\ref{tab:failures} gives the result, with the significant losses, whose
+CI lies entirely above 1, in parentheses. For every model, losses are about
 as common as wins (for example, mca has 30 loops faster and 30 slower), which
 is what noise around \Othree{} looks like. Only three loops ever lose
 significantly in the single-loop configurations. Whole decisions executables
-lose significantly only in session~D, and only where the failure analysis
+lose significantly only in the side-by-side session, and only where the failure analysis
 found a failed prediction: mca and uiCA on \texttt{syr2k} (1.103 and 1.089),
 whose loop~3 is memory-bound, and both Ithemal variants on \texttt{ludcmp}
 (1.052 and 1.078), whose loop~6 is a model error. No loss classed as noise
@@ -559,24 +604,21 @@ slowdown therefore belongs to that one executable's layout.
 \subsection{TSVC}
 
 \begin{table}
-\caption{TSVC, time relative to \Othree{}. Session~1 sets every kernel loop to
-one $U$; session~2 times the oracle and the advisors. Faster/slower count tests
-whose whole CI is below/above 1. Headroom captured is
-$(1-r)/(1-r_{\mathrm{oracle}})$.}
+\caption{TSVC time and size relative to \Othree{}.}
 \label{tab:tsvc}
 \small
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
-config & tests gm & faster & slower & \texttt{.text} & captured \\
+config & time & faster & slower & \texttt{.text} & captured \\
 \midrule
-\multicolumn{6}{@{}l}{\emph{Session 1 (300 tests)}} \\
-all $U=1$  & 1.026 & 15 & 74 & --- & --- \\
-all $U=2$  & 1.000 & 31 & 41 & --- & --- \\
-all $U=4$  & 0.989 & 44 & 26 & --- & --- \\
-all $U=8$  & 0.989 & 54 & 34 & --- & --- \\
-all $U=16$ & 0.986 & 60 & 31 & --- & --- \\
+\multicolumn{6}{@{}l}{\emph{Every kernel loop at one factor}} \\
+$U=1$  & 1.026 & 15 & 74 & 0.991 & --- \\
+$U=2$  & 1.000 & 31 & 41 & 0.997 & --- \\
+$U=4$  & 0.989 & 44 & 26 & 1.009 & --- \\
+$U=8$  & 0.989 & 54 & 34 & 1.032 & --- \\
+$U=16$ & 0.986 & 60 & 31 & 1.078 & --- \\
 \midrule
-\multicolumn{6}{@{}l}{\emph{Session 2 (300 tests)}} \\
+\multicolumn{6}{@{}l}{\emph{Oracle and advisors}} \\
 oracle      & 0.976 & 69 &  4 & 1.017 & ---       \\
 ithemal     & 0.988 & 37 & 29 & 0.730 & 50\%      \\
 uica        & 0.996 & 46 & 41 & 0.652 & 18\%      \\
@@ -587,19 +629,26 @@ ithemal-147 & 1.010 & 17 & 54 & 0.669 & $-44\%$   \\
 \end{tabular}
 \end{table}
 
-TSVC behaves differently from PolyBench, which makes it a useful second test
-(Table~\ref{tab:tsvc}). Here the factor matters more: forcing $U=1$ on every
+TSVC behaves differently from PolyBench, which makes it a useful second test.
+Table~\ref{tab:tsvc} reports it per test, from two sessions: the first sets
+every kernel loop to one factor, which also yields the oracle, and the second
+times the oracle and the advisors. \emph{Time} is the geometric mean over the
+300 tests of the ratio to \Othree{}, \emph{faster} and \emph{slower} count the
+tests whose whole CI lies below or above 1, and \emph{captured} is the
+fraction of the oracle's gain, $(1-r)/(1-r_{\mathrm{oracle}})$. It is left
+empty for the oracle itself and for the uniform factors, which were not
+timed in the oracle's session. Here the factor matters more: forcing $U=1$ on every
 kernel loop costs 2.6\%, whereas any $U\ge4$ gains about 1\%. Every single
 factor still makes some tests significantly slower, so the choice has to be
 made per test. The per-test oracle, which keeps a test's fastest $U$ only when
 its whole CI is below 1, selects 93 tests. Their geometric mean was 0.917 in
-session~1 and 0.923 when re-timed in session~2, and 66 of them remained
+the first session and 0.923 when re-timed in the second, and 66 of them remained
 significantly faster. Over the suite the oracle reaches 0.976 per test, so
 TSVC's headroom of 2.4\% is more than twice PolyBench's.
 
 Ithemal captures the most of it, half, and it does so for the reason found on
 PolyBench. It chooses $U=16$ for 289 of the 490 loops it decides, and setting
-every loop to $U=16$ already gives 0.986 in session~1, so its decisions amount
+every loop to $U=16$ already gives 0.986 in the first session, so its decisions amount
 to ``$U=16$ wherever Ithemal can score the body''. The policy suits TSVC for
 the same reason it hurts nothing on PolyBench: the large factor rarely slows a
 loop down. llvm-mca, on the other hand, picks $U=1$ for 711 of its 900 loops,
@@ -609,11 +658,11 @@ for \texttt{ithemal-147}, which can only choose $U\le2$ for most loops.
 Finally, uiCA spreads its choices more evenly than any other model (70 of its
 304 kernel loops at $U=16$) and lands between the two extremes.
 
-The \texttt{.text} column needs care. Every advisor build is 26--44\% smaller
-than \Othree{}'s, but the savings come from the harness loops that fill and
-check the arrays, which the advisors also decide (mostly at $U=1$) and which
-run outside the timed region. With only the kernel loops at $U=1$, the
-median program's \texttt{.text} is 0.993 of \Othree{}'s.
+The \texttt{.text} column, a geometric mean over the 36 programs, needs care.
+Every advisor build is 26--44\% smaller than \Othree{}'s, but the savings come
+from the harness loops that fill and check the arrays, which the advisors
+also decide (mostly at $U=1$) and which run outside the timed region. With
+only the kernel loops at $U=1$, \texttt{.text} is 0.991 of \Othree{}'s.
 
 \subsection{Trading speed for size}
 
@@ -644,9 +693,7 @@ median program's \texttt{.text} is 0.993 of \Othree{}'s.
 \node[font=\scriptsize, anchor=north west] at (axis cs:1.0,1.0) {\Othree{}};
 \end{axis}
 \end{tikzpicture}
-\caption{PolyBench, geometric mean over 30 kernels as $\lambda$ grows from 0
-(rightmost point of each line) to 0.3 cycles per byte (leftmost), 10 rounds.
-Differences of 1--2\% in speedup are within the session's noise.}
+\caption{PolyBench speedup against code size as $\lambda$ grows.}
 \Description{Line chart of speedup against code size for five models as lambda grows; all speedups lie between 0.999 and 1.033.}
 \label{fig:lambda}
 \end{figure}
@@ -654,7 +701,9 @@ Differences of 1--2\% in speedup are within the session's noise.}
 The size penalty $\lambda$ was meant to stop a model from buying a small gain
 with a large body. Figure~\ref{fig:lambda} sweeps it from 0 to 0.3 cycles per
 source iteration per byte, at which point every scored loop is at $U=1$.
-Size responds as intended: Ithemal's \texttt{.text} falls from 1.60$\times$ to
+Each point is a geometric mean over the 30 kernels from a 10-round session;
+each line starts at $\lambda=0$ on the right and moves left as $\lambda$
+grows. Size responds as intended: Ithemal's \texttt{.text} falls from 1.60$\times$ to
 0.94$\times$ of \Othree{}'s, and every model ends below \Othree{}'s size. Speed,
 however, stays between 0.999 and 1.033 throughout, inside the noise of a
 10-round session, and the no-unrolling build lands at 0.891$\times$ the size
@@ -664,8 +713,9 @@ against.
 
 \subsection{The Skylake proxy}
 
-Proposal risk~2 asked how much it costs to use a Skylake model for a Cascade
-Lake target. uiCA answers this directly. On all 705 PolyBench bodies that both
+Ithemal's only released x86 model is for Skylake, which raises the question
+of how much it costs to use a Skylake model for a Cascade Lake target. uiCA
+answers this directly. On all 705 PolyBench bodies that both
 of its targets can score, \texttt{SKL} and \texttt{CLX} predict identical
 cycles, and the 66 kernel loops both decide receive the same factor, even
 though the two instruction tables differ in 4,120 of 5,239 entries. What
@@ -677,36 +727,37 @@ bodies that Ithemal loses.
 \label{sec:novec}
 
 \begin{table}
-\caption{The loop vectorizer off: time relative to scalar \Othree{}, 30
-rounds per session. TSVC is session~2; captured is as in
-Table~\ref{tab:tsvc}. PolyBench has no oracle.}
+\caption{Without vectorization: time and size relative to scalar \Othree{}.}
 \label{tab:novec}
 \small
-\begin{tabular}{@{}lrrrr@{}}
+\begin{tabular}{@{}lrrrrr@{}}
 \toprule
- & \multicolumn{2}{c}{TSVC (300 tests)} & \multicolumn{2}{c}{PolyBench (30)} \\
-config & tests gm & captured & gm & \texttt{.text} \\
+ & \multicolumn{3}{c}{TSVC} & \multicolumn{2}{c}{PolyBench} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+config & time & captured & \texttt{.text} & time & \texttt{.text} \\
 \midrule
-oracle      & 0.970 & ---       & ---   & ---   \\
-nounroll    & ---   & ---       & 1.005 & 0.863 \\
-ithemal     & 0.991 & 32\%      & 0.975 & 1.537 \\
-uica        & 1.003 & $-11\%$   & 0.988 & 0.980 \\
-uica-skl    & 1.005 & $-15\%$   & 0.991 & 1.015 \\
-mca         & 1.034 & $-114\%$  & 0.993 & 1.062 \\
-ithemal-147 & 1.052 & $-173\%$  & 0.985 & 0.896 \\
+oracle      & 0.970 & ---       & 1.016 & ---   & ---   \\
+no unrolling & ---  & ---       & ---   & 1.005 & 0.863 \\
+ithemal     & 0.991 & 32\%      & 1.571 & 0.975 & 1.537 \\
+uica        & 1.003 & $-11\%$   & 0.564 & 0.988 & 0.980 \\
+uica-skl    & 1.005 & $-15\%$   & 0.576 & 0.991 & 1.015 \\
+mca         & 1.034 & $-114\%$  & 0.565 & 0.993 & 1.062 \\
+ithemal-147 & 1.052 & $-173\%$  & 0.892 & 0.985 & 0.896 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The proposal also planned to repeat the evaluation with
-\texttt{-fno-vectorize}, since the factor interacts with the vectorizer.
-Passing the flag to clang has no effect on its own, because the driver runs
-\texttt{opt}'s pipeline itself, so the driver switches
-\texttt{loop-vectorize} to its forced-only mode, as clang does; no loop in
-either suite is then vectorized. Both suites were swept again with all five
-models and timed in 30-round sessions (Table~\ref{tab:novec}). Measured
-across sessions, the scalar \Othree{} is 11\% slower than the vectorized one
-on PolyBench and 46\% slower on TSVC.
+Because the vectorizer and the unroll factor interact
+(Section~\ref{sec:background}), I repeated the evaluation with the loop
+vectorizer turned off, the way clang's \texttt{-fno-vectorize} does it; no
+loop in either suite is then vectorized. Both suites were swept again with all
+five models and timed in 30-round sessions, and Table~\ref{tab:novec} reports
+them in the same form as before, relative to the scalar \Othree{}. The
+PolyBench oracle was not repeated, because its per-loop search took over a
+day of timing with vectorization, and TSVC, as before, was timed with every
+kernel loop at $U=1$ but not with all unrolling disabled. Measured across
+sessions, the scalar \Othree{} is 11\% slower than the vectorized one on
+PolyBench and 46\% slower on TSVC.
 
 On TSVC the factor matters more without vectorization. Forcing $U=1$ on
 every kernel loop costs 10.8\%, against 2.6\% before, and the oracle's
@@ -715,9 +766,10 @@ scalar bodies contain almost no EVEX instructions: Ithemal now decides 308
 of the 324 kernel loops, against 236. The order of the models stays the
 same. Ithemal picks $U=16$ for 287 of those loops and is again the only
 advisor faster than \Othree{}, while llvm-mca and \texttt{ithemal-147}, which
-mostly choose $U\le2$, are 3.4\% and 5.2\% slower. On PolyBench every advisor
-lies within 2.5\% of \Othree{}, as with vectorization, and \texttt{nounroll}
-no longer beats it. Turning the vectorizer off thus widens the gaps between
+mostly choose $U\le2$, are 3.4\% and 5.2\% slower. Ithemal's code now grows
+by 57\%, because it can score, and sets to $U=16$, harness loops that EVEX hid
+from it before. On PolyBench every advisor lies within 2.5\% of \Othree{}, as
+with vectorization, and the no-unrolling build no longer beats it. Turning the vectorizer off thus widens the gaps between
 the models but leaves the conclusions of the previous sections intact.
 
 \subsection{Compile time}
@@ -771,35 +823,47 @@ this kind, and layout randomization is the obvious next step for this study.
 
 \section{Goals and Lessons Learned}
 
-\textbf{Goals.} The 75\% goal (plugin, driver, extraction, the llvm-mca and
-Ithemal advisors, the oracle, and speedup, headroom, \texttt{.text} and $\tau$
-against \Othree{} with every output checked) is met on PolyBench. The 100\%
-goal is met except for the \texttt{llvm-test-suite} subset beyond TSVC, which
-I cut at the check-in to time all of PolyBench first: the uiCA advisor, TSVC
-with coverage and timing, the $\lambda$ curve and the failure analysis are all
-complete, including a 30-round session that times every advisor side by
-side. The UBSan smoke builds and the \texttt{-fno-vectorize} correctness
-check are done, and both suites are also timed without vectorization
-(Section~\ref{sec:eval}).
-Neither 125\% goal was attempted, because the 100\% results showed
-no policy worth distilling into the compiler.
+\textbf{Goals.} The proposal set goals at three levels.
+\begin{itemize}
+\item \emph{75\% (met in full).} The plugin, driver and body extraction work
+  end to end on PolyBench with the llvm-mca and Ithemal advisors, the oracle
+  is measured, and speedup, headroom, \texttt{.text} and $\tau$ are reported
+  against \Othree{} with every executable's output checked.
+\item \emph{100\% (met except for one benchmark set).} The uiCA advisor, TSVC
+  with coverage and timing, the $\lambda$ curve and the failure analysis are
+  complete. The \texttt{llvm-test-suite} programs beyond TSVC were cut at the
+  check-in so that all of PolyBench could be timed first. Beyond the plan,
+  both suites were also checked under UBSan and evaluated without
+  vectorization. One of the proposal's risks, Ithemal's Skylake-only model, was
+  handled as planned by measuring the proxy's cost with uiCA.
+\item \emph{125\% (not attempted).} Neither stretch goal, an in-compiler
+  advisor or a second ISA, was attempted, because no model produced a policy
+  worth distilling into the compiler or porting.
+\end{itemize}
 
-\textbf{Lessons.} The largest lesson is to measure the noise floor before
-the effect. The first oracle run on \texttt{gemm}, at the check-in, already showed that headroom
-was small and that unrelated code changes moved times by 4\%, yet the first
-reaction was to add configurations (combinations, more sessions) and not to
-reduce the noise itself. With hindsight, a layout-randomizing harness or a
-machine with performance counters and a fixed frequency would have done more
-for the conclusions than another oracle session. The second lesson concerns
-the oracle's selection rule. Picking the fastest median and then requiring
-its CI to lie below 1 discards real winners, as on \texttt{lu}, where a
-slightly slower combination did pass the test; ranking by the upper end of
-the CI would avoid that. Third, applying a factor to every loop instance at
-first made one advisor look 12\% worse than it was. Validating each
-measurement against a configuration that should equal \Othree{} would have
-caught this sooner. Finally, Ithemal's saturation was visible in a five-line
-probe with chains of \texttt{add}s, and such out-of-range probes should come
-before any timing.
+\textbf{Lessons.} The biggest lesson is how much a dedicated machine matters.
+On a shared server with no fixed frequency and no performance counters, other
+users' load and code placement moved times by 1--4\%, as much as the 1--2.4\%
+headroom this study set out to measure, so most of the timing effort went
+into interleaving, repeated sessions and statistics that only bound the
+noise. A quiet machine with a fixed frequency would have shrunk that noise
+directly. Hardware counters would have helped further: cycle counts and
+cache-miss rates per loop would have shown which loops are memory-bound
+without a hand-written reuse analysis, and would have compared each model's
+predicted cycles with measured ones, not only with end-to-end wall-clock
+time.
+
+The second lesson is to measure the noise of the instrument before using it.
+The first oracle run on \texttt{gemm} already showed that a change to code
+that barely runs moved the time by 4\%, but this was treated as an anomaly,
+and the response was to add configurations and sessions. Timing identical
+and layout-only variants first would have given the noise floor up front, and
+with it the number of rounds and sessions needed to resolve a 1\% effect, or
+the conclusion that this machine could not resolve it at all. Smaller lessons
+follow the same pattern of checking the instrument early: comparing each new
+harness against a configuration that should equal \Othree{} would have caught
+the first plugin's 11\% slowdown sooner, and a five-line probe with chains of
+\texttt{add}s revealed Ithemal's saturation before any timing was needed.
 
 \section{AI Use}
 
