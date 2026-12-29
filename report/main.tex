@@ -445,18 +445,17 @@ already gives 0.986. llvm-mca instead picks $U=1$, the worst uniform factor
 here, for 711 of its 900 loops, \texttt{ithemal-147} is mostly confined to
 $U\le2$, and uiCA, whose choices are spread most evenly, lands in between.
 
-\begin{figure*}
+\begin{figure}
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-  width=0.5\textwidth, height=58mm,
-  title={PolyBench, $\lambda$ swept from 0 to 0.3}, title style={font=\footnotesize},
+  width=\columnwidth, height=58mm,
   xlabel={\texttt{.text} / \Othree{} (geometric mean)},
   ylabel={speedup over \Othree{}},
-  xmin=0.86, xmax=1.66, ymin=0.97, ymax=1.04,
+  xmin=0.86, xmax=1.66, ymin=0.99, ymax=1.04,
   tick label style={font=\footnotesize}, label style={font=\footnotesize},
   grid=major, grid style={gray!20},
-  legend style={font=\scriptsize, at={(0.98,0.03)}, anchor=south east, draw=none, fill=white, fill opacity=0.85, text opacity=1},
+  legend style={font=\scriptsize, at={(0.98,0.98)}, anchor=north east, draw=none, fill=white, fill opacity=0.85, text opacity=1},
   legend cell align=left,
   every axis plot/.append style={thick, mark size=1.8pt}]
 \addplot[color=s1, mark=*] coordinates {(1.108,0.999)(1.026,1.001)(0.996,0.999)(0.955,1.024)(0.938,1.023)(0.936,1.022)(0.933,1.025)(0.909,1.019)(0.891,1.016)};
@@ -472,54 +471,32 @@ $U\le2$, and uiCA, whose choices are spread most evenly, lands in between.
 \addplot[only marks, mark=x, mark size=3pt, black] coordinates {(1,1)};
 \node[font=\scriptsize, anchor=north west] at (axis cs:1.0,1.0) {\Othree{}};
 \end{axis}
-\end{tikzpicture}\hfill
-\begin{tikzpicture}
-\begin{axis}[
-  width=0.5\textwidth, height=58mm,
-  title={TSVC, $\lambda=0$}, title style={font=\footnotesize},
-  xlabel={\texttt{.text} / \Othree{} (geometric mean)},
-  ylabel={speedup over \Othree{}},
-  xmin=0.5, xmax=1.12, ymin=0.97, ymax=1.04,
-  tick label style={font=\footnotesize}, label style={font=\footnotesize},
-  grid=major, grid style={gray!20},
-  legend style={font=\scriptsize, at={(0.03,0.03)}, anchor=south west, draw=none, fill=white, fill opacity=0.85, text opacity=1},
-  legend cell align=left,
-  every axis plot/.append style={thick, mark size=1.8pt}]
-\addplot[color=gray, dashed, mark=o, mark options={solid}] coordinates {(0.991,0.975)(0.997,1.000)(1.009,1.011)(1.032,1.011)(1.078,1.014)};
-\addlegendentry{every loop at $U$}
-\addplot[only marks, mark=star, mark size=3pt, black] coordinates {(1.017,1.025)};
-\addlegendentry{oracle}
-\addplot[only marks, color=s1, mark=*] coordinates {(0.556,0.998)};
-\addplot[only marks, color=s2, mark=square*] coordinates {(0.730,1.012)};
-\addplot[only marks, color=s3, mark=triangle*] coordinates {(0.669,0.990)};
-\addplot[only marks, color=s4, mark=diamond*] coordinates {(0.652,1.004)};
-\addplot[only marks, color=s5, mark=pentagon*] coordinates {(0.744,1.003)};
-\addplot[only marks, mark=x, mark size=3pt, black] coordinates {(1,1)};
-\node[font=\scriptsize, anchor=east] at (axis cs:0.985,0.975) {$U=1$};
-\node[font=\scriptsize, anchor=north] at (axis cs:1.078,1.012) {$U=16$};
-\node[font=\scriptsize, anchor=east] at (axis cs:0.995,1.0) {\Othree{}};
-\end{axis}
 \end{tikzpicture}
-\caption{Speedup against code size. Left: each PolyBench line starts at
-$\lambda=0$ on the right and moves left as the size penalty grows (one
-10-round session). Right: TSVC per test, with colours as on the left; the
-uniform factors and the advisors come from different sessions.}
-\Description{Two scatter plots of speedup against code size. On PolyBench, every model's line moves left as lambda grows while speedup stays between 0.999 and 1.033. On TSVC, larger uniform factors grow code and gain up to 1.4 percent, the oracle gains 2.5 percent, and the advisors are 26 to 44 percent smaller than -O3 with speedups between 0.990 and 1.012.}
+\caption{PolyBench speedup against code size as $\lambda$ grows. Each line
+starts at $\lambda=0$ on the right and moves left (one 10-round session).}
+\Description{Line chart of speedup against code size for five models as lambda grows; all speedups lie between 0.999 and 1.033.}
 \label{fig:lambda}
-\end{figure*}
+\end{figure}
 
-Figure~\ref{fig:lambda} sets speed against code size for both suites. On
-PolyBench, the size penalty $\lambda$ does what it was meant to: as it grows
-to 0.3 cycles per source iteration per byte, every model moves from its
-$\lambda=0$ size (1.60$\times$ \Othree{}'s \texttt{.text} for Ithemal,
-1.11$\times$ for mca) to below \Othree{}'s. Speed, however, stays inside the
-noise of a 10-round session throughout, and disabling unrolling saves 11\% of
-the size for a 1.6\% speedup. On PolyBench, then, there is no speed benefit
-for a penalty to trade against. On TSVC larger factors do buy speed, 1.4\% at
-$U=16$ for 7.8\% more code, and the oracle gains 2.5\% for 1.7\%. The advisor
-builds appear 26--44\% smaller than \Othree{}, but the saving comes from the
-harness loops that fill and check the arrays outside the timed region, which
-the advisors also decide, mostly at $U=1$.
+Figure~\ref{fig:lambda} sets speed against code size on PolyBench. The size
+penalty $\lambda$ does what it was meant to: as it grows to 0.3 cycles per
+source iteration per byte, every model moves from its $\lambda=0$ size
+(1.60$\times$ \Othree{}'s \texttt{.text} for Ithemal, 1.11$\times$ for mca) to
+below \Othree{}'s. Speed, however, stays inside the noise of a 10-round
+session throughout, and disabling unrolling saves 11\% of the size for a
+1.6\% speedup. On PolyBench, then, there is no speed benefit for a penalty to
+trade against.
+
+TSVC is left out of this comparison, both because no $\lambda$ sweep was run
+on it and because of a shortcoming in how its size was measured. The advisor
+builds' \texttt{.text} is 26--44\% smaller than \Othree{}'s
+(Table~\ref{tab:tsvc}), but the advisors decide every innermost loop in a
+program, including the harness loops that fill and check the arrays outside
+the timed region, and they set most of those to $U=1$. The size therefore
+mixes the kernels with untimed code: with only the kernel loops at $U=1$,
+\texttt{.text} is 0.991 of \Othree{}'s. Placing TSVC on the same axes would
+have required restricting the advisors to the kernel loops, as the oracle
+is, or measuring the kernels' own size.
 
 \subsection{Decision quality}
 \label{sec:quality}
